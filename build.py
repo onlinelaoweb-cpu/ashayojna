@@ -400,7 +400,7 @@ def build(lang):
         items = [y for y in Y if y["cat"]==k]
         nm, ds = cname(k,lang), cdesc(k,lang)
         cards = "".join(card(y,"../",lang) for y in items)
-        body = f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › {e(nm)}</nav><h1>{ic} {e(nm)}</h1><p class="lead">{e(ds)}</p>{adslot(t)}<div class="grid">{cards}</div>'
+        body = f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › {e(nm)}</nav><div class="cathero" style="background:linear-gradient(145deg,{CATICON[k][0]},{CATICON[k][1]})"><h1>{ic} {e(nm)}</h1><p class="lead">{e(ds)}</p></div>{adslot(t)}<div class="grid">{cards}</div>'
         p = f"category/{k}.html"; reg(p)
         page(lang, p, f"{nm}{t['cattl']} | {SN}", ds, body, "../")
 
