@@ -265,3 +265,5 @@ h1 .h1t .tic svg{width:24px;height:24px}
 .btn:not(.wabtn){background:linear-gradient(135deg,#35b79a,#2a9a82);color:#06231c;box-shadow:0 4px 12px rgba(0,0,0,.35)}
 .btn.btn2:not(.wabtn){background:transparent;color:#35b79a;border-color:#35b79a}
 .fcta .btn{background:#0a2a23;color:#fff}}
+
+.mnav a img.mi{width:22px;height:22px;vertical-align:-5px}
