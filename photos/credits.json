@@ -1185,5 +1185,26 @@
   "id": "owner-supplied",
   "query": "owner-supplied collage (cows + goat)",
   "out": "img/news-"
+ },
+ "birth-certificate-online-guide": {
+  "name": "Jennifer Deacon",
+  "link": "https://unsplash.com/@jendquench",
+  "id": "0Zx1kdPiBXY",
+  "query": "indian ration shop",
+  "out": "img/guide-"
+ },
+ "voter-id-correction-e-epic-guide": {
+  "name": "Chayan Majumdar",
+  "link": "https://unsplash.com/@chayan6680",
+  "id": "m0y4bNpABng",
+  "query": "india street life",
+  "out": "img/guide-"
+ },
+ "bank-kyc-update-guide": {
+  "name": "Varsha Prakash",
+  "link": "https://unsplash.com/@varshap",
+  "id": "vxUHLRTW-X0",
+  "query": "indian ration shop",
+  "out": "img/guide-"
  }
 }
