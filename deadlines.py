@@ -20,4 +20,11 @@ DEADLINES = [
  dict(date="2027-01-15", news="bihar-pmfby-rabi-2026-27-applications", related="pm-fasal-bima-yojana",
       hi=("बिहार: PM फसल बीमा (रबी 2026-27)", "रिपोर्टों के अनुसार आवेदन 15 नवंबर 2026 से 15 जनवरी 2027 तक लिए जा रहे हैं।"),
       en=("Bihar: PM Fasal Bima (Rabi 2026-27)", "Reports say applications run from 15 November 2026 to 15 January 2027.")),
+
+ dict(date="2026-12-17", news="tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026", related="tamilnadu-magalir-urimai-thogai",
+      hi=("तमिलनाडु: मुफ़्त गाय / बकरी योजना (महिलाएँ)", "रिपोर्टों के अनुसार tnahschemes.tn.gov.in पर ऑनलाइन आवेदन की अंतिम तारीख़ 17 दिसंबर 2026।"),
+      en=("Tamil Nadu: free milch cow / goat scheme (women)", "Reports say the last date for online applications on tnahschemes.tn.gov.in is 17 December 2026.")),
+ dict(date="2026-12-18", news="telangana-indiramma-family-life-insurance-rs-5-lakh-enrolment-18-december-2026", related="telangana-aarogyasri",
+      hi=("तेलंगाना: इंदिरम्मा परिवार जीवन बीमा (₹5 लाख)", "रिपोर्ट के अनुसार नामांकन शिविर 19 नवंबर से 18 दिसंबर 2026 तक; राशन कार्ड e-KYC पहले पूरा करें।"),
+      en=("Telangana: Indiramma family life insurance (₹5 lakh)", "A report says enrolment camps run 19 November to 18 December 2026; complete ration card e-KYC first.")),
 ]

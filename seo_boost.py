@@ -60,6 +60,12 @@ BOOST = {
   "hi": [("महात्मा ज्योतिराव फुले जन आरोग्य योजना (MJPJAY) का कार्ड/रजिस्ट्रेशन कैसे होता है?", "इस पेज के अनुसार सूचीबद्ध अस्पताल के योजना डेस्क (आरोग्य मित्र) पर राशन कार्ड और आधार दिखाएँ। अस्पताल मंज़ूरी के लिए प्रस्ताव भेजता है, और मंज़ूरी के बाद कैशलेस इलाज शुरू होता है। पोर्टल jeevandayee.gov.in है; कार्ड डाउनलोड या सटीक श्रेणियाँ वहीं से पक्की करें।")],
   "en": [("How do I get the MJPJAY card or register for the scheme?", "As per this page, show your ration card and Aadhaar at the scheme desk (Arogya Mitra) of a listed hospital. The hospital sends the proposal for approval, and cashless treatment starts after approval. The portal is jeevandayee.gov.in; confirm card download and exact categories there.")]},
 }
+BOOST["odisha-subhadra"] = {
+ "hi": [("सुभद्रा योजना की अगली किस्त कब आएगी?", "इस पेज के अनुसार किस्तें रक्षाबंधन और 8 मार्च पर दी जाती हैं; 5वीं किस्त 28 अगस्त 2026 को जारी हुई। अगली किस्त की तारीख़ की आधिकारिक घोषणा हमें नहीं मिली, इसलिए अपना बैंक स्टेटस देखते रहें।")],
+ "en": [("When will the next Subhadra Yojana instalment come?", "As per this page, instalments are paid on Rakhi and 8 March; the 5th instalment was released on 28 August 2026. We found no official date for the next one, so keep checking your bank status.")]}
+BOOST["jharkhand-maiyan-samman"] = {
+ "hi": [("मईयाँ सम्मान योजना में राशन कार्ड ज़रूरी है क्या?", "इस पेज में दी गई रिपोर्टों के अनुसार हाँ, राशन कार्ड की शर्त बताई गई है। आधिकारिक पोर्टल हम पढ़ नहीं सके, इसलिए अपने ब्लॉक कार्यालय से पक्का करें।")],
+ "en": [("Is a ration card needed for Maiyan Samman Yojana?", "As per the reports on this page, yes, a ration card requirement is mentioned. We could not read the official portal, so confirm with your block office.")]}
 def apply(Y, EN):
     by = {y["slug"]: y for y in Y}
     for slug, b in BOOST.items():

@@ -1994,3 +1994,304 @@ B("sikkim-aama-sashaktikaran-yojana", "sikkim", "mahila", "👩‍👧", "https:
  (NOTE[0] + " स्रोत जाँचे (29 नवंबर 2026): ThePrint/PTI और NE Now (10 अगस्त 2025), नामची ज़िला NIC पोर्टल (सितंबर 2025), govtschemes.in (निजी पोर्टल, अक्टूबर 2026)। नहीं मिला: आधिकारिक आवेदन तारीख़, हेल्पलाइन, 2026 की किस्त की पुष्टि।",
   NOTE[1] + " Sources checked (29 Nov 2026): ThePrint/PTI and NE Now (10 Aug 2025), the Namchi district NIC portal (Sept 2025), govtschemes.in (private portal, Oct 2026). Not found: an official application date, a helpline, confirmation of a 2026 instalment."))
 tags.TAGS["sikkim-aama-sashaktikaran-yojana"] = "w wid"
+
+
+# ================= 2026-11-29 (daily: Part A + B) =================
+B("central-pmvvy-pradhan-mantri-vaya-vandana-yojana", None, "bima", "👴", "https://licindia.in",
+ ("प्रधानमंत्री वय वंदना योजना – PMVVY (नई खरीद बंद)", "Pradhan Mantri Vaya Vandana Yojana – PMVVY (closed to new buyers)"),
+ ("LIC के ज़रिए 60+ बुज़ुर्गों की 10 साल की पेंशन योजना। रिपोर्टों के अनुसार नई खरीद 31 मार्च 2023 को बंद हो गई।", "A 10-year pension plan for people aged 60+ run through LIC. As per reports, new purchases closed on 31 March 2023."),
+ ("केंद्र · बीमा/पेंशन", "Central · Insurance/Pension"), ("वित्त मंत्रालय, भारत सरकार (LIC के माध्यम से)", "Ministry of Finance, Government of India (through LIC)"),
+ [(("क्या नई खरीद खुली है?", "Open for new buyers?"), ("नहीं, रिपोर्टों के अनुसार 31 मार्च 2023 के बाद बंद", "No, closed after 31 March 2023 as per reports")), (("आख़िरी बिकी पॉलिसी की दर", "Rate on the last policies sold"), ("7.40% सालाना (2022-23), पूरे कार्यकाल के लिए तय", "7.40% a year (2022-23), fixed for the whole term")), (("कार्यकाल", "Term"), ("10 साल", "10 years")), (("अधिकतम निवेश", "Maximum investment"), ("₹15 लाख प्रति वरिष्ठ नागरिक", "₹15 lakh per senior citizen")), (("पेंशन की सीमा (मासिक)", "Pension range (monthly)"), ("₹1,000 से ₹9,250", "₹1,000 to ₹9,250")), (("प्रवेश की उम्र", "Entry age"), ("60 साल या ज़्यादा, ऊपरी सीमा नहीं", "60 or above, no upper limit"))],
+ ("प्रधानमंत्री वय वंदना योजना 2017 में शुरू हुई थी और भारतीय जीवन बीमा निगम (LIC) इसे केंद्र सरकार की ओर से चलाता था। इसमें 60 साल या उससे ऊपर का व्यक्ति एक बार पैसा जमा करके 10 साल तक तय दर पर पेंशन पाता था। रिपोर्टों के अनुसार 2022-23 में बिकी पॉलिसियों पर 7.40% सालाना की दर मिली, जो पूरे 10 साल के लिए तय रहती है, और अधिकतम निवेश ₹15 लाख था। इस पृष्ठ का सबसे ज़रूरी तथ्य यह है कि कई रिपोर्टों के अनुसार इसमें नई पॉलिसी लेने की सुविधा 31 मार्च 2023 को बंद हो गई। हमें 2023 के बाद कोई ऐसी रिपोर्ट नहीं मिली जिसमें इसे दोबारा खोलने की बात हो, फिर भी LIC की वेबसाइट या शाखा से ताज़ा स्थिति पूछ लें। जिनके पास पहले से पॉलिसी है, उनकी पेंशन तय शर्तों पर चलती रहती है। यह आयुष्मान वय वंदना कार्ड (70+ के लिए स्वास्थ्य कवर) से अलग योजना है।",
+  "The Pradhan Mantri Vaya Vandana Yojana started in 2017 and the Life Insurance Corporation of India (LIC) ran it on behalf of the Union government. A person aged 60 or above paid a lump sum once and received a pension at a fixed rate for 10 years. As per reports, policies sold in 2022-23 carried 7.40% a year, fixed for the whole 10 years, and the maximum investment was ₹15 lakh. The most important fact on this page is that, as per several reports, the facility to take a new policy closed on 31 March 2023. We found no report after 2023 about it being reopened, but still ask LIC's website or a branch for the latest position. If you already hold a policy, your pension continues on the agreed terms. This is a different scheme from the Ayushman Vay Vandana card (health cover for 70+)."),
+ [("नई खरीद बंद होने के बाद भी मौजूदा पॉलिसीधारकों को तय दर पर पेंशन चलती रहती है (रिपोर्टों के अनुसार)", "Even after closure, existing policyholders keep getting pension at the fixed rate (as per reports)"), ("पेंशन महीने, तिमाही, छमाही या साल में ली जा सकती थी; मासिक पेंशन ₹1,000 से ₹9,250 तक", "Pension could be taken monthly, quarterly, half-yearly or yearly; monthly pension ranged from ₹1,000 to ₹9,250"), ("10 साल पूरे होने पर जमा रकम (क्रय मूल्य) वापस, और इस बीच मृत्यु पर पूरी रकम नामित व्यक्ति को (रिपोर्टों के अनुसार)", "At the end of 10 years the purchase price is returned, and on death earlier the full amount goes to the nominee (as per reports)"), ("तीन पॉलिसी वर्ष के बाद क्रय मूल्य के 75% तक कर्ज़, ब्याज पेंशन से कटता है (रिपोर्टों के अनुसार)", "After three policy years, a loan of up to 75% of the purchase price, with interest recovered from the pension (as per reports)"), ("गंभीर या जानलेवा बीमारी में समय से पहले निकासी, क्रय मूल्य का 98% (रिपोर्टों के अनुसार)", "Early exit in case of critical or terminal illness, at 98% of the purchase price (as per reports)")],
+ [("जो पहले से PMVVY पॉलिसीधारक है और 60 साल या ज़्यादा की उम्र में खरीदी थी", "Someone who already holds a PMVVY policy bought at age 60 or above"), ("नई खरीद के लिए: कोई नहीं, क्योंकि रिपोर्टों के अनुसार बिक्री बंद है", "For a new purchase: nobody, because sales are closed as per reports")],
+ [("60 साल से कम उम्र के लोग (योजना में प्रवेश के समय)", "People below 60 (at the time of entry)"), ("वे लोग जो अब नई PMVVY पॉलिसी लेना चाहते हैं, क्योंकि नई पॉलिसी जारी नहीं हो रही", "People who now want a fresh PMVVY policy, as new policies are not being issued"), ("एक व्यक्ति के लिए सभी PMVVY पॉलिसियों को मिलाकर ₹15 लाख से ज़्यादा निवेश", "Investment above ₹15 lakh across all PMVVY policies for one person")],
+ [("पॉलिसी दस्तावेज़ और क्रय रसीद", "Policy document and purchase receipt"), AADHAAR, ("पैन कार्ड", "PAN card"), ("बैंक खाते का विवरण जिसमें पेंशन आती है", "Details of the bank account where the pension is credited"), ("नामित व्यक्ति का विवरण (दावे या बदलाव के समय)", "Nominee details (for a claim or a change)")],
+ [("अगर आपके पास पहले से पॉलिसी है, तो पॉलिसी नंबर के साथ LIC की वेबसाइट licindia.in या नज़दीकी LIC शाखा से अपनी पेंशन की स्थिति पूछें", "If you already have a policy, check your pension status with the policy number on LIC's website licindia.in or at the nearest LIC branch"), ("पेंशन जिस बैंक खाते में आती है उसका विवरण सही और चालू रखें, खाता बदलना हो तो LIC शाखा में लिखित आवेदन दें", "Keep the bank account that receives the pension correct and active; to change it, apply in writing at the LIC branch"), ("अगर आप नई पेंशन या बचत योजना ढूँढ रहे हैं, तो इस साइट पर वरिष्ठ नागरिक बचत योजना (SCSS) का पृष्ठ देखें", "If you are looking for a new pension or savings option, see the Senior Citizen Savings Scheme (SCSS) page on this site"), ("किसी भी एजेंट के “PMVVY में नया निवेश” के दावे पर भरोसा न करें और बिना LIC की लिखित पुष्टि के पैसे न दें", "Do not trust any agent claiming “new PMVVY investment”, and do not pay without written confirmation from LIC")],
+ ("licindia.in – भारतीय जीवन बीमा निगम (LIC)", "licindia.in – Life Insurance Corporation of India (LIC)"), NOHELP,
+ [(("क्या PMVVY में अभी नया निवेश हो सकता है?", "Can I invest in PMVVY now?"), ("रिपोर्टों के अनुसार नहीं: योजना में नई खरीद 31 मार्च 2023 को बंद हो गई। हमें इसके दोबारा खुलने की कोई रिपोर्ट नहीं मिली, पर LIC से पुष्टि करें।", "As per reports, no: new purchases closed on 31 March 2023. We found no report of it reopening, but confirm with LIC.")),
+  (("पहले से पॉलिसी हो तो क्या होगा?", "What if I already have a policy?"), ("रिपोर्टों के अनुसार 2022-23 में खरीदी पॉलिसी पर 7.40% की दर पूरे 10 साल चलती है। अपने पॉलिसी दस्तावेज़ की शर्तें देखें।", "As per reports, the 7.40% rate on a policy bought in 2022-23 runs for the full 10 years. Check the terms in your policy document.")),
+  (("इसकी जगह कौन सी योजना देखें?", "What can I look at instead?"), ("वरिष्ठ नागरिकों के लिए सरकारी बचत विकल्पों में SCSS शामिल है, जिसका पृष्ठ इस साइट पर है। उसकी दर हर तिमाही बदलती है, इसलिए ताज़ा दर वहीं देखें।", "Government savings options for seniors include SCSS, which has a page on this site. Its rate changes every quarter, so check the current rate there.")),
+  (("क्या यह आयुष्मान वय वंदना जैसी योजना है?", "Is it the same as Ayushman Vay Vandana?"), ("नहीं। आयुष्मान वय वंदना 70+ के लिए स्वास्थ्य कवर है, जबकि PMVVY एक पेंशन योजना थी।", "No. Ayushman Vay Vandana is health cover for 70+, whereas PMVVY was a pension plan."))],
+ (NOTE[0] + " स्रोत जाँचे (29 नवंबर 2026): govtschemes.in, aimindia.in, डेक्कन हेराल्ड, DNA India (मार्च 2023, LIC की वेबसाइट के हवाले से 7.40%)। नहीं मिला: LIC या वित्त मंत्रालय का आधिकारिक पृष्ठ जो आज की स्थिति बताए, 2023 के बाद दोबारा खुलने या बंद होने की कोई आधिकारिक घोषणा, हेल्पलाइन।",
+  NOTE[1] + " Sources checked (29 Nov 2026): govtschemes.in, aimindia.in, Deccan Herald, DNA India (March 2023, quoting LIC's website for the 7.40% rate). Not found: an official LIC or Finance Ministry page stating today's position, any official announcement of a reopening or formal closure after 2023, a helpline."))
+tags.TAGS["central-pmvvy-pradhan-mantri-vaya-vandana-yojana"] = "e"
+
+B("manipur-we-women-empowerment-shg-scheme", "manipur", "mahila", "👩‍🤝‍👩", "https://manipur.gov.in",
+ ("महिला सशक्तिकरण (WE) योजना – मणिपुर (SHG महिलाओं को ₹10,000)", "Women Empowerment (WE) Scheme – Manipur (₹10,000 for SHG women)"),
+ ("मणिपुर की नई योजना, रिपोर्टों के अनुसार लगभग 3.5 लाख महिलाओं को पहले साल ₹10,000 का अनुदान; आवेदन प्रक्रिया अभी साफ़ नहीं।", "A new Manipur scheme under which, as per reports, about 3.5 lakh women get a ₹10,000 grant in year one; the application process is not yet clear."),
+ ("मणिपुर · महिला", "Manipur · Women"), ("मणिपुर सरकार (कार्यान्वयन विभाग रिपोर्टों में स्पष्ट नहीं)", "Government of Manipur (implementing department not clear in reports)"),
+ [(("पहले साल", "Year one"), ("₹10,000 का अनुदान, DBT से (रिपोर्टों के अनुसार)", "₹10,000 grant, via DBT (as per reports)")), (("दूसरे-तीसरे साल", "Years two and three"), ("ब्याज-मुक्त कर्ज़, राशि रिपोर्टों में नहीं", "Interest-free loans, amount not given in reports")), (("लाभार्थी", "Beneficiaries"), ("लगभग 3.5 लाख महिलाएँ", "About 3.5 lakh women")), (("बजट", "Budget"), ("₹350 करोड़ (2026-27)", "₹350 crore (2026-27)")), (("कैबिनेट मंज़ूरी", "Cabinet approval"), ("28 अगस्त 2026 (PTI के अनुसार)", "28 August 2026 (as per PTI)"))],
+ ("मणिपुर सरकार ने 2026-27 के बजट में महिलाओं के लिए ₹350 करोड़ की एक नई योजना की घोषणा की थी, और PTI के अनुसार राज्य कैबिनेट ने 28 अगस्त 2026 को “वीमेन एम्पावरमेंट (WE) – मणिपुर” नाम की योजना को मंज़ूरी दी। रिपोर्टों के अनुसार मान्यता प्राप्त स्वयं सहायता समूहों (SHG) की लगभग 3.5 लाख महिलाओं को पहले साल ₹10,000 का अनुदान मिलेगा, और दूसरे व तीसरे साल ब्याज-मुक्त कर्ज़ मिलेंगे। बजट के समय की ख़बरों में पैसा DBT से भेजने की बात थी। कुछ विश्लेषण इसे संघर्ष से प्रभावित और विस्थापित महिलाओं से भी जोड़ते हैं, यानी लाभार्थी की परिभाषा स्रोतों में एक जैसी नहीं है। हमें आवेदन की प्रक्रिया, अंतिम तारीख़, पात्र SHG की शर्तें, कर्ज़ की राशि या पैसा कब आएगा, इनमें से कुछ भी आधिकारिक रूप से नहीं मिला, इसलिए इसे अभी “घोषित योजना” की तरह पढ़ें।",
+  "The Manipur government announced a new ₹350 crore scheme for women in its 2026-27 budget, and as per PTI the state Cabinet approved a scheme called “Women Empowerment (WE) – Manipur” on 28 August 2026. As per reports, about 3.5 lakh women who are members of recognised self-help groups (SHGs) will get a ₹10,000 grant in the first year, followed by interest-free loans in the second and third years. News at the time of the budget spoke of sending the money by DBT. Some analysts also link it to women affected by the conflict and displaced women, so how the beneficiary is defined is not the same across sources. We did not find any of these officially: the application process, a last date, the conditions for a recognised SHG, the loan amount, or when the money will come. Read it for now as an announced scheme."),
+ [("पहले साल में हर लाभार्थी को ₹10,000 का अनुदान (रिपोर्टों के अनुसार)", "A ₹10,000 grant to each beneficiary in the first year (as per reports)"), ("पैसा DBT से सीधे बैंक खाते में भेजने की योजना, बजट रिपोर्टों के अनुसार", "The money is planned to go straight to the bank account by DBT, as per budget reports"), ("दूसरे और तीसरे साल ब्याज-मुक्त कर्ज़, राशि और शर्तें अभी नहीं मिलीं", "Interest-free loans in years two and three; amount and terms not found yet")],
+ [("मणिपुर की महिला, रिपोर्टों के अनुसार मान्यता प्राप्त स्वयं सहायता समूह (SHG) की सदस्य", "A woman of Manipur who, as per reports, is a member of a recognised self-help group (SHG)"), ("एक विश्लेषण के अनुसार संघर्ष से प्रभावित या विस्थापित महिलाओं पर भी ज़ोर है, इसे आधिकारिक नियमों से पक्का करें", "One analysis says the focus also includes conflict-affected or displaced women; confirm this from the official rules")],
+ [("जो SHG की सदस्य नहीं हैं (अगर योजना सिर्फ़ SHG के लिए रही, जैसा PTI की रिपोर्ट में है)", "Women who are not SHG members (if the scheme stays SHG-only, as in the PTI report)"), ("आधिकारिक नियम आने तक कोई और बहिष्करण हमें नहीं मिला, इसलिए किसी को पक्का न बताएँ", "We found no other exclusions until official rules come out, so do not assume any")],
+ [("आधार कार्ड, मोबाइल से जुड़ा और बैंक खाते से जुड़ा (DBT के लिए रिपोर्टों में आधार-लिंक्ड खाते पर ज़ोर)", "Aadhaar card, linked to mobile and bank account (reports stress an Aadhaar-linked account for DBT)"), ("बैंक पासबुक या खाते का विवरण", "Bank passbook or account details"), ("SHG की सदस्यता का प्रमाण या समूह का नाम/पंजीकरण", "Proof of SHG membership or the group's name/registration"), ("मणिपुर का निवास प्रमाण (अगर माँगा जाए)", "Manipur residence proof (if asked)")],
+ [("आधिकारिक आवेदन प्रक्रिया अभी हमें नहीं मिली। अपनी SHG की ब्लॉक या ज़िला स्तर की अधिकारी या मणिपुर ग्रामीण आजीविका मिशन के कार्यालय से पूछें (कार्यान्वयन एजेंसी रिपोर्टों में पुष्ट नहीं)", "We have not found the official application process. Ask your SHG's block or district officer or the Manipur rural livelihoods mission office (the implementing agency is not confirmed in reports)"), ("अपना आधार बैंक खाते और मोबाइल से जुड़ा रखें ताकि DBT आ सके", "Keep Aadhaar linked to your bank account and mobile so that DBT can reach you"), ("सूचना केवल राज्य सरकार या ज़िला प्रशासन की आधिकारिक घोषणा से लें", "Take notices only from an official state government or district administration announcement"), ("किसी को नाम जुड़वाने के लिए पैसे न दें, क्योंकि लाभार्थी सूची के नाम पर ठगी की आशंका रहती है", "Do not pay anyone to add your name, because fraud in the name of beneficiary lists is a risk")],
+ ("manipur.gov.in – मणिपुर सरकार", "manipur.gov.in – Government of Manipur"), NOHELP,
+ [(("क्या WE योजना में ₹10,000 एक ही बार मिलेंगे?", "Is the ₹10,000 under WE paid only once?"), ("PTI और बजट रिपोर्टों के अनुसार ₹10,000 पहले साल का अनुदान है और बाद के दो साल ब्याज-मुक्त कर्ज़ का ज़िक्र है। एक विश्लेषण इसे एकमुश्त अनुदान लिखता है, इसलिए नियमों की पुष्टि का इंतज़ार करें।", "As per PTI and budget reports, ₹10,000 is the first-year grant and the next two years mention interest-free loans. One analysis calls it a one-time grant, so wait for the rules to be confirmed.")),
+  (("आवेदन कहाँ और कब करें?", "Where and when do I apply?"), ("हमें आवेदन की तारीख़ या पोर्टल नहीं मिला। फ़िलहाल अपने SHG और ब्लॉक कार्यालय से जानकारी लेते रहें।", "We did not find an application date or portal. For now, keep asking your SHG and block office.")),
+  (("क्या यह महिलाओं के लिए अलग मणिपुर योजना CMHT जैसी है?", "Is this like the other Manipur scheme, CMHT?"), ("नहीं, CMHT स्वास्थ्य बीमा योजना है, जबकि WE महिलाओं के लिए अनुदान और कर्ज़ की योजना बताई गई है।", "No, CMHT is a health insurance scheme, whereas WE is described as a grant and loan scheme for women."))],
+ (NOTE[0] + " स्रोत जाँचे (29 नवंबर 2026): ThePrint/PTI (कैबिनेट मंज़ूरी, 28 अगस्त 2026), EastMojo (बजट, 10 मार्च 2026), इंडिया टुडे NE (राय लेख, मार्च 2026)। नहीं मिला: आधिकारिक अधिसूचना, आवेदन प्रक्रिया और तारीख़, पात्रता की पूरी शर्तें, पैसा आने की तारीख़, हेल्पलाइन।",
+  NOTE[1] + " Sources checked (29 Nov 2026): ThePrint/PTI (Cabinet approval, 28 Aug 2026), EastMojo (budget, 10 March 2026), India Today NE (opinion piece, March 2026). Not found: an official notification, the application process and dates, the full eligibility rules, the date money will arrive, a helpline."))
+tags.TAGS["manipur-we-women-empowerment-shg-scheme"] = "w wid"
+
+B("bihar-asha-incentive-hike-payment", "bihar", "swasthya", "👩‍⚕️", "https://www.india.gov.in/asha-workers-performance-and-incentives-portal-bihar",
+ ("बिहार आशा कार्यकर्ता प्रोत्साहन राशि और भुगतान (₹1,000 से ₹3,000)", "Bihar ASHA Worker Incentive and Payment (₹1,000 to ₹3,000)"),
+ ("मुख्यमंत्री ने जुलाई 2025 में आशा का मानदेय ₹1,000 से ₹3,000 करने की घोषणा की; भुगतान PFMS हेल्थ मॉड्यूल से बैंक खाते में आता है।", "In July 2025 the Chief Minister announced raising ASHA payment from ₹1,000 to ₹3,000; payments reach the bank account through the PFMS Health Module."),
+ ("बिहार · स्वास्थ्य", "Bihar · Health"), ("राज्य स्वास्थ्य समिति, बिहार / स्वास्थ्य विभाग", "State Health Society, Bihar / Health Department"),
+ [(("आशा की राशि", "ASHA amount"), ("₹1,000 से बढ़ाकर ₹3,000 (घोषणा 30 जुलाई 2025)", "Raised from ₹1,000 to ₹3,000 (announced 30 July 2025)")), (("ममता कार्यकर्ता", "Mamta workers"), ("₹300 से ₹600 प्रति प्रसव", "₹300 to ₹600 per delivery")), (("भुगतान का तरीका", "Payment route"), ("PFMS हेल्थ मॉड्यूल से सीधे बैंक खाते में (DBT भारत की सफलता कहानी के अनुसार)", "Directly to the bank account through the PFMS Health Module (as per a DBT Bharat success story)")), (("लागू होने की तारीख़", "Effective date"), ("रिपोर्टों में स्पष्ट नहीं", "Not clear in reports"))],
+ ("30 जुलाई 2025 को मुख्यमंत्री नीतीश कुमार ने घोषणा की कि आशा कार्यकर्ताओं को अब ₹1,000 की जगह ₹3,000 मिलेंगे और ममता कार्यकर्ताओं को प्रति प्रसव ₹300 की जगह ₹600। बिज़नेस टुडे, फ़्री प्रेस जर्नल और पत्रिका ने यह रिपोर्ट किया। रिपोर्टें इस राशि को कहीं “मासिक प्रोत्साहन” और कहीं “मानदेय” लिखती हैं, और यह नहीं बतातीं कि बढ़ी राशि किस तारीख़ से लागू है या आदेश जारी हुआ या नहीं। भुगतान के तरीके के बारे में DBT भारत की एक सफलता कहानी बताती है कि राज्य स्वास्थ्य समिति बिहार PFMS हेल्थ मॉड्यूल से प्रोत्साहन की गणना करती है और पैसा सीधे लाभार्थी के बैंक खाते में जाता है। हमें ऐसा कोई आधिकारिक पृष्ठ नहीं मिला जिसमें आशा खुद अपना भुगतान स्टेटस देखने के क़दम लिखे हों, इसलिए ऐसे क़दम हम यहाँ नहीं लिख रहे।",
+  "On 30 July 2025 Chief Minister Nitish Kumar announced that ASHA workers would now get ₹3,000 instead of ₹1,000 and Mamta workers ₹600 per delivery instead of ₹300. Business Today, Free Press Journal and Patrika reported this. The reports call the amount a “monthly incentive” in some places and an “honorarium” in others, and they do not say from which date the higher amount applies or whether an order was issued. On the payment route, a DBT Bharat success story says the State Health Society Bihar calculates incentives in the PFMS Health Module and the money goes straight to the beneficiary's bank account. We did not find any official page that lists steps for an ASHA to check her own payment status, so we are not writing such steps here."),
+ [("आशा के लिए ₹1,000 से ₹3,000 की घोषित बढ़ोतरी (तीन समाचार स्रोतों के अनुसार)", "The announced rise for ASHA from ₹1,000 to ₹3,000 (as per three news sources)"), ("ममता कार्यकर्ता को प्रति प्रसव ₹600, पहले ₹300 थे", "₹600 per delivery for Mamta workers, up from ₹300"), ("भुगतान बैंक खाते में सीधे (DBT) आता है, PFMS हेल्थ मॉड्यूल के ज़रिए", "Payment is credited straight to the bank account (DBT) through the PFMS Health Module")],
+ [("बिहार में सक्रिय आशा कार्यकर्ता", "A working ASHA in Bihar"), ("ममता कार्यकर्ता (प्रति प्रसव राशि के लिए)", "A Mamta worker (for the per-delivery amount)"), ("आधार से जुड़ा सही बैंक खाता, ताकि भुगतान आ सके", "A correct Aadhaar-linked bank account so that payment can arrive")],
+ [("वे जो आशा या ममता के रूप में पंजीकृत नहीं हैं", "People not registered as ASHA or Mamta workers"), ("जिनका बैंक खाता बंद या ग़लत है, उनका भुगतान रुक सकता है", "Those whose bank account is closed or wrong may see payments held up")],
+ [AADHAAR, ("बैंक खाते का विवरण (आधार से जुड़ा)", "Bank account details (linked to Aadhaar)"), ("आशा/ममता का पहचान या नियुक्ति संबंधी पत्र", "ASHA/Mamta identity or engagement letter"), ("मोबाइल नंबर जो बैंक खाते और रिकॉर्ड में दर्ज हो", "Mobile number recorded with the bank account and the records")],
+ [("अपने आशा फ़ैसिलिटेटर या ब्लॉक कम्युनिटी मोबिलाइज़र से पूछें कि आपका प्रोत्साहन किस महीने के लिए पास हुआ है", "Ask your ASHA facilitator or block community mobiliser for which month your incentive has been approved"), ("अपने बैंक की पासबुक या SMS से देखें कि राशि जमा हुई या नहीं", "Check your bank passbook or SMS to see whether the amount was credited"), ("अगर राशि नहीं आई, तो प्रखंड स्वास्थ्य कार्यालय में बैंक खाता और आधार की जानकारी जाँचवाएँ और लिखित शिकायत की रसीद लें", "If the amount has not come, have the bank account and Aadhaar details verified at the block health office and take a receipt for a written complaint"), ("अपना बैंक-आधार लिंक अपनी तरफ़ से जाँच लें; DBT भारत पृष्ठ पर इसकी जाँच का लिंक दिखता है, पर उसे हमने भुगतान स्टेटस से जुड़ा नहीं पाया", "Check your bank-Aadhaar link yourself; the DBT Bharat page shows a link for it, but we did not find it tied to payment status")],
+ ("india.gov.in – आशा कार्यकर्ता प्रदर्शन और प्रोत्साहन पोर्टल, बिहार", "india.gov.in – ASHA Workers Performance and Incentives Portal, Bihar"), NOHELP,
+ [(("बिहार में आशा को अब कितना मिलता है?", "How much does an ASHA in Bihar get now?"), ("मुख्यमंत्री ने ₹1,000 की जगह ₹3,000 की घोषणा की थी। लागू होने की तारीख़ और यह मासिक है या कार्य-आधारित, यह रिपोर्टों में साफ़ नहीं, इसलिए ब्लॉक कार्यालय से पक्का करें।", "The Chief Minister announced ₹3,000 instead of ₹1,000. The effective date, and whether it is monthly or task-based, is not clear in reports, so confirm with the block office.")),
+  (("क्या आशा अपना भुगतान ऑनलाइन देख सकती है?", "Can an ASHA check her payment online?"), ("हमें कोई पुष्ट आधिकारिक रास्ता नहीं मिला। india.gov.in पर आशा प्रदर्शन और प्रोत्साहन पोर्टल का पृष्ठ है, पर उसमें भुगतान देखने के क़दम नहीं दिखे। इसलिए बैंक पासबुक और ब्लॉक कार्यालय पर भरोसा करें।", "We found no confirmed official route. India.gov.in has a page for the ASHA performance and incentives portal, but it showed no steps to view payment. So rely on your bank passbook and the block office.")),
+  (("भुगतान देर से क्यों आता है?", "Why is payment late?"), ("DBT भारत की सफलता कहानी के अनुसार PFMS हेल्थ मॉड्यूल आने के बाद औसत देरी 170 से घटकर 111 दिन हुई, यानी देरी पूरी तरह ख़त्म नहीं हुई थी। आज की देरी का कारण हमें नहीं मिला।", "As per a DBT Bharat success story, after the PFMS Health Module the average delay fell from 170 to 111 days, so delays were not fully gone. We did not find the reason for any delay today."))],
+ (NOTE[0] + " स्रोत जाँचे (29 नवंबर 2026): बिज़नेस टुडे, फ़्री प्रेस जर्नल और पत्रिका (सभी 30 जुलाई 2025), DBT भारत की सफलता कहानी (PFMS हेल्थ मॉड्यूल, बिहार), india.gov.in पोर्टल पृष्ठ। नहीं मिला: बढ़ी राशि का सरकारी आदेश या लागू होने की तारीख़, आशा के लिए आधिकारिक भुगतान-स्टेटस जाँच के क़दम, हेल्पलाइन।",
+  NOTE[1] + " Sources checked (29 Nov 2026): Business Today, Free Press Journal and Patrika (all 30 July 2025), the DBT Bharat success story (PFMS Health Module, Bihar), the india.gov.in portal page. Not found: a government order or effective date for the higher amount, official payment-status check steps for an ASHA, a helpline."))
+tags.TAGS["bihar-asha-incentive-hike-payment"] = "w h"
+
+_D29 = {"hi": "29 नवंबर 2026", "en": "29 November 2026", "iso": "2026-11-29"}
+# ---------- Part B 29 Nov: Odisha Subhadra ----------
+_s = "odisha-subhadra"
+_st(_s, "about",
+    "सुभद्रा ओडिशा सरकार की योजना है जिसमें पात्र महिलाओं को साल में ₹10,000 दो किस्तों (₹5,000 + ₹5,000) में मिलते हैं। योजना 2024-25 से 2028-29 तक पाँच साल के लिए है, यानी हर पात्र महिला को कुल ₹50,000 तक। किस्तें रक्षा पूर्णिमा (राखी) और 8 मार्च (अंतरराष्ट्रीय महिला दिवस) को दी जाती हैं। मुख्यमंत्री कार्यालय (28 अगस्त 2026) के अनुसार पाँचवीं किस्त राखी पर जारी हुई और 1.03 करोड़ से ज़्यादा महिलाओं के खाते में गई, यानी योजना अब भी चल रही है।",
+    "Subhadra is an Odisha Government scheme in which eligible women get ₹10,000 a year in two instalments (₹5,000 + ₹5,000). The scheme runs for five years, 2024-25 to 2028-29, so up to ₹50,000 in all per eligible woman. Instalments are paid on Raksha Purnima (Rakhi) and 8 March (International Women's Day). As per the Chief Minister's Office (28 Aug 2026) the fifth instalment was released on Rakhi to more than 1.03 crore women, so the scheme is still running.")
+_ad(_s, "facts",
+    [("अवधि", "2024-25 से 2028-29 (कुल ₹50,000 तक)"),
+     ("किस्त की तारीख़ें", "राखी और 8 मार्च"),
+     ("पाँचवीं किस्त", "28 अगस्त 2026, लगभग ₹5,160 करोड़, 1.03 करोड़ से ज़्यादा महिलाएँ")],
+    [("Duration", "2024-25 to 2028-29 (up to ₹50,000 in all)"),
+     ("Instalment dates", "Rakhi and 8 March"),
+     ("Fifth instalment", "28 Aug 2026, about ₹5,160 crore, over 1.03 crore women")])
+_st(_s, "benefits", [
+    "साल में ₹10,000, दो किस्तों में (राखी पर ₹5,000 और 8 मार्च को ₹5,000)",
+    "पैसा DBT से आधार-सक्षम, एकल-धारक बैंक खाते में",
+    "पाँचवीं किस्त (28 अगस्त 2026) में लगभग ₹5,160 करोड़ बँटे; बाद में पात्र पाई गई महिलाओं को छूटी किस्तें एक साथ मिलीं (जिन्हें पहले कोई किस्त नहीं मिली थी उन्हें ₹25,000 एक बार में, ओडिशा बाइट्स)",
+    "8 मार्च 2026 की चौथी किस्त में लगभग ₹5,106 करोड़ करीब 1.02 करोड़ महिलाओं को गए (पीटीआई/एंजेल वन)",
+    "नए आवेदन सीमित अवधि के लिए ही खुलते हैं (नीचे देखें); सामान्यतः कोई खुली तारीख़ नहीं होती"],
+   [
+    "₹10,000 a year in two instalments (₹5,000 on Rakhi and ₹5,000 on 8 March)",
+    "Money goes by DBT to an Aadhaar-enabled, single-holder bank account",
+    "The fifth instalment (28 Aug 2026) distributed about ₹5,160 crore; women found eligible later got missed instalments together (₹25,000 in one go for those who had received none, OdishaBytes)",
+    "The fourth instalment on 8 March 2026 sent about ₹5,106 crore to about 1.02 crore women (PTI/Angel One)",
+    "New applications open only for limited windows (see below); there is normally no open date"])
+_st(_s, "elig", [
+    "ओडिशा की स्थायी निवासी महिला",
+    "उम्र 21 से 60 वर्ष (आधार की जन्मतिथि मान्य; 60 की होते ही पात्रता ख़त्म, ऐसी महिलाएँ सामाजिक सुरक्षा पेंशन के लिए भेजी जाती हैं)",
+    "NFSA या राज्य खाद्य सुरक्षा (SFSS) राशन कार्ड वाली महिलाएँ सीधे विचार में आती हैं; बाकी के लिए परिवार की सालाना आय ₹2.5 लाख तक (आईएमपीआरआई, सितंबर 2026)",
+    "अपने नाम का आधार-जुड़ा, DBT-सक्षम एकल बैंक खाता"],
+   [
+    "A permanent woman resident of Odisha",
+    "Age 21 to 60 (Aadhaar date of birth counts; eligibility ends at 60, and such women are moved to the social security pension)",
+    "Women with an NFSA or state food security (SFSS) ration card are considered directly; others need family annual income up to ₹2.5 lakh (IMPRI, Sep 2026)",
+    "An Aadhaar-seeded, DBT-enabled single-holder bank account in her own name"])
+_st(_s, "notelig", [
+    "परिवार में आयकर देने वाला कोई सदस्य",
+    "केंद्र/राज्य/PSU/स्थानीय निकाय के कर्मचारी (नियमित या संविदा) और उनके पेंशनर परिवार",
+    "वर्तमान या पूर्व सांसद/विधायक/मंत्री और निर्वाचित प्रतिनिधि (वार्ड सदस्य/पार्षद को छोड़कर)",
+    "5 एकड़ से ज़्यादा सिंचित या 10 एकड़ से ज़्यादा असिंचित ज़मीन वाले परिवार",
+    "चार पहिया वाहन के मालिक (ट्रैक्टर, मिनी-ट्रक और छोटे आजीविका वाहन छोड़कर)",
+    "जो महिलाएँ पहले से अन्य सरकारी योजना से ₹1,500 प्रति माह या ज़्यादा पा रही हैं"],
+   [
+    "Any family member who pays income tax",
+    "Central/state/PSU/local-body employees (regular or contractual) and their pensioner families",
+    "Current or former MPs/MLAs/ministers and elected representatives (except ward members/councillors)",
+    "Families with more than 5 acres of irrigated or 10 acres of non-irrigated land",
+    "Owners of a four-wheeler (tractors, mini-trucks and small livelihood vehicles excepted)",
+    "Women already getting ₹1,500 a month or more from another government scheme"])
+_st(_s, "docs", [
+    "आधार कार्ड (e-KYC के लिए; ऑफ़लाइन फ़ॉर्म के साथ उसकी प्रति)",
+    "आधार से जुड़ा मोबाइल नंबर (OTP के लिए)",
+    "अपने नाम का आधार-सक्षम, एकल-धारक बैंक खाता",
+    "राशन कार्ड, यदि हो"],
+   [
+    "Aadhaar card (for e-KYC; a copy goes with an offline form)",
+    "Aadhaar-linked mobile number (for OTP)",
+    "Aadhaar-enabled single-holder bank account in your own name",
+    "Ration card, if you have one"])
+_st(_s, "steps", [
+    "पहले जाँचें कि आवेदन खिड़की खुली है या नहीं: नए आवेदन 1 नवंबर 2025 से लगभग एक महीने और फिर 1 से 30 अप्रैल 2026 तक खुले थे; जिन्होंने पहले आवेदन किया था उनके आवेदन दोबारा नहीं लिए गए। हमें अभी (29 नवंबर 2026) कोई खुली खिड़की नहीं मिली",
+    "खिड़की खुले तो subhadra.odisha.gov.in पर आधार OTP से लॉगिन करें, या CSC/आमा सेवा केंद्र (मो सेवा केंद्र) जाएँ; मुफ़्त फ़ॉर्म आंगनवाड़ी केंद्र और CDPO कार्यालय में मिलता है",
+    "आवेदन भरें, आधार और बैंक खाते का विवरण दें; आधार OTP या बायोमेट्रिक से e-KYC पूरा करें",
+    "सत्यापन के बाद किस्त DBT से खाते में आती है; सुभद्रा पोर्टल पर स्थिति देखें और छूटी किस्तें पात्र पाए जाने पर एक साथ मिल सकती हैं"],
+   [
+    "First check whether an application window is open: new applications ran from 1 Nov 2025 for about a month and again from 1 to 30 April 2026; earlier applicants' applications were not taken again. We found no open window as of 29 Nov 2026",
+    "If a window opens, log in at subhadra.odisha.gov.in with Aadhaar OTP, or go to a CSC/Ama Seva Kendra (Mo Seva Kendra); free forms are at Anganwadi centres and CDPO offices",
+    "Fill in the application, give Aadhaar and bank details, and complete e-KYC by Aadhaar OTP or biometrics",
+    "After verification the instalment comes by DBT; check status on the Subhadra portal, and missed instalments can be paid together once you are found eligible"])
+_st(_s, "faq", [
+    ("कितनी राशि मिलती है?", "साल में ₹10,000, दो ₹5,000 की किस्तों में, पाँच साल तक (कुल ₹50,000)।"),
+    ("किस्त कब आती है?", "राखी (रक्षा पूर्णिमा) और 8 मार्च को। पाँचवीं किस्त 28 अगस्त 2026 को आई। अगली किस्त 8 मार्च 2027 के आसपास अपेक्षित है, पर इसकी सरकारी घोषणा हमें नहीं मिली।"),
+    ("नए आवेदन कब खुलते हैं?", "अब तक 1 नवंबर 2025 से और 1 से 30 अप्रैल 2026 तक खुले थे (28 मार्च 2026 की रिपोर्ट के अनुसार उम्र 1 अप्रैल 2026 तक गिनी गई)। अभी कोई नई तारीख़ हमें नहीं मिली, पोर्टल देखें।"),
+    ("मेरी किस्त नहीं आई तो?", "उप-मुख्यमंत्री ने सितंबर 2025 में बताया था कि छूटी पात्र महिलाओं के लिए घर-घर जाँच हुई और शिकायत मॉड्यूल बना; वाहन, आयकर या मृत दर्ज होने जैसे कारणों से नाम कट सकते हैं। सुभद्रा पोर्टल, आंगनवाड़ी या CDPO कार्यालय से पूछें।"),
+    ("क्या सुभद्रा कार्ड मिलता है?", "आईएमपीआरआई (सितंबर 2026) के अनुसार सुभद्रा ATM-सह-डेबिट कार्ड है, और डिजिटल लेन-देन में आगे रहने वाली हर ग्राम पंचायत/शहरी निकाय की शीर्ष 100 लाभार्थियों को अतिरिक्त ₹500 का प्रावधान है। हमने इसे सरकारी पेज पर नहीं पढ़ा।")],
+   [
+    ("How much is paid?", "₹10,000 a year in two instalments of ₹5,000, for five years (₹50,000 in all)."),
+    ("When does an instalment come?", "On Rakhi (Raksha Purnima) and 8 March. The fifth came on 28 Aug 2026. The next is expected around 8 March 2027, but we found no official announcement."),
+    ("When do new applications open?", "So far from 1 Nov 2025 and from 1 to 30 April 2026 (age counted as on 1 Apr 2026, per a 28 Mar 2026 report). We found no new date; watch the portal."),
+    ("My instalment did not come. What now?", "In Sept 2025 the Deputy CM said door-to-door checks were done for eligible women who were left out and a grievance module was to open; names can be cut for reasons such as a vehicle, income tax or being marked dead. Ask on the Subhadra portal, at the Anganwadi or the CDPO office."),
+    ("Is there a Subhadra card?", "As per IMPRI (Sep 2026) there is a Subhadra ATM-cum-debit card, and the top 100 beneficiaries in each gram panchayat/urban body for digital transactions get an extra ₹500. We did not read this on an official page.")])
+_st(_s, "note",
+    "स्रोत जाँचे (29 नवंबर 2026): मुख्यमंत्री कार्यालय ओडिशा (28 अगस्त 2026), ओडिशा बाइट्स (28 अगस्त 2026 और 28 मार्च 2026), एंजेल वन/पीटीआई (9 मार्च 2026), ओडिशा महिला एवं बाल विकास विभाग का नीति ब्रीफ़ (जून 2026), ओड़िशा पोस्ट/ओडिशा टीवी (1 नवंबर 2025), आईएमपीआरआई (16 सितंबर 2026)। सुभद्रा पोर्टल नहीं पढ़ा जा सका; हेल्पलाइन और अगली आवेदन खिड़की की पुष्टि नहीं हुई। आवेदन से पहले आधिकारिक पोर्टल से पक्का करें।",
+    "Sources checked (29 Nov 2026): CMO Odisha (28 Aug 2026), OdishaBytes (28 Aug 2026 and 28 Mar 2026), Angel One/PTI (9 Mar 2026), Odisha WCD department policy brief (June 2026), OrissaPOST/OdishaTV (1 Nov 2025), IMPRI (16 Sep 2026). The Subhadra portal could not be read; the helpline and the next application window are not confirmed. Confirm on the official portal before applying.")
+VERIFIED[_s] = _D29
+
+# ---------- Part B 29 Nov: Jharkhand Maiyan Samman ----------
+_s = "jharkhand-maiyan-samman"
+_st(_s, "about",
+    "मुख्यमंत्री मंईयां सम्मान झारखंड सरकार की योजना है (शुरुआत 18 अगस्त 2024) जिसमें पात्र महिलाओं को हर महीने ₹2,500 DBT से मिलते हैं; राशि दिसंबर 2024 में ₹1,000 से बढ़ाई गई थी। एशियानेट (24 फ़रवरी 2026) और आईएमपीआरआई (4 सितंबर 2026) के अनुसार योजना चल रही है, लाभार्थी लगभग 56.6 लाख हैं और e-KYC व आधार-सीडिंग ज़रूरी है। ई-सकाल (8 नवंबर 2026) के अनुसार अक्टूबर 2026 की किस्त दिवाली-छठ से पहले खातों में जाने लगी। किस्तें ज़िलेवार चरणों में आती हैं, इसलिए देरी हो सकती है।",
+    "Mukhyamantri Maiyan Samman is a Jharkhand Government scheme (launched 18 Aug 2024) in which eligible women get ₹2,500 a month by DBT; the amount was raised from ₹1,000 in December 2024. As per Asianet (24 Feb 2026) and IMPRI (4 Sep 2026) the scheme is running, with about 56.6 lakh beneficiaries, and e-KYC and Aadhaar seeding are required. As per eSakal (8 Nov 2026) the October 2026 instalment began reaching accounts ahead of Diwali-Chhath. Instalments come in district-wise phases, so delays can happen.")
+_ad(_s, "facts",
+    [("लाभार्थी", "लगभग 56.6 लाख महिलाएँ (आईएमपीआरआई, सितंबर 2026)"),
+     ("बजट", "2026-27 में ₹14,065.57 करोड़ (पीआरएस के हवाले से आईएमपीआरआई)"),
+     ("ताज़ा किस्त", "अक्टूबर 2026 की किस्त नवंबर 2026 में शुरू (ई-सकाल, 8 नवंबर 2026)")],
+    [("Beneficiaries", "About 56.6 lakh women (IMPRI, Sep 2026)"),
+     ("Budget", "₹14,065.57 crore in 2026-27 (IMPRI citing PRS)"),
+     ("Latest instalment", "October 2026 instalment started in Nov 2026 (eSakal, 8 Nov 2026)")])
+_st(_s, "benefits", [
+    "हर महीने ₹2,500, यानी साल में ₹30,000",
+    "राशि सीधे आधार से जुड़े बैंक खाते में DBT से",
+    "किस्त ज़िलेवार चरणों में जारी होती है; जो महिला पिछली किस्त से चूकी, उसे दो किस्तें एक साथ (₹5,000) मिलीं, जैसे अक्टूबर 2025 में 14वीं और 15वीं किस्त (द झारखंड स्टोरी, 23 अक्टूबर 2025)",
+    "अक्टूबर 2026 की ₹2,500 की किस्त नवंबर 2026 में जमा होनी शुरू हुई; ई-सकाल ने गढ़वा ज़िले की 2,22,327 महिलाओं के खाते में राशि बताई, पूरे राज्य की संख्या हमें नहीं मिली",
+    "सत्यापन और अपात्र नाम हटाने का काम जारी है, इसलिए खाता, आधार और e-KYC सही रखें"],
+   [
+    "₹2,500 every month, that is ₹30,000 a year",
+    "Money goes directly to the Aadhaar-linked bank account by DBT",
+    "Instalments are released in district-wise phases; women who missed the last one got two together (₹5,000), such as the 14th and 15th in Oct 2025 (The Jharkhand Story, 23 Oct 2025)",
+    "The October 2026 instalment of ₹2,500 began crediting in Nov 2026; eSakal reports it reached 2,22,327 women in Garhwa district, and we found no statewide figure",
+    "Verification and removal of ineligible names continue, so keep your account, Aadhaar and e-KYC correct"])
+_st(_s, "elig", [
+    "झारखंड की स्थायी निवासी महिला",
+    "उम्र 18 से 50 वर्ष (आवेदन के समय)",
+    "परिवार के पास झारखंड सरकार का राशन कार्ड (अंत्योदय आदि श्रेणियाँ; एंजेल वन, मार्च 2025)",
+    "आधार से जुड़ा अपने नाम का बैंक खाता, और e-KYC पूरा"],
+   [
+    "A permanent woman resident of Jharkhand",
+    "Age 18 to 50 (at the time of application)",
+    "A Jharkhand Government ration card in the family (Antyodaya and other categories; Angel One, Mar 2025)",
+    "An Aadhaar-linked bank account in her own name, with e-KYC completed"])
+_st(_s, "notelig", [
+    "आयकरदाता परिवार की महिलाएँ",
+    "वे महिलाएँ जिनके या जिनके पति के परिवार में सरकारी/सहायता-प्राप्त संस्था की नौकरी है",
+    "पेंशन या पारिवारिक पेंशन पाने वाली, या किसी अन्य राज्य सामाजिक सुरक्षा पेंशन से लाभ लेने वाली महिलाएँ (आईएमपीआरआई, सितंबर 2026)"],
+   [
+    "Women from income-tax-paying families",
+    "Women who, or whose husbands, hold a government/government-aided job",
+    "Women receiving a pension or family pension, or already getting another state social-security pension (IMPRI, Sep 2026)"])
+_st(_s, "docs", [
+    "आधार कार्ड",
+    "राशन कार्ड",
+    "आधार से जुड़े बैंक खाते का विवरण",
+    "वोटर आईडी और पासपोर्ट साइज़ फ़ोटो (एशियानेट, फ़रवरी 2026); आवास व आयु का प्रमाण भी माँगा जा सकता है"],
+   [
+    "Aadhaar card",
+    "Ration card",
+    "Details of the Aadhaar-linked bank account",
+    "Voter ID and a passport-size photo (Asianet, Feb 2026); residence and age proof may also be asked"])
+_st(_s, "steps", [
+    "पहले जाँचें कि नए आवेदन लिए जा रहे हैं या नहीं: हमें 2026 में खुली नई आवेदन खिड़की की कोई ख़बर नहीं मिली, इसलिए पोर्टल या आंगनवाड़ी से पूछें",
+    "आवेदन आंगनवाड़ी केंद्र/पंचायत या वार्ड कैंप में या mmmsy.jharkhand.gov.in पर होता है; आधार और फ़ोटो सत्यापन के लिए खुद जाना पड़ता है (एंजेल वन, मार्च 2025)",
+    "बैंक खाता आधार से जोड़ें और e-KYC पूरा करें; ग्राम पंचायत स्तर पर कैंप लगते रहे हैं (एशियानेट, फ़रवरी 2026)",
+    "स्थिति देखने के लिए mmmsy.jharkhand.gov.in पर पूरा नाम, ज़िला और आधार या मोबाइल नंबर डालें और OTP से पुष्टि करें (एशियानेट)"],
+   [
+    "First check whether new applications are being taken: we found no news of a new application window in 2026, so ask on the portal or at the Anganwadi",
+    "Application is at the Anganwadi centre/panchayat or ward camp or on mmmsy.jharkhand.gov.in; you must attend in person for Aadhaar and photo verification (Angel One, Mar 2025)",
+    "Link the bank account with Aadhaar and complete e-KYC; camps have been held at gram panchayat level (Asianet, Feb 2026)",
+    "To check status enter full name, district and Aadhaar or mobile number on mmmsy.jharkhand.gov.in and confirm with OTP (Asianet)"])
+_st(_s, "faq", [
+    ("कितनी राशि मिलती है?", "हर महीने ₹2,500 (साल में ₹30,000)। राशि दिसंबर 2024 में ₹1,000 से बढ़ी थी।"),
+    ("ताज़ा किस्त कौन सी आई?", "ई-सकाल (8 नवंबर 2026) के अनुसार अक्टूबर 2026 की ₹2,500 की किस्त जमा होनी शुरू हुई। किस्त संख्या का कोई सरकारी स्रोत हमें नहीं मिला; अगली तारीख़ घोषित नहीं पाई।"),
+    ("भुगतान रुक जाए तो?", "e-KYC, आधार-सीडिंग और बैंक खाता जाँचें। एशियानेट (फ़रवरी 2026) के अनुसार जो महिला पिछली किस्त से चूकी उसे दोनों किस्तें एक साथ (₹5,000) मिल सकती हैं। आंगनवाड़ी या प्रखंड कार्यालय में पूछें।"),
+    ("क्या e-KYC ज़रूरी है?", "आईएमपीआरआई (4 सितंबर 2026) के अनुसार हाँ, भुगतान से पहले e-KYC और आधार-सीडिंग ज़रूरी है, और लगभग 51 लाख महिलाओं के लिए 31 मई 2026 सत्यापन की अंतिम तारीख़ बताई गई। यह एक ही स्रोत की बात है, पोर्टल पर पक्का करें।"),
+    ("क्या नए आवेदन खुले हैं?", "हमें 2026 में नए आवेदन खुलने की पुष्टि नहीं मिली। पोर्टल या आंगनवाड़ी से पूछें।")],
+   [
+    ("How much is paid?", "₹2,500 every month (₹30,000 a year). The amount was raised from ₹1,000 in December 2024."),
+    ("Which instalment came last?", "As per eSakal (8 Nov 2026) the October 2026 instalment of ₹2,500 began crediting. We found no official source for an instalment number and no announced next date."),
+    ("What if the payment stops?", "Check e-KYC, Aadhaar seeding and the bank account. As per Asianet (Feb 2026) women who missed the last payment can get both instalments together (₹5,000). Ask at the Anganwadi or block office."),
+    ("Is e-KYC compulsory?", "As per IMPRI (4 Sep 2026) yes, e-KYC and Aadhaar seeding are needed before payment, and 31 May 2026 was reported as the verification deadline for about 51 lakh women. This is from a single source, so confirm on the portal."),
+    ("Are new applications open?", "We found no confirmation of new applications opening in 2026. Ask on the portal or at the Anganwadi.")])
+_st(_s, "note",
+    "स्रोत जाँचे (29 नवंबर 2026): ई-सकाल (8 नवंबर 2026), आईएमपीआरआई (4 सितंबर 2026), एशियानेट न्यूज़एबल (24 फ़रवरी 2026), द झारखंड स्टोरी (23 अक्टूबर 2025), एंजेल वन (13 मार्च 2025, पुरानी रिपोर्ट)। mmmsy.jharkhand.gov.in पढ़ा नहीं जा सका; हेल्पलाइन नंबर, राज्यव्यापी ताज़ा किस्त की संख्या और नए आवेदन की स्थिति की पुष्टि नहीं हुई। आवेदन से पहले आधिकारिक पोर्टल से पक्का करें।",
+    "Sources checked (29 Nov 2026): eSakal (8 Nov 2026), IMPRI (4 Sep 2026), Asianet Newsable (24 Feb 2026), The Jharkhand Story (23 Oct 2025), Angel One (13 Mar 2025, an older report). mmmsy.jharkhand.gov.in could not be read; the helpline number, the statewide count for the latest instalment and the status of new applications are not confirmed. Confirm on the official portal before applying.")
+VERIFIED[_s] = _D29
+
+# ---------- Part B 29 Nov: Chhattisgarh Mahtari Vandan ----------
+_s = "chhattisgarh-mahtari-vandan"
+_st(_s, "about",
+    "महतारी वंदन छत्तीसगढ़ सरकार की योजना है (1 मार्च 2024 से) जिसमें पात्र विवाहित महिलाओं को हर महीने ₹1,000 सीधे बैंक खाते में मिलते हैं। हितवाद (12 जुलाई और 27 अगस्त 2026) और अन्य रिपोर्टों के अनुसार योजना चल रही है; 31वीं किस्त 25 अगस्त 2026 को ₹631.38 करोड़ के साथ 67.28 लाख महिलाओं को दी गई। जुलाई 2026 में मुख्यमंत्री ने e-KYC जल्दी पूरा कराने के निर्देश दिए।",
+    "Mahtari Vandan is a Chhattisgarh Government scheme (since 1 March 2024) that gives eligible married women ₹1,000 every month directly in the bank account. As per The Hitavada (12 Jul and 27 Aug 2026) and other reports the scheme is running; the 31st instalment was released on 25 Aug 2026 with ₹631.38 crore to 67.28 lakh women. In July 2026 the Chief Minister told officials to finish e-KYC quickly.")
+_ad(_s, "facts",
+    [("शुरुआत", "1 मार्च 2024"),
+     ("ताज़ा किस्तें", "31वीं 25 अगस्त 2026 (₹631.38 करोड़, 67.28 लाख महिलाएँ); 32वीं अक्टूबर 2026 (₹632.4 करोड़, 67.38 लाख)"),
+     ("अब तक कुल", "₹20,076 करोड़ (27 अगस्त 2026 तक, हितवाद)")],
+    [("Started", "1 March 2024"),
+     ("Latest instalments", "31st on 25 Aug 2026 (₹631.38 crore, 67.28 lakh women); 32nd in Oct 2026 (₹632.4 crore, 67.38 lakh)"),
+     ("Total so far", "₹20,076 crore (till 27 Aug 2026, The Hitavada)")])
+_st(_s, "benefits", [
+    "हर महीने ₹1,000, यानी साल में ₹12,000",
+    "सीधे बैंक खाते में DBT; भुगतान अब महीने की तय तारीख़ पर नहीं, अलग-अलग तारीख़ों पर आता है (पत्रिका, 2 अगस्त 2026: पिछला भुगतान 14 तारीख़ को आया)",
+    "31वीं किस्त 25 अगस्त 2026 (₹631.38 करोड़, 67,28,918 महिलाएँ, हितवाद); 29वीं किस्त जुलाई 2026 में ₹626.25 करोड़ की रही",
+    "विधवा, परित्यक्ता जैसी श्रेणियाँ भी शामिल बताई गई हैं",
+    "राशि बढ़ाने पर पत्रिका (2 अगस्त 2026) के अनुसार राज्य ने अब तक कोई फ़ैसला नहीं किया"],
+   [
+    "₹1,000 every month, that is ₹12,000 a year",
+    "Direct DBT to the bank account; payment no longer comes on a fixed day of the month but on varying dates (Patrika, 2 Aug 2026: the last payment came on the 14th)",
+    "31st instalment on 25 Aug 2026 (₹631.38 crore, 67,28,918 women, The Hitavada); the 29th in July 2026 was ₹626.25 crore",
+    "Categories like widows and deserted women are reported to be included",
+    "On raising the amount, Patrika (2 Aug 2026) says the state had taken no decision so far"])
+_st(_s, "elig", [
+    "छत्तीसगढ़ की स्थायी निवासी महिला",
+    "उम्र 21 वर्ष या अधिक (ऊपरी सीमा नहीं बताई गई) और विवाहित; विधवा/परित्यक्ता/तलाकशुदा भी शामिल बताई गई हैं",
+    "आधार से जुड़ा अपने नाम का बैंक खाता",
+    "भुगतान के लिए e-KYC पूरा होना (हितवाद, अगस्त 2026)"],
+   [
+    "A permanent woman resident of Chhattisgarh",
+    "Age 21 or above (no upper limit stated) and married; widowed/deserted/divorced women are also reported to be included",
+    "An Aadhaar-linked bank account in her own name",
+    "e-KYC completed for payment (The Hitavada, Aug 2026)"])
+_st(_s, "docs", [
+    "आधार कार्ड (अनिवार्य)",
+    "छत्तीसगढ़ का राशन कार्ड या निवास प्रमाण",
+    "आधार से जुड़े बैंक खाते की पासबुक",
+    "आधार से जुड़ा मोबाइल नंबर (OTP के लिए) और पासपोर्ट साइज़ फ़ोटो",
+    "विवाह प्रमाण; विधवा/परित्यक्ता/तलाकशुदा के लिए उसके बदले सहायक दस्तावेज़ (स्रोत: schemesinindia.in की निजी गाइड, मई-सितंबर 2026; सरकारी सूची नहीं पढ़ी जा सकी)"],
+   [
+    "Aadhaar card (mandatory)",
+    "Chhattisgarh ration card or residence proof",
+    "Passbook of the Aadhaar-linked bank account",
+    "Aadhaar-linked mobile number (for OTP) and a passport-size photo",
+    "Marriage proof; for widowed/deserted/divorced women a supporting document in its place (source: private guide schemesinindia.in, May-Sep 2026; no official list could be read)"])
+_st(_s, "steps", [
+    "पहले जाँचें कि नए पंजीकरण खुले हैं या नहीं: पत्रिका (2 अगस्त 2026) के अनुसार पोर्टल नए आवेदनों के लिए अभी दोबारा नहीं खुला; बस्तर संभाग से शुरुआत की योजना बताई गई, पर कोई तारीख़ नहीं दी गई",
+    "पोर्टल खुलने पर mahtarivandan.cgstate.gov.in पर या आंगनवाड़ी केंद्र/ग्राम पंचायत/वार्ड कार्यालय में फ़ॉर्म भरें",
+    "दस्तावेज़ लगाएँ, आधार OTP से पुष्टि करें और आवेदन संख्या सँभालकर रखें",
+    "e-KYC पूरा करें; लाभार्थी स्थिति पोर्टल पर आधार या आवेदन संख्या से देखी जा सकती है (निजी गाइड के अनुसार)"],
+   [
+    "First check whether new registration is open: as per Patrika (2 Aug 2026) the portal had not yet reopened for new applications; a start from Bastar division was mentioned, but no date was given",
+    "When the portal opens, fill the form at mahtarivandan.cgstate.gov.in or at the Anganwadi centre/gram panchayat/ward office",
+    "Attach documents, confirm with Aadhaar OTP and keep the application number safe",
+    "Complete e-KYC; beneficiary status can be checked on the portal with Aadhaar or application number (per a private guide)"])
+_st(_s, "faq", [
+    ("कितनी राशि मिलती है?", "हर महीने ₹1,000 (साल में ₹12,000)। राशि बढ़ाने का कोई फ़ैसला हमें नहीं मिला।"),
+    ("ताज़ा किस्त कौन सी आई?", "हितवाद के अनुसार 31वीं किस्त 25 अगस्त 2026 को आई (₹631.38 करोड़, 67.28 लाख महिलाएँ)। प्लूटस आईएएस के अनुसार 32वीं अक्टूबर 2026 में (₹632.4 करोड़, 67.38 लाख)। नवंबर की किस्त का ब्योरा हमें नहीं मिला।"),
+    ("नए आवेदन कब खुलेंगे?", "पत्रिका (2 अगस्त 2026) के अनुसार विभाग लगभग डेढ़ साल से तैयारी की बात कह रहा है, पोर्टल अभी नहीं खुला। पहले चरण में बस्तर संभाग बताया गया, कोई तारीख़ नहीं। हमने बाद की कोई घोषणा नहीं पाई।"),
+    ("किस्त नहीं आई तो?", "e-KYC, आधार-सीडिंग और बैंक खाता जाँचें। मुख्यमंत्री ने जुलाई 2026 में e-KYC जल्दी पूरा कराने को कहा था। आंगनवाड़ी केंद्र या महिला एवं बाल विकास कार्यालय में पूछें।"),
+    ("आवेदन कहाँ करें?", "आंगनवाड़ी केंद्र या आधिकारिक पोर्टल पर, पर अभी नए आवेदन खुले नहीं बताए गए हैं।")],
+   [
+    ("How much is paid?", "₹1,000 every month (₹12,000 a year). We found no decision to raise it."),
+    ("Which instalment came last?", "As per The Hitavada the 31st came on 25 Aug 2026 (₹631.38 crore, 67.28 lakh women). As per Plutus IAS the 32nd came in Oct 2026 (₹632.4 crore, 67.38 lakh). We found no details for a November instalment."),
+    ("When will new applications open?", "As per Patrika (2 Aug 2026) the department has been speaking of preparations for about a year and a half and the portal had not opened; Bastar division was named for the first phase with no date. We found no later announcement."),
+    ("My instalment did not come. What now?", "Check e-KYC, Aadhaar seeding and the bank account. The Chief Minister asked in July 2026 for e-KYC to be finished quickly. Ask at the Anganwadi centre or the women and child development office."),
+    ("Where to apply?", "At the Anganwadi centre or the official portal, but new applications are reported as not yet open.")])
+_st(_s, "note",
+    "स्रोत जाँचे (29 नवंबर 2026): द हितवाद (12 जुलाई और 27 अगस्त 2026), पत्रिका (11 जुलाई और 2 अगस्त 2026), प्लूटस आईएएस (8 अक्टूबर 2026), schemesinindia.in (निजी गाइड, सितंबर 2026)। आधिकारिक पोर्टल नहीं पढ़ा जा सका; आय सीमा, हेल्पलाइन और दस्तावेज़ों की सरकारी सूची की पुष्टि नहीं हुई। आवेदन से पहले आधिकारिक पोर्टल से पक्का करें।",
+    "Sources checked (29 Nov 2026): The Hitavada (12 Jul and 27 Aug 2026), Patrika (11 Jul and 2 Aug 2026), Plutus IAS (8 Oct 2026), schemesinindia.in (a private guide, Sep 2026). The official portal could not be read; the income limit, the helpline and an official document list are not confirmed. Confirm on the official portal before applying.")
+VERIFIED[_s] = _D29
