@@ -21,7 +21,10 @@ TOPICS = [
 CATQ = {"kisan": "indian farmer field", "swasthya": "indian hospital patient", "mahila": "indian woman village", "rozgar": "indian small business owner",
         "bima": "elderly indian man village", "ghar": "indian village house", "shiksha": "indian school students"}
 # per-slug query overrides (used when the automatic topic query gave a poor photo)
-OVERRIDE = {"aadhaar-update-guide": "indian man using smartphone"}
+OVERRIDE = {"aadhaar-update-guide": "indian man using smartphone",
+            "tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026": "indian woman cow village",
+            "manipur-we-women-empowerment-shg-scheme": "indian women self help group",
+            "bihar-asha-incentive-hike-payment": "indian health worker village"}
 REJECT = {"Ee0P95h8nW4"}  # photo ids that were replaced on purpose
 def query_for(n):
     if n.get("slug") in OVERRIDE: return OVERRIDE[n["slug"]]
