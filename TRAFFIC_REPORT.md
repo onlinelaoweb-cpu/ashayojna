@@ -1,48 +1,54 @@
-# Asha Yojana traffic report (2026-11-16 to 2026-11-22)
+# Asha Yojana traffic report (2026-11-23 to 2026-11-29)
 
-_Auto-generated 2026-11-23 by tools/traffic_report.py (GA4 property 564355542, Search Console sc-domain:ashayojana.com)._
+_Auto-generated 2026-11-30 by tools/traffic_report.py (GA4 property 564355542, Search Console sc-domain:ashayojana.com)._
 
 ## Visitors (GA4)
 | | this week | prev week | change |
 |---|---|---|---|
-| Sessions | 118 | 0 | n/a |
-| Users | 89 | 0 | n/a |
-| Page views | 543 | 0 | n/a |
+| Sessions | 82 | 118 | -31% |
+| Users | 50 | 89 | -44% |
+| Page views | 678 | 543 | +25% |
 
 ### Channels
 | channel | sessions |
 |---|---|
-| Direct | 117 |
-| Referral | 1 |
+| Direct | 42 |
+| Organic Search | 32 |
+| Referral | 8 |
 
 ### Top pages
 | page | views | sessions |
 |---|---|---|
-| / | 127 | 100 |
-| /index.html | 71 | 16 |
-| /khabar/index.html | 38 | 13 |
-| /en/index.html | 27 | 6 |
-| /en/yojana/rajasthan-maa-yojana.html | 14 | 1 |
-| /en/guides/aadhaar-bank-dbt-seeding.html | 13 | 3 |
-| /en/guides/index.html | 12 | 2 |
-| /category/kisan.html | 10 | 3 |
-| /category/swasthya.html | 10 | 5 |
-| /en/category/swasthya.html | 10 | 2 |
+| /index.html | 165 | 27 |
+| / | 70 | 27 |
+| /en/index.html | 67 | 12 |
+| /calculators.html | 31 | 7 |
+| /deadlines.html | 29 | 6 |
+| /category/kisan.html | 26 | 10 |
+| /guides/index.html | 26 | 8 |
+| /en/deadlines.html | 17 | 5 |
+| /find.html | 16 | 7 |
+| /en/guides/index.html | 14 | 5 |
 
-## Google search (2026-11-14 to 2026-11-20, Search Console lags ~2 days)
+## Google search (2026-11-21 to 2026-11-27, Search Console lags ~2 days)
 | | this week | prev week | change |
 |---|---|---|---|
-| Clicks | 0 | 0 | n/a |
-| Impressions | 13 | 0 | n/a |
-| Avg position | 30.2 | 0.0 | |
+| Clicks | 20 | 0 | n/a |
+| Impressions | 2738 | 13 | +20962% |
+| Avg position | 17.7 | 30.2 | |
 
 ### Top queries
 | query | page | clicks | impressions | position |
 |---|---|---|---|---|
-| pmuy | /yojana/pm-ujjwala-yojana.html | 0 | 1 | 51 |
-| pradhan mantri vandana yojana | /yojana/pm-matru-vandana-yojana.html | 0 | 1 | 73 |
-| पीएम जय योजना | /yojana/ayushman-bharat-pmjay.html | 0 | 1 | 81 |
-| पीएम मातृ वंदना योजना आंगनवाड़ी | /yojana/pm-matru-vandana-yojana.html | 0 | 1 | 54 |
-| प्रधानमंत्री मातृत्व वंदना योजना | /yojana/pm-matru-vandana-yojana.html | 0 | 1 | 77 |
+| gora devi kanya dhan yojana | /yojana/uttarakhand-nanda-gaura.html | 1 | 26 | 7 |
+| gaura devi kanya dhan yojana official website | /yojana/uttarakhand-nanda-gaura.html | 1 | 4 | 6 |
+| aarogyasri.telangana.gov.in apply online | /en/yojana/telangana-aarogyasri.html | 1 | 1 | 46 |
+| ladki bahin maharashtra gov in | http://ashayojana.com/en/yojana/maharashtra-ladki-bahin-yojana.html | 1 | 1 | 60 |
+| sasya bima | /en/yojana/pm-fasal-bima-yojana.html | 1 | 1 | 5 |
+| vahali dikri yojana gujarat online apply | /en/yojana/gujarat-vahali-dikri-yojana.html | 1 | 1 | 5 |
+| 300 unit free electricity in punjab conditions | /en/yojana/punjab-free-electricity.html | 0 | 7 | 8 |
+| 0 current bill apply online | /en/yojana/telangana-gruha-jyothi.html | 0 | 1 | 11 |
+| 10 lakh health card punjab apply online | /en/yojana/punjab-sehat-yojana.html | 0 | 1 | 57 |
+| 18002666696 | /en/yojana/pm-ujjwala-yojana.html | 0 | 1 | 25 |
 
 Indexed-page count is not in these APIs: check Search Console > Pages.
