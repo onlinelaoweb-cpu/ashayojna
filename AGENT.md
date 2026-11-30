@@ -166,3 +166,8 @@ Rule of thumb per run: 1 guide or tool in the active clusters + 1 state-wise pag
 
 ## ROADMAP (owner approved 2026-11-28): see ROADMAP.md
 Follow ROADMAP.md phases together with the TOPIC MAP. Daily run keeps doing Parts A-E; when a run has spare capacity, work on the current phase items (hubs, trust pages, tools, printable checklists, corrections log). Never publish anything about the owner's family or the Asha Techno Management Institute without the owner's exact approval.
+
+## Search Console finding 2026-11-30 (owner exported "Crawled - currently not indexed", 52 pages) - Part B PRIORITY
+- Most of the 52 are the 28 Nov batch (new guides/pages; Google usually needs 2-4 weeks, do nothing). "Page with redirect" (26) = http:// and www URLs redirecting to https, normal, ignore. feed.xml / weekly / calculators not being indexed is fine.
+- Part B: refresh these OLDER thin pages FIRST (before any other Part B page), with verified facts + 2 sources, expand thin sections (eligibility, documents, steps, FAQ), remove vague hedges where a source confirms: tamilnadu-pudhumai-penn, karnataka-yuva-nidhi, odisha-madhu-babu-pension-yojana, haryana-chirayu-ayushman-bharat, mizoram-bana-kaih-handholding-scheme, post-office-monthly-income-scheme, ppf-public-provident-fund. Then thin recent ones: tamilnadu-tamil-pudhalvan, ap-stree-shakti-free-bus, central-divyangjan-swavalamban-yojana. Log each in DAILY_LOG.md; mark DONE.
+- Do not add more thin/hedged-only pages while the not-indexed list is high; 1 solid page beats 3 weak ones. Keep adding internal links (home now shows latest 6 guides; every guide shows 4 more guides).

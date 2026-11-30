@@ -234,3 +234,6 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: seo_boost FAQs for ap-annadata-sukhibhava and central-vb-g-ram-g; deadlines row added; quarter check not due (1 Jan).
 - Not done: Bihar ASHA payment status (page exists from 29 Nov), Karnataka e-KYC post-deadline update (needs 1 Dec).
 - Build: LASTMOD=2026-11-30, 508 pages, PROBLEMS 0.
+
+## 2026-11-30 Search Console follow-up (owner request)
+- Analysed exports: Redirect 26 = http/www variants (normal); Crawled-not-indexed 52 = mostly 28 Nov batch + older thin pages. AGENT.md: Part B priority list added (7 older thin + 3 recent thin pages). Internal links: home shows latest 6 guides (was first 3), every guide page has 'More helpful guides' (4 links). Build 508 pages, PROBLEMS 0. The 10 thin pages themselves NOT refreshed yet (daily Part B will do them first).

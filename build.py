@@ -452,7 +452,7 @@ def build(lang):
 <div id="all">
 {topnews}
 <h2>📰 {"ताज़ा खबर" if lang=="hi" else "Latest updates"}</h2><div class="grid">{"".join(ncard(n,"") for n in [n for n in sorted(news.NEWS,key=lambda n:n["date"],reverse=True) if n["slug"] not in _used][:3])}</div><p><a class="btn" href="khabar/index.html">{"सभी खबरें" if lang=="hi" else "All updates"} →</a></p>
-<h2>📘 {"उपयोगी गाइड" if lang=="hi" else "Helpful guides"}</h2><div class="grid">{"".join(gcard(g,"") for g in guides.GUIDES[:3])}</div><p><a class="btn" href="guides/index.html">{"सभी गाइड" if lang=="hi" else "All guides"} →</a> <a class="btn" href="status.html">{"📋 स्टेटस जाँचें" if lang=="hi" else "📋 Check status"}</a></p>
+<h2>📘 {"उपयोगी गाइड" if lang=="hi" else "Helpful guides"}</h2><div class="grid">{"".join(gcard(g,"") for g in guides.GUIDES[-6:][::-1])}</div><p><a class="btn" href="guides/index.html">{"सभी गाइड" if lang=="hi" else "All guides"} →</a> <a class="btn" href="status.html">{"📋 स्टेटस जाँचें" if lang=="hi" else "📋 Check status"}</a></p>
 <h2>🧮 {"उपयोगी टूल" if lang=="hi" else "Handy tools"}</h2><div class="grid">{toolcards}</div>
 {adslot(t)}
 <h2 id="central">{t["central_h"]}</h2><div class="grid">{ccards}</div>
@@ -564,6 +564,11 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
     open(f"{OUT}/{pfx}feed.xml","w",encoding="utf-8").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{e(SN)} – {ntitle}</title><link>{SITE_URL}/{pfx}khabar/index.html</link><description>{e(nsub)}</description><language>{t["lang"]}</language>{items}</channel></rss>')
 
     # ---------- Guides + status hub ----------
+    def _moreg(g, lang):
+        gs = guides.GUIDES; i = gs.index(g)
+        oth = [gs[(i+k) % len(gs)] for k in (1, 2, 3, 5)]
+        ttl = "और उपयोगी गाइड" if lang=="hi" else "More helpful guides"
+        return f'<h2>{ttl}</h2><ul>' + "".join(f'<li><a href="{x["slug"]}.html">{e(x[lang]["title"])}</a></li>' for x in oth) + '</ul>'
     gt = "उपयोगी गाइड" if lang=="hi" else "Helpful Guides"
     gsub = "दस्तावेज़, e-KYC और आवेदन से जुड़े आसान स्टेप-बाय-स्टेप गाइड" if lang=="hi" else "Easy step-by-step guides on documents, e-KYC and applications"
     stp, dcp, tpp = ("स्टेप-दर-स्टेप","ज़रूरी दस्तावेज़","ध्यान रखें") if lang=="hi" else ("Step by step","Documents needed","Keep in mind")
@@ -574,7 +579,7 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
         rl = "".join(f'<a class="btn" href="../yojana/{r}.html">{e(view(next(x for x in Y if x["slug"]==r),lang)["name"])}</a> ' for r in g["rel"])
         gb = (f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › <a href="index.html">{gt}</a></nav><article><h1><span class="h1t">{gicon(g)}</span> {e(d["title"])}</h1><p class="lead">{e(d["intro"])}</p>' + _phero(g["slug"], "guide-", lang, d["title"]) + ''
               f'<h2>{stp}</h2>{ol(d["steps"])}' + (f'<h2>{dcp}</h2>{ul(d["docs"])}' if d["docs"] else "") + f'<h2>{tpp}</h2>{ul(d["tips"])}'
-              + (f'<p>{rl}</p>' if rl else "") + f'<h2>{ofl}</h2><ul>{srcs}</ul><div class="warn">{t["warn"]}</div></article>{wabox(lang)}')
+              + (f'<p>{rl}</p>' if rl else "") + _moreg(g, lang) + f'<h2>{ofl}</h2><ul>{srcs}</ul><div class="warn">{t["warn"]}</div></article>{wabox(lang)}')
         giu = f'{SITE_URL}/img/guide-{g["slug"]}-{lang}.jpg'
         gld = [{"@context":"https://schema.org","@type":"HowTo","name":d["title"],"description":d["desc"],"inLanguage":t["lang"],"image":[giu],"step":[{"@type":"HowToStep","position":i+1,"text":x} for i,x in enumerate(d["steps"])]},
                {"@context":"https://schema.org","@type":"Article","headline":d["title"],"description":d["desc"],"inLanguage":t["lang"],"dateModified":LASTMOD,"image":[giu],"mainEntityOfPage":f'{SITE_URL}/{pfx}guides/{g["slug"]}.html',"author":{"@type":"Organization","name":SN},"publisher":PUBLISHER}]
