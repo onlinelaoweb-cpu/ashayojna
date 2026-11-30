@@ -1,14 +1,16 @@
-🐐 तमिलनाडु: महिलाओं को मुफ़्त गाय/बकरी, आवेदन 17 दिसंबर तक
-Tamil Nadu ne online portal khola hai. Reports ke hisaab se pehle phase me 30,000 mahilao ko 5 bakri aur 10,000 ko gaay milegi. Last date 17 Dec 2026 (do news reports; govt order nahi mila).
-https://ashayojana.com/khabar/tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026.html
+# Share posts 30 Nov 2026
+
+1) 🛠️ PM Surya Ghar: ruka hua aavedan 30 Nov se archive hoga
+Reports ke mutabik MNRE ne atke solar aavedan archive karne ka round shuru kiya: vendor 15 din me chunein, 45 din me install karein. Archive hua to dobara apply karna hoga.
+https://ashayojana.com/khabar/pm-surya-ghar-archiving-inactive-applications-30-november-2026.html
 Aur yojanayein: https://ashayojana.com
 
-🛡️ तेलंगाना: ₹5 लाख फैमिली लाइफ इंश्योरेंस, नामांकन 18 दिसंबर तक
-Ration card wale ghar ke ek kamane wale member (18-59 saal) ko Rs 5 lakh ka cover. Pehle ration card e-KYC zaruri. Dates districts me alag ho sakti hain.
-https://ashayojana.com/khabar/telangana-indiramma-family-life-insurance-rs-5-lakh-enrolment-18-december-2026.html
+2) 🌾 VB-G RAM G: ab 125 din ka kaam (MNREGA ki jagah)
+Reports ke mutabik 1 Jul 2026 se kanoon laagu, saal me 125 din kaam, mazdoori kam se kam Rs 300/din. Kaam maangne ki process panchayat se confirm karein.
+https://ashayojana.com/yojana/central-vb-g-ram-g.html
 Aur yojanayein: https://ashayojana.com
 
-👩 ओडिशा सुभद्रा योजना: 5वीं किस्त 28 अगस्त 2026 को आई
-Kul Rs 50,000 (2024-25 se 2028-29), kistein Rakhi aur 8 March ko. Kaun eligible, kaun nahi aur status kaise dekhein, sab page par.
-https://ashayojana.com/yojana/odisha-subhadra.html
+3) 🪪 Aadhaar se Instant e-PAN kaise banayein (free)
+Income Tax portal par Aadhaar OTP se e-PAN, official page ke mutabik free. Step-by-step guide padhein.
+https://ashayojana.com/guides/instant-e-pan-aadhaar-guide.html
 Aur yojanayein: https://ashayojana.com

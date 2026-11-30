@@ -2295,3 +2295,437 @@ _st(_s, "note",
     "स्रोत जाँचे (29 नवंबर 2026): द हितवाद (12 जुलाई और 27 अगस्त 2026), पत्रिका (11 जुलाई और 2 अगस्त 2026), प्लूटस आईएएस (8 अक्टूबर 2026), schemesinindia.in (निजी गाइड, सितंबर 2026)। आधिकारिक पोर्टल नहीं पढ़ा जा सका; आय सीमा, हेल्पलाइन और दस्तावेज़ों की सरकारी सूची की पुष्टि नहीं हुई। आवेदन से पहले आधिकारिक पोर्टल से पक्का करें।",
     "Sources checked (29 Nov 2026): The Hitavada (12 Jul and 27 Aug 2026), Patrika (11 Jul and 2 Aug 2026), Plutus IAS (8 Oct 2026), schemesinindia.in (a private guide, Sep 2026). The official portal could not be read; the income limit, the helpline and an official document list are not confirmed. Confirm on the official portal before applying.")
 VERIFIED[_s] = _D29
+
+
+# ---------- 30 Nov 2026 ----------
+_D30 = {"hi": "30 नवंबर 2026", "en": "30 November 2026", "iso": "2026-11-30"}
+
+
+# ================= 2026-11-30 =================
+_D30 = {"hi": "30 नवंबर 2026", "en": "30 November 2026"}
+
+B("central-vb-g-ram-g", None, "rozgar", "⛏️", "https://rural.gov.in",
+ ("वीबी-जी राम जी (VB-G RAM G) – ग्रामीण रोज़गार गारंटी, 125 दिन का काम", "VB-G RAM G – Rural Employment Guarantee, 125 Days of Work"),
+ ("1 जुलाई 2026 से मनरेगा की जगह नया कानून: जॉब कार्ड वाले ग्रामीण परिवारों के लिए साल में 125 दिन के काम की गारंटी, मज़दूरी सीधे बैंक/डाकघर खाते में।", "From 1 July 2026 a new law replaces MGNREGA: a guarantee of 125 days of work a year for rural households with job cards, wages paid directly into a bank/post office account."),
+ ("केंद्रीय योजना · ग्रामीण रोज़गार", "Central scheme · Rural employment"), ("ग्रामीण विकास मंत्रालय", "Ministry of Rural Development"),
+ [(("कानून", "Law"), ("विकसित भारत – रोज़गार व आजीविका गारंटी मिशन (ग्रामीण) अधिनियम, 2025", "Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025")),
+  (("लागू", "In force from"), ("1 जुलाई 2026; इसी दिन मनरेगा निरस्त", "1 July 2026; MGNREGA repealed the same day")),
+  (("काम के दिन", "Days of work"), ("साल में 125 दिन (पहले 100)", "125 days a year (earlier 100)")),
+  (("मज़दूरी का न्यूनतम स्तर", "Wage floor"), ("₹300 प्रतिदिन; कोई अधिसूचित दर इससे नीचे नहीं (रिपोर्टों के अनुसार)", "₹300 a day; no notified rate can be below it (as per reports)")),
+  (("केंद्र-राज्य खर्च", "Centre-state sharing"), ("सामान्य राज्यों में 60:40; पूर्वोत्तर व हिमालयी राज्यों में 90:10", "60:40 for most states; 90:10 for North-Eastern and Himalayan states"))],
+ ("वीबी-जी राम जी कानून (VB-G RAM G Act, 2025) 1 जुलाई 2026 से पूरे ग्रामीण भारत में लागू हुआ और इसने मनरेगा (2005) की जगह ली। मेघालय सरकार की प्रेस विज्ञप्ति (16 जून 2026) के अनुसार जिन ग्रामीण परिवारों के वयस्क सदस्य बिना हुनर वाला शारीरिक काम करना चाहते हैं, उन्हें साल में 125 दिन के काम की क़ानूनी गारंटी है। रिपोर्टों के अनुसार बुआई और कटाई के चरम मौसम में 60 दिन काम बंद रहने का नियम है, इसलिए 125 दिन बाक़ी 305 दिनों में दिए जाएँगे; कुछ राज्यों ने इस पर आपत्ति जताई है। मज़दूरी सीधे बैंक या डाकघर खाते में जाती है और देरी पर मुआवज़े का प्रावधान है। पुराने जॉब कार्ड, जिनका e-KYC हो चुका है, बदलाव के दौरान मान्य रहेंगे और आगे 'ग्रामीण रोज़गार गारंटी कार्ड' जारी होंगे। कामों में पानी की सुरक्षा, गाँव का बुनियादी ढाँचा, आजीविका ढाँचा और जलवायु-सहने वाले काम प्राथमिक हैं। केंद्र का 2026-27 का आवंटन ₹95,692.31 करोड़ बताया गया है, और खर्च की ऊपरी सीमा राज्यवार तय होने की बात रिपोर्टों में है (मनरेगा की तरह माँग के हिसाब से खुला बजट नहीं)।",
+  "The VB-G RAM G Act, 2025 came into force across rural India on 1 July 2026 and replaced MGNREGA (2005). As per a Meghalaya government press release (16 June 2026), rural households whose adult members volunteer for unskilled manual work have a statutory guarantee of 125 days of work a year. As per reports there is a 60-day pause in peak sowing and harvesting, so the 125 days fall within the remaining 305 days; some states have objected to this. Wages go directly to a bank or post office account, with compensation for delays. Existing job cards that have completed e-KYC stay valid during the transition and new 'Gramin Rozgar Guarantee Cards' are to follow. Water security, core village infrastructure, livelihood infrastructure and climate-resilience works are the priority areas. The central allocation for 2026-27 is reported as ₹95,692.31 crore, and reports say state-wise spending ceilings apply (not an open, demand-driven budget as under MGNREGA)."),
+ [("साल में 125 दिन के रोज़गार की गारंटी, उन ग्रामीण परिवारों को जिनके वयस्क सदस्य बिना हुनर वाला काम माँगते हैं", "A guarantee of 125 days of employment a year for rural households whose adult members ask for unskilled work"),
+  ("मज़दूरी का न्यूनतम स्तर ₹300 प्रतिदिन; आउटलुक के अनुसार राष्ट्रीय औसत अधिसूचित मज़दूरी ₹327.4 प्रतिदिन (राज्यों में अलग-अलग)", "A wage floor of ₹300 a day; as per Outlook the national average notified wage is ₹327.4 a day (it differs by state)"),
+  ("मज़दूरी सीधे बैंक/डाकघर खाते में; भुगतान साप्ताहिक या काम के बाद करीब दो हफ़्ते के भीतर (स्रोतों में 14 और 15 दिन, दोनों मिले) और देरी पर मुआवज़ा", "Wages paid straight into a bank/post office account, weekly or within about two weeks of the work (sources say 14 and 15 days) with compensation for delay"),
+  ("काम समय पर न मिले तो बेरोज़गारी भत्ता: पहले 30 दिन मज़दूरी का एक-चौथाई, उसके बाद आधा (मेघालय सरकार की विज्ञप्ति)", "If work is not given in time, an unemployment allowance: one-fourth of the wage for the first 30 days and one-half after that (Meghalaya government release)"),
+  ("पुराने e-KYC वाले जॉब कार्ड चालू रहेंगे जब तक नए कार्ड नहीं बनते", "Old e-KYC-verified job cards stay valid until new cards are issued")],
+ [("ग्रामीण परिवार जिनके वयस्क सदस्य बिना हुनर वाला शारीरिक काम करने को तैयार हों", "Rural households whose adult members are willing to do unskilled manual work"),
+  ("वैध जॉब कार्ड होना ज़रूरी बताया गया है", "A valid job card is stated to be required"),
+  ("जॉब कार्ड चालू रखने के लिए ग्राम पंचायत के ज़रिए e-KYC/नवीनीकरण करवाना होगा (आउटलुक; विवरण का वर्णन स्रोतों में थोड़ा अलग है)", "To keep a job card active, e-KYC/renewal through the Gram Panchayat is needed (Outlook; the description of the requirement differs slightly across sources)")],
+ [("शहरी क्षेत्र के परिवार (योजना ग्रामीण क्षेत्रों के लिए है; केंद्र अधिसूचित ग्रामीण क्षेत्र तय कर सकता है)", "Urban households (the scheme is for rural areas; the Centre can notify the rural areas covered)"),
+  ("जो परिवार बिना हुनर वाला शारीरिक काम नहीं करना चाहते", "Households that do not want to do unskilled manual work")],
+ [("जॉब कार्ड (मौजूदा मनरेगा कार्ड, e-KYC वाला)", "Job card (existing MGNREGA card, e-KYC done)"),
+  ("आधार और आधार से जुड़ा बैंक/डाकघर खाता (मज़दूरी सीधे खाते में आती है)", "Aadhaar and an Aadhaar-linked bank/post office account (wages come straight to the account)"),
+  ("नया कार्ड या e-KYC के लिए ज़रूरी दस्तावेज़ों की पक्की सूची स्रोतों में नहीं मिली; ग्राम पंचायत से पूछें", "A firm document list for a new card or e-KYC was not found in the sources; ask the Gram Panchayat")],
+ [("अपने ग्राम पंचायत/ब्लॉक कार्यालय जाकर पता करें कि आपका जॉब कार्ड वैध है और उसका e-KYC हो चुका है", "Visit your Gram Panchayat/block office and check that your job card is valid and e-KYC is done"),
+  ("जॉब कार्ड न हो तो पंचायत से पूछें कि नया कार्ड (ग्रामीण रोज़गार गारंटी कार्ड) कैसे बनेगा", "If you have no job card, ask the panchayat how to get a new one (Gramin Rozgar Guarantee Card)"),
+  ("पंचायत में काम की माँग कैसे दर्ज करें, यह नियमों के अंतिम रूप पर निर्भर है (मई 2026 की रिपोर्टों में नियमों का मसौदा बन रहा था); पंचायत/ब्लॉक कार्यालय से पक्का करें", "How to register a demand for work depends on the final rules (reports in May 2026 said rules were being drafted); confirm with the panchayat/block office"),
+  ("मज़दूरी के लिए आधार से जुड़ा खाता चालू रखें और भुगतान न आए तो पंचायत/ब्लॉक में लिखित शिकायत दें", "Keep an Aadhaar-linked account active for wages and, if payment does not arrive, complain in writing at the panchayat/block")],
+ ("rural.gov.in – ग्रामीण विकास मंत्रालय (मुख्य आधिकारिक साइट; योजना का सीधा पेज पुष्ट नहीं)", "rural.gov.in – Ministry of Rural Development (main official site; direct scheme page not confirmed)"), NOHELP,
+ [(("क्या मनरेगा बंद हो गया?", "Has MGNREGA ended?"), ("हाँ। मेघालय सरकार की विज्ञप्ति और ड्रिष्टि आईएएस के अनुसार मनरेगा 1 जुलाई 2026 से निरस्त है और उसकी जगह वीबी-जी राम जी लागू है।", "Yes. As per the Meghalaya government release and Drishti IAS, MGNREGA is repealed from 1 July 2026 and VB-G RAM G applies instead.")),
+  (("क्या सच में 125 दिन का काम मिलेगा?", "Will I really get 125 days?"), ("कानून में गारंटी 125 दिन की है, पर 60 दिन के बंद-काल और बजट की ऊपरी सीमा को लेकर आलोचना है; कुछ अधिकार-समूहों का अनुमान है कि वास्तविक काम कम रह सकता है (आउटलुक)। आपके यहाँ कितने दिन काम मिला, यह पंचायत में दर्ज होता है।", "The law guarantees 125 days, but there is criticism of the 60-day pause and the budget ceiling; some rights groups estimate actual work may be much lower (Outlook). The days you get are recorded at the panchayat.")),
+  (("पुराना जॉब कार्ड चलेगा?", "Is my old job card valid?"), ("रिपोर्टों के अनुसार e-KYC वाले मौजूदा जॉब कार्ड नए कार्ड बनने तक मान्य हैं। e-KYC न हुआ हो तो पंचायत से करवाएँ।", "As per reports existing e-KYC-verified job cards remain valid until new cards are issued. If e-KYC is not done, get it done at the panchayat.")),
+  (("खर्च कौन उठाता है?", "Who bears the cost?"), ("सामान्य राज्यों में केंद्र 60% और राज्य 40%; पूर्वोत्तर व हिमालयी राज्यों में 90:10; बिना विधानसभा वाले केंद्रशासित प्रदेशों में 100% केंद्र। विधानसभा वाले केंद्रशासित प्रदेशों के बारे में स्रोतों में अलग-अलग बात है, इसलिए यहाँ दावा नहीं किया गया।", "In most states the Centre pays 60% and the state 40%; 90:10 for North-Eastern and Himalayan states; 100% Centre for Union Territories without a legislature. Sources differ on UTs with a legislature, so no claim is made here.")),
+  (("मज़दूरी न मिले तो क्या करें?", "What if wages are not paid?"), ("पहले जाँचें कि खाता आधार से जुड़ा और चालू है। फिर ग्राम पंचायत/ब्लॉक कार्यालय में लिखित शिकायत दें। देरी पर मुआवज़े का प्रावधान है, पर राज्य-स्तर की शिकायत व्यवस्था की जानकारी हमें नहीं मिली।", "First check that the account is Aadhaar-linked and active. Then complain in writing at the Gram Panchayat/block office. Compensation for delay is provided, but we did not find details of the state-level grievance system."))],
+ ("स्रोत जाँचे (30 नवंबर 2026): मेघालय सरकार (डीआईपीआर) की प्रेस विज्ञप्ति (16 जून 2026; 125 दिन, बेरोज़गारी भत्ता, खर्च-बँटवारा, 1 जुलाई 2026), आउटलुक इंडिया 'Outlook Explains' (मज़दूरी, 60 दिन का बंद-काल, आवंटन, e-KYC, आलोचना), ड्रिष्टि आईएएस (2 जुलाई 2026; अधिनियम का सार), एंजेल वन (12 मई 2026; अधिसूचना, आवंटन, नियम बनने की स्थिति)। पुष्टि नहीं हुई: अंतिम नियमों में काम की माँग दर्ज करने की प्रक्रिया, हेल्पलाइन नंबर, मज़दूरी भुगतान की ठीक समय-सीमा (14 बनाम 15 दिन), विधानसभा वाले केंद्रशासित प्रदेशों का खर्च-बँटवारा, और पीआईबी/मंत्रालय के पेज को सीधे पढ़कर मिलान (वे पेज खुल नहीं पाए)। राज्यों के अपने नियम व मज़दूरी दरें अलग हो सकती हैं।",
+  "Sources checked (30 Nov 2026): Meghalaya government (DIPR) press release (16 Jun 2026; 125 days, unemployment allowance, cost sharing, 1 July 2026), Outlook India 'Outlook Explains' (wages, 60-day pause, allocation, e-KYC, criticism), Drishti IAS (2 Jul 2026; summary of the Act), Angel One (12 May 2026; notification, allocation, status of rules). Could NOT be confirmed: the process to register a demand for work under the final rules, a helpline number, the exact wage-payment deadline (14 vs 15 days), cost sharing for UTs with a legislature, and a direct cross-check against PIB/the ministry pages (they could not be opened). State rules and wage rates may differ."))
+tags.TAGS["central-vb-g-ram-g"] = "g b"
+VERIFIED["central-vb-g-ram-g"] = _D30
+
+B("goa-cm-scholarship-portal-2026-27", "goa", "rozgar", "🎓", "https://cmscholarship.goa.gov.in",
+ ("गोवा छात्रवृत्ति योजनाएँ 2026-27 (सीएम स्कॉलरशिप पोर्टल)", "Goa Scholarship Schemes 2026-27 (CM Scholarship Portal)"),
+ ("गोवा सरकार के समाज कल्याण विभाग की छात्रवृत्तियाँ (SC/OBC/धनगर समुदाय आदि) राज्य पोर्टल या नेशनल स्कॉलरशिप पोर्टल पर; 2026-27 में छात्र आवेदन की अंतिम तारीख 30 नवंबर 2026 बताई गई।", "Scholarships of the Goa government's social welfare department (SC/OBC/Dhangar communities etc.) through the state portal or the National Scholarship Portal; the student deadline for 2026-27 was given as 30 November 2026."),
+ ("गोवा · छात्रवृत्ति", "Goa · Scholarship"), ("समाज कल्याण निदेशालय, गोवा सरकार", "Directorate of Social Welfare, Government of Goa"),
+ [(("छात्र आवेदन की अंतिम तारीख", "Last date for students"), ("30 नवंबर 2026 (सूचना में 'आगे कोई बढ़ोतरी नहीं' लिखा है)", "30 November 2026 (the notice says no further extension)")),
+  (("संस्थान द्वारा सत्यापन", "Verification by institutes"), ("5 दिसंबर 2026", "5 December 2026")),
+  (("राज्य योजनाएँ", "State schemes"), ("cmscholarship.goa.gov.in", "cmscholarship.goa.gov.in")),
+  (("केंद्र प्रायोजित योजनाएँ", "Centrally sponsored schemes"), ("scholarships.gov.in (NSP)", "scholarships.gov.in (NSP)")),
+  (("राशि", "Amount"), ("सूचना में नहीं दी गई; पोर्टल पर देखें", "not given in the notice; check the portal"))],
+ ("गोवा सरकार के सूचना-विभाग और समाज कल्याण निदेशालय की सार्वजनिक सूचना (2026-27) के अनुसार कई छात्रवृत्ति योजनाओं के आवेदन ऑनलाइन लिए जा रहे हैं। केंद्र प्रायोजित योजनाएँ नेशनल स्कॉलरशिप पोर्टल पर हैं: SC छात्रों के लिए प्री-मैट्रिक (कक्षा 9-10) और पोस्ट-मैट्रिक (PM YASASVI), तथा OBC/EBC/DNT के लिए प्री-मैट्रिक (कक्षा 9-10) और पोस्ट-मैट्रिक (PM YASASVI)। राज्य की योजनाएँ cmscholarship.goa.gov.in पर हैं: SSC/HSSC बोर्ड में उत्कृष्ट प्रदर्शन पर मेरिट पुरस्कार (SC और धनगर), गगन भरारी शिक्षा योजना (SC और धनगर), सरल विद्या सहाय (SC और OBC, कक्षा 5-8), SC के लिए कन्या धन, और होम नर्सिंग कोर्स की छात्रवृत्ति। सूचना में पात्रता मानदंड और राशि नहीं दी गई है; वह पोर्टल या निदेशालय से देखनी होगी। पोर्टल के अनुसार जनजातीय कल्याण निदेशालय और दिव्यांग कल्याण विभाग की योजनाओं की तारीख़ें अलग हैं।",
+  "As per a public notice (2026-27) of the Goa government's information department and the Directorate of Social Welfare, applications for several scholarship schemes are being taken online. Centrally sponsored schemes are on the National Scholarship Portal: pre-matric (Classes 9-10) and post-matric (PM YASASVI) for SC students, and pre-matric (Classes 9-10) and post-matric (PM YASASVI) for OBC/EBC/DNT. State schemes are on cmscholarship.goa.gov.in: merit awards for high performance in the SSC/HSSC board exams (SC and Dhangar), Gagan Bharari Shiksha Yojana (SC and Dhangar), Saral Vidya Sahay (SC and OBC, Classes 5-8), Kanya Dhan for SC, and a scholarship for Home Nursing courses. The notice gives no eligibility criteria or amounts; these must be checked on the portal or with the Directorate. As per the portal, schemes of the Directorate of Tribal Welfare and the disability welfare department have different dates."),
+ [("राज्य पोर्टल पर कुल 24 योजनाएँ सूचीबद्ध (पोर्टल के अनुसार), जिनमें समाज कल्याण, जनजातीय कल्याण और दिव्यांग कल्याण विभाग की योजनाएँ शामिल", "The state portal lists 24 schemes in total (as per the portal) from the social welfare, tribal welfare and disability welfare departments"),
+  ("SC और OBC/EBC/DNT छात्रों के लिए केंद्र की प्री-मैट्रिक/पोस्ट-मैट्रिक छात्रवृत्तियाँ NSP के ज़रिए", "Central pre-matric/post-matric scholarships for SC and OBC/EBC/DNT students through the NSP"),
+  ("बोर्ड परीक्षा में उत्कृष्टता पर मेरिट पुरस्कार, सरल विद्या सहाय और कन्या धन जैसी राज्य योजनाएँ", "State schemes such as merit awards for board-exam excellence, Saral Vidya Sahay and Kanya Dhan"),
+  ("राशि सीधे खाते में आती है; इसके लिए आधार सीडिंग अनिवार्य बताई गई है", "The amount is paid to the bank account; Aadhaar seeding is stated as mandatory for this")],
+ [("समुदाय/कक्षा/पाठ्यक्रम के अनुसार योजना चुनें: उदाहरण के लिए सरल विद्या सहाय कक्षा 5-8 के SC/OBC छात्रों के लिए है, प्री-मैट्रिक कक्षा 9-10 के लिए", "Pick a scheme by community/class/course: for example Saral Vidya Sahay is for SC/OBC students of Classes 5-8, pre-matric is for Classes 9-10"),
+  ("हर योजना की आय सीमा, अंक और निवास की शर्तें अलग हैं और सूचना में नहीं मिलीं; पोर्टल पर योजना खोलकर देखें", "Income limits, marks and residence conditions differ by scheme and were not in the notice; open the scheme on the portal to see them")],
+ [("एक छात्र को एक से ज़्यादा योजना में आवेदन नहीं करना चाहिए; संस्थान के नोडल अधिकारी इसकी जाँच करते हैं (सूचना)", "A student should not apply for more than one scheme; the institute nodal officers check this (notice)"),
+  ("जिनका आधार आवेदन से सीड नहीं है, उन्हें राशि मिलने में दिक्कत होगी (सूचना)", "Those without Aadhaar seeded to the application will face trouble getting the amount (notice)")],
+ [("आधार कार्ड (आवेदन से सीड ज़रूरी)", "Aadhaar card (must be seeded to the application)"),
+  ("अपलोड के लिए असली/वैध दस्तावेज़; फ़ोटोकॉपी नहीं चलेगी (सूचना)", "Original/valid documents for upload; photocopies are not accepted (notice)"),
+  ("Buddy4Study जैसी साइट के अनुसार आमतौर पर निवास, आय, जाति, पिछली मार्कशीट और बैंक विवरण माँगे जाते हैं; यह सरकारी सूची नहीं है, अपनी योजना की सूची पोर्टल पर देखें", "As per an aggregator site (Buddy4Study) residence, income, caste certificates, previous marksheets and bank details are usually asked for; this is not an official list, check your scheme's list on the portal")],
+ [("राज्य की योजना के लिए cmscholarship.goa.gov.in पर जाकर छात्र के रूप में पंजीकरण करें और योजना चुनकर लॉग-इन करें", "For a state scheme, go to cmscholarship.goa.gov.in, register as a student, choose the scheme and log in"),
+  ("केंद्र की योजना के लिए scholarships.gov.in (NSP) पर आवेदन करें", "For a central scheme, apply on scholarships.gov.in (NSP)"),
+  ("फ़ॉर्म भरें, दस्तावेज़ अपलोड करें और जमा करें; फिर अपने स्कूल/कॉलेज के नोडल अधिकारी से सत्यापन करवाएँ", "Fill the form, upload documents and submit; then get it verified by your school/college nodal officer"),
+  ("पोर्टल पर 'Track Application' में शैक्षणिक वर्ष, आधार और जन्मतिथि डालकर स्थिति देखी जा सकती है (पोर्टल/Buddy4Study के अनुसार)", "Status can be tracked under 'Track Application' by entering academic year, Aadhaar and date of birth (as per the portal/Buddy4Study)")],
+ ("cmscholarship.goa.gov.in – गोवा सरकार का छात्रवृत्ति पोर्टल (सूचना में दिया गया पता)", "cmscholarship.goa.gov.in – Goa government scholarship portal (address given in the notice)"), NOHELP,
+ [(("आवेदन की अंतिम तारीख क्या है?", "What is the last date?"), ("सूचना के अनुसार छात्रों के लिए 30 नवंबर 2026 और संस्थानों द्वारा सत्यापन के लिए 5 दिसंबर 2026, और 'आगे कोई बढ़ोतरी नहीं' लिखा है। जनजातीय कल्याण की योजनाओं के लिए पोर्टल 12 दिसंबर 2026 और दिव्यांग योजनाओं के लिए 30 नवंबर 2026 दिखाता है। तारीख़ बदली हो सकती है, पोर्टल देखें।", "As per the notice, 30 November 2026 for students and 5 December 2026 for institutes to verify, and it says no further extension. For Tribal Welfare schemes the portal shows 12 December 2026 and for disability schemes 30 November 2026. Dates may have changed, check the portal.")),
+  (("कितनी छात्रवृत्ति मिलती है?", "How much scholarship is paid?"), ("सूचना में किसी योजना की राशि नहीं दी गई। इसलिए हम राशि नहीं बता रहे; पोर्टल पर अपनी योजना देखें।", "The notice gives no amount for any scheme, so we do not state one; see your scheme on the portal.")),
+  (("क्या एक से ज़्यादा योजना में आवेदन कर सकते हैं?", "Can I apply to more than one scheme?"), ("सूचना कहती है कि छात्र एक से ज़्यादा योजना में आवेदन न करें और नोडल अधिकारी इसकी जाँच करेंगे।", "The notice says students should not apply to more than one scheme and nodal officers will check this.")),
+  (("आधार ज़रूरी है?", "Is Aadhaar needed?"), ("हाँ, सूचना में आधार सीडिंग राशि पाने के लिए अनिवार्य बताई गई है।", "Yes, the notice states Aadhaar seeding is mandatory to receive the amount.")),
+  (("अंतिम तारीख निकल गई तो क्या करें?", "What if the date has passed?"), ("सूचना में आगे कोई बढ़ोतरी न होने की बात है। फिर भी समाज कल्याण निदेशालय या अपने संस्थान से पूछें कि कोई नई तारीख़ आई है या नहीं, और अगले वर्ष के लिए पोर्टल पर नज़र रखें।", "The notice says no further extension. Still, ask the Directorate of Social Welfare or your institute whether a new date has been announced, and watch the portal for next year."))],
+ ("स्रोत जाँचे (30 नवंबर 2026): गोवा सरकार की सार्वजनिक सूचना 'Scholarship Schemes Applications' (goa.gov.in, मई 2026) और dip.goa.gov.in पर उसी की प्रेस विज्ञप्ति, cmscholarship.goa.gov.in पोर्टल का मुख्य पृष्ठ, Buddy4Study का लेख (सामान्य जानकारी, सहायक)। पुष्टि नहीं हुई: किसी योजना की राशि, पात्रता/आय-सीमा, आधिकारिक दस्तावेज़ सूची, हेल्पलाइन (केवल एक सहायक साइट पर नंबर मिला, इसलिए नहीं दिया), और अंतिम तारीख़ में बाद की कोई बढ़ोतरी। पोर्टल पर जनजातीय कल्याण संबंधी एक पुरानी (2024) सूचना भी दिखी जो 2026 की तारीख़ों से मेल नहीं खाती।",
+  "Sources checked (30 Nov 2026): the Goa government public notice 'Scholarship Schemes Applications' (goa.gov.in, May 2026) and the same press release on dip.goa.gov.in, the cmscholarship.goa.gov.in portal home page, a Buddy4Study article (general info, supporting only). Could NOT be confirmed: the amount of any scheme, eligibility/income limits, an official document list, a helpline (a number appeared on one supporting site only, so it is not given), and any later extension of the deadline. The portal also showed an older (2024) tribal welfare notice that does not match the 2026 dates."))
+tags.TAGS["goa-cm-scholarship-portal-2026-27"] = "s"
+VERIFIED["goa-cm-scholarship-portal-2026-27"] = _D30
+
+
+
+# ---------- Part B 30 Nov: Karnataka Gruha Jyothi ----------
+_s = "karnataka-gruha-jyothi-yojana"
+_st(_s, "about",
+    "गृह ज्योति में कर्नाटक के पात्र घरेलू बिजली उपभोक्ताओं को हर महीने 200 यूनिट तक बिजली मुफ़्त मिलती है। योजना चल रही है, पर 1 जुलाई 2026 से सभी बिजली कंपनियों (बेसकॉम, मेस्कॉम, हेस्कॉम, गेस्कॉम, सीईएससी) के मीटर रीडर घर-घर जाकर लाभार्थियों का सत्यापन कर रहे हैं। समय-सीमा पहले 31 अगस्त, फिर 30 सितंबर और अब 31 अक्टूबर 2026 तक बढ़ी (न्यूज़ कर्नाटक, 12 अक्टूबर 2026)। हमें 31 अक्टूबर के बाद की कोई ख़बर नहीं मिली, इसलिए बाद की स्थिति पक्की नहीं है।",
+    "Under Gruha Jyothi, eligible domestic electricity consumers in Karnataka get up to 200 units a month free. The scheme is running, but since 1 July 2026 meter readers of all the power companies (BESCOM, MESCOM, HESCOM, GESCOM, CESC) have been verifying beneficiaries door to door. The deadline was extended from 31 August to 30 September and then to 31 October 2026 (News Karnataka, 12 Oct 2026). We found no news after 31 October, so the position after that date is not confirmed.")
+_st(_s, "facts",
+    [("मुफ़्त बिजली", "200 यूनिट प्रति माह प्रति घर"),
+     ("किसके लिए", "सिर्फ़ घरेलू उपयोग, एक घर पर एक कनेक्शन"),
+     ("सत्यापन", "घर-घर, 1 जुलाई 2026 से; आख़िरी तारीख़ 31 अक्टूबर 2026 (बेसकॉम ने कहा आगे बढ़ाने की योजना नहीं)"),
+     ("बेसकॉम में प्रगति", "22 अक्टूबर तक 98.49% सर्वे पूरा (74.3 लाख में से 73.2 लाख)"),
+     ("आवेदन", "सेवा सिंधु या अपनी बिजली कंपनी की वेबसाइट")],
+    [("Free electricity", "Up to 200 units a month per household"),
+     ("For", "Domestic use only, one connection per household"),
+     ("Verification", "Door to door from 1 July 2026; last date 31 Oct 2026 (BESCOM said no extension planned)"),
+     ("Progress in BESCOM", "98.49% of the survey done by 22 Oct (73.2 lakh of 74.3 lakh)"),
+     ("Apply", "Seva Sindhu or your power company's website")])
+_st(_s, "benefits", [
+    "हर महीने 200 यूनिट तक मुफ़्त बिजली, घरेलू उपयोग के लिए",
+    "मकान मालिक और किराएदार दोनों आवेदन कर सकते हैं, शहर और गाँव दोनों में (अडा247, 21 जुलाई 2026)",
+    "खपत एक तय औसत और उस पर 10% की छूट के हिसाब से देखी जाती है (अडा247); औसत की अवधि का ब्योरा हमें नहीं मिला",
+    "बेसकॉम क्षेत्र में 74.3 लाख लाभार्थी हैं (गृह ज्योति के साथ भाग्य ज्योति, कुटीर ज्योति, अमृत ज्योति भी गिने गए, सियासत, अक्टूबर 2026)"],
+   [
+    "Up to 200 units of free electricity a month, for domestic use",
+    "Both owners and tenants can apply, in urban and rural areas (Adda247, 21 Jul 2026)",
+    "Consumption is checked against a set average plus a 10% buffer (Adda247); we did not find the period used for the average",
+    "BESCOM area has 74.3 lakh beneficiaries (Bhagya Jyothi, Kutira Jyothi and Amruta Jyothi consumers are counted with Gruha Jyothi, Siasat, Oct 2026)"])
+_st(_s, "elig", [
+    "कर्नाटक के निवासी (या पंजीकृत कर्नाटक मतदाता, अडा247)",
+    "सिर्फ़ घरेलू कनेक्शन; दुकान, व्यवसाय और उद्योग के कनेक्शन नहीं",
+    "बिजली खाते (आरआर नंबर) से आधार जुड़ा हो; एक आधार पर एक ही कनेक्शन",
+    "किराएदार भी पात्र हो सकते हैं, पर शर्तों के साथ; स्व-घोषणा और किराया-करार माँगा जा सकता है",
+    "सत्यापन में आयकर देने की स्थिति, पेशा, संपत्ति कर में बदलाव और छत पर सोलर की जानकारी भी देखी जा रही है (न्यूज़ कर्नाटक, 12 अक्टूबर 2026)"],
+   [
+    "A resident of Karnataka (or a registered Karnataka voter, Adda247)",
+    "Domestic connection only; not shop, business or industrial connections",
+    "Aadhaar linked to the electricity account (RR number); only one connection per Aadhaar",
+    "Tenants may also qualify, with conditions; a self-declaration and rent agreement may be asked for",
+    "The verification also looks at income tax status, occupation, changes in property tax and rooftop solar (News Karnataka, 12 Oct 2026)"])
+_st(_s, "docs", [
+    "बिजली खाता और आरआर नंबर, ताज़ा बिजली बिल",
+    "आधार कार्ड (सिर्फ़ जाँच के लिए) और आधार से जुड़ा मोबाइल नंबर",
+    "हाल की पासपोर्ट साइज़ फ़ोटो",
+    "मतदाता पहचान पत्र और निवास का प्रमाण",
+    "राशन कार्ड, पैन कार्ड, जाति प्रमाण पत्र: विभाग ने सत्यापन के लिए तैयार रखने को कहा; कौन अनिवार्य है यह साफ़ नहीं (द न्यूज़ मिनट, जुलाई 2026)",
+    "किराएदारों के लिए किराया-करार और स्व-घोषणा"],
+   [
+    "Electricity account and RR number, latest electricity bill",
+    "Aadhaar card (for verification only) and the Aadhaar-linked mobile number",
+    "A recent passport-size photograph",
+    "Voter ID and proof of residence",
+    "Ration card, PAN card, caste certificate: the department asked to keep these ready for verification; which are mandatory is not clear (The News Minute, Jul 2026)",
+    "Rent agreement and self-declaration for tenants"])
+_st(_s, "steps", [
+    "सत्यापन के लिए बिजली कंपनी के मीटर रीडर के आने पर घर पर रहें और दस्तावेज़ दिखाएँ; विभाग के अनुसार सत्यापन सिर्फ़ मीटर रीडर के घर आने से पूरा होता है",
+    "पंजीकृत लाभार्थी न हो तो परिवार का कोई बड़ा सदस्य घोषणा-पत्र पर हस्ताक्षर कर सकता है (न्यूज़ कर्नाटक)",
+    "घर बंद या ख़ाली मिले तो रीडर तीन बार आता है और पंजीकृत मोबाइल पर रीडर का नाम और नंबर एसएमएस से भेजता है; उससे समय तय करें",
+    "छूट गए उपभोक्ता 31 अक्टूबर 2026 तक अपने बेसकॉम उप-मंडल कार्यालय जाकर दस्तावेज़ दें (सियासत, अक्टूबर 2026); तारीख़ निकल चुकी है, इसलिए अपनी बिजली कंपनी से अब की स्थिति पूछें",
+    "नया पंजीकरण: sevasindhu.karnataka.gov.in या बिजली कंपनी की वेबसाइट पर 'गृह ज्योति रजिस्ट्रेशन' चुनें, आधार, मोबाइल, आरआर और खाता नंबर भरें, दस्तावेज़ अपलोड करें और पावती डाउनलोड करें (अडा247)"],
+   [
+    "Stay home when the power company's meter reader comes and show the documents; the department says verification is completed only by the meter reader's visit",
+    "If the registered beneficiary is absent an elder family member can sign the declaration form (News Karnataka)",
+    "If the house is locked or vacant the reader visits three times and an SMS with the reader's name and number goes to the registered mobile; contact them to fix a time",
+    "Consumers who missed it were to give documents at their BESCOM sub-division office by 31 Oct 2026 (Siasat, Oct 2026); that date has passed, so ask your power company about the position now",
+    "New registration: on sevasindhu.karnataka.gov.in or the power company's website choose 'Gruha Jyothi Registration', enter Aadhaar, mobile, RR and account number, upload documents and download the acknowledgement (Adda247)"])
+_st(_s, "faq", [
+    ("कितनी बिजली मुफ़्त है?", "हर महीने 200 यूनिट तक प्रति घर। हमें इस सीमा में कोई बदलाव नहीं मिला।"),
+    ("क्या दुकान को मिलेगी?", "नहीं, योजना सिर्फ़ घरेलू उपयोग के लिए है; व्यावसायिक उपयोग की जाँच भी हो रही है।"),
+    ("क्या योजना बंद हो रही है?", "नहीं। हमें बंद होने की कोई ख़बर नहीं मिली। घर-घर सत्यापन चल रहा है ताकि अपात्र लोग हटें।"),
+    ("सत्यापन की आख़िरी तारीख़ क्या है?", "31 अक्टूबर 2026 (न्यूज़ कर्नाटक, 12 अक्टूबर; सियासत, अक्टूबर: बेसकॉम ने आगे बढ़ाने की योजना नहीं बताई)। यह तारीख़ बीत चुकी है।"),
+    ("सत्यापन न कराने पर क्या होगा?", "हैंस इंडिया (18 अक्टूबर 2026) के अनुसार ऐसे उपभोक्ताओं की अलग सूची सरकार को भेजी जा सकती है और उन्हें योजना से हटाने पर विचार है। पक्का फ़ैसला हमें नहीं मिला।"),
+    ("मदद के लिए कहाँ संपर्क करें?", "बेसकॉम क्षेत्र के लिए हेल्पलाइन 9480816111 से 9480816114 (द न्यूज़ मिनट, अगस्त 2026)। दूसरी कंपनियों के नंबर हमें नहीं मिले।")],
+   [
+    ("How much electricity is free?", "Up to 200 units a month per household. We found no change to this limit."),
+    ("Will a shop get it?", "No, the scheme is only for domestic use; commercial use is also being checked."),
+    ("Is the scheme being closed?", "No. We found no news of closure. A door-to-door verification is running to remove ineligible people."),
+    ("What is the last date for verification?", "31 Oct 2026 (News Karnataka, 12 Oct; Siasat, Oct: BESCOM said no extension was planned). That date has passed."),
+    ("What if I do not get verified?", "As per The Hans India (18 Oct 2026) such consumers may be put on a separate list sent to the government and removal from the scheme is under consideration. We found no final decision."),
+    ("Where to get help?", "For the BESCOM area the helplines are 9480816111 to 9480816114 (The News Minute, Aug 2026). We did not find numbers for the other companies.")])
+_st(_s, "note",
+    "स्रोत जाँचे (30 नवंबर 2026): सियासत (1 जुलाई 2026 और अक्टूबर 2026 का बेसकॉम समय-सीमा लेख), द न्यूज़ मिनट (जुलाई और अगस्त 2026), अडा247 (21 जुलाई 2026), न्यूज़ कर्नाटक (12 अक्टूबर 2026), द हैंस इंडिया (18 अक्टूबर 2026), वनइंडिया (2026)। सेवा सिंधु या ऊर्जा विभाग की आधिकारिक साइट नहीं पढ़ी जा सकी। पुष्टि नहीं हुई: 31 अक्टूबर के बाद की स्थिति और हटाए गए लाभार्थियों की संख्या, राज्यव्यापी कुल लाभार्थी (वनइंडिया ने लगभग 1.7 करोड़ लिखा, तारीख़ नहीं थी), खपत के औसत की अवधि, कौन-से दस्तावेज़ अनिवार्य हैं, और बेसकॉम के अलावा अन्य कंपनियों की हेल्पलाइन। आवेदन से पहले अपनी बिजली कंपनी से पक्का करें।",
+    "Sources checked (30 Nov 2026): Siasat (1 Jul 2026 and an Oct 2026 BESCOM deadline article), The News Minute (Jul and Aug 2026), Adda247 (21 Jul 2026), News Karnataka (12 Oct 2026), The Hans India (18 Oct 2026), OneIndia (2026). The Seva Sindhu and Energy Department official sites could not be read. Not confirmed: the position after 31 Oct and the number removed, the statewide total of beneficiaries (OneIndia said about 1.7 crore, undated), the period used for the consumption average, which documents are mandatory, and helplines for companies other than BESCOM. Confirm with your power company before acting.")
+VERIFIED[_s] = _D30
+
+# ---------- Part B 30 Nov: MP Ladli Laxmi ----------
+_s = "mp-ladli-laxmi-yojana"
+_st(_s, "about",
+    "लाड़ली लक्ष्मी योजना मध्य प्रदेश सरकार की योजना है (2007 से), जो बेटियों के जन्म और पढ़ाई को बढ़ावा देती है। बेटी के नाम पर जमा राशि और अलग-अलग कक्षाओं में छात्रवृत्ति मिलती है, और शर्तें पूरी करने पर 21 की उम्र में ₹1 लाख। हमें योजना बंद होने की कोई ख़बर नहीं मिली। फ्री प्रेस जर्नल (23 फ़रवरी 2026) में विधानसभा के लिखित जवाब के अनुसार 2007 से 2025 तक 52.2 लाख बेटियाँ पंजीकृत हुईं। यही जवाब कहता है कि ₹1 लाख केवल उन्हें मिलेगा जो कक्षा 12 में प्रवेश लेंगी, और 2025-26 में पात्र बेटियों में से लगभग 20% (19.97%) ही कक्षा 12 में थीं।",
+    "Ladli Laxmi is a Madhya Pradesh Government scheme (since 2007) that encourages the birth and education of daughters. Money is deposited in the girl's name and scholarships come at different classes, with ₹1 lakh at age 21 if conditions are met. We found no news of the scheme being closed. As per a written Assembly reply reported by the Free Press Journal (23 Feb 2026), 52.2 lakh girls were registered from 2007 to 2025. The same reply says the ₹1 lakh goes only to girls admitted to Class 12, and in 2025-26 only about 20% (19.97%) of eligible girls were in Class 12.")
+_st(_s, "facts",
+    [("शर्त", "बेटी का जन्म 1 जनवरी 2006 या बाद में"),
+     ("पाँच साल तक", "₹6,000 प्रति वर्ष (कुल ₹30,000, ब्याज अलग)"),
+     ("21 की उम्र पर", "₹1 लाख (कक्षा 12 में प्रवेश और क़ानूनी उम्र के बाद विवाह की शर्त)"),
+     ("पंजीकृत बेटियाँ", "52.2 लाख (2007 से 2025, विधानसभा जवाब, फ्री प्रेस जर्नल)"),
+     ("आवेदन", "ladlilaxmi.mp.gov.in या आँगनवाड़ी केंद्र")],
+    [("Condition", "Girl born on or after 1 January 2006"),
+     ("For five years", "₹6,000 a year (₹30,000 in all, plus interest)"),
+     ("At age 21", "₹1 lakh (needs admission to Class 12 and marriage after the legal age)"),
+     ("Girls registered", "52.2 lakh (2007 to 2025, Assembly reply, Free Press Journal)"),
+     ("Apply", "ladlilaxmi.mp.gov.in or Anganwadi centre")])
+_st(_s, "benefits", [
+    "जन्म के बाद पाँच साल तक ₹6,000 प्रति वर्ष जमा (कुल ₹30,000, ब्याज अलग)",
+    "छात्रवृत्ति: कक्षा 6 में ₹2,000, कक्षा 9 में ₹4,000, कक्षा 11 में ₹6,000 (प्रवेश पर)",
+    "कक्षा 11 और 12 में ₹200 प्रति माह (दैनिक जागरण, 14 मार्च 2026)। 2024 की एक रिपोर्ट में कक्षा 12 में ₹6,000 अलग से लिखा था; दोनों में फ़र्क़ है, इसलिए पोर्टल से पक्का करें",
+    "स्नातक या कम से कम दो साल के व्यावसायिक कोर्स के लिए ₹25,000, दो किस्तों (₹12,500 और ₹12,500) में: पहले और आख़िरी साल (दैनिक जागरण, मार्च 2026)",
+    "रिपोर्ट के अनुसार स्नातक की ट्यूशन फ़ीस सरकार देती है (दैनिक जागरण, मार्च 2026)",
+    "21 की उम्र पर ₹1 लाख, बशर्ते कक्षा 12 में प्रवेश लिया/परीक्षा दी हो और विवाह क़ानूनी उम्र के बाद हुआ हो",
+    "कुल ₹1,43,000 की राशि अक्सर बताई जाती है, पर अलग-अलग मदें इससे सीधे मेल नहीं खातीं (दैनिक जागरण ने भी यह फ़र्क़ बताया)। 2024 की रिपोर्ट में यह कुल जमा राशि ₹30,000 के बिना गिना गया था"],
+   [
+    "₹6,000 a year deposited for five years after birth (₹30,000 in all, plus interest)",
+    "Scholarships: ₹2,000 on admission to Class 6, ₹4,000 to Class 9, ₹6,000 to Class 11",
+    "₹200 a month in classes 11 and 12 (Dainik Jagran, 14 Mar 2026). A 2024 report listed ₹6,000 separately for Class 12; the two differ, so confirm on the portal",
+    "₹25,000 for a graduation or professional course of at least two years, in two instalments (₹12,500 and ₹12,500): first and last year (Dainik Jagran, Mar 2026)",
+    "As reported, the government covers undergraduate tuition fees (Dainik Jagran, Mar 2026)",
+    "₹1 lakh at age 21, provided she took admission/appeared in Class 12 and married after the legal age",
+    "A total of ₹1,43,000 is often quoted, but the listed items do not add up to it directly (Dainik Jagran also noted this). A 2024 report counted that total without the ₹30,000 deposit"])
+_st(_s, "elig", [
+    "बेटी का जन्म 1 जनवरी 2006 या उसके बाद हुआ हो",
+    "माता-पिता/अभिभावक मध्य प्रदेश के स्थायी निवासी हों और आयकरदाता न हों",
+    "स्थानीय आँगनवाड़ी केंद्र में बेटी का पंजीकरण",
+    "परिवार की अधिकतम दो बेटियों को लाभ (अनाथ, गोद ली गई और देखभाल-गृह की बेटियों के लिए अलग प्रावधान)",
+    "दूसरे बच्चे के बाद परिवार नियोजन अपनाना ज़रूरी (पहली बेटी, अनाथ और विशेष मामलों में छूट)",
+    "ऊँची किस्तों के लिए आँगनवाड़ी में नियमित उपस्थिति और पढ़ाई के पड़ावों (कक्षा 6, 9, 11, 12) में प्रवेश ज़रूरी"],
+   [
+    "Girl born on or after 1 January 2006",
+    "Parents/guardian are permanent residents of Madhya Pradesh and not income tax payers",
+    "The girl is registered at the local Anganwadi centre",
+    "Benefit for up to two daughters per family (separate provisions for orphans, adopted girls and girls in care homes)",
+    "Family planning after the second child is required (exceptions for the first girl, orphans and special cases)",
+    "For the higher instalments regular Anganwadi attendance and admission at the schooling stages (classes 6, 9, 11, 12) are needed"])
+_st(_s, "docs", [
+    "बेटी और माता-पिता का आधार कार्ड",
+    "बेटी का जन्म प्रमाण पत्र और टीकाकरण कार्ड (2024 की रिपोर्ट के अनुसार)",
+    "माता-पिता के साथ बेटी की फ़ोटो / पासपोर्ट साइज़ फ़ोटो",
+    "मध्य प्रदेश का निवास प्रमाण; माता-पिता का मतदाता पहचान पत्र या परिवार का राशन कार्ड",
+    "परिवार नियोजन प्रमाण पत्र (दूसरे बच्चे के बाद)",
+    "आँगनवाड़ी पंजीकरण प्रमाण पत्र",
+    "बैंक खाता विवरण"],
+   [
+    "Aadhaar card of the girl and parents",
+    "Girl's birth certificate and vaccination card (per a 2024 report)",
+    "Photo of the girl with a parent / passport-size photo",
+    "Madhya Pradesh residence proof; parent's voter ID or the family ration card",
+    "Family planning certificate (after the second child)",
+    "Anganwadi registration certificate",
+    "Bank account details"])
+_st(_s, "steps", [
+    "ladlilaxmi.mp.gov.in पर पंजीकरण करें, या साइबर कैफ़े / लोक सेवा केंद्र / आँगनवाड़ी कार्यकर्ता से आवेदन करवाएँ",
+    "या अपने आँगनवाड़ी केंद्र / ज़िला महिला एवं बाल विकास कार्यालय में जाएँ (कार्यकर्ता फ़ॉर्म भरने में मदद करती हैं)",
+    "दस्तावेज़ जमा करें; मंज़ूरी के बाद बेटी के नाम का आश्वासन प्रमाण पत्र मिलता है। रसीद और प्रमाण पत्र सुरक्षित रखें",
+    "कक्षा 6, 9, 11, 12 और स्नातक में प्रवेश पर स्कूल/कॉलेज का प्रवेश प्रमाण देते रहें",
+    "21 की उम्र के बाद ₹1 लाख के लिए कक्षा 12 की पढ़ाई और विवाह की उम्र के प्रमाण तैयार रखें"],
+   [
+    "Register on ladlilaxmi.mp.gov.in, or get the application filed through a cyber cafe / Lok Seva Kendra / Anganwadi worker",
+    "Or visit your Anganwadi centre / district Women & Child Development office (the worker helps fill the form)",
+    "Submit documents; after approval an assurance certificate is issued in the girl's name. Keep the receipt and certificate safe",
+    "Keep giving admission proof from the school/college at classes 6, 9, 11, 12 and graduation",
+    "For the ₹1 lakh after 21, keep proof of Class 12 study and age at marriage ready"])
+_st(_s, "faq", [
+    ("लाड़ली लक्ष्मी में कुल कितना पैसा मिलता है?", "अलग-अलग चरणों की राशि ऊपर दी है। ₹1,43,000 का कुल आँकड़ा अक्सर छपता है, पर मदें सीधे इसमें नहीं जुड़तीं, इसलिए पोर्टल की ताज़ा तालिका देखें।"),
+    ("क्या सबको ₹1 लाख मिलता है?", "नहीं। विधानसभा के जवाब (फ्री प्रेस जर्नल, 23 फ़रवरी 2026) के अनुसार यह कक्षा 12 में प्रवेश लेने वालों को ही मिलेगा, और 2025-26 में पात्र बेटियों में से लगभग 20% ही कक्षा 12 में थीं। 2027 में लगभग 5,000 और 2028 में लगभग 40,000 बेटियों को मिलने का अनुमान बताया गया।"),
+    ("क्या योजना चल रही है?", "हाँ, हमें बंद या बदलने की कोई सरकारी ख़बर नहीं मिली। 'लाड़ली लक्ष्मी 2.0' नाम कुछ निजी साइटें इस्तेमाल करती हैं, पर हमें उसकी कोई सरकारी अधिसूचना नहीं मिली।"),
+    ("क्या दूसरे राज्य की बेटी को मिलेगा?", "नहीं, माता-पिता का मध्य प्रदेश का स्थायी निवासी होना ज़रूरी है।"),
+    ("आवेदन कहाँ करें?", "ladlilaxmi.mp.gov.in पर, आँगनवाड़ी केंद्र में, लोक सेवा केंद्र या साइबर कैफ़े से।")],
+   [
+    ("How much money does Ladli Laxmi give in total?", "Stage-wise amounts are listed above. A total of ₹1,43,000 is often printed but the items do not add up to it directly, so see the latest table on the portal."),
+    ("Does everyone get the ₹1 lakh?", "No. As per the Assembly reply (Free Press Journal, 23 Feb 2026) it goes only to girls admitted to Class 12, and in 2025-26 only about 20% of eligible girls were in Class 12. About 5,000 girls in 2027 and about 40,000 in 2028 were projected to receive it."),
+    ("Is the scheme running?", "Yes, we found no official news of closure or change. Some private sites use the name 'Ladli Laxmi 2.0' but we found no government notification for it."),
+    ("Will a girl from another state get it?", "No, the parents must be permanent residents of Madhya Pradesh."),
+    ("Where to apply?", "On ladlilaxmi.mp.gov.in, at the Anganwadi centre, a Lok Seva Kendra or a cyber cafe.")])
+_st(_s, "note",
+    "स्रोत जाँचे (30 नवंबर 2026): फ्री प्रेस जर्नल (23 फ़रवरी 2026, विधानसभा का लिखित जवाब), दैनिक जागरण एमपी (14-15 मार्च 2026), पत्रिका (16 सितंबर 2024, पुराना), बजाज फिनसर्व (2026, निजी; इसकी राशियाँ और आय सीमा अलग हैं, इसलिए नहीं ली गईं)। आधिकारिक पोर्टल और myScheme नहीं पढ़े जा सके। पुष्टि नहीं हुई: ₹1,43,000 के कुल का सही हिसाब, कक्षा 12 में ₹200 प्रति माह बनाम ₹6,000, आय सीमा (एक निजी साइट ने ₹2.5 लाख लिखा), हेल्पलाइन, और कुल पंजीकृत बेटियाँ (दैनिक जागरण ने 48 लाख, विधानसभा जवाब ने 52.2 लाख लिखा; हमने विधानसभा जवाब लिया)। आवेदन से पहले पोर्टल से पक्का करें।",
+    "Sources checked (30 Nov 2026): Free Press Journal (23 Feb 2026, written Assembly reply), Dainik Jagran MP (14-15 Mar 2026), Patrika (16 Sep 2024, older), Bajaj Finserv (2026, private; its amounts and income limit differ, so not used). The official portal and myScheme could not be read. Not confirmed: the exact working of the ₹1,43,000 total, ₹200 a month versus ₹6,000 in Class 12, an income limit (one private site said ₹2.5 lakh), the helpline, and total registrations (Dainik Jagran said 48 lakh, the Assembly reply said 52.2 lakh; we used the Assembly reply). Confirm on the portal before applying.")
+VERIFIED[_s] = _D30
+
+
+# ---------- Part B 30 Nov: UP Kanya Sumangala ----------
+_s = "up-kanya-sumangala-yojana"
+_st(_s, "about",
+    "कन्या सुमंगला उत्तर प्रदेश सरकार की योजना है (2019 से), जिसमें बेटी के जन्म से लेकर स्नातक/डिप्लोमा तक छह चरणों में कुल ₹25,000 सीधे बैंक खाते (DBT) में दिए जाते हैं। वनइंडिया (3 जनवरी 2026) के अनुसार कुल सहायता वित्त वर्ष 2024-25 में ₹15,000 से बढ़ाकर ₹25,000 की गई। योजना चल रही है; इसके बंद या नाम बदलने की कोई ख़बर हमें नहीं मिली। आवेदन केवल ऑनलाइन, mksy.up.gov.in पर होता है और हर चरण का अलग आवेदन करना पड़ता है।",
+    "Kanya Sumangala is an Uttar Pradesh Government scheme (since 2019) that pays a total of ₹25,000 directly to the bank account (DBT) in six stages, from a girl's birth to graduation/diploma. As per Oneindia (3 Jan 2026) the total support was raised from ₹15,000 to ₹25,000 in FY 2024-25. The scheme is running; we found no report of it being discontinued or renamed. Applications are online only at mksy.up.gov.in and a separate application is made for each stage.")
+_st(_s, "facts",
+    [("कुल सहायता", "₹25,000 (छह चरणों में)"),
+     ("आय सीमा", "सालाना पारिवारिक आय ₹3 लाख से कम/तक"),
+     ("लाभ", "परिवार के अधिकतम 2 बच्चों को (दूसरी बार जुड़वाँ हों तो दोनों)"),
+     ("शुरुआत", "2019"),
+     ("हेल्पलाइन", "1800-180-1111 (हमने इसकी पुष्टि नहीं की)")],
+    [("Total support", "₹25,000 (in six stages)"),
+     ("Income limit", "Annual family income below/up to ₹3 lakh"),
+     ("Benefit for", "Maximum 2 children per family (both if twins at the second birth)"),
+     ("Started", "2019"),
+     ("Helpline", "1800-180-1111 (not verified by us)")])
+_st(_s, "benefits", [
+    "कुल ₹25,000 की सहायता (वित्त वर्ष 2024-25 में ₹15,000 से बढ़ाई गई, वनइंडिया, जनवरी 2026)",
+    "छह चरण और राशि: जन्म पर ₹5,000; टीकाकरण पूरा होने पर ₹2,000; कक्षा 1 में प्रवेश पर ₹3,000; कक्षा 6 में ₹3,000; कक्षा 9 में ₹5,000; 10वीं/12वीं के बाद स्नातक/डिप्लोमा आदि में प्रवेश पर ₹7,000",
+    "हर चरण की राशि सीधे बैंक खाते में (DBT), ज़िला परिवीक्षा अधिकारी (DPO) के सत्यापन के बाद",
+    "वनइंडिया (3 जनवरी 2026) के अनुसार शुरुआत से अब तक करीब ₹647 करोड़ बाँटे गए; यह आँकड़ा किसी सरकारी स्रोत से मिलाया नहीं जा सका"],
+   [
+    "Total ₹25,000 support (raised from ₹15,000 in FY 2024-25, Oneindia, Jan 2026)",
+    "Six stages and amounts: ₹5,000 at birth; ₹2,000 on completing vaccination; ₹3,000 on admission to class 1; ₹3,000 in class 6; ₹5,000 in class 9; ₹7,000 on admission to graduation/diploma etc. after class 10/12",
+    "Each stage's amount goes directly to the bank account (DBT) after verification by the District Probation Officer (DPO)",
+    "As per Oneindia (3 Jan 2026) about ₹647 crore has been disbursed since launch; this figure could not be checked against an official source"])
+_st(_s, "elig", [
+    "बेटी और परिवार उत्तर प्रदेश के स्थायी निवासी हों",
+    "सभी स्रोतों से सालाना पारिवारिक आय ₹3 लाख से कम (आय प्रमाण पत्र तहसीलदार/SDM का)",
+    "परिवार के अधिकतम 2 बच्चों को लाभ; दूसरी प्रसव में जुड़वाँ हों तो दोनों पात्र",
+    "गोद ली गई बेटी पात्र है, यदि क़ानूनी गोद-नामा प्रमाण हो",
+    "बैंक खाता आधार से जुड़ा हो, माँ या बेटी के नाम; कक्षा 9 या ऊपर की बेटी अपना खाता खोल सकती है",
+    "पहले चरण (जन्म) के लिए प्रसव सरकारी अस्पताल/संस्था में होना बताया गया है (निजी गाइड schemesinindia.in के अनुसार)",
+    "आगे के चरणों के लिए उस चरण की शर्त पूरी होना: टीकाकरण, कक्षा 1/6/9 में प्रवेश, फिर स्नातक/डिप्लोमा में प्रवेश"],
+   [
+    "The girl and family must be permanent residents of Uttar Pradesh",
+    "Annual family income from all sources below ₹3 lakh (income certificate from the Tehsildar/SDM)",
+    "Benefit for a maximum of 2 children per family; if twins are born at the second delivery both are eligible",
+    "An adopted girl is eligible if there is a legal adoption proof",
+    "Bank account must be Aadhaar-linked, in the mother's or the girl's name; a girl in class 9 or above can open her own account",
+    "For the first (birth) stage the delivery is reported to need to be in a government hospital/institution (per private guide schemesinindia.in)",
+    "For later stages that stage's condition must be met: vaccination, admission to class 1/6/9, then admission to graduation/diploma"])
+_st(_s, "docs", [
+    "माता-पिता/अभिभावक का आधार कार्ड (बेटी का भी, यदि हो)",
+    "बेटी का जन्म प्रमाण पत्र (पहले चरण के लिए)",
+    "आय प्रमाण पत्र (₹3 लाख से कम, तहसीलदार/SDM से)",
+    "उत्तर प्रदेश का निवास/मूल निवास प्रमाण",
+    "आधार से जुड़े बैंक खाते की पासबुक",
+    "टीकाकरण कार्ड (दूसरे चरण के लिए)",
+    "स्कूल में प्रवेश का प्रमाण (कक्षा 1, 6, 9 वाले चरणों के लिए)",
+    "पासपोर्ट साइज़ फ़ोटो; गोद ली बेटी के लिए गोद-नामा प्रमाण"],
+   [
+    "Aadhaar card of parent/guardian (and of the girl, if available)",
+    "Girl's birth certificate (for the first stage)",
+    "Income certificate (below ₹3 lakh, from Tehsildar/SDM)",
+    "Uttar Pradesh residence/domicile proof",
+    "Passbook of the Aadhaar-linked bank account",
+    "Vaccination card (for the second stage)",
+    "School admission proof (for the class 1, 6, 9 stages)",
+    "Passport-size photo; adoption proof for an adopted girl"])
+_st(_s, "steps", [
+    "mksy.up.gov.in खोलें और 'नागरिक सेवा पोर्टल' पर नए उपयोगकर्ता के रूप में पंजीकरण करें; मोबाइल OTP से सत्यापित करें",
+    "लॉगिन करके बेटी का पंजीकरण चुनें; जन्म तिथि, माता-पिता का विवरण और आय प्रमाण पत्र संख्या भरें",
+    "जिस चरण के लिए आवेदन कर रहे हैं उसके दस्तावेज़ अपलोड करें और आधार से जुड़ा बैंक खाता भरें",
+    "सबमिट करें और आवेदन संदर्भ संख्या सुरक्षित रखें; आवेदन मुफ़्त है, किसी को पैसे न दें",
+    "ज़िला परिवीक्षा अधिकारी (DPO) सत्यापन करते हैं, उसके बाद राशि खाते में आती है; स्थिति पोर्टल पर संदर्भ संख्या से देखें",
+    "हर चरण (जैसे कक्षा 1, 6, 9) की शर्त पूरी होने पर अलग से आवेदन करें; हर चरण की आवेदन-अवधि हमें पक्की नहीं मिली"],
+   [
+    "Open mksy.up.gov.in and register as a new user on the 'Citizen Service Portal'; verify with a mobile OTP",
+    "Log in and choose girl child registration; enter date of birth, parents' details and the income certificate number",
+    "Upload the documents for the stage you are applying for and enter the Aadhaar-linked bank account",
+    "Submit and keep the application reference number; applying is free, do not pay anyone",
+    "The District Probation Officer (DPO) verifies, after which the amount is credited; check status on the portal with the reference number",
+    "Apply separately for each stage (e.g. class 1, 6, 9) when its condition is met; we could not confirm the application window for each stage"])
+_st(_s, "faq", [
+    ("कन्या सुमंगला में कुल कितने पैसे मिलते हैं?", "कुल ₹25,000: जन्म पर ₹5,000, टीकाकरण पर ₹2,000, कक्षा 1 में ₹3,000, कक्षा 6 में ₹3,000, कक्षा 9 में ₹5,000 और स्नातक/डिप्लोमा में प्रवेश पर ₹7,000 (वनइंडिया, जनवरी 2026 और schemesinindia.in, सितंबर 2026 में एक जैसी तालिका)।"),
+    ("आय सीमा कितनी है?", "सालाना पारिवारिक आय ₹3 लाख से कम। आय प्रमाण पत्र तहसीलदार/SDM से बनवाएँ।"),
+    ("कितने बच्चों को लाभ मिलता है?", "परिवार के अधिकतम 2 बच्चों को। दूसरी बार जुड़वाँ बेटियाँ हों तो दोनों को मिलता है। गोद ली बेटी भी पात्र है।"),
+    ("क्या हर चरण के लिए अलग आवेदन करना होगा?", "हाँ, जिस चरण की शर्त पूरी हो उसका आवेदन mksy.up.gov.in पर करें। अगला चरण पूरा न हो तो अगली किस्त नहीं आती।"),
+    ("क्या दूसरे राज्य की बेटी को मिलेगा?", "नहीं, परिवार का उत्तर प्रदेश का स्थायी निवासी होना ज़रूरी है।"),
+    ("क्या ऑफ़लाइन आवेदन हो सकता है?", "स्रोतों में आवेदन केवल ऑनलाइन बताया गया है (एडा247, जून 2026)। ऑफ़लाइन सहायता के लिए ज़िला परिवीक्षा अधिकारी या BDO/SDM कार्यालय से पूछें, पर यह हमने सत्यापित नहीं किया।")],
+   [
+    ("How much does Kanya Sumangala give in total?", "A total of ₹25,000: ₹5,000 at birth, ₹2,000 on vaccination, ₹3,000 in class 1, ₹3,000 in class 6, ₹5,000 in class 9 and ₹7,000 on admission to graduation/diploma (the same table appears in Oneindia, Jan 2026 and schemesinindia.in, Sep 2026)."),
+    ("What is the income limit?", "Annual family income below ₹3 lakh. Get the income certificate from the Tehsildar/SDM."),
+    ("How many children are covered?", "A maximum of 2 children per family. If twin girls are born the second time both get it. An adopted girl is also eligible."),
+    ("Do I apply separately for each stage?", "Yes, apply on mksy.up.gov.in when a stage's condition is met. The next instalment does not come until the next stage is done."),
+    ("Will a girl from another state get it?", "No, the family must be a permanent resident of Uttar Pradesh."),
+    ("Can I apply offline?", "The sources describe applications as online only (Adda247, Jun 2026). For offline help ask the District Probation Officer or the BDO/SDM office, but we did not verify this.")])
+_st(_s, "note",
+    "स्रोत जाँचे (30 नवंबर 2026): वनइंडिया (3 जनवरी 2026), एडा247 करंट अफ़ेयर्स (25 जून 2026), schemesinindia.in (निजी गाइड, 5 सितंबर 2026)। हम आधिकारिक पोर्टल mksy.up.gov.in नहीं पढ़ सके। पुष्टि नहीं हुई: हेल्पलाइन 1800-180-1111 (किसी स्रोत में नहीं मिली), चरण-वार आवेदन की समय-सीमा, टीकाकरण वाले चरण की सटीक आयु (स्रोतों में 1 साल और 2 साल दोनों मिले), और 2026 में कोई नया नियम-बदलाव। आवेदन से पहले पोर्टल पर पक्का करें।",
+    "Sources checked (30 Nov 2026): Oneindia (3 Jan 2026), Adda247 Current Affairs (25 Jun 2026), schemesinindia.in (a private guide, 5 Sep 2026). We could not read the official portal mksy.up.gov.in. Not verified: the helpline 1800-180-1111 (not found in any source), the application window for each stage, the exact age for the vaccination stage (sources say both 1 year and 2 years), and any rule change in 2026. Confirm on the portal before applying.")
+VERIFIED[_s] = _D30
+
+# ---------- Part B 30 Nov: AP Annadata Sukhibhava ----------
+_s = "ap-annadata-sukhibhava"
+_st(_s, "about",
+    "अन्नदाता सुखीभव आंध्र प्रदेश सरकार की किसान सहायता योजना है। इसमें पात्र किसान परिवार को सालाना ₹20,000 मिलते हैं: केंद्र का पीएम-किसान ₹6,000 और राज्य का ₹14,000 (डेक्कन हेराल्ड/सियासत, 2 अगस्त 2025)। राशि तीन किस्तों में आती है: ₹7,000, ₹7,000 और ₹6,000 (जीकेटुडे)। 2026 की पहली किस्त 20 जून 2026 को आई (₹3,125.47 करोड़, करीब 46.86 लाख परिवार) और दूसरी 30 अक्टूबर 2026 को (₹3,125.47 करोड़, 46,85,838 परिवार)। योजना चल रही है।",
+    "Annadata Sukhibhava is the Andhra Pradesh Government's farmer support scheme. An eligible farmer family gets ₹20,000 a year: ₹6,000 from the Centre's PM-KISAN and ₹14,000 from the state (Deccan Herald/Siasat, 2 Aug 2025). It is paid in three instalments: ₹7,000, ₹7,000 and ₹6,000 (GKToday). The first 2026 instalment came on 20 Jun 2026 (₹3,125.47 crore, about 46.86 lakh families) and the second on 30 Oct 2026 (₹3,125.47 crore, 46,85,838 families). The scheme is running.")
+_st(_s, "facts",
+    [("सालाना सहायता", "₹20,000 (राज्य ₹14,000 + पीएम-किसान ₹6,000)"),
+     ("किस्तें", "तीन: ₹7,000 (ख़रीफ़), ₹7,000 (रबी), ₹6,000 (ग्रीष्म)"),
+     ("2026 की किस्तें", "पहली 20 जून 2026; दूसरी 30 अक्टूबर 2026 (46,85,838 परिवार, ₹3,125.47 करोड़)"),
+     ("आधार", "पात्र किसान परिवार; आधार-NPCI से जुड़ा बैंक खाता और e-KYC"),
+     ("पोर्टल", "annadathasukhibhava.ap.gov.in")],
+    [("Yearly aid", "₹20,000 (state ₹14,000 + PM-KISAN ₹6,000)"),
+     ("Instalments", "Three: ₹7,000 (Kharif), ₹7,000 (Rabi), ₹6,000 (summer)"),
+     ("2026 instalments", "1st on 20 Jun 2026; 2nd on 30 Oct 2026 (46,85,838 families, ₹3,125.47 crore)"),
+     ("Basis", "Eligible farmer family; Aadhaar-NPCI linked bank account and e-KYC"),
+     ("Portal", "annadathasukhibhava.ap.gov.in")])
+_st(_s, "benefits", [
+    "सालाना ₹20,000: पीएम-किसान के ₹6,000 के साथ राज्य के ₹14,000 (अलग से नहीं, इसी ₹20,000 में पीएम-किसान शामिल है)",
+    "प्रति किस्त ₹7,000 में राज्य के ₹5,000 और केंद्र के ₹2,000 (डेक्कन क्रॉनिकल, 21 जून 2026); तीसरी किस्त ₹6,000 की बताई गई है (जीकेटुडे), उसकी तारीख़ हमें नहीं मिली",
+    "दूसरी किस्त 30 अक्टूबर 2026: राज्य हिस्सा ₹2,342.92 करोड़, केंद्र ₹782.55 करोड़; 99.44% खातों में पहुँची, 17,828 खातों में तकनीकी कारणों से बाक़ी (जीकेटुडे)",
+    "राशि सीधे बैंक खाते में (DBT)"],
+   [
+    "₹20,000 a year: the state's ₹14,000 together with PM-KISAN's ₹6,000 (PM-KISAN is included in this ₹20,000, not paid on top)",
+    "Of each ₹7,000 instalment ₹5,000 is the state share and ₹2,000 the Centre's (Deccan Chronicle, 21 Jun 2026); the third instalment is reported as ₹6,000 (GKToday), its date was not found",
+    "Second instalment 30 Oct 2026: state share ₹2,342.92 crore, Centre ₹782.55 crore; reached 99.44% of accounts, 17,828 accounts pending for technical reasons (GKToday)",
+    "Money goes directly to the bank account (DBT)"])
+_st(_s, "elig", [
+    "आंध्र प्रदेश के किसान परिवार; रिपोर्टों में वन अधिकार अधिनियम के तहत काश्तकार भी गिने गए हैं (डेक्कन क्रॉनिकल, जून 2026)",
+    "भूमि रिकॉर्ड (MeeBhoomi) में नाम सही और सत्यापित हो",
+    "e-KYC और ई-क्रॉप पंजीकरण पूरा हो (सरकारी पोर्टल पर स्थिति देखी जा सकती है, SarkariYojana.com, 1 सितंबर 2026)",
+    "आधार से NPCI के ज़रिए जुड़ा सक्रिय बैंक खाता",
+    "आय, ज़मीन की सीमा या अपात्र श्रेणियों की सरकारी सूची हमें नहीं मिली"],
+   [
+    "A farmer family of Andhra Pradesh; reports also count cultivators under the Forest Rights Act (Deccan Chronicle, Jun 2026)",
+    "Name correct and verified in the land record (MeeBhoomi)",
+    "e-KYC and e-Crop registration done (status can be seen on the official portal, SarkariYojana.com, 1 Sep 2026)",
+    "An active bank account linked to Aadhaar through NPCI",
+    "We did not find an official list of income, land-size limits or ineligible categories"])
+_st(_s, "docs", [
+    "आधार कार्ड",
+    "भूमि दस्तावेज़ (पट्टादार पासबुक/MeeBhoomi रिकॉर्ड)",
+    "आधार-NPCI से जुड़े बैंक खाते की पासबुक",
+    "ई-क्रॉप पंजीकरण का विवरण; नाम की गलती सुधारनी हो तो उसके प्रमाण",
+    "सरकारी दस्तावेज़ सूची हमें पढ़ने को नहीं मिली, इसलिए अपने रायतु सेवा केंद्र (RSK) से पक्का करें"],
+   [
+    "Aadhaar card",
+    "Land documents (pattadar passbook/MeeBhoomi record)",
+    "Passbook of the bank account linked to Aadhaar-NPCI",
+    "e-Crop registration details; proof if a name error must be corrected",
+    "We could not read an official document list, so confirm with your Rythu Seva Kendram (RSK)"])
+_st(_s, "steps", [
+    "अपने रायतु सेवा केंद्र (RSK) जाएँ और जाँचें कि e-KYC (बायोमेट्रिक) और ई-क्रॉप पंजीकरण हो चुका है",
+    "annadathasukhibhava.ap.gov.in पर आवेदन की स्थिति, e-KYC और ई-क्रॉप विवरण देखें",
+    "बैंक खाते को आधार से NPCI के ज़रिए जोड़ें ताकि भुगतान समय पर आए",
+    "किस्त रुकी हो तो RSK में बायोमेट्रिक e-KYC पूरा करें या MeeBhoomi में दिखी नाम की गलती सुधरवाएँ",
+    "किस्त जारी होने पर राशि सीधे खाते में आती है"],
+   [
+    "Visit your Rythu Seva Kendram (RSK) and check that e-KYC (biometric) and e-Crop registration are done",
+    "Check application status, e-KYC and e-Crop details on annadathasukhibhava.ap.gov.in",
+    "Link the bank account to Aadhaar through NPCI so payment arrives on time",
+    "If an instalment is held, complete biometric e-KYC at the RSK or get a name error seen in MeeBhoomi corrected",
+    "When an instalment is released the amount is credited directly to the account"])
+_st(_s, "faq", [
+    ("कितनी राशि मिलती है?", "सालाना ₹20,000, तीन किस्तों में: ₹7,000, ₹7,000 और ₹6,000। इसमें पीएम-किसान का ₹6,000 शामिल है।"),
+    ("पीएम-किसान अलग से मिलेगा?", "नहीं, ₹20,000 में केंद्र का ₹6,000 और राज्य का ₹14,000 है। हर ₹7,000 की किस्त में ₹2,000 केंद्र के और ₹5,000 राज्य के हैं।"),
+    ("2026 में कौन सी किस्तें आईं?", "पहली 20 जून 2026 को और दूसरी 30 अक्टूबर 2026 को (46,85,838 परिवार, ₹3,125.47 करोड़)। तीसरी किस्त की तारीख़ हमें नहीं मिली।"),
+    ("किस्त नहीं आई तो क्या करें?", "अपने RSK में बायोमेट्रिक e-KYC पूरा कराएँ, खाते को आधार-NPCI से जोड़ें और MeeBhoomi में नाम की गलती हो तो सुधरवाएँ।"),
+    ("क्या योजना बंद हो गई?", "नहीं, ताज़ा रिपोर्टों (30 अक्टूबर 2026) के अनुसार किस्तें जारी हो रही हैं।")],
+   [
+    ("How much is paid?", "₹20,000 a year in three instalments: ₹7,000, ₹7,000 and ₹6,000. This includes PM-KISAN's ₹6,000."),
+    ("Is PM-KISAN separate?", "No. The ₹20,000 is the Centre's ₹6,000 plus the state's ₹14,000. Of each ₹7,000 instalment ₹2,000 is the Centre's and ₹5,000 the state's."),
+    ("Which instalments came in 2026?", "The first on 20 Jun 2026 and the second on 30 Oct 2026 (46,85,838 families, ₹3,125.47 crore). We did not find a date for the third."),
+    ("My instalment did not come. What now?", "Complete biometric e-KYC at your RSK, link the account to Aadhaar-NPCI and get any name error in MeeBhoomi corrected."),
+    ("Has the scheme stopped?", "No. As per the latest reports (30 Oct 2026) instalments are being released.")])
+_st(_s, "note",
+    "स्रोत जाँचे (30 नवंबर 2026): डेक्कन क्रॉनिकल (21 जून 2026), ऑल इंडिया रेडियो/न्यूज़ऑनएयर (20 जून 2026), जीकेटुडे (दूसरी किस्त, 30 अक्टूबर 2026), SarkariYojana.com (1 सितंबर 2026), सियासत/डेक्कन हेराल्ड (2 अगस्त 2025, योजना की संरचना)। सरकारी पोर्टल annadathasukhibhava.ap.gov.in नहीं पढ़ा जा सका। पुष्टि नहीं हुई: पात्रता/अपात्रता की आधिकारिक सूची, दस्तावेज़ों की सरकारी सूची, तीसरी (₹6,000) किस्त की तारीख़, हेल्पलाइन। न्यूज़ऑनएयर की खबर में किस्त की गिनती का ब्योरा (लाख किसान × ₹7,000) कुल राशि से पूरा नहीं मिलता, इसलिए कुल रक़म डेक्कन क्रॉनिकल/जीकेटुडे से ली गई है।",
+    "Sources checked (30 Nov 2026): Deccan Chronicle (21 Jun 2026), All India Radio/NewsOnAir (20 Jun 2026), GKToday (second instalment, 30 Oct 2026), SarkariYojana.com (1 Sep 2026), Siasat/Deccan Herald (2 Aug 2025, scheme structure). The official portal annadathasukhibhava.ap.gov.in could not be read. Not verified: an official eligibility/ineligibility list, an official document list, the date of the third (₹6,000) instalment, and a helpline. The NewsOnAir figures (lakh farmers x ₹7,000) do not fully reconcile with the total, so the totals are taken from Deccan Chronicle/GKToday.")
+VERIFIED[_s] = _D30
+

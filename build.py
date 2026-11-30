@@ -27,7 +27,7 @@ SEO_TITLES = {
  "central-nikshay-poshan-yojana": {"hi": "नि-क्षय पोषण योजना ₹1,000 महीना – पात्रता व आवेदन", "en": "Ni-kshay Poshan Yojana ₹1,000 a Month: Eligibility & Apply"},
  "up-samuhik-vivah-yojana": {"hi": "यूपी मुख्यमंत्री सामूहिक विवाह योजना – पात्रता व आवेदन", "en": "UP Mukhyamantri Samuhik Vivah Yojana: Eligibility & Apply"},
 }
-LASTMOD = "2026-11-29"
+LASTMOD = "2026-11-30"
 PUBLISHER = {"@type":"Organization","name":"Asha Yojana","url":SITE_URL,"logo":{"@type":"ImageObject","url":SITE_URL+"/img/icon-512.png","width":512,"height":512}}
 OUT = "site"
 e = html.escape
@@ -203,7 +203,7 @@ GICON = {
  "plane": ("#2f6fd0","#1d4c98", _svg('<path d="M21 3L10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/>')),
  "alert": ("#d6453d","#a52a24", _svg('<path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.2M12 17.2h.01" stroke-width="2.2"/>')),
 }
-GSLUG = {"dbt-payment-not-received-pfms-status-guide":"@ppf-calculator","education-loan-vidya-lakshmi-pm-vidyalaxmi-guide":"#shiksha","pmay-beneficiary-list-name-check-guide":"#ghar","aadhaar-bank-dbt-seeding":"@ppf-calculator","jan-dhan-account-opening-guide":"@ppf-calculator","bank-kyc-update-guide":"@ppf-calculator","pm-kisan-ekyc-guide":"#kisan","aadhaar-update-guide":"id","learner-driving-licence-online-guide":"id","voter-id-correction-e-epic-guide":"id","income-certificate-guide":"doc","caste-domicile-certificate-guide":"doc","birth-certificate-online-guide":"doc","digilocker-account-documents-guide":"doc","ration-card-ekyc-name-add":"doc","jeevan-pramaan-life-certificate-guide":"#bima","fake-scheme-website-check":"#bima","upi-online-fraud-report-1930":"alert","ayushman-card-download-guide":"#swasthya","pan-aadhaar-link-status-guide":"link","udyam-registration-guide":"@pmegp-subsidy-calculator","e-shram-card-registration-guide":"#rozgar","land-record-khatauni-check-guide":"map","new-electricity-connection-guide":"bolt","passport-apply-online-guide":"plane","nsp-otr-scholarship-status-guide":"#shiksha","rbi-ombudsman-bank-complaint-guide":"@ppf-calculator"}
+GSLUG = {"instant-e-pan-aadhaar-guide":"id","pan-correction-update-guide":"doc","dbt-payment-not-received-pfms-status-guide":"@ppf-calculator","education-loan-vidya-lakshmi-pm-vidyalaxmi-guide":"#shiksha","pmay-beneficiary-list-name-check-guide":"#ghar","aadhaar-bank-dbt-seeding":"@ppf-calculator","jan-dhan-account-opening-guide":"@ppf-calculator","bank-kyc-update-guide":"@ppf-calculator","pm-kisan-ekyc-guide":"#kisan","aadhaar-update-guide":"id","learner-driving-licence-online-guide":"id","voter-id-correction-e-epic-guide":"id","income-certificate-guide":"doc","caste-domicile-certificate-guide":"doc","birth-certificate-online-guide":"doc","digilocker-account-documents-guide":"doc","ration-card-ekyc-name-add":"doc","jeevan-pramaan-life-certificate-guide":"#bima","fake-scheme-website-check":"#bima","upi-online-fraud-report-1930":"alert","ayushman-card-download-guide":"#swasthya","pan-aadhaar-link-status-guide":"link","udyam-registration-guide":"@pmegp-subsidy-calculator","e-shram-card-registration-guide":"#rozgar","land-record-khatauni-check-guide":"map","new-electricity-connection-guide":"bolt","passport-apply-online-guide":"plane","nsp-otr-scholarship-status-guide":"#shiksha","rbi-ombudsman-bank-complaint-guide":"@ppf-calculator"}
 def gicon(g):
     k = GSLUG.get(g["slug"])
     if k is None: return f'<span class="ic">{g["icon"]}</span>'

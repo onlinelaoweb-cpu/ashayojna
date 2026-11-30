@@ -66,6 +66,12 @@ BOOST["odisha-subhadra"] = {
 BOOST["jharkhand-maiyan-samman"] = {
  "hi": [("मईयाँ सम्मान योजना में राशन कार्ड ज़रूरी है क्या?", "इस पेज में दी गई रिपोर्टों के अनुसार हाँ, राशन कार्ड की शर्त बताई गई है। आधिकारिक पोर्टल हम पढ़ नहीं सके, इसलिए अपने ब्लॉक कार्यालय से पक्का करें।")],
  "en": [("Is a ration card needed for Maiyan Samman Yojana?", "As per the reports on this page, yes, a ration card requirement is mentioned. We could not read the official portal, so confirm with your block office.")]}
+BOOST["ap-annadata-sukhibhava"] = {
+ "hi": [("अन्नदाता सुखीभव में PM-किसान के ₹6,000 अलग से मिलते हैं या शामिल हैं?", "इस पेज पर दी गई रिपोर्टों के अनुसार ₹20,000 सालाना में PM-किसान के ₹6,000 शामिल हैं (राज्य का हिस्सा ₹14,000), अलग से नहीं। 2026 में दो किस्तें 20 जून और 30 अक्टूबर को आईं। आधिकारिक पोर्टल हम नहीं पढ़ सके।")],
+ "en": [("Is the PM-KISAN Rs 6,000 paid separately from Annadata Sukhibhava?", "As per the reports on this page, the Rs 20,000 a year includes the PM-KISAN Rs 6,000 (state share Rs 14,000); it is not extra. Two instalments came in 2026, on 20 June and 30 October. We could not read the official portal.")]}
+BOOST["central-vb-g-ram-g"] = {
+ "hi": [("VB-G RAM G में कितने दिन काम मिलता है?", "इस पेज पर दी गई रिपोर्टों के अनुसार साल में 125 दिन का काम; कानून 1 जुलाई 2026 से लागू और मनरेगा निरस्त। काम माँगने की प्रक्रिया और हेल्पलाइन हमने सत्यापित नहीं की, ग्राम पंचायत से पूछें।")],
+ "en": [("How many days of work does VB-G RAM G give?", "As per the reports on this page, 125 days of work a year; the Act is in force from 1 July 2026 and MGNREGA is repealed. We have not verified the process for demanding work or a helpline, so ask your gram panchayat.")]}
 def apply(Y, EN):
     by = {y["slug"]: y for y in Y}
     for slug, b in BOOST.items():

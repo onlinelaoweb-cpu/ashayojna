@@ -27,4 +27,5 @@ DEADLINES = [
  dict(date="2026-12-18", news="telangana-indiramma-family-life-insurance-rs-5-lakh-enrolment-18-december-2026", related="telangana-aarogyasri",
       hi=("तेलंगाना: इंदिरम्मा परिवार जीवन बीमा (₹5 लाख)", "रिपोर्ट के अनुसार नामांकन शिविर 19 नवंबर से 18 दिसंबर 2026 तक; राशन कार्ड e-KYC पहले पूरा करें।"),
       en=("Telangana: Indiramma family life insurance (₹5 lakh)", "A report says enrolment camps run 19 November to 18 December 2026; complete ration card e-KYC first.")),
+ {'date': '2027-03-31', 'news': 'pm-surya-ghar-archiving-inactive-applications-30-november-2026', 'related': 'pm-surya-ghar-muft-bijli-yojana', 'hi': ('पीएम सूर्य घर: इंस्टॉलेशन पूरा कर ब्योरा डालने की अंतिम तारीख़', 'रिपोर्टों के अनुसार सब्सिडी के लिए 31 मार्च 2027 तक इंस्टॉलेशन और पोर्टल पर जानकारी ज़रूरी; अटके आवेदन 30 नवंबर, 10/20/30 दिसंबर को आर्काइव हो सकते हैं।'), 'en': ('PM Surya Ghar: last date to complete installation and upload details', 'Reports say installation and portal details are needed by 31 March 2027 for the subsidy; stalled applications may be archived on 30 November and 10/20/30 December.')},
 ]
