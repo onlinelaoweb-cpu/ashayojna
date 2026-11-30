@@ -5,3 +5,4 @@ Photos from Pexels (free licence, attribution not required; credits kept for ref
 - karnataka-ration-card-ekyc-deadline-30-november: John Jr (pexels 16980520)
 - stand-up-india-extended-2031: Chandi Saha (pexels 18977427)
 - pm-surya-ghar-50-lakh-installations: Nadeem Jafar (pexels 6158868)
+- pm-surya-ghar-archiving-inactive-applications-30-november-2026: Yuma Solar (unsplash 1WDIkQumWtA, owner-supplied)
