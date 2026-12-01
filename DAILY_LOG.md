@@ -271,3 +271,5 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 
 ## 2026-12-01 Search Console export analysed (owner sent 3-month export)
 - ~47 clicks / ~6.6k impressions, 99% India, mobile 32 clicks. See AGENT.md section 'Search Console export 2026-12-01' for the zero-click top-10 list. Done today: NSP OTR guide title rewritten (hi+en) for 'nsp otr' queries (1,191 impressions, pos 9.3, 0 clicks). Not done: other titles/FAQs (daily Part B/E picks them). Build 520, PROBLEMS 0.
+
+- 2026-12-01 Karnataka ration e-KYC khabar: re-searched, no report after 30 Nov (Siasat/News Karnataka only through 18 Oct, one portal 12 Nov); added 'could not be verified' line hi+en. Telangana bus FAQ already existed in seo_boost; no other page changed. Build 520, PROBLEMS 0.
