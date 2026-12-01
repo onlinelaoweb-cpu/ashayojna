@@ -1094,5 +1094,33 @@
   "id": "jCEpN62oWL4",
   "query": "indian college students",
   "out": "img/"
+ },
+ "pan-correction-update-guide": {
+  "name": "Charu Chaturvedi",
+  "link": "https://unsplash.com/@itscharu",
+  "id": "o9CQk3UnGM8",
+  "query": "india village people",
+  "out": "img/guide-"
+ },
+ "new-electricity-connection-guide": {
+  "name": "Dibakar Roy",
+  "link": "https://unsplash.com/@dibakar16roy",
+  "id": "YsoSh9x5704",
+  "query": "india village people",
+  "out": "img/guide-"
+ },
+ "central-pmvvy-pradhan-mantri-vaya-vandana-yojana": {
+  "name": "Anirudh",
+  "link": "https://unsplash.com/@underroot",
+  "id": "FY33apL3IR8",
+  "query": "india street life",
+  "out": "img/"
+ },
+ "sikkim-aama-sashaktikaran-yojana": {
+  "name": "Chayan Majumdar",
+  "link": "https://unsplash.com/@chayan6680",
+  "id": "m0y4bNpABng",
+  "query": "india street life",
+  "out": "img/"
  }
 }
