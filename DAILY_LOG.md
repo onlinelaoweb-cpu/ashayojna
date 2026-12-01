@@ -264,3 +264,6 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 
 - 2026-12-01 (owner request: replace generic photos): added REFRESH dict in tools/auto_photos.py (~40 pages with generic/repeated photos get a topic-specific Unsplash query; old photo kept if none found; done when credits query == REFRESH query). Hourly catch-up gate in auto-photos.yml extended to 2026-12-04 08:00 UTC (MAX_EXTRA=20/run). Sandbox cannot reach Unsplash, so the GitHub Action does the fetching.
 - 2026-12-01 photo refresh pass 1 reviewed: 32 replaced (most relevant); 7 re-queued with new queries (pan-aadhaar-link, odisha-pmay-g khabar, education-loan, goa-cm-scholarship, chhattisgarh-mahtari, mp-ladli-behna-42, maharashtra-ladki). Remaining ~29 REFRESH pages continue on hourly Action runs until 4 Dec.
+
+## 2026-12-01 (owner request after Clarity recordings)
+- Clarity (85 recordings, 3 days): nearly all traffic from google, mobile; khabar posts (Maharashtra rabi crop insurance, PM-JAY packages, Karnataka e-KYC) and guides (DBT, PMAY list, birth cert) get the entries; most visits 1 page / <1 min. Added 'What to do next' box (related guides, status hub, deadlines, 3 other khabar) under every khabar post (build.py _nextsteps). Maharashtra rabi post checked: already detailed, no newer verified facts found, left unchanged. Build 520 pages, PROBLEMS 0.
