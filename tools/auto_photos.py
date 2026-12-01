@@ -96,6 +96,12 @@ REFRESH = {
  "central-nikshay-poshan-yojana": "indian tuberculosis patient", "janani-suraksha-yojana": "indian pregnant woman hospital",
  "e-shram-card": "indian worker", "up-kanya-sumangala-yojana": "indian girl school",
 }
+REFRESH.update({  # second pass: first result was off-topic or unchanged
+ "pan-aadhaar-link-status-guide": "pan card india", "odisha-pmay-g-5-lakh-houses-announced-14-november-2026": "village house construction india",
+ "education-loan-vidya-lakshmi-pm-vidyalaxmi-guide": "college students india classroom", "goa-cm-scholarship-portal-2026-27": "students india university",
+ "chhattisgarh-mahtari-vandan": "rural indian woman portrait", "mp-ladli-behna-42nd-instalment-13-november-2026": "indian women smiling saree",
+ "maharashtra-ladki-bahin-yojana": "maharashtra woman portrait",
+})
 REJECT = {"Ee0P95h8nW4", "rZdODBdZWj0", "vxUHLRTW-X0", "mQMN0u6Kwp0", "EDpwSPsmLNU", "tQ23YNHU4vE", "Y1ICadjMb0g", "zb-FFqPSLaU", "RPYszGgMRpU", "EJOFqKmIlD4", "oVndAB6NOM0", "oHS2WfgMmrg", "juVmjD_aDaY", "6-PyM8iUiZ8", "SrUuVcjShQo", "dUa8soDql9k", "ry7zt1kbbtg", "KNmtTbVmXn4", "mtDheA4BWPM", "khcMIUH4y2A", "8oevAgGa5Fc", "YIqANSWjCo4", "KT3r730FVkA", "dFSJMba6ctg", "S8MYjkLE9oo", "o1pBVygJwtg", "4Q42gv54Dkc", "D-9ieeKJNFM", "xqIlCBqdWkE", "kjSsAu5juH8", "yxZcYFv51T8", "6qZ0361rZ4w", "_inb075aOqM", "tcppYP5yaKw", "CqaeH9Z4HDg", "utyOEK4GwDM", "Xf1vpE7EVPg", "PShHmsUIMCw", "3UuHCNyvAeI", "Q7PmSgJdn0w", "1hNuvPCMRvs", "EkFbpx9jceE", "vJrLqO-Jw-E", "4F0c6Yyb1FA", "zk1KY3GQEZA", "q_BXcEDVN-4", "NR7HDaV8nLY"}  # photo ids that were replaced on purpose
 OVERRIDE.update(REFRESH)
 def query_for(n):
