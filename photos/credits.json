@@ -420,10 +420,10 @@
   "out": "img/"
  },
  "e-shram-card": {
-  "name": "Yogendra Singh",
-  "link": "https://unsplash.com/@yogendras31",
-  "id": "DwPp6Nd0ThM",
-  "query": "elderly indian man village",
+  "name": "Deepak kumar",
+  "link": "https://unsplash.com/@story_from_slowman",
+  "id": "ha38TT0M8_E",
+  "query": "indian worker",
   "out": "img/"
  },
  "bihar-student-credit-card-yojana": {
@@ -592,17 +592,17 @@
   "note": "own image, personal details blurred (pixelate+blur); original never stored in repo"
  },
  "maharashtra-ladki-bahin-yojana": {
-  "name": "Wietse Jongsma",
-  "link": "https://unsplash.com/@wietsej",
-  "id": "xe6eBpNDyAE",
-  "query": "indian woman village",
+  "name": "Gyan Shahane",
+  "link": "https://unsplash.com/@gyanoba",
+  "id": "KxNDW0-e-54",
+  "query": "maharashtra woman portrait",
   "out": "img/"
  },
  "odisha-subhadra": {
-  "name": "Kashish Lamba",
-  "link": "https://unsplash.com/@drunkenchimp",
-  "id": "oZUUBJ8Pitg",
-  "query": "india village people",
+  "name": "Dibakar Roy",
+  "link": "https://unsplash.com/@dibakar16roy",
+  "id": "HmZmUZnbJNY",
+  "query": "indian woman village",
   "out": "img/"
  },
  "bihar-mahila-rozgar-yojana": {
@@ -648,10 +648,10 @@
   "out": "img/"
  },
  "central-nikshay-poshan-yojana": {
-  "name": "R.D. Smith",
-  "link": "https://unsplash.com/@rd421",
-  "id": "n0y5x4dQJtk",
-  "query": "indian woman smartphone bank",
+  "name": "CDC",
+  "link": "https://unsplash.com/@cdc",
+  "id": "0Sk3qI4oI0c",
+  "query": "indian tuberculosis patient",
   "out": "img/"
  },
  "jk-ladli-beti": {
@@ -1128,6 +1128,62 @@
   "link": "https://unsplash.com/@the_squirrel_head",
   "id": "2Uif47fZffo",
   "query": "electric rickshaw india",
+  "out": "img/"
+ },
+ "uttarakhand-baini-bhuli-5-lakh-women-announcement": {
+  "name": "Belle Maluf",
+  "link": "https://unsplash.com/@bellemaluf",
+  "id": "g-yyq_BfmKE",
+  "query": "indian woman village",
+  "out": "img/news-"
+ },
+ "himachal-cabinet-rs-1500-women-300-units-13-november-2026": {
+  "name": "Dibakar Roy",
+  "link": "https://unsplash.com/@dibakar16roy",
+  "id": "CTj7uBO03WA",
+  "query": "indian woman village",
+  "out": "img/news-"
+ },
+ "nagaland-cmlis": {
+  "name": "Dibakar Roy",
+  "link": "https://unsplash.com/@dibakar16roy",
+  "id": "QodKPA29nVI",
+  "query": "india village people",
+  "out": "img/"
+ },
+ "himachal-apna-parivar-sukhi-parivar-yojana": {
+  "name": "Mike Scheid",
+  "link": "https://unsplash.com/@mscheid",
+  "id": "0iqkntLw93A",
+  "query": "indian family",
+  "out": "img/"
+ },
+ "goa-griha-aadhar": {
+  "name": "Darshan Gavali",
+  "link": "https://unsplash.com/@darshan_gavali",
+  "id": "ytvTzSjZTLo",
+  "query": "indian woman home",
+  "out": "img/"
+ },
+ "punjab-mawan-dhiyan-satkar-yojana": {
+  "name": "Vivek Kumar",
+  "link": "https://unsplash.com/@vikceo",
+  "id": "a-_1PPjnbUg",
+  "query": "indian mother daughter",
+  "out": "img/"
+ },
+ "maharashtra-mahila-shetkari-praman-patra": {
+  "name": "EqualStock",
+  "link": "https://unsplash.com/@equalstock",
+  "id": "Q_qU3YDaPLA",
+  "query": "indian woman farmer",
+  "out": "img/"
+ },
+ "post-office-monthly-income-scheme": {
+  "name": "Dibakar Roy",
+  "link": "https://unsplash.com/@dibakar16roy",
+  "id": "maatU3uQCIk",
+  "query": "india village people",
   "out": "img/"
  }
 }
