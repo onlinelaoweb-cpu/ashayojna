@@ -72,7 +72,32 @@ OVERRIDE = {"kerala-priyadarshini-free-bus": "indian women bus",
             "rajasthan-450-gas-cylinder-yojana": "indian woman cooking gas cylinder",
             "pm-matru-vandana-yojana": "indian pregnant woman",
             "odisha-pmay-g-5-lakh-houses-announced-14-november-2026": "indian village house"}
+# Pages whose current stock photo is only generic: replace it in place with a topic-specific Unsplash photo (old one is kept if nothing is found).
+# Done for a slug once photos/credits.json query == the query below. Dict is merged into OVERRIDE.
+REFRESH = {
+ "himachal-sukh-samman-nidhi": "elderly indian woman",
+ "lakhpati-didi-yojana": "indian women self help group", "maharashtra-majhi-kanya-bhagyashree-yojana": "indian girl child school",
+ "scss-senior-citizen-savings-scheme": "elderly indian couple", "tamilnadu-magalir-urimai-thogai": "indian woman homemaker",
+ "telangana-cheyutha-pension-26-november-2026": "elderly indian woman village", "rajasthan-kalibai-bheel-scooty-yojana": "indian girl student scooter",
+ "rajasthan-maa-yojana": "indian pregnant woman hospital", "chhattisgarh-mahtari-vandan": "indian woman village",
+ "gujarat-vahali-dikri-yojana": "indian father daughter",
+ "arunachal-cmaay": "indian hospital patient", "meghalaya-mhis": "indian family doctor", "bihar-samajik-suraksha-pension-yojana": "elderly indian woman",
+ "pm-suraksha-bima-yojana": "indian motorcycle rider", "income-certificate-guide": "indian government office application",
+ "westbengal-ayushman-bharat-swasthya-sathi": "indian hospital doctor patient", "punjab-sehat-yojana": "indian hospital nurse",
+ "telangana-aarogyasri": "indian hospital doctor", "central-national-family-benefit-scheme": "indian widow family",
+ "rajasthan-social-security-pension": "elderly indian woman", "haryana-lado-lakshmi-yojana": "indian woman village",
+ "jk-ladli-beti": "indian girl child", "mp-ladli-behna-42nd-instalment-13-november-2026": "indian women village",
+ "mizoram-health-care": "indian health clinic", "mp-mukhyamantri-kanya-vivah-yojana": "indian wedding bride",
+ "up-samuhik-vivah-yojana": "indian wedding ceremony", "karnataka-gruha-jyothi-yojana": "electric bulb home india",
+ "odisha-subhadra": "indian woman village", "maharashtra-ladki-bahin-yojana": "indian woman village",
+ "pm-jan-dhan-yojana": "indian woman bank passbook", "pm-internship-scheme": "indian young professionals office",
+ "dbt-payment-not-received-pfms-status-guide": "indian bank atm", "voter-id-correction-e-epic-guide": "india election voting ink",
+ "central-vb-g-ram-g": "indian workers rural road", "sukanya-samriddhi-yojana": "indian girl child",
+ "central-nikshay-poshan-yojana": "indian tuberculosis patient", "janani-suraksha-yojana": "indian pregnant woman hospital",
+ "e-shram-card": "indian worker", "up-kanya-sumangala-yojana": "indian girl school",
+}
 REJECT = {"Ee0P95h8nW4", "rZdODBdZWj0", "vxUHLRTW-X0", "mQMN0u6Kwp0", "EDpwSPsmLNU", "tQ23YNHU4vE", "Y1ICadjMb0g", "zb-FFqPSLaU", "RPYszGgMRpU", "EJOFqKmIlD4", "oVndAB6NOM0", "oHS2WfgMmrg", "juVmjD_aDaY", "6-PyM8iUiZ8", "SrUuVcjShQo", "dUa8soDql9k", "ry7zt1kbbtg", "KNmtTbVmXn4", "mtDheA4BWPM", "khcMIUH4y2A", "8oevAgGa5Fc", "YIqANSWjCo4", "KT3r730FVkA", "dFSJMba6ctg", "S8MYjkLE9oo", "o1pBVygJwtg", "4Q42gv54Dkc", "D-9ieeKJNFM", "xqIlCBqdWkE", "kjSsAu5juH8", "yxZcYFv51T8", "6qZ0361rZ4w", "_inb075aOqM", "tcppYP5yaKw", "CqaeH9Z4HDg", "utyOEK4GwDM", "Xf1vpE7EVPg", "PShHmsUIMCw", "3UuHCNyvAeI", "Q7PmSgJdn0w", "1hNuvPCMRvs", "EkFbpx9jceE", "vJrLqO-Jw-E", "4F0c6Yyb1FA", "zk1KY3GQEZA", "q_BXcEDVN-4", "NR7HDaV8nLY"}  # photo ids that were replaced on purpose
+OVERRIDE.update(REFRESH)
 def query_for(n):
     if n.get("slug") in OVERRIDE: return OVERRIDE[n["slug"]]
     text = " ".join([n.get("slug", ""), n.get("related", ""), n["en"]["title"], n["en"].get("summary", ""), n["en"].get("desc", "")]).lower()
@@ -125,7 +150,9 @@ def main():
     used = {c["id"] for c in cred.values() if "id" in c}
     os.makedirs("photos", exist_ok=True); got = extra = 0
     for n in items():
-        if os.path.exists(f"photos/{n['slug']}.jpg") or n['slug'] in ART: continue
+        have = os.path.exists(f"photos/{n['slug']}.jpg")
+        if n['slug'] in ART: continue
+        if have and not (n['slug'] in REFRESH and cred.get(n['slug'], {}).get('query') != REFRESH[n['slug']]): continue
         is_extra = n["out"] != "img/news-"
         if is_extra and extra >= MAX_EXTRA: break
         try: c = fetch(n, used)
