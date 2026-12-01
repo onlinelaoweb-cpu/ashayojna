@@ -42,10 +42,10 @@
   "out": "img/"
  },
  "income-certificate-guide": {
-  "name": "Charu Chaturvedi",
-  "link": "https://unsplash.com/@itscharu",
-  "id": "o9CQk3UnGM8",
-  "query": "india village people",
+  "name": "Zoshua Colah",
+  "link": "https://unsplash.com/@zoshuacolah",
+  "id": "DReqTYC2PkA",
+  "query": "indian government office application",
   "out": "img/guide-"
  },
  "gujarat-kunvarbai-nu-mameru-yojana": {
@@ -315,10 +315,10 @@
   "out": "img/"
  },
  "up-samuhik-vivah-yojana": {
-  "name": "MIGUEL BAIXAULI",
-  "link": "https://unsplash.com/@miguelbaixauli",
-  "id": "HmBAOMZZq1o",
-  "query": "indian woman smartphone bank",
+  "name": "AMISH THAKKAR",
+  "link": "https://unsplash.com/@amishthakkar",
+  "id": "BEdxXAiRfRM",
+  "query": "indian wedding ceremony",
   "out": "img/"
  },
  "ration-card-ekyc-name-add": {
@@ -581,10 +581,10 @@
   "out": "img/"
  },
  "bihar-samajik-suraksha-pension-yojana": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "YsoSh9x5704",
-  "query": "india village people",
+  "name": "Bibek Maharjan",
+  "link": "https://unsplash.com/@bibekmaharjan",
+  "id": "e2NwJPGOgts",
+  "query": "elderly indian woman",
   "out": "img/"
  },
  "aadhaar-bank-dbt-seeding": {
@@ -683,10 +683,10 @@
   "out": "img/"
  },
  "rajasthan-social-security-pension": {
-  "name": "yash rai",
-  "link": "https://unsplash.com/@yashzucced",
-  "id": "WbIVglu2ICE",
-  "query": "india street life",
+  "name": "Sarah Louise Kinsella",
+  "link": "https://unsplash.com/@sarahlouisekinsella",
+  "id": "DBl3w52lOv0",
+  "query": "elderly indian woman",
   "out": "img/"
  },
  "haryana-lado-lakshmi-yojana": {
@@ -704,17 +704,17 @@
   "out": "img/news-"
  },
  "mp-ladli-behna-42nd-instalment-13-november-2026": {
-  "name": "Anirudh",
-  "link": "https://unsplash.com/@underroot",
-  "id": "FY33apL3IR8",
-  "query": "india street life",
+  "name": "Dibakar Roy",
+  "link": "https://unsplash.com/@dibakar16roy",
+  "id": "udBTDJqAuHw",
+  "query": "indian women village",
   "out": "img/news-"
  },
  "telangana-cheyutha-pension-26-november-2026": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "4wLLDz5muOs",
-  "query": "india village people",
+  "name": "Marie Couffon de Trevros",
+  "link": "https://unsplash.com/@mariecouffon",
+  "id": "yaZSCHZhgtk",
+  "query": "elderly indian woman village",
   "out": "img/news-"
  },
  "central-pre-matric-scholarship-disabilities": {
@@ -858,10 +858,10 @@
   "out": "img/guide-"
  },
  "dbt-payment-not-received-pfms-status-guide": {
-  "name": "Adhitya Sibikumar",
-  "link": "https://unsplash.com/@adhitya_2505",
-  "id": "pAmZAoyYzG0",
-  "query": "indian woman smartphone bank",
+  "name": "Zoshua Colah",
+  "link": "https://unsplash.com/@zoshuacolah",
+  "id": "Na-l8iK1oiE",
+  "query": "indian bank atm",
   "out": "img/guide-"
  },
  "nsp-otr-scholarship-status-guide": {
@@ -914,10 +914,10 @@
   "out": "img/guide-"
  },
  "voter-id-correction-e-epic-guide": {
-  "name": "Chayan Majumdar",
-  "link": "https://unsplash.com/@chayan6680",
-  "id": "m0y4bNpABng",
-  "query": "india street life",
+  "name": "Nikhil Singh",
+  "link": "https://unsplash.com/@nikhilsingh291",
+  "id": "NvJG-4MiqoY",
+  "query": "india election voting ink",
   "out": "img/guide-"
  },
  "instant-e-pan-aadhaar-guide": {
@@ -1079,6 +1079,20 @@
   "link": "https://unsplash.com/@camylla93",
   "id": "son4VHt4Ld0",
   "query": "indian pregnant woman",
+  "out": "img/"
+ },
+ "karnataka-shakti-yojana": {
+  "name": "Adhitya Sibikumar",
+  "link": "https://unsplash.com/@adhitya_2505",
+  "id": "MKkLO8NpeO0",
+  "query": "indian women bus",
+  "out": "img/"
+ },
+ "goa-cm-scholarship-portal-2026-27": {
+  "name": "Eliott Reyna",
+  "link": "https://unsplash.com/@eliottreyna",
+  "id": "jCEpN62oWL4",
+  "query": "indian college students",
   "out": "img/"
  }
 }
