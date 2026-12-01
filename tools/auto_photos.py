@@ -75,7 +75,7 @@ OVERRIDE = {"kerala-priyadarshini-free-bus": "indian women bus",
 # Pages whose current stock photo is only generic: replace it in place with a topic-specific Unsplash photo (old one is kept if nothing is found).
 # Done for a slug once photos/credits.json query == the query below. Dict is merged into OVERRIDE.
 REFRESH = {
- "rbi-ombudsman-bank-complaint-guide": "indian bank branch customers",  # 2 Dec: looked identical to instant-e-pan guide photo
+ "rbi-ombudsman-bank-complaint-guide": "bank india",  # 2 Dec: looked identical to instant-e-pan guide photo
  "himachal-sukh-samman-nidhi": "elderly indian woman",
  "lakhpati-didi-yojana": "indian women self help group", "maharashtra-majhi-kanya-bhagyashree-yojana": "indian girl child school",
  "scss-senior-citizen-savings-scheme": "elderly indian couple", "tamilnadu-magalir-urimai-thogai": "indian woman homemaker",
