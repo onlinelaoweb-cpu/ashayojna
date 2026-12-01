@@ -26,6 +26,7 @@ SCENE_CAT = {"kisan":["🌾","🚜","👨‍🌾"],"swasthya":["🏥","🩺","�
              "bima":["🛡️","📄","👴"],"ghar":["🏡","💡","🔑"],"shiksha":["🎓","📚","🏫"]}
 # per-slug override: 3 emojis (centre first). Add new ones for each khabar post if the default is not specific enough.
 SCENES = {"pm-surya-ghar-archiving-inactive-applications-30-november-2026":['📋', '☀️', '🏡'],"maharashtra-gramin-pashudhan-udyojakta-yojana-applications-open-26-november-2026":['🐐', '🐄', '💰'],"tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026":["🐄","🐐","👩‍🌾"],
+"punjab-pm-rkvy-second-tranche-rs-254-crore-17-november-2026":["🚜","🌾","🌱"],
 "telangana-indiramma-family-life-insurance-rs-5-lakh-enrolment-18-december-2026":["🛡️","👨‍👩‍👧","📝"],
 "odisha-pmay-g-5-lakh-houses-announced-14-november-2026":["🏠","🧱","🏡"],
 "epfo-cbt-19-november-2026-swp-minimum-balance-10-percent":["👴","🏦","💰"],

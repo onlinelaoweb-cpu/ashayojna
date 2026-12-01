@@ -72,6 +72,14 @@ BOOST["ap-annadata-sukhibhava"] = {
 BOOST["central-vb-g-ram-g"] = {
  "hi": [("VB-G RAM G में कितने दिन काम मिलता है?", "इस पेज पर दी गई रिपोर्टों के अनुसार साल में 125 दिन का काम; कानून 1 जुलाई 2026 से लागू और मनरेगा निरस्त। काम माँगने की प्रक्रिया और हेल्पलाइन हमने सत्यापित नहीं की, ग्राम पंचायत से पूछें।")],
  "en": [("How many days of work does VB-G RAM G give?", "As per the reports on this page, 125 days of work a year; the Act is in force from 1 July 2026 and MGNREGA is repealed. We have not verified the process for demanding work or a helpline, so ask your gram panchayat.")]}
+
+BOOST["kerala-priyadarshini-free-bus"] = {
+ "hi": [("केरल में महिलाओं के लिए मुफ़्त बस योजना का नाम क्या है और कब से शुरू हुई?", "इसका नाम प्रियदर्शिनी है और यह 15 जून 2026 से शुरू है। इस पेज के अनुसार KSRTC की साधारण (ऑर्डिनरी) बसों में महिलाएँ और ट्रांसजेंडर व्यक्ति मुफ़्त सफ़र करते हैं और कंडक्टर शून्य-मूल्य टिकट देता है। दूसरी श्रेणी की बसें पहले चरण में शामिल नहीं हैं।")],
+ "en": [("What is Kerala's free bus scheme for women called and when did it start?", "It is called Priyadarshini and has run since 15 June 2026. As per this page women and transgender persons travel free in KSRTC ordinary buses and the conductor issues a zero-value ticket. Other bus categories are not in the first phase.")]}
+BOOST["maharashtra-mahila-shetkari-praman-patra"] = {
+ "hi": [("महिला शेतकरी प्रमाणपत्र (Mahila Shetkari Praman Patra) के लिए ऑनलाइन आवेदन कहाँ करें?", "इस पेज के अनुसार आवेदन महाराष्ट्र कृषि विभाग के महिला किसान सेवा पोर्टल (mahakrushi.maharashtra.gov.in/mahila-shetkari-service/) पर होता है। ज़मीन नाम पर होना ज़रूरी नहीं; ग्राम सभा या नगर पंचायत फ़ैसला करती है और मंज़ूरी के बाद प्रमाणपत्र 15 दिन में जारी होना बताया गया है। दस्तावेज़ों की सूची पोर्टल पर नहीं मिली, पक्का करें।")],
+ "en": [("Where do I apply online for the Mahila Shetkari Praman Patra (woman farmer certificate)?", "As per this page, apply on the Maharashtra Agriculture Department woman-farmer service portal (mahakrushi.maharashtra.gov.in/mahila-shetkari-service/). Land in your name is not required; the Gram Sabha or Nagar Panchayat decides and the certificate is said to be issued within 15 days of approval. The portal page lists no documents, so confirm.")]}
+
 def apply(Y, EN):
     by = {y["slug"]: y for y in Y}
     for slug, b in BOOST.items():

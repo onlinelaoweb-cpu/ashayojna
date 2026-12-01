@@ -1,16 +1,14 @@
-# Share posts 30 Nov 2026
-
-1) 🛠️ PM Surya Ghar: ruka hua aavedan 30 Nov se archive hoga
-Reports ke mutabik MNRE ne atke solar aavedan archive karne ka round shuru kiya: vendor 15 din me chunein, 45 din me install karein. Archive hua to dobara apply karna hoga.
-https://ashayojana.com/khabar/pm-surya-ghar-archiving-inactive-applications-30-november-2026.html
+1) 🚌 केरल में महिलाओं को KSRTC साधारण बसों में मुफ़्त सफ़र (प्रियदर्शिनी)
+Kerala me women aur transgender persons ko KSRTC ordinary buses me free travel, 15 June 2026 se. Conductor zero-value ticket deta hai. Sirf ordinary buses.
+https://ashayojana.com/yojana/kerala-priyadarshini-free-bus.html
 Aur yojanayein: https://ashayojana.com
 
-2) 🌾 VB-G RAM G: ab 125 din ka kaam (MNREGA ki jagah)
-Reports ke mutabik 1 Jul 2026 se kanoon laagu, saal me 125 din kaam, mazdoori kam se kam Rs 300/din. Kaam maangne ki process panchayat se confirm karein.
-https://ashayojana.com/yojana/central-vb-g-ram-g.html
+2) 👴 ओडिशा मधुबाबू पेंशन: ₹1,000 महीना, 80+ को ₹3,500
+Odisha me 60+ ko Rs 1,000/month, 80 saal ya upar ko Rs 3,500. Reports ke hisab se 5 lakh se zyada naye log jude, ab 60 ke hote hi apply kar sakte hain.
+https://ashayojana.com/yojana/odisha-madhu-babu-pension-yojana.html
 Aur yojanayein: https://ashayojana.com
 
-3) 🪪 Aadhaar se Instant e-PAN kaise banayein (free)
-Income Tax portal par Aadhaar OTP se e-PAN, official page ke mutabik free. Step-by-step guide padhein.
-https://ashayojana.com/guides/instant-e-pan-aadhaar-guide.html
+3) 💍 मैरिज सर्टिफिकेट कैसे बनवाएँ? Hindu Marriage Act / Special Marriage Act
+Shaadi ka registration kaise hota hai, kaun se documents chahiye, court marriage me 30 din ka notice. State ke rules alag, guide me hedge diya hai.
+https://ashayojana.com/guides/marriage-certificate-registration-guide.html
 Aur yojanayein: https://ashayojana.com
