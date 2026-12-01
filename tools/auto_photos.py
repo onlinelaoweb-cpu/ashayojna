@@ -21,11 +21,58 @@ TOPICS = [
 CATQ = {"kisan": "indian farmer field", "swasthya": "indian hospital patient", "mahila": "indian woman village", "rozgar": "indian small business owner",
         "bima": "elderly indian man village", "ghar": "indian village house", "shiksha": "indian school students"}
 # per-slug query overrides (used when the automatic topic query gave a poor photo)
-OVERRIDE = {"aadhaar-update-guide": "indian man using smartphone",
+OVERRIDE = {"kerala-priyadarshini-free-bus": "indian women bus",
+            "maharashtra-mahila-shetkari-praman-patra": "indian woman farmer",
+            "aadhaar-update-guide": "indian man using smartphone",
             "tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026": "indian woman cow village",
             "manipur-we-women-empowerment-shg-scheme": "indian women self help group",
-            "bihar-asha-incentive-hike-payment": "indian health worker village"}
-REJECT = {"Ee0P95h8nW4"}  # photo ids that were replaced on purpose
+            "bihar-asha-incentive-hike-payment": "indian health worker village",
+            "marriage-certificate-registration-guide": "indian wedding ceremony",
+            "bank-kyc-update-guide": "indian woman bank counter",
+            "caste-domicile-certificate-guide": "indian government office documents",
+            "goa-cm-scholarship-portal-2026-27": "indian college students",
+            "pm-awas-yojana-urban-2": "urban housing apartment india",
+            "central-pm-e-drive": "electric rickshaw india",
+            "nps-vatsalya-yojana": "indian child parent",
+            "maharashtra-gramin-pashudhan-udyojakta-yojana-applications-open-26-november-2026": "indian dairy cow farmer",
+            "pan-aadhaar-link-status-guide": "indian man smartphone",
+            "land-record-khatauni-check-guide": "indian farmland village",
+            "learner-driving-licence-online-guide": "driving car india",
+            "ayushman-card-download-guide": "indian woman hospital",
+            "education-loan-vidya-lakshmi-pm-vidyalaxmi-guide": "indian college students",
+            "e-shram-card-registration-guide": "indian construction workers",
+            "haryana-chirayu-ayushman-bharat": "indian hospital patient",
+            "goa-griha-aadhar": "indian woman home",
+            "pmay-beneficiary-list-name-check-guide": "indian village house",
+            "himachal-sukh-shiksha": "indian school students",
+            "himachal-apna-parivar-sukhi-parivar-yojana": "indian family",
+            "himachal-cabinet-rs-1500-women-300-units-13-november-2026": "indian woman village",
+            "delhi-free-lpg-cylinder-diwali-transfer-rs-142-crore": "indian woman cooking gas stove",
+            "delhi-ayushman-bharat-widow-disability-pensioners": "indian hospital patient",
+            "delhi-old-age-pension-yojana": "elderly indian woman",
+            "ayushman-bharat-pmjay": "indian hospital doctor patient",
+            "inspire-she-scholarship-applications-7-december-2026": "indian girl student science",
+            "kerala-karunya-arogya-suraksha-padhathi": "indian hospital patient",
+            "kerala-sthree-suraksha-pension": "elderly indian woman",
+            "ap-stree-shakti-free-bus": "indian women bus",
+            "tamilnadu-tamil-pudhalvan": "indian school boys",
+            "pm-surya-ghar-muft-bijli-yojana": "rooftop solar panels house india",
+            "punjab-free-electricity": "indian house electric meter",
+            "punjab-mawan-dhiyan-satkar-yojana": "indian mother daughter",
+            "gujarat-ma-yojana-pmjay": "indian hospital patient",
+            "central-pm-ajay": "indian students village",
+            "central-pm-poshan": "indian school children midday meal",
+            "karnataka-shakti-yojana": "indian women bus",
+            "odisha-madhu-babu-pension-yojana": "elderly indian man village",
+            "nsp-scholarships-30-november-2026-deadline": "indian college students",
+            "uttarakhand-baini-bhuli-5-lakh-women-announcement": "indian woman village",
+            "jeevan-pramaan-life-certificate-guide": "elderly indian man",
+            "uttarakhand-atal-ayushman": "indian hospital patient",
+            "up-kanya-sumangala-yojana": "indian girl school",
+            "rajasthan-450-gas-cylinder-yojana": "indian woman cooking gas cylinder",
+            "pm-matru-vandana-yojana": "indian pregnant woman",
+            "odisha-pmay-g-5-lakh-houses-announced-14-november-2026": "indian village house"}
+REJECT = {"Ee0P95h8nW4", "rZdODBdZWj0", "vxUHLRTW-X0", "mQMN0u6Kwp0", "EDpwSPsmLNU", "tQ23YNHU4vE", "Y1ICadjMb0g", "zb-FFqPSLaU", "RPYszGgMRpU", "EJOFqKmIlD4", "oVndAB6NOM0", "oHS2WfgMmrg", "juVmjD_aDaY", "6-PyM8iUiZ8", "SrUuVcjShQo", "dUa8soDql9k", "ry7zt1kbbtg", "KNmtTbVmXn4", "mtDheA4BWPM", "khcMIUH4y2A", "8oevAgGa5Fc", "YIqANSWjCo4", "KT3r730FVkA", "dFSJMba6ctg", "S8MYjkLE9oo", "o1pBVygJwtg", "4Q42gv54Dkc", "D-9ieeKJNFM", "xqIlCBqdWkE", "kjSsAu5juH8", "yxZcYFv51T8", "6qZ0361rZ4w", "_inb075aOqM", "tcppYP5yaKw", "CqaeH9Z4HDg", "utyOEK4GwDM", "Xf1vpE7EVPg", "PShHmsUIMCw", "3UuHCNyvAeI", "Q7PmSgJdn0w", "1hNuvPCMRvs", "EkFbpx9jceE", "vJrLqO-Jw-E", "4F0c6Yyb1FA", "zk1KY3GQEZA", "q_BXcEDVN-4", "NR7HDaV8nLY"}  # photo ids that were replaced on purpose
 def query_for(n):
     if n.get("slug") in OVERRIDE: return OVERRIDE[n["slug"]]
     text = " ".join([n.get("slug", ""), n.get("related", ""), n["en"]["title"], n["en"].get("summary", ""), n["en"].get("desc", "")]).lower()
@@ -56,7 +103,8 @@ def fetch(n, used=()):
     except Exception: pass
     open(f"photos/{n['slug']}.jpg", "wb").write(data)
     return {"name": r["user"]["name"], "link": r["user"]["links"]["html"], "id": r["id"], "query": q, "out": n["out"]}
-ART = set()  # custom drawn art guides: no stock photo (keep in sync with build.py ART)
+NOPHOTO = {"death-certificate-registration-guide"}  # sensitive topic: emoji scene only, no stock photo
+ART = set(NOPHOTO)  # custom drawn art guides: no stock photo (keep in sync with build.py ART)
 MAX_EXTRA = int(os.environ.get("MAX_EXTRA", "8"))  # guides/schemes per run -> whole site covered gradually, nothing floods the quota
 def items():
     import random, datetime

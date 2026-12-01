@@ -250,3 +250,6 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: seo_boost FAQs for kerala-priyadarshini-free-bus and maharashtra-mahila-shetkari-praman-patra; no dated future last date verified so no deadlines row; quarter check not due (1 Jan); VERIFIED dates set for 4 refreshed pages.
 - Could not verify: Kerala official portal/helpline, Maharashtra document list, Yuva Nidhi helpline/age/docs, Pudhumai Penn income limit, Haryana premium/enrolment steps, Odisha UPMP URL/docs.
 - Build: LASTMOD=2026-12-01, 520 pages, PROBLEMS 0.
+
+## 2026-12-01 Photo audit (owner request)
+- Viewed all 189 photos. Removed 46 clearly mismatched/irrelevant ones (e.g. shop photo on marriage/death/KYC guides, flood street on e-Shram/Chirayu, Holi crowd on Himachal, auto-rickshaw on Maharashtra pashudhan khabar, boy at ghat on Odisha pension). Their credits entries deleted; photo ids added to REJECT and topic-specific OVERRIDE queries added in tools/auto_photos.py so the daily Action fetches better ones (8/run, guides first); until then the emoji scene image shows. death-certificate guide is NOPHOTO (sensitive). Kept weak-but-harmless generic photos; note several pages share a similar grain-drying/jute-stack series (same photographers) - not changed.

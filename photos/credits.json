@@ -62,13 +62,6 @@
   "query": "indian woman village",
   "out": "img/"
  },
- "nps-vatsalya-yojana": {
-  "name": "Rajesh Rajput",
-  "link": "https://unsplash.com/@rrajputphotography",
-  "id": "zb-FFqPSLaU",
-  "query": "elderly indian man village",
-  "out": "img/"
- },
  "westbengal-annapurna-bhandar-yojana": {
   "name": "Karthick Gislen",
   "link": "https://unsplash.com/@karthickgislen",
@@ -101,13 +94,6 @@
   "name": "Srimathi Jayaprakash",
   "link": "https://unsplash.com/@srimathi090700",
   "id": "Z2YggU_u8mg",
-  "query": "indian woman village",
-  "out": "img/"
- },
- "pm-matru-vandana-yojana": {
-  "name": "Shruti Singh",
-  "link": "https://unsplash.com/@halyzia",
-  "id": "zk1KY3GQEZA",
   "query": "indian woman village",
   "out": "img/"
  },
@@ -151,13 +137,6 @@
   "link": "https://unsplash.com/@dibakar16roy",
   "id": "dL2TBiOvrTw",
   "query": "indian woman village",
-  "out": "img/"
- },
- "goa-griha-aadhar": {
-  "name": "Birmingham Museums Trust",
-  "link": "https://unsplash.com/@birminghammuseumstrust",
-  "id": "ry7zt1kbbtg",
-  "query": "indian village house",
   "out": "img/"
  },
  "gujarat-vahali-dikri-yojana": {
@@ -265,13 +244,6 @@
   "query": "elderly indian man village",
   "out": "img/"
  },
- "pm-awas-yojana-urban-2": {
-  "name": "Subhashis Das",
-  "link": "https://unsplash.com/@subhashis",
-  "id": "tQ23YNHU4vE",
-  "query": "indian small business owner",
-  "out": "img/"
- },
  "telangana-indiramma-indlu": {
   "name": "Akhila Katuri",
   "link": "https://unsplash.com/@katuriakhila",
@@ -306,13 +278,6 @@
   "id": "nFx5TuNxz64",
   "query": "indian school students",
   "out": "img/"
- },
- "caste-domicile-certificate-guide": {
-  "name": "Wonderlane",
-  "link": "https://unsplash.com/@wonderlane",
-  "id": "mQMN0u6Kwp0",
-  "query": "indian ration shop",
-  "out": "img/guide-"
  },
  "central-nmmss-scholarship": {
   "name": "Swastik Arora",
@@ -384,13 +349,6 @@
   "query": "indian woman village",
   "out": "img/"
  },
- "himachal-sukh-shiksha": {
-  "name": "Shruti Singh",
-  "link": "https://unsplash.com/@halyzia",
-  "id": "mtDheA4BWPM",
-  "query": "indian woman village",
-  "out": "img/"
- },
  "pm-garib-kalyan-anna-yojana": {
   "name": "Ashwini Chaudhary(Monty)",
   "link": "https://unsplash.com/@suicide_chewbacca",
@@ -409,13 +367,6 @@
   "name": "Wietse Jongsma",
   "link": "https://unsplash.com/@wietsej",
   "id": "e7xzcIU8SSk",
-  "query": "india village people",
-  "out": "img/"
- },
- "kerala-karunya-arogya-suraksha-padhathi": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "4Q42gv54Dkc",
   "query": "india village people",
   "out": "img/"
  },
@@ -524,13 +475,6 @@
   "query": "indian woman village",
   "out": "img/"
  },
- "ayushman-bharat-pmjay": {
-  "name": "Vishal Ahuja",
-  "link": "https://unsplash.com/@the_incentive_capturer",
-  "id": "S8MYjkLE9oo",
-  "query": "india village people",
-  "out": "img/"
- },
  "goa-dayanand-social-security-scheme": {
   "name": "Richard Saunders",
   "link": "https://unsplash.com/@rdsaunders",
@@ -587,13 +531,6 @@
   "query": "indian woman smartphone bank",
   "out": "img/"
  },
- "rajasthan-450-gas-cylinder-yojana": {
-  "name": "Ajay Pal Singh Atwal",
-  "link": "https://unsplash.com/@aps1",
-  "id": "4F0c6Yyb1FA",
-  "query": "indian village house",
-  "out": "img/"
- },
  "delhi-lakhpati-bitiya-yojana": {
   "name": "Swastik Arora",
   "link": "https://unsplash.com/@swastikarora",
@@ -629,20 +566,6 @@
   "query": "indian farmer field",
   "out": "img/"
  },
- "delhi-old-age-pension-yojana": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "dFSJMba6ctg",
-  "query": "india village people",
-  "out": "img/"
- },
- "uttarakhand-atal-ayushman": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "EkFbpx9jceE",
-  "query": "india village people",
-  "out": "img/"
- },
  "central-national-family-benefit-scheme": {
   "name": "Saad Ahmad",
   "link": "https://unsplash.com/@saadahmad_umn",
@@ -673,13 +596,6 @@
   "link": "https://unsplash.com/@wietsej",
   "id": "xe6eBpNDyAE",
   "query": "indian woman village",
-  "out": "img/"
- },
- "karnataka-shakti-yojana": {
-  "name": "Kashish Lamba",
-  "link": "https://unsplash.com/@drunkenchimp",
-  "id": "Xf1vpE7EVPg",
-  "query": "india village people",
   "out": "img/"
  },
  "odisha-subhadra": {
@@ -714,13 +630,6 @@
   "name": "Dibakar Roy",
   "link": "https://unsplash.com/@dibakar16roy",
   "id": "MuYeaGA_nEA",
-  "query": "india village people",
-  "out": "img/"
- },
- "up-kanya-sumangala-yojana": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "vJrLqO-Jw-E",
   "query": "india village people",
   "out": "img/"
  },
@@ -759,20 +668,6 @@
   "query": "india street life",
   "out": "img/"
  },
- "pm-surya-ghar-muft-bijli-yojana": {
-  "name": "Shruti Singh",
-  "link": "https://unsplash.com/@halyzia",
-  "id": "yxZcYFv51T8",
-  "query": "indian village house",
-  "out": "img/"
- },
- "punjab-free-electricity": {
-  "name": "Vinny Vin",
-  "link": "https://unsplash.com/@vinnyvinme",
-  "id": "6qZ0361rZ4w",
-  "query": "indian village house",
-  "out": "img/"
- },
  "chhattisgarh-krishak-unnati": {
   "name": "Gyan Shahane",
   "link": "https://unsplash.com/@gyanoba",
@@ -801,13 +696,6 @@
   "query": "india street life",
   "out": "img/"
  },
- "gujarat-ma-yojana-pmjay": {
-  "name": "Raghu Nayyar",
-  "link": "https://unsplash.com/@raghunayyar",
-  "id": "tcppYP5yaKw",
-  "query": "india street life",
-  "out": "img/"
- },
  "karnataka-drought-relief-rs-5000-farmers": {
   "name": "amol sonar",
   "link": "https://unsplash.com/@amoldhl",
@@ -822,39 +710,11 @@
   "query": "india street life",
   "out": "img/news-"
  },
- "punjab-mawan-dhiyan-satkar-yojana": {
-  "name": "Shubhro Jyoti Dey",
-  "link": "https://unsplash.com/@shubhro_",
-  "id": "_inb075aOqM",
-  "query": "india street life",
-  "out": "img/"
- },
- "delhi-ayushman-bharat-widow-disability-pensioners": {
-  "name": "Indre Velaviciute",
-  "link": "https://unsplash.com/@indrevela",
-  "id": "KT3r730FVkA",
-  "query": "india street life",
-  "out": "img/"
- },
- "uttarakhand-baini-bhuli-5-lakh-women-announcement": {
-  "name": "Jiri Moonen",
-  "link": "https://unsplash.com/@jirimoonen",
-  "id": "Q7PmSgJdn0w",
-  "query": "india street life",
-  "out": "img/news-"
- },
  "telangana-cheyutha-pension-26-november-2026": {
   "name": "Dibakar Roy",
   "link": "https://unsplash.com/@dibakar16roy",
   "id": "4wLLDz5muOs",
   "query": "india village people",
-  "out": "img/news-"
- },
- "himachal-cabinet-rs-1500-women-300-units-13-november-2026": {
-  "name": "Hemang Patel",
-  "link": "https://unsplash.com/@hemangpatel",
-  "id": "8oevAgGa5Fc",
-  "query": "india street life",
   "out": "img/news-"
  },
  "central-pre-matric-scholarship-disabilities": {
@@ -864,20 +724,6 @@
   "query": "indian school students",
   "out": "img/"
  },
- "himachal-apna-parivar-sukhi-parivar-yojana": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "khcMIUH4y2A",
-  "query": "india street life",
-  "out": "img/"
- },
- "kerala-sthree-suraksha-pension": {
-  "name": "Touann Gatouillat Vergos",
-  "link": "https://unsplash.com/@touann",
-  "id": "D-9ieeKJNFM",
-  "query": "india street life",
-  "out": "img/"
- },
  "cabinet-nbs-fertiliser-subsidy-rabi-2026-27": {
   "name": "Shruti Singh",
   "link": "https://unsplash.com/@halyzia",
@@ -885,39 +731,11 @@
   "query": "indian farmer field",
   "out": "img/news-"
  },
- "delhi-free-lpg-cylinder-diwali-transfer-rs-142-crore": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "YIqANSWjCo4",
-  "query": "india street life",
-  "out": "img/news-"
- },
- "ayushman-card-download-guide": {
-  "name": "Shray Chawla",
-  "link": "https://unsplash.com/@shray",
-  "id": "juVmjD_aDaY",
-  "query": "india street life",
-  "out": "img/guide-"
- },
  "udyam-registration-guide": {
   "name": "Anjali Lokhande",
   "link": "https://unsplash.com/@anj4li",
   "id": "Ml4gGKdF-MI",
   "query": "indian small business owner",
-  "out": "img/guide-"
- },
- "pan-aadhaar-link-status-guide": {
-  "name": "Subash Mugilan",
-  "link": "https://unsplash.com/@subashmugilan",
-  "id": "EJOFqKmIlD4",
-  "query": "indian small business owner",
-  "out": "img/guide-"
- },
- "e-shram-card-registration-guide": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "SrUuVcjShQo",
-  "query": "india street life",
   "out": "img/guide-"
  },
  "central-pm-vidyalaxmi": {
@@ -948,25 +766,11 @@
   "query": "indian man using smartphone",
   "out": "img/guide-"
  },
- "inspire-she-scholarship-applications-7-december-2026": {
-  "name": "amol sonar",
-  "link": "https://unsplash.com/@amoldhl",
-  "id": "o1pBVygJwtg",
-  "query": "indian school students",
-  "out": "img/news-"
- },
  "jan-dhan-account-opening-guide": {
   "name": "Bangun Stock Production",
   "link": "https://unsplash.com/@bangunstockproductions",
   "id": "mFEOEa4N4c8",
   "query": "indian woman smartphone bank",
-  "out": "img/guide-"
- },
- "jeevan-pramaan-life-certificate-guide": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "1hNuvPCMRvs",
-  "query": "india village people",
   "out": "img/guide-"
  },
  "central-post-matric-scholarship-sc": {
@@ -983,13 +787,6 @@
   "query": "indian farmer field",
   "out": "img/"
  },
- "central-pm-poshan": {
-  "name": "Joydeep Sensarma",
-  "link": "https://unsplash.com/@jsensarma",
-  "id": "utyOEK4GwDM",
-  "query": "indian school students",
-  "out": "img/"
- },
  "maharashtra-rabi-crop-insurance-15-december-2026": {
   "name": "Shruti Singh",
   "link": "https://unsplash.com/@halyzia",
@@ -1003,27 +800,6 @@
   "id": "IwAmcSc9K9Y",
   "query": "indian woman smartphone bank",
   "out": "img/guide-"
- },
- "learner-driving-licence-online-guide": {
-  "name": "Mark Rohan",
-  "link": "https://unsplash.com/@wackomac007",
-  "id": "oHS2WfgMmrg",
-  "query": "india street life",
-  "out": "img/guide-"
- },
- "odisha-madhu-babu-pension-yojana": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "PShHmsUIMCw",
-  "query": "india street life",
-  "out": "img/"
- },
- "haryana-chirayu-ayushman-bharat": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "dUa8soDql9k",
-  "query": "india street life",
-  "out": "img/"
  },
  "central-pm-viksit-bharat-rozgar-yojana": {
   "name": "Shubham Verma",
@@ -1039,27 +815,6 @@
   "query": "indian workers",
   "out": "img/news-"
  },
- "nsp-scholarships-30-november-2026-deadline": {
-  "name": "amol sonar",
-  "link": "https://unsplash.com/@amoldhl",
-  "id": "3UuHCNyvAeI",
-  "query": "indian school students",
-  "out": "img/news-"
- },
- "central-pm-ajay": {
-  "name": "Frank Holleman",
-  "link": "https://unsplash.com/@fraenkly",
-  "id": "CqaeH9Z4HDg",
-  "query": "indian workers",
-  "out": "img/"
- },
- "central-pm-e-drive": {
-  "name": "Ravi Sharma",
-  "link": "https://unsplash.com/@ravinepz",
-  "id": "Y1ICadjMb0g",
-  "query": "indian small business owner",
-  "out": "img/"
- },
  "mizoram-bana-kaih-handholding-scheme": {
   "name": "SK Sherazi",
   "link": "https://unsplash.com/@frameflair",
@@ -1072,20 +827,6 @@
   "link": "https://unsplash.com/@equalstock",
   "id": "0vu32v6BmSg",
   "query": "indian farmer field",
-  "out": "img/"
- },
- "odisha-pmay-g-5-lakh-houses-announced-14-november-2026": {
-  "name": "Shruti Singh",
-  "link": "https://unsplash.com/@halyzia",
-  "id": "q_BXcEDVN-4",
-  "query": "indian village house",
-  "out": "img/news-"
- },
- "ap-stree-shakti-free-bus": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "xqIlCBqdWkE",
-  "query": "india village people",
   "out": "img/"
  },
  "scss-senior-citizen-savings-scheme": {
@@ -1102,26 +843,12 @@
   "query": "indian woman smartphone bank",
   "out": "img/"
  },
- "tamilnadu-tamil-pudhalvan": {
-  "name": "Zoshua Colah",
-  "link": "https://unsplash.com/@zoshuacolah",
-  "id": "kjSsAu5juH8",
-  "query": "indian school students",
-  "out": "img/"
- },
  "kvp-kisan-vikas-patra": {
   "name": "EqualStock",
   "link": "https://unsplash.com/@equalstock",
   "id": "71L0v2kw424",
   "query": "indian farmer field",
   "out": "img/"
- },
- "pmay-beneficiary-list-name-check-guide": {
-  "name": "Birmingham Museums Trust",
-  "link": "https://unsplash.com/@birminghammuseumstrust",
-  "id": "KNmtTbVmXn4",
-  "query": "indian village house",
-  "out": "img/guide-"
  },
  "digilocker-account-documents-guide": {
   "name": "Ashwini Chaudhary(Monty)",
@@ -1135,13 +862,6 @@
   "link": "https://unsplash.com/@adhitya_2505",
   "id": "pAmZAoyYzG0",
   "query": "indian woman smartphone bank",
-  "out": "img/guide-"
- },
- "education-loan-vidya-lakshmi-pm-vidyalaxmi-guide": {
-  "name": "Dibakar Roy",
-  "link": "https://unsplash.com/@dibakar16roy",
-  "id": "6-PyM8iUiZ8",
-  "query": "indian school students",
   "out": "img/guide-"
  },
  "nsp-otr-scholarship-status-guide": {
@@ -1200,20 +920,6 @@
   "query": "india street life",
   "out": "img/guide-"
  },
- "bank-kyc-update-guide": {
-  "name": "Varsha Prakash",
-  "link": "https://unsplash.com/@varshap",
-  "id": "vxUHLRTW-X0",
-  "query": "indian ration shop",
-  "out": "img/guide-"
- },
- "maharashtra-gramin-pashudhan-udyojakta-yojana-applications-open-26-november-2026": {
-  "name": "Monaal Garg",
-  "link": "https://unsplash.com/@garg_monaal",
-  "id": "RPYszGgMRpU",
-  "query": "indian small business owner",
-  "out": "img/news-"
- },
  "instant-e-pan-aadhaar-guide": {
   "name": "Julio Lopez",
   "link": "https://unsplash.com/@juliolopez",
@@ -1228,13 +934,6 @@
   "query": "indian village house",
   "out": "img/"
  },
- "goa-cm-scholarship-portal-2026-27": {
-  "name": "Deepak Singh",
-  "link": "https://unsplash.com/@123sani_qwe",
-  "id": "EDpwSPsmLNU",
-  "query": "indian small business owner",
-  "out": "img/"
- },
  "punjab-pm-rkvy-second-tranche-rs-254-crore-17-november-2026": {
   "name": "EqualStock",
   "link": "https://unsplash.com/@equalstock",
@@ -1242,32 +941,11 @@
   "query": "indian farmer field",
   "out": "img/news-"
  },
- "death-certificate-registration-guide": {
-  "name": "Prescott Horn",
-  "link": "https://unsplash.com/@prescott3",
-  "id": "NR7HDaV8nLY",
-  "query": "indian ration shop",
-  "out": "img/guide-"
- },
- "land-record-khatauni-check-guide": {
-  "name": "Akhila Katuri",
-  "link": "https://unsplash.com/@katuriakhila",
-  "id": "oVndAB6NOM0",
-  "query": "india street life",
-  "out": "img/guide-"
- },
  "uan-activation-umang-face-authentication-guide": {
   "name": "AJOY DAS",
   "link": "https://unsplash.com/@champsara",
   "id": "7bieMQi-Twc",
   "query": "indian woman smartphone bank",
-  "out": "img/guide-"
- },
- "marriage-certificate-registration-guide": {
-  "name": "Zoshua Colah",
-  "link": "https://unsplash.com/@zoshuacolah",
-  "id": "rZdODBdZWj0",
-  "query": "indian ration shop",
   "out": "img/guide-"
  }
 }
