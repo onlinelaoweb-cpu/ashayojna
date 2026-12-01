@@ -2773,3 +2773,220 @@ tags.TAGS["maharashtra-mahila-shetkari-praman-patra"] = "w f wid"
 _D1 = {"hi": "1 दिसंबर 2026", "en": "1 December 2026", "iso": "2026-12-01"}
 for _s in ["karnataka-yuva-nidhi","tamilnadu-pudhumai-penn","haryana-chirayu-ayushman-bharat","odisha-madhu-babu-pension-yojana"]:
     VERIFIED[_s] = _D1
+
+
+# ---------- 2026-12-01 Part B (search-console thin pages): PPF, POMIS, Mizoram, AP Stree Shakti, TN Tamil Pudhalvan, NDFDC ----------
+# Researched 1 Dec 2026. Official sites (finance.gov.in, indiapost, apsrtc, handholding.mizoram.gov.in, ndfdc.nic.in) could not be read; secondary sources only, labelled.
+
+# ===== PPF =====
+_s = "ppf-public-provident-fund"
+y = _y(_s); e = _EN[_s]
+_rep(y, "about", "पर 5 पूरे वित्त वर्ष बाद आंशिक निकासी की सुविधा है।", "पर खाता खुलने के वर्ष के अंत से 5 साल बाद (आमतौर पर 7वें वित्त वर्ष से) आंशिक निकासी हो सकती है। दर अक्टूबर–दिसंबर 2026 की तिमाही के लिए 7.1% पर अपरिवर्तित रही (बिज़नेस टुडे 30 सितंबर 2026, एंजेल वन 1 अक्टूबर 2026)। जनवरी–मार्च 2027 की दर 1 दिसंबर 2026 तक घोषित नहीं मिली।")
+_rep(e, "about", "partial withdrawal is allowed after 5 complete financial years.", "partial withdrawal is possible 5 years after the end of the year in which the account was opened (generally from the 7th financial year). The rate was left unchanged at 7.1% for Oct–Dec 2026 (Business Today 30 Sep 2026, Angel One 1 Oct 2026). We found no announcement for Jan–Mar 2027 as of 1 Dec 2026.")
+y["benefits"][2] = "खाता खुलने के साल के अंत से 5 साल बाद आंशिक निकासी (आमतौर पर 7वें वित्त वर्ष से), उस समय की शेष रकम के 50% तक, साल में एक बार (एंजेल वन 18 दिसंबर 2025, इंडियाफ़ाइलिंग्स 17 अगस्त 2026)"
+e["benefits"][2] = "Partial withdrawal 5 years after the end of the year of opening (generally from the 7th financial year), up to 50% of the qualifying balance, once a year (Angel One 18 Dec 2025, IndiaFilings 17 Aug 2026)"
+y["benefits"][3] = "15 साल बाद 5-5 साल के ब्लॉक में बढ़ाने का विकल्प, जमा के साथ या बिना जमा के; मैच्योरिटी के बाद 1 साल के भीतर डाकघर/बैंक में आवेदन दें (फ़ॉर्म का नाम डाकघर से पूछें)"
+e["benefits"][3] = "Option to extend in 5-year blocks after 15 years, with or without fresh deposits; apply at the post office/bank within 1 year of maturity (ask them for the form)"
+y["benefits"] += ["टैक्स: पुरानी कर व्यवस्था में धारा 80C के तहत सालाना ₹1.5 लाख तक की कटौती; ब्याज और मैच्योरिटी रकम टैक्स-मुक्त (EEE) (एंजेल वन, दिसंबर 2025)",
+                  "ब्याज 31 मार्च को खाते में जुड़ता है और हर महीने की 5 तारीख़ से महीने के अंत तक की न्यूनतम शेष रकम पर गिना जाता है, इसलिए 5 तारीख़ से पहले जमा करना फ़ायदेमंद है (एसबीआई PPF पेज, इंडियाफ़ाइलिंग्स)"]
+e["benefits"] += ["Tax: under the old tax regime a deduction under Section 80C up to ₹1.5 lakh a year; interest and maturity amount are tax-free (EEE) (Angel One, Dec 2025)",
+                  "Interest is credited on 31 March and is calculated on the lowest balance between the 5th and the end of each month, so depositing before the 5th helps (SBI PPF page, IndiaFilings)"]
+y["facts"].append(("आंशिक निकासी", "खुलने के साल के अंत से 5 साल बाद, 50% तक"))
+e["facts"].append(("Partial withdrawal", "5 years after the end of the opening year, up to 50%"))
+y["elig"] += ["नाबालिग के नाम एक ही खाता चलता है; रिपोर्टों के अनुसार 1 अक्टूबर 2024 से अतिरिक्त खाते पर ब्याज नहीं मिलता (बिज़नेस स्टैंडर्ड, अक्टूबर 2024)",
+              "नाबालिग के खाते की जमा माता-पिता/अभिभावक के अपने खाते की ₹1.5 लाख सीमा में गिनी जाती है (एंजेल वन, दिसंबर 2025)"]
+e["elig"] += ["A minor can have only one PPF account; as per reports, extra accounts earn no interest from 1 Oct 2024 (Business Standard, Oct 2024)",
+              "Deposits in a minor's account count towards the guardian's own ₹1.5 lakh limit (Angel One, Dec 2025)"]
+y["notelig"] += ["जिसके पास पहले से PPF खाता है, वह दूसरा खाता नहीं खोल सकता; दूसरे खाते से आमतौर पर लाभ नहीं मिलता",
+                 "₹1.5 लाख से ज़्यादा सालाना जमा: ऊपर की रकम पर ब्याज या 80C का लाभ नहीं (एंजेल वन, दिसंबर 2025)"]
+e["notelig"] += ["Anyone who already has a PPF account cannot usefully open a second one",
+                 "Deposits above ₹1.5 lakh a year: the excess earns no interest or 80C benefit (Angel One, Dec 2025)"]
+y["steps"] += ["हर साल 5 तारीख़ से पहले जमा करने की आदत डालें और साल के अंत से पहले कम से कम ₹500 ज़रूर जमा करें",
+               "15 साल पूरे होने पर तय करें: पैसा निकालें या 5 साल के लिए बढ़ाएँ (1 साल के भीतर आवेदन)"]
+e["steps"] += ["Make it a habit to deposit before the 5th of the month and deposit at least ₹500 before the financial year ends",
+               "At the end of 15 years choose: withdraw or extend by 5 years (apply within 1 year)"]
+_ad(_s, "faq",
+    [("PPF में पैसा कब निकाल सकते हैं?", "समय से पहले पूरा खाता बंद करने के लिए कम से कम 5 पूरे साल और कारण चाहिए: गंभीर बीमारी, उच्च शिक्षा या निवास की स्थिति (NRI) में बदलाव; ब्याज 1 प्रतिशत अंक कम मिलता है (एंजेल वन, एचडीएफ़सी बैंक ब्लॉग)। आंशिक निकासी खुलने के साल के अंत से 5 साल बाद, सीमा 50%, साल में एक बार। अपने डाकघर/बैंक से पक्का करें।"),
+     ("PPF पर लोन मिलता है?", "स्रोतों में लोन की अवधि अलग-अलग लिखी है (कहीं 3 से 6 साल, कहीं 2 से 5 साल), इसलिए सटीक नियम हम नहीं दे रहे। डाकघर/बैंक से पूछें।"),
+     ("5 तारीख़ का नियम क्या है?", "हर महीने की 5 तारीख़ से महीने के अंत तक की सबसे कम रकम पर ब्याज बनता है। 5 तारीख़ के बाद जमा की रकम उस महीने के ब्याज में नहीं गिनी जाती (एसबीआई PPF पेज)। अप्रैल की जमा 5 तारीख़ तक कर दें तो पूरे साल का ब्याज मिलता है।"),
+     ("बच्चे के नाम PPF खुल सकता है?", "हाँ, अभिभावक नाबालिग के नाम एक खाता खोल सकता है। उसकी जमा आपकी अपनी सालाना ₹1.5 लाख सीमा में जुड़ती है और रिपोर्टों के अनुसार एक से ज़्यादा खाते पर ब्याज नहीं मिलता।"),
+     ("PPF में आम गलतियाँ कौन-सी हैं?", "(1) साल में ₹500 न जमा करना, (2) 5 तारीख़ के बाद जमा करना, (3) ₹1.5 लाख से ज़्यादा जमा करना, (4) बच्चे या दूसरे नाम से दोहरे खाते खोलना, (5) 15 साल पूरे होने के 1 साल के भीतर आवेदन न करना, (6) नॉमिनी न जोड़ना।"),
+     ("अगली तिमाही में दर कितनी होगी?", "सरकार हर तिमाही दर तय करती है। जनवरी–मार्च 2027 की दर हमें 1 दिसंबर 2026 तक घोषित नहीं मिली; घोषणा होते ही यह पेज बदला जाएगा। पिछली नौ तिमाहियों में PPF की दर 7.1% पर टिकी रही (बिज़नेस टुडे, 30 सितंबर 2026)।")],
+    [("When can I withdraw money from PPF?", "Closing the whole account early needs at least 5 completed years and a reason: a life-threatening illness, higher education or a change in residency status (NRI); interest is cut by 1 percentage point (Angel One, HDFC Bank blog). Partial withdrawal is allowed 5 years after the end of the opening year, capped at 50%, once a year. Confirm at your post office/bank."),
+     ("Can I take a loan against PPF?", "Sources give different loan windows (some 3rd to 6th year, some 2nd to 5th year), so we are not stating the exact rule. Ask your post office/bank."),
+     ("What is the 5th-of-the-month rule?", "Interest is worked out on the lowest balance between the 5th and the end of the month. Money deposited after the 5th is not counted for that month's interest (SBI PPF page). Depositing in April by the 5th gives interest for the whole year."),
+     ("Can a PPF account be opened for a child?", "Yes, a guardian can open one account in a minor's name. Its deposits add to your own ₹1.5 lakh yearly limit and, as per reports, more than one account earns no interest."),
+     ("What are the common PPF mistakes?", "(1) Not depositing ₹500 in a year, (2) depositing after the 5th, (3) depositing more than ₹1.5 lakh, (4) opening duplicate accounts in your own or a child's name, (5) not applying within 1 year of the 15-year maturity, (6) not adding a nominee."),
+     ("What will the rate be next quarter?", "The government sets the rate every quarter. We found no announcement for Jan–Mar 2027 as of 1 Dec 2026; this page will be updated once it is announced. PPF has stayed at 7.1% for the last nine quarters (Business Today, 30 Sep 2026).")])
+_rep(y, "note", y["note"], y["note"] + " पुन: जाँचा (1 दिसंबर 2026): बिज़नेस टुडे (30 सितंबर 2026), एंजेल वन (1 अक्टूबर और 18 दिसंबर 2025), इंडियाफ़ाइलिंग्स (17 अगस्त 2026), बिज़नेस स्टैंडर्ड (अक्टूबर 2024), एसबीआई PPF पेज। वित्त मंत्रालय/डाक विभाग के आधिकारिक पन्ने नहीं पढ़े जा सके, इसलिए PPF लोन, NRI के नए खाते और एक दिन में कई जमा के नियम अपुष्ट हैं।")
+_rep(e, "note", e["note"], e["note"] + " Re-checked (1 Dec 2026): Business Today (30 Sep 2026), Angel One (1 Oct 2026 and 18 Dec 2025), IndiaFilings (17 Aug 2026), Business Standard (Oct 2024), SBI PPF page. The official Finance Ministry/India Post pages could not be read, so the PPF loan window, new NRI accounts and multiple deposits in a month remain unconfirmed.")
+# fix the old ICICI-sourced revival FAQ wording is kept (still consistent)
+
+# ===== POMIS =====
+_s = "post-office-monthly-income-scheme"
+y = _y(_s); e = _EN[_s]
+_rep(y, "about", "ब्याज पर टैक्स लगता है", "ब्याज पर टैक्स लगता है")  # sanity
+y["about"] += " दर अक्टूबर–दिसंबर 2026 में 7.4% पर अपरिवर्तित रही (बिज़नेस टुडे 30 सितंबर 2026, एंजेल वन 1 अक्टूबर 2026); जनवरी–मार्च 2027 की दर 1 दिसंबर 2026 तक घोषित नहीं मिली। गणना: 7.4% पर ₹9 लाख से लगभग ₹5,550 और ₹15 लाख (जॉइंट) से लगभग ₹9,250 प्रति माह बनते हैं; असल रकम खाते के अनुसार थोड़ी अलग दिख सकती है।"
+e["about"] += " The rate was left unchanged at 7.4% for Oct–Dec 2026 (Business Today 30 Sep 2026, Angel One 1 Oct 2026); we found no Jan–Mar 2027 rate as of 1 Dec 2026. Our arithmetic: at 7.4%, ₹9 lakh gives about ₹5,550 a month and ₹15 lakh (joint) about ₹9,250; the actual credit may differ slightly."
+y["elig"][2] = "नाबालिग: अभिभावक किसी भी उम्र के नाबालिग के नाम खाता खोल सकता है; 10 साल या उससे ऊपर का नाबालिग खुद खाता चला सकता है। नाबालिगों के लिए अलग ₹3 लाख की सीमा बताई गई है (दो स्रोत; डाकघर से पक्का करें)"
+e["elig"][2] = "Minors: a guardian can open an account for a minor of any age; a minor aged 10 or above can operate it alone. A separate ₹3 lakh cap for minors is reported (two sources; confirm at the post office)"
+y["notelig"][0] = "NRI को आमतौर पर पात्र नहीं बताया जाता, पर हमारे पढ़े स्रोतों में इस पर एकरूपता नहीं मिली; डाकघर से पक्का करें"
+e["notelig"][0] = "NRIs are generally described as not eligible, but the sources we read were not consistent on this; confirm at the post office"
+y["notelig"] += ["वे लोग जिन्हें पहले साल पैसे चाहिए: पहले साल में समय से पहले बंद करना संभव नहीं",
+                 "जो 80C की कटौती चाहते हैं: इस योजना में कर-छूट नहीं और ब्याज पर टैक्स लगता है"]
+e["notelig"] += ["People who may need the money in year 1: premature closure is not allowed in the first year",
+                 "People looking for an 80C deduction: there is no tax benefit and the interest is taxable"]
+y["steps"] += ["मैच्योरिटी (5 साल) पर रकम निकालें या नया MIS खाता खोलें; ब्याज के लिए बचत खाते का नंबर और ECS/ऑटो-क्रेडिट का विकल्प डाकघर से पूछें"]
+e["steps"] += ["At maturity (5 years) withdraw the principal or open a fresh MIS account; ask the post office about linking a savings account for automatic monthly credit"]
+_rep(y, "faq", y["faq"][0][1], "पॉलिसीबाज़ार और क्लियरटैक्स की जानकारी के अनुसार पहले साल निकासी नहीं हो सकती; 1 से 3 साल के बीच बंद करने पर मूल रकम का 2% और 3 से 5 साल के बीच 1% कटता है। डाकघर से पक्का करें।") if False else None
+y["faq"][0] = (y["faq"][0][0], "पॉलिसीबाज़ार (नवंबर 2026) के अनुसार पहले साल निकासी नहीं हो सकती; 1 से 3 साल के बीच बंद करने पर मूल रकम का 2% और 3 से 5 साल के बीच 1% कटता है। डाकघर से पक्का करें।")
+e["faq"][0] = (e["faq"][0][0], "As per PolicyBazaar (Nov 2026), no withdrawal is allowed in year 1; closing between years 1 and 3 deducts 2% of principal and between years 3 and 5 deducts 1%. Confirm at the post office.")
+y["faq"][1] = (y["faq"][1][0], "दो स्रोतों के अनुसार न्यूनतम ₹1,000 है और रकम ₹1,000 के गुणक में जमा होती है। पहले कुछ स्रोतों में ₹1,500 भी लिखा मिला, इसलिए खाता खोलते समय डाकघर से पुष्टि कर लें।")
+e["faq"][1] = (e["faq"][1][0], "Two sources give a minimum of ₹1,000 in multiples of ₹1,000. Some earlier sources also showed ₹1,500, so confirm at the post office when you open the account.")
+_ad(_s, "faq",
+    [("₹9 लाख जमा करने पर हर महीने कितना मिलेगा?", "7.4% की दर पर ₹9 लाख का साधारण हिसाब लगभग ₹5,550 प्रति माह है (₹9,00,000 × 7.4% ÷ 12) और जॉइंट ₹15 लाख पर लगभग ₹9,250। यह हमारा गणित है; अगली तिमाही में दर बदलने पर नई जमा पर असर पड़ता है, पर चालू खाते की दर खुलने के समय की ही रहती है, यह डाकघर से पक्का करें।"),
+     ("POMIS की आम गलतियाँ कौन-सी हैं?", "(1) 1 साल से पहले पैसे निकालने की सोचना, (2) जल्दी बंद करके 1-2% कटवाना, (3) ब्याज टैक्स-फ्री समझ लेना, (4) जॉइंट खाते में कुल सीमा ₹15 लाख पार करना, (5) ब्याज निकालना भूल जाना और खाते से जोड़ना न सीखना, (6) नॉमिनी न भरना।"),
+     ("क्या POMIS में नाबालिग के नाम खाता खुल सकता है?", "हाँ, अभिभावक के ज़रिए। 10 साल या ऊपर का नाबालिग खुद भी चला सकता है। नाबालिगों के लिए ₹3 लाख की अलग सीमा बताई गई है; डाकघर से पुष्टि करें।"),
+     ("अगली तिमाही में दर क्या होगी?", "जनवरी–मार्च 2027 की दर 1 दिसंबर 2026 तक घोषित नहीं मिली। अक्टूबर–दिसंबर 2026 में 7.4% रही। TDS के नियम पर हमारे स्रोत एकमत नहीं थे, इसलिए इस पर कोई दावा नहीं; डाकघर से पूछें।")],
+    [("How much will I get a month on ₹9 lakh?", "At 7.4% the simple working on ₹9 lakh is about ₹5,550 a month (₹9,00,000 × 7.4% ÷ 12) and about ₹9,250 on a joint ₹15 lakh. This is our arithmetic; confirm with the post office that the rate at the time of opening stays for the full term."),
+     ("What are the common POMIS mistakes?", "(1) Expecting to withdraw before 1 year, (2) closing early and losing 1–2%, (3) assuming the interest is tax-free, (4) crossing the ₹15 lakh joint limit, (5) forgetting to collect or auto-credit the monthly interest, (6) not filling in a nominee."),
+     ("Can a minor have a POMIS account?", "Yes, through a guardian. A minor aged 10 or above can operate it alone. A separate ₹3 lakh cap for minors is reported; confirm at the post office."),
+     ("What will the rate be next quarter?", "We found no Jan–Mar 2027 rate as of 1 Dec 2026. It was 7.4% for Oct–Dec 2026. Our sources disagreed on TDS rules, so we make no claim on it; ask the post office.")])
+y["note"] += " पुन: जाँचा (1 दिसंबर 2026): बिज़नेस टुडे (30 सितंबर 2026), एंजेल वन (1 अक्टूबर 2026), पॉलिसीबाज़ार (नवंबर 2026), क्लियरटैक्स। इंडिया पोस्ट के आधिकारिक पन्ने नहीं पढ़े जा सके; NRI पात्रता, TDS और खाता-स्थानांतरण के नियम अपुष्ट हैं।"
+e["note"] += " Re-checked (1 Dec 2026): Business Today (30 Sep 2026), Angel One (1 Oct 2026), PolicyBazaar (Nov 2026), ClearTax. The official India Post pages could not be read; NRI eligibility, TDS and account-transfer rules remain unconfirmed."
+
+# ===== Mizoram Bana Kaih =====
+_s = "mizoram-bana-kaih-handholding-scheme"
+y = _y(_s); e = _EN[_s]
+y["facts"][1] = ("ब्याज", "100% ब्याज सब्सिडी और गारंटी सिर्फ़ 'टार्गेटेड' प्रोग्रेस पार्टनर के लिए, सही उपयोग और समय पर चुकौती की शर्त पर (गाइडलाइन; नेनाउ 19 सितंबर 2026)")
+e["facts"][1] = ("Interest", "100% interest subvention and guarantee only for 'Targeted' Progress Partners, conditional on proper use and timely repayment (guidelines; NENow 19 Sep 2026)")
+y["facts"][2] = ("सीएम स्पेशल पैकेज", "अपवाद वाले मामलों में ₹50,000 तक डीबीटी से (गाइडलाइन); 16 सितंबर 2026 के दौर में 683 लाभार्थी")
+e["facts"][2] = ("CM Special Package", "Up to ₹50,000 by DBT in exceptional cases (guidelines); 683 beneficiaries in the 16 Sep 2026 round")
+y["facts"].append(("आवेदन", "ऑनलाइन पोर्टल handholding.mizoram.gov.in (गाइडलाइन में नामित; हमने खोलकर नहीं देखा)"))
+e["facts"].append(("Application", "Online portal handholding.mizoram.gov.in (named in the guidelines; not opened by us)"))
+_rep(y, "about", "चयन संबंधित विभागों के ज़रिए होता है; आम आवेदन-फ़ॉर्म या पात्रता की पूरी सूची हमें स्रोतों में नहीं मिली।",
+     "तीसरे चरण की गाइडलाइन (निजी साइट govtschemes.in पर मिली प्रति, बिना तारीख़) में पोर्टल handholding.mizoram.gov.in का नाम है और ऑनलाइन न कर पाने वालों के लिए ज़िला उपायुक्त, SDO या BDO कार्यालय में सहायता बताई गई है। प्रोग्रेस पार्टनर दो तरह के हैं: 'टार्गेटेड' (अपेक्स बॉडी द्वारा चुने गए; ब्याज सब्सिडी, गारंटी और सीएम पैकेज इन्हीं को) और 'जनरल' (सिर्फ़ केंद्रीय योजनाओं के बिना-गिरवी लोन)। एक मिज़ो-भाषा रिपोर्ट (लेनकावल, 19 अक्टूबर 2026, मशीन-अनुवाद) में 524 बैंक लोन और कोई NPA नहीं बताया गया; आधिकारिक पन्ना हम खोल नहीं पाए।")
+_rep(e, "about", "Selection runs through line departments; we found no general application form or full eligibility list in the sources.",
+     "The Phase III guidelines (a copy on the private site govtschemes.in, undated) name the portal handholding.mizoram.gov.in and say that applicants who cannot apply online get help at the Deputy Commissioner, SDO or BDO office. There are two kinds of Progress Partners: 'Targeted' (selected by an Apex Body; only they get the interest subvention, guarantee and CM package) and 'General' (only collateral-free loans under central schemes). A Mizo-language report (Lenkawl, 19 Oct 2026, machine-translated) mentions 524 bank loans and no NPAs; we could not open an official page.")
+y["benefits"][2] = "सीएम स्पेशल पैकेज: अपवाद वाले मामलों में, जहाँ अच्छा प्रोजेक्ट होते हुए लोन नहीं मिलता, ₹50,000 तक डीबीटी से (गाइडलाइन; 16 सितंबर 2026 का दौर: 683 लाभार्थी, ₹3.41 करोड़)"
+e["benefits"][2] = "CM Special Package: up to ₹50,000 by DBT in exceptional cases where a viable project cannot get a loan (guidelines; 16 Sep 2026 round: 683 beneficiaries, ₹3.41 crore)"
+y["elig"] = ["मिज़ोरम का स्थायी निवासी (गाइडलाइन, निजी साइट की प्रति)", "लोन के लिए उम्र 18 से 60 साल", "पूर्णकालिक सरकारी कर्मचारी नहीं", "मुख्य आजीविका का व्यवहार्य प्रोजेक्ट",
+             "पहले से बैंक खाताधारक हों तो CIBIL स्कोर कम से कम 700", "अनिवार्य प्रशिक्षण/ओरिएंटेशन पूरा करना", "टार्गेटेड सूची में चयन ही ब्याज सब्सिडी, गारंटी और सीएम पैकेज की शर्त है (नेनाउ, 16 सितंबर 2026)"]
+e["elig"] = ["Permanent resident of Mizoram (guidelines, private-site copy)", "Age 18 to 60 for loans", "Not a full-time government employee", "A viable main-livelihood project",
+             "If already a bank account holder, a CIBIL score of at least 700", "Completing the mandatory training/orientation", "Selection in the 'Targeted' list is what unlocks interest subvention, guarantee and the CM package (NENow, 16 Sep 2026)"]
+y["notelig"] += ["'जनरल' प्रोग्रेस पार्टनर: उन्हें 100% ब्याज सब्सिडी और सीएम पैकेज नहीं, सिर्फ़ केंद्रीय योजनाओं के बिना-गिरवी लोन",
+                 "कृषि में ब्याज सब्सिडी की सीमा ₹2 लाख बताई गई है; शर्त सही उपयोग और समय पर चुकौती है"]
+e["notelig"] += ["'General' Progress Partners: no 100% interest subvention or CM package, only collateral-free loans under central schemes",
+                 "For agriculture the interest subvention is capped at ₹2 lakh; it depends on proper use and timely repayment"]
+y["steps"][0] = "पहले ऑनलाइन पोर्टल handholding.mizoram.gov.in (गाइडलाइन में नामित, हमने नहीं खोला) देखें। ऑनलाइन न कर पाएँ तो ज़िला उपायुक्त, SDO या BDO कार्यालय से सहायता लें; विभाग सूची (12 से 15, रिपोर्टों में संख्या अलग) के अनुसार कृषि, बागवानी, पशुपालन, मत्स्य, वाणिज्य आदि से भी संपर्क करें"
+e["steps"][0] = "First look at the online portal handholding.mizoram.gov.in (named in the guidelines; not opened by us). If you cannot apply online, take help at the Deputy Commissioner, SDO or BDO office; you can also approach agriculture, horticulture, animal husbandry, fisheries, commerce etc. (reports give 12 to 15 departments)"
+y["steps"].append("अपने प्रोजेक्ट की छोटी रिपोर्ट (क्या, कितनी लागत, कमाई का हिसाब) पहले से तैयार रखें")
+e["steps"].append("Keep a short project report ready (what, cost, expected income)")
+y["link"] = ("https://handholding.mizoram.gov.in", "handholding.mizoram.gov.in – गाइडलाइन में नामित पोर्टल (हमने नहीं खोला)")
+e["link_label"] = "handholding.mizoram.gov.in – portal named in the guidelines (not opened by us)"
+_st(_s, "helpline", "", "")
+y["faq"][4] = (y["faq"][4][0], "हमें कोई सार्वजनिक अंतिम तारीख़ नहीं मिली। पोर्टल या ज़िला कार्यालय से पूछें।")
+e["faq"][4] = (e["faq"][4][0], "We found no public last date. Ask on the portal or at the district office.")
+_ad(_s, "faq",
+    [("आवेदन फ़ीस लगती है?", "प्राइम24सेवन (20 सितंबर 2026) के अनुसार आवेदन फ़ीस नहीं है। यह समाचार माध्यम की बात है, सरकारी पन्ने से पुष्ट नहीं। किसी को पैसे देकर नाम जुड़वाने की कोशिश न करें।"),
+     ("'टार्गेटेड' और 'जनरल' पार्टनर में क्या फ़र्क है?", "गाइडलाइन के अनुसार सिर्फ़ टार्गेटेड पार्टनर (अपेक्स बॉडी द्वारा चुने गए) को 100% ब्याज सब्सिडी, गारंटी और सीएम पैकेज मिलता है; जनरल को केवल केंद्रीय योजनाओं के बिना-गिरवी लोन।"),
+     ("क्या CIBIL स्कोर देखा जाता है?", "गाइडलाइन में पहले से बैंक खाताधारकों के लिए कम से कम 700 का CIBIL स्कोर लिखा है (निजी साइट की प्रति)। बैंक अपनी शर्तें अलग से लगा सकता है।"),
+     ("पैसा गलत जगह लगाया तो क्या होगा?", "गाइडलाइन के अनुसार दुरुपयोग पर ब्याज सहित वसूली, आगे के लाभ रद्द और दीवानी/आपराधिक कार्रवाई हो सकती है।"),
+     ("हेल्पलाइन नंबर क्या है?", "मीडिया रिपोर्टों और एक निजी साइट पर एक नंबर घूम रहा है, पर हमने उसे किसी सरकारी पन्ने पर नहीं पढ़ा, इसलिए यहाँ नहीं दे रहे। पोर्टल पर दिया नंबर ही इस्तेमाल करें।")],
+    [("Is there an application fee?", "As per Prime24Seven (20 Sep 2026) there is no application fee. This is a media report, not confirmed on a government page. Do not pay anyone to get your name added."),
+     ("What is the difference between 'Targeted' and 'General' partners?", "As per the guidelines only Targeted partners (selected by the Apex Body) get 100% interest subvention, guarantee and the CM package; General partners get only collateral-free loans under central schemes."),
+     ("Is the CIBIL score checked?", "The guidelines (private-site copy) state a CIBIL score of at least 700 for people who already hold bank accounts. The bank may add its own conditions."),
+     ("What if the money is used for something else?", "As per the guidelines misuse can lead to recovery with interest, cancellation of future benefits and civil/criminal action."),
+     ("What is the helpline number?", "A number circulates in media reports and on a private site, but we have not read it on a government page, so we do not print it. Use the number given on the portal.")])
+y["note"] += " पुन: जाँचा (1 दिसंबर 2026): नेनाउ, एनई न्यूज़, प्राइम24सेवन (सितंबर 2026), लेनकावल (19 अक्टूबर 2026), तीसरे चरण की गाइडलाइन की प्रति (govtschemes.in, बिना तारीख़)। handholding.mizoram.gov.in और विभाग के पन्ने नहीं खुल सके; पात्रता की शर्तें निजी साइट की प्रति पर टिकी हैं। विदेश-प्लेसमेंट लोन और पुनर्वास तंत्र सिर्फ़ प्रस्तावित बताए गए हैं।"
+e["note"] += " Re-checked (1 Dec 2026): NENow, NE News, Prime24Seven (Sep 2026), Lenkawl (19 Oct 2026), a copy of the Phase III guidelines (govtschemes.in, undated). handholding.mizoram.gov.in and the department pages could not be opened; the eligibility conditions rest on the private-site copy. A foreign-placement loan and a rehabilitation mechanism were reported only as proposals."
+
+# ===== AP Stree Shakti =====
+_s = "ap-stree-shakti-free-bus"
+y = _y(_s); e = _EN[_s]
+y["about"] += " डेक्कन क्रॉनिकल और नेशनल बिज़ न्यूज़ (15-17 अगस्त 2026) के अनुसार पहले साल में 87 करोड़ यात्राएँ हुईं और ₹3,095 करोड़ का किराया-बराबर ख़र्च बताया गया; लगभग 76% बेड़ा (9,978 बसों में) योजना में है और महिलाएँ अब 62% यात्री हैं (पहले 40%)। द प्रिंट/PTI (6-7 अक्टूबर 2026) के अनुसार APSRTC को हर महीने करीब ₹160 करोड़ और अगस्त 2026 तक कुल ₹2,160 करोड़ जारी हुए; ये दोनों आँकड़े अलग मापों के हैं, हमने मिलाए नहीं। डेक्कन क्रॉनिकल (15 अगस्त 2026) के अनुसार मुफ़्त यात्रा विशेष मंदिर बस सेवाओं तक बढ़ाई गई।"
+e["about"] += " As per Deccan Chronicle and National Biz News (15-17 Aug 2026), 87 crore trips were made in the first year with ₹3,095 crore reported as spent; about 76% of the fleet (of 9,978 buses) is covered and women are now 62% of riders (up from 40%). As per ThePrint/PTI (6-7 Oct 2026) APSRTC gets about ₹160 crore a month and ₹2,160 crore was released through August 2026; these figures measure different things and are not reconciled here. As per Deccan Chronicle (15 Aug 2026) free travel was extended to special temple bus services."
+y["notelig"][0] = "द प्रिंट (8 अगस्त 2025) के अनुसार अल्ट्रा डीलक्स, सुपर लग्ज़री, नॉन-स्टॉप अंतरराज्यीय, कॉन्ट्रैक्ट कैरेज/चार्टर और पैकेज टूर की बसें शामिल नहीं थीं; साक्षी पोस्ट (अगस्त 2025) के अनुसार सप्तगिरि एक्सप्रेस, स्टार लाइनर और सभी AC सेवाएँ भी बाहर थीं। 2026 की बाहर रखी बसों की ताज़ा सूची हमें नहीं मिली, इसलिए बस पर चढ़ने से पहले बोर्ड/कंडक्टर से पूछें"
+e["notelig"][0] = "As per ThePrint (8 Aug 2025) Ultra Deluxe, Super Luxury, non-stop interstate, contract-carriage/charter and package-tour buses were not covered; Sakshi Post (Aug 2025) adds Saptagiri Express, Star Liner and all AC services. We found no 2026 list of excluded buses, so ask the conductor/board before boarding"
+_ad(_s, "notelig",
+    "जो पुरुष हैं या किसी दूसरे राज्य के निवासी हैं (योजना AP की निवासी बालिकाओं, महिलाओं और ट्रांसजेंडर के लिए बताई गई है)",
+    "Men and residents of other states (the scheme is described for girls, women and transgender persons living in AP)")
+y["steps"] += ["सफ़र से पहले बस के बोर्ड/श्रेणी देख लें: AC, लग्ज़री और अंतरराज्यीय नॉन-स्टॉप में टिकट कटेगा",
+               "आधार (या वोटर ID/राशन कार्ड, 2025 की रिपोर्ट के अनुसार) साथ रखें; घर पर भूलने पर उस दिन दिक्कत हो सकती है"]
+e["steps"] += ["Check the bus board/category before travel: tickets are charged on AC, luxury and non-stop interstate services",
+               "Carry Aadhaar (or voter ID/ration card as per a 2025 report); forgetting it may cause trouble on the day"]
+_ad(_s, "faq",
+    [("क्या AC बस में भी मुफ़्त है?", "साक्षी पोस्ट (अगस्त 2025) के अनुसार सभी AC सेवाएँ योजना से बाहर थीं। 2026 में बदलाव की हमें पुष्टि नहीं मिली; एक निजी साइट ने विशाखापट्टनम में नई AC इलेक्ट्रिक बसों में पायलट बताया, पर वह एक ही कमज़ोर स्रोत है, इसलिए इसे पक्का न मानें।"),
+     ("क्या स्मार्ट कार्ड या अलग रजिस्ट्रेशन चाहिए?", "हमारे पढ़े किसी स्रोत में स्मार्ट कार्ड या अलग रजिस्ट्रेशन का ज़िक्र नहीं है; पहचान पत्र कंडक्टर को दिखाने की बात है।"),
+     ("क्या मंदिर जाने वाली बसें मुफ़्त हैं?", "डेक्कन क्रॉनिकल (15 अगस्त 2026) के अनुसार मुफ़्त यात्रा विशेष मंदिर बस सेवाओं तक बढ़ाई गई। किन मंदिरों/रूटों पर, यह हमें नहीं मिला; डिपो से पूछें।"),
+     ("आम गलतियाँ कौन-सी हैं?", "(1) AC/सुपर लग्ज़री/अंतरराज्यीय नॉन-स्टॉप बस में चढ़ जाना, (2) पहचान पत्र साथ न रखना, (3) राज्य की सीमा के बाहर यात्रा को मुफ़्त मान लेना, (4) किसी एजेंट को 'कार्ड' के नाम पर पैसे देना; यात्रा निःशुल्क है और हमें कोई कार्ड नहीं मिला।")],
+    [("Is it free in AC buses too?", "As per Sakshi Post (Aug 2025) all AC services were outside the scheme. We found no confirmation of a 2026 change; one private site mentioned a pilot on new AC electric buses in Visakhapatnam, but that is a single weak source, so do not rely on it."),
+     ("Do I need a smart card or separate registration?", "None of the sources we read mention a smart card or separate registration; showing ID to the conductor is what is described."),
+     ("Are temple buses free?", "As per Deccan Chronicle (15 Aug 2026) free travel was extended to special temple bus services. We did not find which temples/routes; ask at the depot."),
+     ("What are the common mistakes?", "(1) Boarding an AC/Super Luxury/non-stop interstate bus, (2) not carrying ID, (3) assuming travel outside the state is free, (4) paying an agent for a 'card'; the travel is free and we found no card.")])
+y["note"] += " पुन: जाँचा (1 दिसंबर 2026): डेक्कन क्रॉनिकल, हंस इंडिया, द प्रिंट/PTI (अक्टूबर 2026), नेशनल बिज़ न्यूज़ (अगस्त 2026), साक्षी पोस्ट (अगस्त 2025)। apsrtc.co.in नहीं खुल सका।"
+e["note"] += " Re-checked (1 Dec 2026): Deccan Chronicle, The Hans India, ThePrint/PTI (Oct 2026), National Biz News (Aug 2026), Sakshi Post (Aug 2025). apsrtc.co.in could not be opened."
+
+# ===== TN Tamil Pudhalvan =====
+_s = "tamilnadu-tamil-pudhalvan"
+y = _y(_s); e = _EN[_s]
+y["facts"][1] = ("किसके लिए", "सरकारी/सहायता प्राप्त स्कूल के छात्र (लड़के) जिन्होंने कक्षा 6-12 तमिल माध्यम में पढ़ी और अब उच्च शिक्षा में हैं")
+e["facts"][1] = ("For", "Boys from government/aided schools who studied Class 6-12 in Tamil medium and are now in higher education")
+y["about"] += " डीटी नेक्स्ट (अगस्त 2024) के अनुसार पात्र वे लड़के हैं जिन्होंने सरकारी या सहायता प्राप्त स्कूल में कक्षा 6 से 12 तमिल माध्यम में पढ़ी; डिप्लोमा के छात्रों के लिए कक्षा 8 से 10। बजट अंतरिम (17 फ़रवरी 2026) के अनुसार 5,40,511 लाभार्थी थे; न्यूज़ टुडे (मार्च 2026) में 3.28 लाख छात्र और ₹360 करोड़ की बात है। संशोधित बजट भाषण (5 अगस्त 2026) में इस योजना का नाम नहीं मिला; यह बंद होने का सबूत नहीं है, पर जारी रहने की पुष्टि भी नहीं।"
+e["about"] += " As per DT Next (Aug 2024) the eligible students are boys who studied Class 6 to 12 in Tamil medium in a government or aided school; for diploma students, Class 8 to 10. The interim budget (17 Feb 2026) cited 5,40,511 beneficiaries; News Today (Mar 2026) mentions 3.28 lakh students and ₹360 crore. The revised budget speech (5 Aug 2026) does not name the scheme; that is not proof of closure, nor a confirmation of continuation."
+y["benefits"][1] = "लाभ लड़कों के लिए है; डीटी नेक्स्ट, न्यूज़ टुडे और विभाग के पन्ने ने इसे पुरुष छात्रों की योजना बताया है। जून 2025 से ट्रांसजेंडर और इंटरसेक्स विद्यार्थी भी पात्र हैं और उनके लिए तमिल माध्यम की शर्त नहीं (दिनमलर, 25 जून 2025)"
+e["benefits"][1] = "The benefit is for boys; DT Next, News Today and the department page describe it for male students. Since June 2025 transgender and intersex students are also eligible, with the Tamil-medium condition waived (Dinamalar, 25 Jun 2025)"
+y["elig"] = ["तमिलनाडु का पुरुष छात्र, जिसने कक्षा 6-12 सरकारी या सहायता प्राप्त स्कूल में तमिल माध्यम से पढ़ी (डीटी नेक्स्ट, अगस्त 2024)",
+             "डिप्लोमा के छात्रों के लिए कक्षा 8-10 की पढ़ाई सरकारी/सहायता प्राप्त स्कूल में तमिल माध्यम से (डीटी नेक्स्ट, अगस्त 2024)",
+             "उच्च शिक्षा में दाख़िला (कॉलेज/डिप्लोमा/ITI जैसे); सटीक कोर्स-सूची हमें नहीं मिली",
+             "ट्रांसजेंडर और इंटरसेक्स विद्यार्थी (जून 2025 से, तमिल माध्यम की शर्त बिना)"]
+e["elig"] = ["A male student of Tamil Nadu who studied Class 6-12 in Tamil medium in a government or aided school (DT Next, Aug 2024)",
+             "For diploma students, Class 8-10 studied in Tamil medium in a government/aided school (DT Next, Aug 2024)",
+             "Admission to higher education (college/diploma/ITI etc.); we did not find the exact list of courses",
+             "Transgender and intersex students (from June 2025, without the Tamil-medium condition)"]
+y["notelig"] = ["जिन्होंने स्कूल अंग्रेज़ी माध्यम या निजी स्कूल में पढ़ा (ऊपर की रिपोर्ट के अनुसार तमिल माध्यम और सरकारी/सहायता प्राप्त स्कूल की शर्त)",
+                "छात्राएँ: उनके लिए पुदुमै पेन्न योजना है (हमारे साइट पर अलग पन्ना)",
+                "आय सीमा, आयु सीमा और अपवर्जन किसी पढ़े स्रोत में नहीं मिले; इसे 'कोई सीमा नहीं' न समझें"]
+e["notelig"] = ["Those who studied in English medium or a private school (per the reports above the condition is Tamil medium in a government/aided school)",
+                "Girls: they have the Pudhumai Penn scheme (separate page on this site)",
+                "Income limit, age limit and exclusions were not found in any source we read; do not take that as 'no limit'"]
+y["steps"][1] = "एक तीसरी-पक्ष साइट (कॉलेज फ़ोरम, 2 नवंबर 2026) के अनुसार आवेदन UMIS पोर्टल से होता है; इसका कोई दूसरा स्रोत नहीं मिला, इसलिए पुष्ट न मानें और कॉलेज/नोडल अधिकारी से पूछें"
+e["steps"][1] = "A third-party site (CollegeForum, 2 Nov 2026) says applications go through the UMIS portal; we found no second source, so treat it as unconfirmed and ask your college/nodal officer"
+_ad(_s, "faq",
+    [("क्या तमिल माध्यम ज़रूरी है?", "डीटी नेक्स्ट (अगस्त 2024) के अनुसार हाँ, कक्षा 6-12 तमिल माध्यम में सरकारी/सहायता प्राप्त स्कूल से (डिप्लोमा के लिए कक्षा 8-10)। ट्रांसजेंडर और इंटरसेक्स विद्यार्थियों के लिए यह शर्त हटाई गई है (दिनमलर, जून 2025)।"),
+     ("कितने लाभार्थी हैं?", "अंतरिम बजट (17 फ़रवरी 2026) में 5,40,511 लाभार्थी बताए गए; न्यूज़ टुडे (मार्च 2026) में 3.28 लाख छात्र और ₹360 करोड़। आँकड़े अलग तारीख़ों और मापों के हैं।"),
+     ("पैसा हर महीने आ रहा है या नहीं?", "14 मई 2026 को ₹1,000 जमा होने की रिपोर्ट है। जून से नवंबर 2026 के भुगतान की हमें पुष्टि नहीं मिली; बैंक पासबुक देखें और कॉलेज से पूछें।"),
+     ("आम गलतियाँ कौन-सी हैं?", "(1) बैंक खाता आधार से न जोड़ना, (2) स्कूल का तमिल-माध्यम प्रमाण न रखना, (3) कॉलेज में दाख़िले का सत्यापन समय पर न कराना, (4) एजेंट को पैसे देना।")],
+    [("Is Tamil medium compulsory?", "As per DT Next (Aug 2024) yes: Class 6-12 in Tamil medium in a government/aided school (Class 8-10 for diploma). The condition is waived for transgender and intersex students (Dinamalar, Jun 2025)."),
+     ("How many beneficiaries are there?", "The interim budget (17 Feb 2026) cited 5,40,511 beneficiaries; News Today (Mar 2026) mentions 3.28 lakh students and ₹360 crore. The figures are from different dates and measures."),
+     ("Is the money coming every month?", "A report says ₹1,000 was credited on 14 May 2026. We found no confirmation of payments from June to November 2026; check your bank passbook and ask your college."),
+     ("What are the common mistakes?", "(1) Not linking the bank account to Aadhaar, (2) not keeping proof of Tamil-medium schooling, (3) not getting college admission verified on time, (4) paying an agent.")])
+y["note"] += " पुन: जाँचा (1 दिसंबर 2026): डीटी नेक्स्ट (अगस्त 2024, 14 मई 2026), न्यूज़ टुडे (23 मार्च और 14 मई 2026), दिनमलर (25 जून 2025), संशोधित बजट भाषण 5 अगस्त 2026, आईएमपीआरआई (सितंबर 2026; औपचारिक निरंतरता की पुष्टि नहीं), कॉलेज फ़ोरम (2 नवंबर 2026, तीसरा पक्ष)। आधिकारिक पोर्टल, आय सीमा और हेल्पलाइन नहीं मिले।"
+e["note"] += " Re-checked (1 Dec 2026): DT Next (Aug 2024, 14 May 2026), News Today (23 Mar and 14 May 2026), Dinamalar (25 Jun 2025), the revised budget speech of 5 Aug 2026, IMPRI (Sep 2026; could not confirm formal continuation), CollegeForum (2 Nov 2026, third party). No official portal, income limit or helpline was found."
+
+# ===== NDFDC Divyangjan Swavalamban =====
+_s = "central-divyangjan-swavalamban-yojana"
+y = _y(_s); e = _EN[_s]
+y["about"] += " NDFDC की दूसरी योजना 'विशेष माइक्रोफाइनेंस योजना' भी है (DEPwD पन्ना, 31 अक्टूबर 2025); उसका ब्योरा हमने नहीं पढ़ा। मार्गदर्शिका की दूसरी प्रति (निजी साइट पर, बिना तारीख़) में भी ₹50 लाख की सीमा, ब्याज के 5 स्लैब, 1% छूट, उम्र के नियम और 10 साल की चुकौती वही मिले। ध्यान रहे: Play Store पर 'NDFDC Swavalamban' नाम का ऐप है जो खुद को आधिकारिक बताता है, पर उसे निजी डेवलपर ने बनाया है और वह कहता है कि पैसा वह नहीं देता; दस्तावेज़ अपलोड करने से पहले NDFDC या अपनी राज्य एजेंसी से पुष्टि करें। नकली/मिलते-जुलते नाम की साइटों से बचें।"
+e["about"] += " NDFDC also runs a second scheme, the 'Vishesh Microfinance Yojana' (DEPwD page, 31 Oct 2025); we did not read its details. A second copy of the guideline (on a private site, undated) shows the same ₹50 lakh cap, the five interest slabs, the 1% rebate, the age rules and the 10-year repayment. Note: a Play Store app called 'NDFDC Swavalamban' describes itself as official, but it is published by a private developer and says it does not disburse money; confirm with NDFDC or your state agency before uploading documents. Beware of look-alike sites."
+_ad(_s, "notelig",
+    ["सिर्फ़ ऐप या वेबसाइट पर फ़ॉर्म भरने से लोन पास नहीं होता: मंज़ूरी और भुगतान चैनल पार्टनर (SCA/बैंक) के ज़रिए ऑफ़लाइन होता है",
+     "जो अपने नाम पर लोन नहीं लेना चाहते या चुकाने की क्षमता नहीं दिखा सकते: एजेंसी चुकाने की क्षमता देखती है"],
+    ["Filling a form on an app or website alone does not sanction a loan: approval and payment happen offline through the channel partner (SCA/bank)",
+     "Those who cannot show repaying capacity: the agency looks at it"])
+y["steps"] += ["फ़ीस या 'प्रोसेसिंग चार्ज' के नाम पर किसी एजेंट को पैसे न दें; आधिकारिक फ़ीस सूची एजेंसी से लिखित में माँगें",
+               "रसीद और आवेदन-संख्या सँभालकर रखें; स्थिति के लिए अपनी राज्य चैनलाइज़िंग एजेंसी से संपर्क करें"]
+e["steps"] += ["Do not pay any agent for a 'fee' or 'processing charge'; ask the agency for its official fee list in writing",
+               "Keep the receipt and application number; ask your state channelising agency for the status"]
+_ad(_s, "faq",
+    [("क्या ऑनलाइन आवेदन हो सकता है?", "Play Store पर एक ऐप 'NDFDC Swavalamban' आवेदन, दस्तावेज़ अपलोड और स्थिति ट्रैकिंग की बात कहता है (सूची 4 दिसंबर 2025 की), पर उसे निजी कंपनी ने बनाया है और वह पैसा नहीं देता। हमें NDFDC के आधिकारिक पन्ने पर ऑनलाइन आवेदन की पुष्टि नहीं मिली, इसलिए पहले एजेंसी से पूछें।"),
+     ("आम गलतियाँ कौन-सी हैं?", "(1) बिना UDID/प्रमाणपत्र के जाना, (2) 40% से कम दिव्यांगता पर आवेदन, (3) आयु प्रमाण न रखना, (4) एजेंट को पैसे देना, (5) नकली मिलती-जुलती साइट पर दस्तावेज़ देना, (6) प्रोजेक्ट रिपोर्ट के बिना स्वरोज़गार लोन माँगना।"),
+     ("क्या UDID सच में ज़रूरी है?", "हमें मिली NDFDC मार्गदर्शिका में UDID नंबर की शर्त है। एक दूसरी प्रति में यह पंक्ति हमें नहीं दिखी, इसलिए यह आपकी एजेंसी से पक्का कर लें।")],
+    [("Can I apply online?", "An app called 'NDFDC Swavalamban' on the Play Store speaks of applications, document upload and status tracking (listing dated 4 Dec 2025), but it is published by a private firm and does not disburse money. We found no confirmation of online application on an official NDFDC page, so ask the agency first."),
+     ("What are the common mistakes?", "(1) Going without a UDID/certificate, (2) applying with disability below 40%, (3) not keeping age proof, (4) paying an agent, (5) giving documents to a look-alike site, (6) asking for a self-employment loan without a project report."),
+     ("Is UDID really mandatory?", "The NDFDC guideline we were given states a UDID number as a condition. We did not see that line in a second copy, so confirm with your agency.")])
+y["note"] += " पुन: जाँचा (1 दिसंबर 2026): DEPwD NDFDC पेज (अंतिम अपडेट 31 अक्टूबर 2025), मार्गदर्शिका की दूसरी प्रति (निजी साइट, बिना तारीख़), Play Store सूची (4 दिसंबर 2025)। ndfdc.nic.in, myScheme और विकिपीडिया-जैसे स्रोत नहीं खुल सके; घर/शिक्षा लोन की दरें और मृत्यु पर ब्याज माफ़ी सिर्फ़ हमें दी गई मार्गदर्शिका से हैं।"
+e["note"] += " Re-checked (1 Dec 2026): the DEPwD NDFDC page (last updated 31 Oct 2025), a second copy of the guideline (private site, undated), the Play Store listing (4 Dec 2025). ndfdc.nic.in and myScheme could not be opened; the home/education loan rates and the interest waiver on death rest only on the guideline we were given."
+
+for _s in ["ppf-public-provident-fund","post-office-monthly-income-scheme","mizoram-bana-kaih-handholding-scheme","ap-stree-shakti-free-bus","tamilnadu-tamil-pudhalvan","central-divyangjan-swavalamban-yojana"]:
+    VERIFIED[_s] = _D1
