@@ -284,3 +284,5 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - GUIDES (2, cluster 1): new-voter-registration-form-6-guide (ECI Form 6 PDF, SVEEP, CEO Telangana 2022 form, CEO Delhi 2025, services.india.gov.in; doc lists labelled per 2022 form; school-form FAQ NOT written), passport-renewal-reissue-online-guide (Passport Seva FAQ, india.gov.in, Onmanorama; no fees).
 - Part E: seo_boost FAQs for karnataka-shakti-yojana, bihar-mahila-rozgar-yojana; no verified future last date so no deadlines row; quarter check not due (1 Jan).
 - Build: LASTMOD=2026-12-02, 532 pages, PROBLEMS 0.
+
+- 2026-12-02 Chirayu (owner saw query = SMS 'Rs 1,500/yr deducted from salary, opt out by 02-12-2026', signed hkrnl): checked ThePrint PTI 27 Oct 2026 (govt employees excluded), UNI 16 Nov 2026 lead (8,812 NHM employees, CHIRAYU-Extension Rs 1,500/family), Haryana portal. SMS itself NOT confirmed; no salary-deduction/opt-out report found. Added hi+en FAQ to seo_boost (page already had tiers 1,500/4,000/5,000). Build 522, PROBLEMS 0.
