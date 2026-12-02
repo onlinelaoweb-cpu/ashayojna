@@ -21,7 +21,7 @@ TOPICS = [
 CATQ = {"kisan": "indian farmer field", "swasthya": "indian hospital patient", "mahila": "indian woman village", "rozgar": "indian small business owner",
         "bima": "elderly indian man village", "ghar": "indian village house", "shiksha": "indian school students"}
 # per-slug query overrides (used when the automatic topic query gave a poor photo)
-OVERRIDE = {"death-certificate-registration-guide": "official documents stamp paperwork",
+OVERRIDE = {"death-certificate-registration-guide": "certificate pen paper desk",
             "kerala-priyadarshini-free-bus": "indian women bus",
             "maharashtra-mahila-shetkari-praman-patra": "indian woman farmer",
             "aadhaar-update-guide": "indian man using smartphone",
@@ -104,7 +104,7 @@ REFRESH.update({  # second pass: first result was off-topic or unchanged
  "chhattisgarh-mahtari-vandan": "rural indian woman portrait", "mp-ladli-behna-42nd-instalment-13-november-2026": "indian women smiling saree",
  "maharashtra-ladki-bahin-yojana": "maharashtra woman portrait",
 })
-REJECT = {"1vpaLARyulI", "Ee0P95h8nW4", "rZdODBdZWj0", "vxUHLRTW-X0", "mQMN0u6Kwp0", "EDpwSPsmLNU", "tQ23YNHU4vE", "Y1ICadjMb0g", "zb-FFqPSLaU", "RPYszGgMRpU", "EJOFqKmIlD4", "oVndAB6NOM0", "oHS2WfgMmrg", "juVmjD_aDaY", "6-PyM8iUiZ8", "SrUuVcjShQo", "dUa8soDql9k", "ry7zt1kbbtg", "KNmtTbVmXn4", "mtDheA4BWPM", "khcMIUH4y2A", "8oevAgGa5Fc", "YIqANSWjCo4", "KT3r730FVkA", "dFSJMba6ctg", "S8MYjkLE9oo", "o1pBVygJwtg", "4Q42gv54Dkc", "D-9ieeKJNFM", "xqIlCBqdWkE", "kjSsAu5juH8", "yxZcYFv51T8", "6qZ0361rZ4w", "_inb075aOqM", "tcppYP5yaKw", "CqaeH9Z4HDg", "utyOEK4GwDM", "Xf1vpE7EVPg", "PShHmsUIMCw", "3UuHCNyvAeI", "Q7PmSgJdn0w", "1hNuvPCMRvs", "EkFbpx9jceE", "vJrLqO-Jw-E", "4F0c6Yyb1FA", "zk1KY3GQEZA", "q_BXcEDVN-4", "NR7HDaV8nLY"}  # photo ids that were replaced on purpose
+REJECT = {"7PMGUqYQpYc", "1vpaLARyulI", "Ee0P95h8nW4", "rZdODBdZWj0", "vxUHLRTW-X0", "mQMN0u6Kwp0", "EDpwSPsmLNU", "tQ23YNHU4vE", "Y1ICadjMb0g", "zb-FFqPSLaU", "RPYszGgMRpU", "EJOFqKmIlD4", "oVndAB6NOM0", "oHS2WfgMmrg", "juVmjD_aDaY", "6-PyM8iUiZ8", "SrUuVcjShQo", "dUa8soDql9k", "ry7zt1kbbtg", "KNmtTbVmXn4", "mtDheA4BWPM", "khcMIUH4y2A", "8oevAgGa5Fc", "YIqANSWjCo4", "KT3r730FVkA", "dFSJMba6ctg", "S8MYjkLE9oo", "o1pBVygJwtg", "4Q42gv54Dkc", "D-9ieeKJNFM", "xqIlCBqdWkE", "kjSsAu5juH8", "yxZcYFv51T8", "6qZ0361rZ4w", "_inb075aOqM", "tcppYP5yaKw", "CqaeH9Z4HDg", "utyOEK4GwDM", "Xf1vpE7EVPg", "PShHmsUIMCw", "3UuHCNyvAeI", "Q7PmSgJdn0w", "1hNuvPCMRvs", "EkFbpx9jceE", "vJrLqO-Jw-E", "4F0c6Yyb1FA", "zk1KY3GQEZA", "q_BXcEDVN-4", "NR7HDaV8nLY"}  # photo ids that were replaced on purpose
 OVERRIDE.update(REFRESH)
 def query_for(n):
     if n.get("slug") in OVERRIDE: return OVERRIDE[n["slug"]]
