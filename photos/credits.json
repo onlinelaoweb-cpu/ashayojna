@@ -371,10 +371,10 @@
   "out": "img/"
  },
  "punjab-sehat-yojana": {
-  "name": "Banjo Emerson Mathew",
-  "link": "https://unsplash.com/@banjoemerson",
-  "id": "cfoYM6Dl6ZA",
-  "query": "india village people",
+  "name": "EqualStock",
+  "link": "https://unsplash.com/@equalstock",
+  "id": "YkRpDEdkkRY",
+  "query": "indian hospital nurse",
   "out": "img/"
  },
  "meghalaya-mhis": {
@@ -1205,6 +1205,41 @@
   "link": "https://unsplash.com/@karthickgislen",
   "id": "NW0EAC_l7Hs",
   "query": "india village people",
+  "out": "img/"
+ },
+ "death-certificate-registration-guide": {
+  "name": "Markus Spiske",
+  "link": "https://unsplash.com/@markusspiske",
+  "id": "7PMGUqYQpYc",
+  "query": "official documents stamp paperwork",
+  "out": "img/guide-"
+ },
+ "pm-awas-yojana-urban-2": {
+  "name": "Unsplash Momin",
+  "link": "https://unsplash.com/@unsplash_momin",
+  "id": "RC13W9yt5bg",
+  "query": "urban housing apartment india",
+  "out": "img/"
+ },
+ "central-pm-poshan": {
+  "name": "Sandra Harris",
+  "link": "https://unsplash.com/@girasolmom",
+  "id": "tLBoB9BoMQ0",
+  "query": "indian school children midday meal",
+  "out": "img/"
+ },
+ "ap-stree-shakti-free-bus": {
+  "name": "Gabrielle Cepella",
+  "link": "https://unsplash.com/@gabriellecepella",
+  "id": "zGRVmdyQ5Dw",
+  "query": "indian women bus",
+  "out": "img/"
+ },
+ "rajasthan-450-gas-cylinder-yojana": {
+  "name": "Belle Maluf",
+  "link": "https://unsplash.com/@bellemaluf",
+  "id": "X5iYqzIHkJw",
+  "query": "indian woman cooking gas cylinder",
   "out": "img/"
  }
 }
