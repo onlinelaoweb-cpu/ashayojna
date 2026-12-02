@@ -548,7 +548,7 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
     pubh = "प्रकाशित" if lang=="hi" else "Published"
     def _nextsteps(n, lang, NS):
         hi = lang=="hi"
-        gl = [g for g in guides.GUIDES if n["related"] in g["rel"]][:2]
+        gl = [g for g in guides.GUIDES if n.get("related") and n["related"] in g["rel"]][:2]
         if not gl: gl = [g for g in guides.GUIDES if g["slug"] in ("dbt-payment-not-received-pfms-status-guide","bank-kyc-update-guide")][:2]
         i = NS.index(n); oth = [x for x in (NS[i+1:i+3] + NS[max(0,i-1):i]) if x is not n][:3]
         li = "".join(f'<li>📘 <a href="../guides/{g["slug"]}.html">{e(g[lang]["title"])}</a></li>' for g in gl)
@@ -556,12 +556,12 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
         li += "".join(f'<li>📰 <a href="{x["slug"]}.html">{e(x[lang]["title"])}</a></li>' for x in oth)
         return f'<h2>{"आगे क्या करें" if hi else "What to do next"}</h2><ul>{li}</ul>'
     for n in NS:
-        d = n[lang]; ry = next(x for x in Y if x["slug"]==n["related"])
+        d = n[lang]; ry = next((x for x in Y if x["slug"]==n["related"]), None) if n.get("related") else None
         srcs = "".join(f'<li><a href="{u}" target="_blank" rel="noopener nofollow">{e(nm)}</a></li>' for nm,u in n["src"])
         nb = (f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › <a href="index.html">{ntitle}</a></nav><article><p class="meta">{n["icon"]} {pubh}: {_fd(n["date"], lang)}</p><h1>{e(d["title"])}</h1><img class="nhero" src="/img/news-{n["slug"]}-{lang}.jpg" alt="{e(d["title"])}" width="1200" height="630">'
               + _pcredit(n["slug"])
               + "".join(f"<p>{e(x)}</p>" for x in d["body"])
-              + f'<p><a class="btn" href="../yojana/{n["related"]}.html">{n["icon"]} {relh}: {e(view(ry,lang)["name"])}</a></p>' + _nextsteps(n, lang, NS) + f'<h2>{srcl}</h2><ul>{srcs}</ul><div class="warn">{t["warn"]}</div></article>{wabox(lang)}')
+              + (f'<p><a class="btn" href="../yojana/{n["related"]}.html">{n["icon"]} {relh}: {e(view(ry,lang)["name"])}</a></p>' if ry else (lambda g: f'<p><a class="btn" href="../guides/{g["slug"]}.html">📘 {"पूरा गाइड" if lang=="hi" else "Full guide"}: {e(g[lang]["title"])}</a></p>')(next(g for g in guides.GUIDES if g["slug"]==n["relguide"]))) + _nextsteps(n, lang, NS) + f'<h2>{srcl}</h2><ul>{srcs}</ul><div class="warn">{t["warn"]}</div></article>{wabox(lang)}')
         iu = f'{SITE_URL}/img/news-{n["slug"]}-{lang}.jpg'
         nld = {"@context":"https://schema.org","@type":"NewsArticle","headline":d["title"],"description":d["summary"],"inLanguage":t["lang"],"datePublished":n["date"]+"T06:00:00+05:30","dateModified":n["date"]+"T06:00:00+05:30","image":[iu],"mainEntityOfPage":f'{SITE_URL}/{pfx}khabar/{n["slug"]}.html',"author":{"@type":"Organization","name":SN,"url":SITE_URL},"publisher":PUBLISHER}
         p = f'khabar/{n["slug"]}.html'; reg(p)

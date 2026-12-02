@@ -273,3 +273,6 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - ~47 clicks / ~6.6k impressions, 99% India, mobile 32 clicks. See AGENT.md section 'Search Console export 2026-12-01' for the zero-click top-10 list. Done today: NSP OTR guide title rewritten (hi+en) for 'nsp otr' queries (1,191 impressions, pos 9.3, 0 clicks). Not done: other titles/FAQs (daily Part B/E picks them). Build 520, PROBLEMS 0.
 
 - 2026-12-01 Karnataka ration e-KYC khabar: re-searched, no report after 30 Nov (Siasat/News Karnataka only through 18 Oct, one portal 12 Nov); added 'could not be verified' line hi+en. Telangana bus FAQ already existed in seo_boost; no other page changed. Build 520, PROBLEMS 0.
+
+## 2026-12-02 (owner request: voter drive)
+- KHABAR: up-voter-enrolment-special-drive-ssr-2027 (The Week/PTI + Deccan Chronicle, 4 Nov 2026; drive dates, school parent-form, Form 6 documents NOT confirmed). build.py/make_images.py now allow news items with related='' + relguide (links to voter-id-correction guide). Form 6 guide not written (official document list unread): in AGENT.md Part D backlog. Photo Action and make_images fine. Build 522 pages, PROBLEMS 0.

@@ -25,7 +25,7 @@ SCENE_BG = {"kisan":("#2f7d32","#9bcf53"),"swasthya":("#0d6e8c","#5ec8d8"),"mahi
 SCENE_CAT = {"kisan":["🌾","🚜","👨‍🌾"],"swasthya":["🏥","🩺","💊"],"mahila":["👩","👧","🤱"],"rozgar":["💼","🏭","🤝"],
              "bima":["🛡️","📄","👴"],"ghar":["🏡","💡","🔑"],"shiksha":["🎓","📚","🏫"]}
 # per-slug override: 3 emojis (centre first). Add new ones for each khabar post if the default is not specific enough.
-SCENES = {"pm-surya-ghar-archiving-inactive-applications-30-november-2026":['📋', '☀️', '🏡'],"maharashtra-gramin-pashudhan-udyojakta-yojana-applications-open-26-november-2026":['🐐', '🐄', '💰'],"tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026":["🐄","🐐","👩‍🌾"],
+SCENES = {"up-voter-enrolment-special-drive-ssr-2027":['🗳️', '🎓', '📝'],"pm-surya-ghar-archiving-inactive-applications-30-november-2026":['📋', '☀️', '🏡'],"maharashtra-gramin-pashudhan-udyojakta-yojana-applications-open-26-november-2026":['🐐', '🐄', '💰'],"tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026":["🐄","🐐","👩‍🌾"],
 "punjab-pm-rkvy-second-tranche-rs-254-crore-17-november-2026":["🚜","🌾","🌱"],
 "telangana-indiramma-family-life-insurance-rs-5-lakh-enrolment-18-december-2026":["🛡️","👨‍👩‍👧","📝"],
 "odisha-pmay-g-5-lakh-houses-announced-14-november-2026":["🏠","🧱","🏡"],
@@ -93,7 +93,7 @@ with sync_playwright() as p:
             cat = "ताज़ा खबर" if lang=="hi" else "Latest update"
             site = "आशा योजना" if lang=="hi" else "Asha Yojana"
             fs = 64 if len(nm) < 45 else 52
-            ycat = next(x for x in Y if x["slug"] == n["related"])["cat"]
+            ycat = next((x for x in Y if x["slug"] == n.get("related")), {"cat": "mahila"})["cat"]
             em = SCENES.get(n["slug"]) or SCENE_CAT[ycat]
             pg.set_content(scene(em, ycat, site, n["date"])); pg.wait_for_timeout(120)
             pg.screenshot(path=f"img/news-{n['slug']}-{lang}.jpg", type="jpeg", quality=86); n_ = 0
