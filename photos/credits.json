@@ -1269,5 +1269,40 @@
   "id": "7Rpy4sp7H-k",
   "query": "indian school boys",
   "out": "img/"
+ },
+ "passport-renewal-reissue-online-guide": {
+  "name": "Banjo Emerson Mathew",
+  "link": "https://unsplash.com/@banjoemerson",
+  "id": "cfoYM6Dl6ZA",
+  "query": "india village people",
+  "out": "img/guide-"
+ },
+ "new-voter-registration-form-6-guide": {
+  "name": "Saad Ahmad",
+  "link": "https://unsplash.com/@saadahmad_umn",
+  "id": "BYQrA_uhX2Y",
+  "query": "indian ration shop",
+  "out": "img/guide-"
+ },
+ "goa-laadli-laxmi-scheme": {
+  "name": "Dibakar Roy",
+  "link": "https://unsplash.com/@dibakar16roy",
+  "id": "WcFak0SsEjA",
+  "query": "indian woman village",
+  "out": "img/"
+ },
+ "central-pm-matsya-sampada-yojana": {
+  "name": "Laura Lezman",
+  "link": "https://unsplash.com/@lauralezman",
+  "id": "6WTcS_rECpA",
+  "query": "indian small business owner",
+  "out": "img/"
+ },
+ "himachal-sukh-aashray-yojana": {
+  "name": "Dibakar Roy",
+  "link": "https://unsplash.com/@dibakar16roy",
+  "id": "OMd1ukUPAPs",
+  "query": "indian woman village",
+  "out": "img/"
  }
 }
