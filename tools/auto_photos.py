@@ -76,6 +76,7 @@ OVERRIDE = {"death-certificate-registration-guide": "certificate pen paper desk"
 # Pages whose current stock photo is only generic: replace it in place with a topic-specific Unsplash photo (old one is kept if nothing is found).
 # Done for a slug once photos/credits.json query == the query below. Dict is merged into OVERRIDE.
 REFRESH = {
+ "death-certificate-registration-guide": "certificate pen paper desk",  # 2 Dec: object-only photo, never faces
  "rbi-ombudsman-bank-complaint-guide": "bank india",  # 2 Dec: looked identical to instant-e-pan guide photo
  "himachal-sukh-samman-nidhi": "elderly indian woman",
  "lakhpati-didi-yojana": "indian women self help group", "maharashtra-majhi-kanya-bhagyashree-yojana": "indian girl child school",
