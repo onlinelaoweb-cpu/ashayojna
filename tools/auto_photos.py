@@ -21,7 +21,8 @@ TOPICS = [
 CATQ = {"kisan": "indian farmer field", "swasthya": "indian hospital patient", "mahila": "indian woman village", "rozgar": "indian small business owner",
         "bima": "elderly indian man village", "ghar": "indian village house", "shiksha": "indian school students"}
 # per-slug query overrides (used when the automatic topic query gave a poor photo)
-OVERRIDE = {"kerala-priyadarshini-free-bus": "indian women bus",
+OVERRIDE = {"death-certificate-registration-guide": "official documents stamp paperwork",
+            "kerala-priyadarshini-free-bus": "indian women bus",
             "maharashtra-mahila-shetkari-praman-patra": "indian woman farmer",
             "aadhaar-update-guide": "indian man using smartphone",
             "tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026": "indian woman cow village",
@@ -135,7 +136,7 @@ def fetch(n, used=()):
     except Exception: pass
     open(f"photos/{n['slug']}.jpg", "wb").write(data)
     return {"name": r["user"]["name"], "link": r["user"]["links"]["html"], "id": r["id"], "query": q, "out": n["out"]}
-NOPHOTO = {"death-certificate-registration-guide"}  # sensitive topic: emoji scene only, no stock photo
+NOPHOTO = set()  # death-certificate guide now gets an object-only photo (documents), never faces: see OVERRIDE
 ART = set(NOPHOTO)  # custom drawn art guides: no stock photo (keep in sync with build.py ART)
 MAX_EXTRA = int(os.environ.get("MAX_EXTRA", "8"))  # guides/schemes per run -> whole site covered gradually, nothing floods the quota
 def items():
