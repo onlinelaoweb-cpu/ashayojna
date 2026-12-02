@@ -86,3 +86,10 @@ def apply(Y, EN):
         if slug not in by: print("seo_boost: unknown slug", slug); continue
         by[slug]["faq"] = list(by[slug]["faq"]) + b["hi"]
         EN[slug]["faq"] = list(EN[slug]["faq"]) + b["en"]
+
+BOOST["karnataka-shakti-yojana"] = {
+ "hi": [("शक्ति योजना के लिए स्मार्ट कार्ड क्या है?", "इस पेज पर दी गई रिपोर्टों के अनुसार कैबिनेट ने 12 फरवरी 2026 को शक्ति स्मार्ट कार्ड (NCMC) को मंज़ूरी दी और महिलाओं व ट्रांसजेंडर लाभार्थियों के लिए कार्ड मुफ़्त बताया गया है। कार्ड कब अनिवार्य होगा, यह हमें पक्का नहीं मिला, इसलिए अपने डिपो या सेवा केंद्र से पूछें।")],
+ "en": [("What is the Shakti smart card?", "As per the reports on this page, the Cabinet approved the Shakti Smart Card (NCMC) on 12 February 2026 and the card is reported to be free for women and transgender beneficiaries. We did not find when it becomes mandatory, so check with your depot or service centre.")]}
+BOOST["bihar-mahila-rozgar-yojana"] = {
+ "hi": [("बिहार महिला रोज़गार योजना में ₹2 लाख सबको मिलते हैं?", "इस पेज के अनुसार नहीं: परिवार की एक महिला को पहली किस्त मिलती है और ₹2 लाख तक की अतिरिक्त मदद केवल चुनी गई लाभार्थियों को छह महीने के आकलन के बाद बताई गई है। चयन का तरीका हमें पक्का नहीं मिला।")],
+ "en": [("Does everyone get Rs 2 lakh under Bihar Mahila Rozgar Yojana?", "As per this page, no: one woman per family gets the first amount, and up to Rs 2 lakh more is reported only for selected beneficiaries after a six-month assessment. We could not confirm the selection method.")]}

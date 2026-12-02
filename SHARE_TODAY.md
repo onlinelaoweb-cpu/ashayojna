@@ -1,14 +1,14 @@
-1) 🚌 केरल में महिलाओं को KSRTC साधारण बसों में मुफ़्त सफ़र (प्रियदर्शिनी)
-Kerala me women aur transgender persons ko KSRTC ordinary buses me free travel, 15 June 2026 se. Conductor zero-value ticket deta hai. Sirf ordinary buses.
-https://ashayojana.com/yojana/kerala-priyadarshini-free-bus.html
+1) 🗳️ नया वोटर कार्ड कैसे बनवाएँ? Form 6 गाइड
+18 saal ke ho gaye aur naam voter list me nahi? Form 6 online ya BLO se bhar sakte hain. Documents, steps aur galtiyan guide me, state ke rules alag ho sakte hain.
+https://ashayojana.com/guides/new-voter-registration-form-6-guide.html
 Aur yojanayein: https://ashayojana.com
 
-2) 👴 ओडिशा मधुबाबू पेंशन: ₹1,000 महीना, 80+ को ₹3,500
-Odisha me 60+ ko Rs 1,000/month, 80 saal ya upar ko Rs 3,500. Reports ke hisab se 5 lakh se zyada naye log jude, ab 60 ke hote hi apply kar sakte hain.
-https://ashayojana.com/yojana/odisha-madhu-babu-pension-yojana.html
+2) 🛂 पासपोर्ट रिन्यू / री-इश्यू ऑनलाइन कैसे करें?
+Expiry se pehle online apply, Passport Seva se appointment. Police verification kab lagti hai, guide me official FAQ ke hisab se.
+https://ashayojana.com/guides/passport-renewal-reissue-online-guide.html
 Aur yojanayein: https://ashayojana.com
 
-3) 💍 मैरिज सर्टिफिकेट कैसे बनवाएँ? Hindu Marriage Act / Special Marriage Act
-Shaadi ka registration kaise hota hai, kaun se documents chahiye, court marriage me 30 din ka notice. State ke rules alag, guide me hedge diya hai.
-https://ashayojana.com/guides/marriage-certificate-registration-guide.html
+3) 👦 हिमाचल सुख आश्रय योजना: बेसहारा बच्चों को मदद
+Himachal me anath/besahara bachchon ko 27 saal tak Rs 4,000 mahina, reports ke hisab se. Apply process official page par nahi mila, district administration se poochein.
+https://ashayojana.com/yojana/himachal-sukh-aashray-yojana.html
 Aur yojanayein: https://ashayojana.com
