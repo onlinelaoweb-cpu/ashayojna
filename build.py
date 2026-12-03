@@ -370,7 +370,7 @@ def build(lang):
 <article><h1>{e(y["name"])}</h1>
 {_phero(y0["slug"], "", lang, y["name"])}<p class="meta">{y0["icon"]} {where} · {e(y["ministry"])} · {t["lastchk"]}: {data_daily.VERIFIED.get(y0["slug"],{}).get(lang, UPD[lang])}</p>
 {_savebtn(y0["slug"], lang)}
-<div class="facts">{facts}</div>
+<div class="facts">{facts}</div><script>document.querySelectorAll(".facts div").forEach(function(d){{d.style.cursor="pointer";d.addEventListener("click",function(){{var h=document.querySelector("article h2");if(h)h.scrollIntoView({{behavior:"smooth",block:"start"}})}})}})</script>
 {_note(y["note"], lang)}
 <nav class="jump">{"".join(f'<a href="#{i}">{l}</a>' for i,l in _jump(lang))}</nav>
 {adslot(t)}
