@@ -1,14 +1,14 @@
-1) 🗳️ नया वोटर कार्ड कैसे बनवाएँ? Form 6 गाइड
-18 saal ke ho gaye aur naam voter list me nahi? Form 6 online ya BLO se bhar sakte hain. Documents, steps aur galtiyan guide me, state ke rules alag ho sakte hain.
-https://ashayojana.com/guides/new-voter-registration-form-6-guide.html
+1) 👧 नंदा गौरा योजना: आवेदन की तारीख 15 दिसंबर तक बढ़ी
+Uttarakhand ki betiyon ke liye 2026-27 ka last date reports ke hisab se 30 Nov se badhkar 15 Dec hua. Online apply nandagaurauk.in par, portal par date confirm karein.
+https://ashayojana.com/khabar/uttarakhand-nanda-gaura-applications-extended-15-december-2026.html
 Aur yojanayein: https://ashayojana.com
 
-2) 🛂 पासपोर्ट रिन्यू / री-इश्यू ऑनलाइन कैसे करें?
-Expiry se pehle online apply, Passport Seva se appointment. Police verification kab lagti hai, guide me official FAQ ke hisab se.
-https://ashayojana.com/guides/passport-renewal-reissue-online-guide.html
+2) 🌾 रबी फसल बीमा: आखिरी तारीख याद रखें
+Reports ke hisab se MP aur Jhansi (UP) me 31 Dec, Odisha me 15 Dec. Fasal aur zile ke hisab se date alag ho sakti hai, bank ya CSC se pakka karein.
+https://ashayojana.com/khabar/pmfby-rabi-2026-27-31-december-mp-up-odisha-15-december.html
 Aur yojanayein: https://ashayojana.com
 
-3) 👦 हिमाचल सुख आश्रय योजना: बेसहारा बच्चों को मदद
-Himachal me anath/besahara bachchon ko 27 saal tak Rs 4,000 mahina, reports ke hisab se. Apply process official page par nahi mila, district administration se poochein.
-https://ashayojana.com/yojana/himachal-sukh-aashray-yojana.html
+3) ⚠️ Loan app lene se pehle ye jaanch karein
+Dekhein asli lender kaunsa bank/NBFC hai aur RBI website ki DLA list me milayein. List me naam hona RBI ki guarantee nahi hai.
+https://ashayojana.com/guides/fake-loan-app-check-guide.html
 Aur yojanayein: https://ashayojana.com

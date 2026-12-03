@@ -25,7 +25,7 @@ SCENE_BG = {"kisan":("#2f7d32","#9bcf53"),"swasthya":("#0d6e8c","#5ec8d8"),"mahi
 SCENE_CAT = {"kisan":["🌾","🚜","👨‍🌾"],"swasthya":["🏥","🩺","💊"],"mahila":["👩","👧","🤱"],"rozgar":["💼","🏭","🤝"],
              "bima":["🛡️","📄","👴"],"ghar":["🏡","💡","🔑"],"shiksha":["🎓","📚","🏫"]}
 # per-slug override: 3 emojis (centre first). Add new ones for each khabar post if the default is not specific enough.
-SCENES = {"up-voter-enrolment-special-drive-ssr-2027":['🗳️', '🎓', '📝'],"pm-surya-ghar-archiving-inactive-applications-30-november-2026":['📋', '☀️', '🏡'],"maharashtra-gramin-pashudhan-udyojakta-yojana-applications-open-26-november-2026":['🐐', '🐄', '💰'],"tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026":["🐄","🐐","👩‍🌾"],
+SCENES = {"pmfby-rabi-2026-27-31-december-mp-up-odisha-15-december":['🚜', '🌾', '🛡️'],"uttarakhand-nanda-gaura-applications-extended-15-december-2026":['🏔️', '👧', '🎓'],"up-voter-enrolment-special-drive-ssr-2027":['🗳️', '🎓', '📝'],"pm-surya-ghar-archiving-inactive-applications-30-november-2026":['📋', '☀️', '🏡'],"maharashtra-gramin-pashudhan-udyojakta-yojana-applications-open-26-november-2026":['🐐', '🐄', '💰'],"tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026":["🐄","🐐","👩‍🌾"],
 "punjab-pm-rkvy-second-tranche-rs-254-crore-17-november-2026":["🚜","🌾","🌱"],
 "telangana-indiramma-family-life-insurance-rs-5-lakh-enrolment-18-december-2026":["🛡️","👨‍👩‍👧","📝"],
 "odisha-pmay-g-5-lakh-houses-announced-14-november-2026":["🏠","🧱","🏡"],

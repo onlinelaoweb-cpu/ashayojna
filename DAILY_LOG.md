@@ -286,3 +286,15 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Build: LASTMOD=2026-12-02, 532 pages, PROBLEMS 0.
 
 - 2026-12-02 Chirayu (owner saw query = SMS 'Rs 1,500/yr deducted from salary, opt out by 02-12-2026', signed hkrnl): checked ThePrint PTI 27 Oct 2026 (govt employees excluded), UNI 16 Nov 2026 lead (8,812 NHM employees, CHIRAYU-Extension Rs 1,500/family), Haryana portal. SMS itself NOT confirmed; no salary-deduction/opt-out report found. Added hi+en FAQ to seo_boost (page already had tiers 1,500/4,000/5,000). Build 522, PROBLEMS 0.
+
+## 2026-12-03 (routine)
+- NEW (2, hi+en): uttarakhand-old-age-pension (socialwelfare.uk.gov.in page, Angel One 6 Nov 2026; not verified: pay date, helpline, couple rule), chhattisgarh-bhumihin-krishi-majdoor (News On AIR 25 Mar 2026, Hitavada 26 Mar 2026, revenue.cg.nic.in/ddubkmky, govtschemes.in for steps/docs; not verified: registration window, next payment, e-KYC).
+  HELD BACK: jharkhand-abua-swasthya-suraksha (no readable 2026 confirmation it is running; sources differ on eligibility).
+- REFRESHED (Part B, verified 3 Dec): jharkhand-sarvajan-pension (ETV Bharat 4 Nov 2026, The Week/PTI Jan 2024, private guides; women/SC/ST 50+), odisha-cm-kisan (OrissaPOST, Pragativadi; Rs 4,000/yr, 5th instalment 4 Sep 2026, helpline 155333, cmkisan.odisha.gov.in; portal unread), meghalaya-mhis (mhis.org.in FAQ, meghalaya.gov.in; cover Rs 5.30 lakh; next phase terms unknown), sikkim-social-security-pension (pensionscheme.sikkim.gov.in; Rs 1,500-2,500). Also uttarakhand-nanda-gaura: extension note + FAQ (not counted as full re-verify).
+- KHABAR (2): pmfby-rabi-2026-27-31-december-mp-up-odisha-15-december (ITDC India ePress, Amar Ujala 3 Dec, Pragativadi 12 Nov), uttarakhand-nanda-gaura-applications-extended-15-december-2026 (Amar Ujala 30 Nov, Education For All 1 Dec, Univarta 2 Dec). Original orders not seen. Dropped: Rajasthan SJE scholarship 31 Dec (reports older than 14-day window), LPG e-KYC (no official order), Ayushman 112 packages (already covered).
+  Queries tried (30): PM-KISAN; PMFBY rabi; women schemes; scholarship extended; Karnataka e-KYC (several); LPG e-KYC; PIB cabinet; Ayushman; pension; PMAY; NMMSS/post-matric; Hindi rabi/MP; UP scholarship; 31 Dec deadlines; Subhadra/Ladki Bahin/Ladli Behna; Vishwakarma/SVANidhi/Internship; small savings/EPFO/Aadhaar; Rajasthan scholarship; NSP; Nanda Gaura.
+  Karnataka ration e-KYC after 30 Nov: no extension found; status of pending cards could not be verified.
+- GUIDES (2): driving-licence-renewal-duplicate-guide (cluster 1; mParivahan, Delhi Transport, MV Act s.15, Onmanorama; grace period hedged, fees only Delhi), fake-loan-app-check-guide (cluster 2; PIB 17 Mar 2026 + 8 Dec 2025, Legal500 on RBI Digital Lending Directions; RBI text not read).
+- Part E: seo_boost FAQ for uttarakhand-nanda-gaura; deadlines rows 15 Dec (Odisha PMFBY, Nanda Gaura) and 31 Dec (MP/Jhansi PMFBY); quarter check not due (1 Jan).
+- TODO: check learner licence guide against licence grace-period wording; data9 Jharkhand pension status steps point to a portal that did not open.
+- Build: LASTMOD=2026-12-03, 547 pages, PROBLEMS 0.
