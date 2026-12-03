@@ -3255,3 +3255,11 @@ y["steps"] = [("चरण 2 के लिए पोर्टल के अनु
 e["steps"] = [("For Phase 2 the portal gives 30 November every financial year as the usual deadline; for 2026-27 reports say it was extended to 15 December 2026, so confirm on the portal" if s.startswith("For Phase 2") else s) for s in e["steps"]]
 y["faq"] = [(q, a + " 2026-27 के लिए रिपोर्टों के अनुसार तारीख़ 15 दिसंबर 2026 तक बढ़ाई गई है।" if "30 नवंबर" in a and "सितंबर" in a else a) for q, a in y["faq"]]
 e["faq"] = [(q, a + " For 2026-27, reports say the date was extended to 15 December 2026." if "30 November" in a and "September" in a else a) for q, a in e["faq"]]
+
+# 3 Dec: snippet-friendly summaries for pages already near the top 10 (facts already on the page)
+_set("uttarakhand-nanda-gaura", dict(short="गौरा देवी कन्या धन (नंदा गौरा) योजना: बेटी के जन्म पर ₹11,000 और 12वीं पास करने पर ₹51,000; आवेदन ऑनलाइन nandagaurauk.in पर।"),
+     dict(short="Gaura Devi Kanya Dhan (Nanda Gaura): ₹11,000 at a daughter's birth and ₹51,000 after Class 12; apply online at nandagaurauk.in."))
+for _d, _old in ((_y("uttarakhand-nanda-gaura"), "पहले की पेज पर"), (_EN["uttarakhand-nanda-gaura"], "earlier")):
+    _d["about"] = " ".join(x for x in __import__("re").split(r"(?<=[।.]) ", _d["about"]) if not ("50,000" in x and _old in x.lower()))
+_set("punjab-free-electricity", dict(short="पंजाब के घरेलू कनेक्शन पर 300 यूनिट प्रति माह (दो महीने के बिल पर 600) तक बिजली मुफ़्त; सीमा पार होने पर नियम श्रेणी के हिसाब से अलग हैं।"),
+     dict(short="Punjab domestic connections get up to 300 units a month (600 on a two-month bill) free; the rule above the limit differs by category."))
