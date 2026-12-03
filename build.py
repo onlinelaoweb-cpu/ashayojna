@@ -248,7 +248,7 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
         desc = desc.rstrip("।. ") + (" | आशा योजना – सरकारी योजनाओं की सरल और भरोसेमंद जानकारी" if lang=="hi" else " | Asha Yojana – simple, reliable information on government schemes")
     t = T[lang]; pfx = "" if lang=="hi" else "en/"
     H = lang=="hi"
-    mains = [("index.html",'<img class="mi" src="/img/nav-home.svg" width="22" height="22" alt="">',t["home"]),("find.html",'<img class="mi" src="/img/nav-find.svg" width="22" height="22" alt="">',t["findl"]),("guides/index.html",'<img class="mi" src="/img/nav-guides.svg" width="22" height="22" alt="">',"गाइड" if H else "Guides"),("calculators.html",'<img class="mi" src="/img/nav-calc.svg" width="22" height="22" alt="">',"कैलकुलेटर" if H else "Calculators"),("status.html",'<img class="mi" src="/img/nav-status.svg" width="22" height="22" alt="">',"स्टेटस" if H else "Status"),("deadlines.html",'<img class="mi" src="/img/nav-dates.svg" width="22" height="22" alt="">',"अंतिम तारीख़ें" if H else "Deadlines"),("weekly.html",'<img class="mi" src="/img/nav-weekly.svg" width="22" height="22" alt="">',"इस हफ़्ते" if H else "This week"),("khabar/index.html",'<img class="mi" src="/img/nav-khabar.svg" width="22" height="22" alt="">',"ताज़ा खबर" if H else "Updates")]
+    mains = [("index.html",'<img class="mi" src="/img/nav-home.svg" width="22" height="22" alt="">',t["home"]),("find.html",'<img class="mi" src="/img/nav-find.svg" width="22" height="22" alt="">',t["findl"]),("guides/index.html",'<img class="mi" src="/img/nav-guides.svg" width="22" height="22" alt="">',"गाइड" if H else "Guides"),("calculators.html",'<img class="mi" src="/img/nav-calc.svg" width="22" height="22" alt="">',"कैलकुलेटर" if H else "Calculators"),("status.html",'<img class="mi" src="/img/nav-status.svg" width="22" height="22" alt="">',"स्टेटस" if H else "Status"),("deadlines.html",'<img class="mi" src="/img/nav-dates.svg" width="22" height="22" alt="">',"अंतिम तारीख़ें" if H else "Deadlines"),("updates.html",'<img class="mi" src="/img/nav-khabar.svg" width="22" height="22" alt="">',"सरकारी अपडेट" if H else "Govt updates"),("weekly.html",'<img class="mi" src="/img/nav-weekly.svg" width="22" height="22" alt="">',"इस हफ़्ते" if H else "This week"),("khabar/index.html",'<img class="mi" src="/img/nav-khabar.svg" width="22" height="22" alt="">',"ताज़ा खबर" if H else "Updates")]
     btm = [("index.html",'<img src="/img/nav-home.svg" width="32" height="32" alt="">',"होम" if H else "Home"),("find.html",'<img src="/img/nav-find.svg" width="32" height="32" alt="">',"खोजक" if H else "Find"),("deadlines.html",'<img src="/img/nav-dates.svg" width="32" height="32" alt="">',"तारीख़ें" if H else "Dates"),("guides/index.html",'<img src="/img/nav-guides.svg" width="32" height="32" alt="">',"गाइड" if H else "Guides"),("calculators.html",'<img src="/img/nav-calc.svg" width="32" height="32" alt="">',"कैलकुलेटर" if H else "Calculators"),("saved.html",'<img src="/img/nav-saved.svg" width="32" height="32" alt="">',"सेव" if H else "Saved")]
     mnav = "".join(f'<a href="{base}{u}"><span>{i}</span> {e(l)}</a>' for u,i,l in mains)
     nav = "".join(f'<a href="{base}category/{k}.html">{v[1]} {e(cname(k,lang))}</a>' for k,v in CATS.items())
@@ -451,6 +451,7 @@ def build(lang):
 <p style="margin:0 0 10px"><a class="btn" href="find.html">{t["findgo"]}</a> <a class="btn btn2" href="calculators.html">{t["calcall"]}</a> <a class="btn btn2" href="deadlines.html">⏰ {"अंतिम तारीख़ें" if lang=="hi" else "Deadlines"}</a></p><input id="q" class="search" type="search" placeholder="{t["ph"]}" autocomplete="off"><div id="res" class="grid"></div></section>
 <div id="all">
 {topnews}
+<p><a class="btn" href="updates.html">📣 {"आज के सरकारी अपडेट" if lang=="hi" else "Government updates today"} →</a></p>
 <h2>📰 {"ताज़ा खबर" if lang=="hi" else "Latest updates"}</h2><div class="grid">{"".join(ncard(n,"") for n in [n for n in sorted(news.NEWS,key=lambda n:n["date"],reverse=True) if n["slug"] not in _used][:3])}</div><p><a class="btn" href="khabar/index.html">{"सभी खबरें" if lang=="hi" else "All updates"} →</a></p>
 <h2>📘 {"उपयोगी गाइड" if lang=="hi" else "Helpful guides"}</h2><div class="grid">{"".join(gcard(g,"") for g in guides.GUIDES[-6:][::-1])}</div><p><a class="btn" href="guides/index.html">{"सभी गाइड" if lang=="hi" else "All guides"} →</a> <a class="btn" href="status.html">{"📋 स्टेटस जाँचें" if lang=="hi" else "📋 Check status"}</a></p>
 <h2>🧮 {"उपयोगी टूल" if lang=="hi" else "Handy tools"}</h2><div class="grid">{toolcards}</div>
@@ -619,6 +620,26 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
               f'document.getElementById("svlist").innerHTML=h;if(!n)document.getElementById("svempty").style.display="block"}})()</script>{wabox(lang)}')
     p = "saved.html"
     page(lang, p, f"{svh} | {SN}", svsub, svbody, "", noindex=True)
+
+    # ---------- Daily government updates (trial from 3 Dec 2026) ----------
+    import datetime as _du, updates as _up
+    uh = "आज के सरकारी अपडेट" if lang=="hi" else "Government Updates Today"
+    usub = "केंद्र और राज्य के वे बदलाव जिनका आम लोगों पर सीधा असर है: क्या हुआ, आपके लिए क्या मतलब, और स्रोत। पिछले 14 दिन।" if lang=="hi" else "Central and state changes that directly affect ordinary people: what happened, what it means for you, and the source. Last 14 days."
+    ucat = {"paisa":("💰 पैसा-बैंक","💰 Money and banking"),"documents":("🪪 दस्तावेज़","🪪 Documents"),"seva":("📶 सेवाएँ","📶 Services"),"deadline":("⏰ अंतिम तारीख़","⏰ Deadline"),"kisan":("🌾 किसान","🌾 Farmers"),"pension":("👴 पेंशन","👴 Pension")}
+    li = 0 if lang=="hi" else 1
+    cut = (_du.date.today() - _du.timedelta(days=14)).isoformat()
+    ub = ""; last = None
+    for it in sorted(_up.ITEMS, key=lambda x: x["date"], reverse=True):
+        if it["date"] < cut: continue
+        if it["date"] != last: ub += f'<h2>{_fd(it["date"], lang)}</h2>'; last = it["date"]
+        h, w, m = it[lang]
+        srcs = " · ".join(f'<a href="{e(u)}" rel="nofollow noopener" target="_blank">{e(n)}</a>' for n,u in it["src"])
+        ub += (f'<article style="margin:0 0 18px"><p class="meta">{ucat[it["cat"]][li]}</p><h3>{e(h)}</h3><p>{e(w)}</p>'
+               f'<p><b>{"आपके लिए:" if lang=="hi" else "For you:"}</b> {e(m)}</p><p class="meta">{"स्रोत" if lang=="hi" else "Sources"}: {srcs}</p></article>')
+    if not ub: ub = f'<p>{"अभी कोई नया अपडेट नहीं है।" if lang=="hi" else "No new updates right now."}</p>'
+    unote = "ये छोटे सार समाचार रिपोर्टों और जहाँ मिले वहाँ सरकारी पन्नों पर आधारित हैं। कोई क़दम उठाने से पहले आधिकारिक विभाग से पक्का करें। यह सरकारी वेबसाइट नहीं है।" if lang=="hi" else "These short summaries are based on news reports and, where available, official pages. Confirm with the official department before acting. This is not a government website."
+    p = "updates.html"; reg(p)
+    page(lang, p, f"{uh} | {SN}", usub, f'<nav class="bc"><a href="index.html">{t["home"]}</a> › {e(uh)}</nav><h1>📣 {e(uh)}</h1><p class="lead">{usub}</p><p class="note">{unote}</p>{ub}<p><a class="btn" href="khabar/index.html">📰 {"ताज़ा खबर" if lang=="hi" else "Latest news"}</a> <a class="btn" href="deadlines.html">⏰ {"अंतिम तारीख़ें" if lang=="hi" else "Deadlines"}</a></p>{wabox(lang)}', "")
 
     # ---------- Weekly digest ----------
     import datetime as _dt

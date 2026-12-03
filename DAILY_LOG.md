@@ -298,3 +298,6 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: seo_boost FAQ for uttarakhand-nanda-gaura; deadlines rows 15 Dec (Odisha PMFBY, Nanda Gaura) and 31 Dec (MP/Jhansi PMFBY); quarter check not due (1 Jan).
 - TODO: check learner licence guide against licence grace-period wording; data9 Jharkhand pension status steps point to a portal that did not open.
 - Build: LASTMOD=2026-12-03, 547 pages, PROBLEMS 0.
+
+## 2026-12-03 (owner request: daily government updates, 2-week trial)
+- New updates.py + /updates.html (hi+en), top menu + home button, AGENT.md Part F. First 5 items: Aadhaar email free till 31 Dec; commercial LPG price; TRAI outage compensation; ATM rules; RBI debit-hold rules. Dropped NPS PoP charge (single source). Review on/after 17 Dec.
