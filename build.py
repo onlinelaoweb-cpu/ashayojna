@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import os, json, html, shutil, datetime
+import re, os, json, html, shutil, datetime
 import calcs3, guides, news, data10, data_daily, calcs2, calcdata, data9, tags, data4, data5, data6, data7, data8, en3, en4, en5, en6, static_hi, static_en
 calcs2.CALCS.extend(calcs3.CALCS)
 from data1 import Y, CATS
@@ -339,7 +339,12 @@ def build(lang):
     # ---------- Yojana pages ----------
     for y0 in Y:
         y = view(y0, lang)
-        facts = "".join(f"<div><span>{e(k)}</span><b>{e(v)}</b></div>" for k,v in y["facts"])
+        def _fv(k, v):
+            h = e(v)
+            if k in ("हेल्पलाइन", "Helpline") and "पुष्टि नहीं" not in v and "not verified" not in v:
+                h = re.sub(r"\d[\d\-]{3,}\d", lambda m: f'<a href="tel:{m.group(0).replace("-", "")}">{m.group(0)}</a>', h, count=1)
+            return h
+        facts = "".join(f"<div><span>{e(k)}</span><b>{_fv(k, v)}</b></div>" for k,v in y["facts"])
         faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q,a in y["faq"])
         ex = data9.EXTRA.get(y0["slug"]); xsec = ""; xtool = ""
         if ex and ex.get(lang):
