@@ -301,3 +301,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 
 ## 2026-12-03 (owner request: daily government updates, 2-week trial)
 - New updates.py + /updates.html (hi+en), top menu + home button, AGENT.md Part F. First 5 items: Aadhaar email free till 31 Dec; commercial LPG price; TRAI outage compensation; ATM rules; RBI debit-hold rules. Dropped NPS PoP charge (single source). Review on/after 17 Dec.
+- 2026-12-03 added tools/dupcheck.py (AGENT.md Part G). First run: 217 items, 1 duplicate pair (arunachal-cmaay/manipur-cmht, next Part B), 2 warnings.

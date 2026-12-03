@@ -191,3 +191,10 @@ Part of EVERY daily run. Add up to 4-6 short items to `updates.py` (hi+en; forma
 - Each item: one official source or two reputable ones, fetched and read; what happened, what it means for you, source links. Fewer is fine (2 or even 0); never pad. Do not repeat items; a big topic still gets a full Taaza Khabar post instead (do not duplicate it here beyond one line).
 - Log item headlines in DAILY_LOG.md and mention the count in the final report.
 - On the first run on/after 17 Dec 2026: report Search Console / GA4 data for /updates.html (TRAFFIC_REPORT.md or Supermetrics) and ask the owner whether to continue. Notify him for this decision.
+
+## Part G - Duplicate content check (owner request 2026-12-03, EVERY daily run)
+After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.py` (compares English text and titles of schemes, news, guides, updates).
+- Any DUPLICATE involving something added or changed today: merge, rewrite with distinct verified facts, or drop it, then rerun. Do not publish it.
+- Read each WARN involving today's items. Also before writing any item, check that the same topic is not already on the site (a text checker cannot catch a reworded repeat).
+- Do not game the score by shuffling words. Mention the result in DAILY_LOG.md and in the final report.
+- Known on 3 Dec 2026: arunachal-cmaay and manipur-cmht are 52% similar (thin templated old pages). Do these FIRST in the next Part B run with state-specific verified facts, then delete this line.
