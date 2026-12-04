@@ -315,3 +315,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs for gujarat-vahali-dikri, gujarat-namo-lakshmi; no new dated deadline; quarter check due 1 Jan.
 - Dupcheck: 222 items, 0 duplicates, 0 warnings. Build LASTMOD 2026-12-04, 552 pages, PROBLEMS 0.
 - Found on main (not in source): commit a4e8e70 (share label is a tap target). Ported into build.py/style.css so publishing does not revert it.
+- arunachal-cmaay: removed toll-free number after publishing (seen only on non-official copies); official confirmation needed before adding.
