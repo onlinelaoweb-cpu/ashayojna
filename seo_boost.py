@@ -107,3 +107,6 @@ BOOST["gujarat-vahali-dikri-yojana"] = {
 BOOST["gujarat-namo-lakshmi-yojana"] = {
  "hi": [("नमो लक्ष्मी और नमो कौशल्या लक्ष्मी एक ही हैं?", "नहीं, इस पेज के अनुसार ये अलग योजनाएँ हैं। नमो लक्ष्मी कक्षा 9 से 12 की छात्राओं के लिए है।")],
  "en": [("Are Namo Lakshmi and Namo Kaushalya Lakshmi the same?", "No, as noted on this page they are different schemes. Namo Lakshmi is for girls in Classes 9 to 12.")]}
+
+BOOST["uttarakhand-nanda-gaura"]["hi"].append(("गौरा, गोरा, गोरी या नंदा देवी योजना – क्या ये सब एक ही हैं?", "इस पेज पर जिस योजना की जानकारी है उसका नाम नंदा गौरा देवी कन्या धन योजना (उत्तराखंड) है। लोग इसे गौरा देवी, गोरा देवी, नंदा गौरा या कन्या धन योजना भी लिखते हैं। आवेदन का आधिकारिक पोर्टल nandagaurauk.in है; फॉर्म भरने से पहले वहीं योजना की जानकारी देख लें।"))
+BOOST["uttarakhand-nanda-gaura"]["en"].append(("Gaura, Gora, Gori or Nanda Devi yojana: are they all the same?", "The scheme covered on this page is the Nanda Gaura Devi Kanya Dhan Yojana of Uttarakhand. People also spell or shorten it as Gaura Devi, Gora Devi, Nanda Gaura or Kanya Dhan Yojana. The official application portal is nandagaurauk.in; check the scheme details there before filling the form."))
