@@ -201,3 +201,8 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 ## Daily quantities - OWNER DECISION 2026-12-03 (overrides every earlier count in this file)
 - Part A: 1 to 2 new scheme pages (0 is fine). Part B: 5 older pages per day (Search Console near-top-10 and thin pages first; also improve title/first line/FAQ so the snippet answers the query, using verified facts only). Part D: 1 guide.
 - Part C (khabar), Part E, Part F, Part G unchanged. Quality over quantity. When Part B's old list is finished, continue with pages not verified for longest.
+
+## Part D backlog 2026-12-04: Sarathi portal guide
+- Search Console: 15+ "sarathi parivahan / sarathi portal / state selection" queries, position 6-9, 0 clicks. Decision: NO new guide, because `learner-driving-licence-online-guide` already covers Sarathi (select state/RTO, services, status) and a second page would be a thin duplicate.
+- sarathi.parivahan.gov.in renders by JavaScript (fetch tool saw only title "SarathiOnWeb"); parivahan.gov.in blocked by robots. Official fee/age/document facts could not be read, so none were added.
+- Next: if the guide stays flat in Search Console on the 14 Dec re-check, adjust its title/description to the query wording ("Sarathi Parivahan portal") using only facts already in the guide.
