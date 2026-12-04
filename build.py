@@ -284,7 +284,7 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
           '<script>document.querySelectorAll(".cp2").forEach(function(b){b.addEventListener("click",function(){var u=b.dataset.u;if(navigator.share){navigator.share({title:b.dataset.t,url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){var o=b.innerHTML;b.textContent="✅ OK";setTimeout(function(){b.innerHTML=o},1500)})}})})</script></section>')
     if share and path != "index.html" and "</h1>" in body:
         ic = lambda f,n,w=22: f'<img src="/img/{f}" width="{w}" height="{w}" alt="{n}">'
-        top = (f'<div class="tshare"><span>📤 {"शेयर करें:" if H_ else "Share:"}</span>'
+        top = (f'<div class="tshare"><button class="tlab cp2" type="button" data-u="{e(url)}" data-t="{e(title)}" aria-label="Share">📤 {"शेयर करें:" if H_ else "Share:"}</button>'
           f'<a class="ti wa" href="https://wa.me/?text={msg}" target="_blank" rel="noopener nofollow" aria-label="WhatsApp" title="WhatsApp">{ic("logo-whatsapp.png","WhatsApp")}</a>'
           f'<a class="ti tg" href="https://t.me/share/url?url={u_}&text={tt_}" target="_blank" rel="noopener nofollow" aria-label="Telegram" title="Telegram">{ic("logo-telegram.png","Telegram")}</a>'
           f'<a class="ti fb" href="https://www.facebook.com/sharer/sharer.php?u={u_}" target="_blank" rel="noopener nofollow" aria-label="Facebook" title="Facebook">{ic("logo-facebook.png","Facebook")}</a>'
