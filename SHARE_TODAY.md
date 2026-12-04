@@ -1,14 +1,14 @@
-1) 👧 नंदा गौरा योजना: आवेदन की तारीख 15 दिसंबर तक बढ़ी
-Uttarakhand ki betiyon ke liye 2026-27 ka last date reports ke hisab se 30 Nov se badhkar 15 Dec hua. Online apply nandagaurauk.in par, portal par date confirm karein.
-https://ashayojana.com/khabar/uttarakhand-nanda-gaura-applications-extended-15-december-2026.html
+1) 👩 Punjab mahila sammaan rashi: agli kist 1 Jan batayi gayi
+Tribune ke hisab se 1 Dec ko 11.60 lakh mahilaon ko paisa jaari hua. Apni passbook ya SMS check karein.
+https://ashayojana.com/khabar/punjab-mawan-dhiyan-satkar-second-instalment-1-december-2026.html
 Aur yojanayein: https://ashayojana.com
 
-2) 🌾 रबी फसल बीमा: आखिरी तारीख याद रखें
-Reports ke hisab se MP aur Jhansi (UP) me 31 Dec, Odisha me 15 Dec. Fasal aur zile ke hisab se date alag ho sakti hai, bank ya CSC se pakka karein.
-https://ashayojana.com/khabar/pmfby-rabi-2026-27-31-december-mp-up-odisha-15-december.html
+2) 🎀 Gujarat Vahli Dikri: beti ke liye ₹1,10,000
+Beti ke janm ke 1 saal ke andar apply karna zaroori. Pati-patni ki saalana income ₹2 lakh ya kam ho.
+https://ashayojana.com/yojana/gujarat-vahali-dikri-yojana.html
 Aur yojanayein: https://ashayojana.com
 
-3) ⚠️ Loan app lene se pehle ye jaanch karein
-Dekhein asli lender kaunsa bank/NBFC hai aur RBI website ki DLA list me milayein. List me naam hona RBI ki guarantee nahi hai.
-https://ashayojana.com/guides/fake-loan-app-check-guide.html
+3) 🎓 Gujarat Namo Lakshmi: Class 9-12 ki betiyon ko ₹50,000 tak
+4 saal mein monthly rakam aur board pass karne par ek-musht paisa. Registration school ke zariye, shartein school se poochhein.
+https://ashayojana.com/yojana/gujarat-namo-lakshmi-yojana.html
 Aur yojanayein: https://ashayojana.com

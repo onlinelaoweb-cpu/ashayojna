@@ -99,3 +99,11 @@ BOOST["haryana-chirayu-ayushman-bharat"] = {
 
 BOOST["uttarakhand-nanda-gaura"]["hi"].append(("नंदा गौरा योजना 2026-27 की आखिरी तारीख क्या है?", "अमर उजाला (30 नवंबर 2026) और यूनीवार्ता (2 दिसंबर 2026) के अनुसार आवेदन की तारीख 30 नवंबर से बढ़ाकर 15 दिसंबर 2026 की गई है। विभाग का मूल आदेश हमने नहीं देखा, इसलिए पोर्टल या बाल विकास कार्यालय में पक्का करें और जल्दी आवेदन करें।"))
 BOOST["uttarakhand-nanda-gaura"]["en"].append(("What is the last date for Nanda Gaura Yojana 2026-27?", "As per Amar Ujala (30 Nov 2026) and Univarta (2 Dec 2026), the application date has been extended from 30 November to 15 December 2026. We have not seen the department's original order, so confirm on the portal or with the child development office and apply early."))
+
+# 4 Dec 2026
+BOOST["gujarat-vahali-dikri-yojana"] = {
+ "hi": [("Vahali Dikri Yojana का फ़ॉर्म ऑनलाइन कहाँ मिलेगा?", "इस पेज के अनुसार तय फ़ॉर्म wcd.gujarat.gov.in के आवेदन-फ़ॉर्म पेज पर सूचीबद्ध है। पूरा ऑनलाइन आवेदन होता है या नहीं, यह हम पक्का नहीं कर सके। आवेदन जन्म के एक साल के भीतर करें।")],
+ "en": [("Where is the Vahali Dikri Yojana form online?", "As per this page, the prescribed form is listed on the application-form page of wcd.gujarat.gov.in. We could not confirm whether the whole application can be done online. Apply within one year of the birth.")]}
+BOOST["gujarat-namo-lakshmi-yojana"] = {
+ "hi": [("नमो लक्ष्मी और नमो कौशल्या लक्ष्मी एक ही हैं?", "नहीं, इस पेज के अनुसार ये अलग योजनाएँ हैं। नमो लक्ष्मी कक्षा 9 से 12 की छात्राओं के लिए है।")],
+ "en": [("Are Namo Lakshmi and Namo Kaushalya Lakshmi the same?", "No, as noted on this page they are different schemes. Namo Lakshmi is for girls in Classes 9 to 12.")]}

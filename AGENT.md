@@ -197,7 +197,6 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Any DUPLICATE involving something added or changed today: merge, rewrite with distinct verified facts, or drop it, then rerun. Do not publish it.
 - Read each WARN involving today's items. Also before writing any item, check that the same topic is not already on the site (a text checker cannot catch a reworded repeat).
 - Do not game the score by shuffling words. Mention the result in DAILY_LOG.md and in the final report.
-- Known on 3 Dec 2026: arunachal-cmaay and manipur-cmht are 52% similar (thin templated old pages). Do these FIRST in the next Part B run with state-specific verified facts, then delete this line.
 
 ## Daily quantities - OWNER DECISION 2026-12-03 (overrides every earlier count in this file)
 - Part A: 1 to 2 new scheme pages (0 is fine). Part B: 5 older pages per day (Search Console near-top-10 and thin pages first; also improve title/first line/FAQ so the snippet answers the query, using verified facts only). Part D: 1 guide.

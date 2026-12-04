@@ -303,3 +303,14 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - New updates.py + /updates.html (hi+en), top menu + home button, AGENT.md Part F. First 5 items: Aadhaar email free till 31 Dec; commercial LPG price; TRAI outage compensation; ATM rules; RBI debit-hold rules. Dropped NPS PoP charge (single source). Review on/after 17 Dec.
 - 2026-12-03 added tools/dupcheck.py (AGENT.md Part G). First run: 217 items, 1 duplicate pair (arunachal-cmaay/manipur-cmht, next Part B), 2 warnings.
 - 2026-12-03 owner approved lower daily volume (1-2 new, 5 refreshed, 1 guide). Nanda Gaura: removed FAQs contradicting online-only application, clearer summary; Punjab 300 units: clearer summary.
+
+## 2026-12-04 (routine)
+- NEW (1): gujarat-namo-lakshmi-yojana (Webindia123 + News Arena 12 Aug 2026, Organiser 28 Jan 2026, DeshGujarat Nov 2024, ThePrint 2024). Not verified: official scheme portal, helpline, attendance condition; income rule differs between sources. Skipped: AICTE Pragati (2026-27 window closed).
+- REFRESHED (5, verified 4 Dec): arunachal-cmaay (guidelines copy, Arunachal Times/ThePrint Aug 2025; fixed 'any permanent resident'), manipur-cmht (cmhtmanipur.gov.in old page, Medical Dialogues, IFP, NE Now; private hospital status unclear), gujarat-vahali-dikri-yojana (official WCD page: first three children, not two daughters; 1-year deadline; paid at 18), telangana-gruha-jyothi (district page, Budget in Brief; >200 unit rule sources differ), punjab-sehat-yojana (Tribune, Rozana Spokesman, Vikaspedia). Arunachal/Manipur duplicate fixed. Also updated stale next-instalment FAQ on punjab-mawan-dhiyan.
+- KHABAR (1): punjab-mawan-dhiyan-satkar-second-instalment-1-december-2026 (Tribune, UNI, Punjabi Kesari). Skipped NSP 31 Dec reports (no notice read, sources inconsistent; recheck).
+  Queries (46 by subagent): PM-KISAN/PMAY/Ujjwala; scholarship extensions; PIB; Karnataka e-KYC; 1 Dec rule changes; recruitment; women instalments (Hindi); EPFO; UIDAI; LPG; RBI policy; NSP/AICTE; Ayushman; TRAI; MSP registration.
+  Karnataka ration e-KYC after 30 Nov: still could not be verified.
+- GUIDE: post-office-savings-account-guide (NSI, India Post CEPT, PIB 28 Nov 2024; cluster 2). Unverified: silent-account revival, reported April 2027 form change (omitted).
+- UPDATES (2): RBI repo rate 6% (Business Standard, India.com); TRAI 1601 series extension (MediaNama, Indian Infrastructure).
+- Part E: FAQs for gujarat-vahali-dikri, gujarat-namo-lakshmi; no new dated deadline; quarter check due 1 Jan.
+- Dupcheck: 222 items, 0 duplicates, 0 warnings. Build LASTMOD 2026-12-04, 552 pages, PROBLEMS 0.
