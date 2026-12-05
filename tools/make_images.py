@@ -11,7 +11,7 @@ os.makedirs("img", exist_ok=True)
 F = os.path.abspath("fonts")
 CSS = f"""@font-face{{font-family:N;font-weight:700;src:url(file://{F}/noto-sans-devanagari-devanagari-700-normal.woff2);unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}}
 @font-face{{font-family:N;font-weight:700;src:url(file://{F}/noto-sans-devanagari-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122}}
-*{{margin:0;box-sizing:border-box;word-spacing:-10px}}body{{width:1200px;height:630px;background:linear-gradient(135deg,#0f5a4a,#17896f);font-family:N,'Noto Color Emoji',sans-serif;color:#fff;padding:60px 70px;display:flex;flex-direction:column;justify-content:space-between}}
+*{{margin:0;box-sizing:border-box;word-spacing:-10px}}body{{width:1200px;height:630px;background:linear-gradient(135deg,#0f5a4a,#17896f);font-family:N,Arial,sans-serif,'Noto Color Emoji';color:#fff;padding:60px 70px;display:flex;flex-direction:column;justify-content:space-between}}
 .top{{display:flex;justify-content:space-between;align-items:center;font-size:34px}}.chip{{background:rgba(255,255,255,.18);padding:8px 24px;border-radius:40px}}
 .ic{{font-size:110px;line-height:1}}h1{{font-size:{{fs}}px;line-height:1.25;font-weight:700}}
 .bot{{display:flex;justify-content:space-between;font-size:34px;opacity:.95}}"""

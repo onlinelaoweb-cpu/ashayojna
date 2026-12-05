@@ -25,7 +25,9 @@ def run():
         for (a, b, c, d) in BLUR.get(slug, []):
             box = (int(a*W), int(b*H), int(c*W), int(d*H))
             im.paste(im.crop(box).filter(ImageFilter.GaussianBlur(25)), box)
-        w = int(wf*W); h = int(w*630/1200); x0 = int(x0f*W); y0 = min(int((y0f if y0f is not None else max(0.0, (H-h)*0.4/H))*H), H-h)
+        w = int(wf*W); h = int(w*630/1200); x0 = int(x0f*W)
+        if h > H: h = H; w = int(h*1200/630); x0 = (W-w)//2  # very wide photo: trim the sides, never pad with black
+        y0 = min(int((y0f if y0f is not None else max(0.0, (H-h)*0.4/H))*H), H-h)
         out = im.crop((x0, y0, x0+w, y0+h)).resize((1200, 630), Image.LANCZOS)
         if slug in BRIGHT: out = ImageEnhance.Brightness(out).enhance(BRIGHT[slug])
         pre = cred.get(slug, {}).get("out", "img/news-")  # news default; guides -> img/guide-, schemes -> img/

@@ -189,6 +189,7 @@ def fetch(n, used=()):
     open(f"photos/{n['slug']}.jpg", "wb").write(data)
     return {"name": r["user"]["name"], "link": r["user"]["links"]["html"], "id": r["id"], "query": q, "out": n["out"]}
 NOPHOTO = set()  # death-certificate guide now gets an object-only photo (documents), never faces: see OVERRIDE
+NOPHOTO |= set(["up-voter-enrolment-special-drive-ssr-2027", "passport-renewal-reissue-online-guide", "manipur-we-women-empowerment-shg-scheme", "gujarat-namo-lakshmi-yojana", "rajasthan-450-gas-cylinder-yojana", "rajasthan-kalibai-bheel-scooty-yojana"])  # 5 Dec audit: stock search gave wrong photos, keep the topic icon image
 ART = set(NOPHOTO)  # custom drawn art guides: no stock photo (keep in sync with build.py ART)
 MAX_EXTRA = int(os.environ.get("MAX_EXTRA", "8"))  # guides/schemes per run -> whole site covered gradually, nothing floods the quota
 def items():

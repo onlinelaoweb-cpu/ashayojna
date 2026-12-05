@@ -334,3 +334,8 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-05 NSP OTR guide: Play Store names/publishers added from owner screenshots (NSP OTR by National Informatics Centre; AadhaarFaceRD by UIDAI). Not used: user reviews (app opens/works in background etc.), ratings, install counts.
 - 2026-12-05 pm-kisan-ekyc-guide: owner screenshot of pmkisan.gov.in home (24th instalment banner, 'eKYC is MANDATORY', biometric eKYC for CSC VLE/mobile app/state users, Farmers Corner tiles; NO separate e-KYC tile seen). Added as hedged tips; step 0 reworded. OTP route not contradicted but not confirmed on home page. Ask owner for the e-KYC page itself if it exists (menu/Farmers Corner scroll) to settle OTP/face.
 - 2026-12-05 pm-kisan-ekyc-guide: owner sent PMKISAN GoI app screens (Play Store listing by NIC, login Beneficiary+Registration Id+OTP, dashboard statuses, e-KYC pending popup, Beneficiary Status fields, State Nodal Officer). All with sample data. Added as a step + tips. Not used: Play reviews (facial verification mentions), ratings. Face/OTP via web portal still not directly confirmed.
+
+## 2026-12-05 photo audit (owner request, one-off)
+- 205 photos viewed; 44 mismatched with title. Replaced via auto_photos (REFRESH, two passes); 6 where stock search stayed wrong now use the title card / scene image (NOPHOTO): up-voter drive khabar, passport renewal guide, manipur WE, gujarat namo lakshmi, rajasthan 450 gas, kalibai scooty.
+- Fixed: very wide photos padded with black (apply_photos), broken digits on title cards (make_images font order), generic photo fallback removed.
+- Photos are illustrative stock, not pictures of the actual scheme or state.
