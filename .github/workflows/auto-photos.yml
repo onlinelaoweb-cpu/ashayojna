@@ -16,7 +16,7 @@ jobs:
       - name: Gate hourly catch-up
         id: g
         run: |
-          CATCHUP_UNTIL=2026-12-06T08:00   # UTC; after this only the daily run happens
+          CATCHUP_UNTIL=2026-12-04T08:00   # UTC; after this only the daily run happens
           if [ "${{ github.event.schedule }}" = "5 * * * *" ] && [[ "$(date -u +%Y-%m-%dT%H:%M)" > "$CATCHUP_UNTIL" ]]; then echo go=no >> $GITHUB_OUTPUT; else echo go=yes >> $GITHUB_OUTPUT; fi
       - uses: actions/checkout@v4
         if: steps.g.outputs.go == 'yes'
