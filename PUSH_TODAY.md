@@ -1,8 +1,8 @@
-# Push drafts (khabar dated 2026-12-04)
+# Push drafts (khabar dated 2026-12-05)
 
 OneSignal dashboard > Messages > Push > New push > Audience: Subscribed Users. Max 1-2 pushes per day.
 
-## 👩 punjab-mawan-dhiyan-satkar-second-instalment-1-december-2026
-- Title: पंजाब मावां-धीयां सत्कार: 11.60 लाख महिलाओं को पैसा जारी,…
-- Message: ट्रिब्यून के अनुसार 1 दिसंबर 2026 को 11.60 लाख महिलाओं को राशि जारी की गई और अगली किस्त 1 जनवरी को देने की…
-- Launch URL: https://ashayojana.com/khabar/punjab-mawan-dhiyan-satkar-second-instalment-1-december-2026.html
+## 💻 odisha-laptop-scheme-godabarisha-last-date-10-december-2026
+- Title: ओडिशा लैपटॉप योजना (₹30,000): आवेदन की तारीख़ 10 दिसंबर…
+- Message: OmmcomNews के अनुसार गोदावरीश विद्यार्थी प्रोत्साहन योजना में जिन पात्र छात्रों ने आवेदन नहीं किया, वे अब 10…
+- Launch URL: https://ashayojana.com/khabar/odisha-laptop-scheme-godabarisha-last-date-10-december-2026.html

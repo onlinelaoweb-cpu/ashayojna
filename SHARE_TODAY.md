@@ -1,14 +1,14 @@
-1) 👩 Punjab mahila sammaan rashi: agli kist 1 Jan batayi gayi
-Tribune ke hisab se 1 Dec ko 11.60 lakh mahilaon ko paisa jaari hua. Apni passbook ya SMS check karein.
-https://ashayojana.com/khabar/punjab-mawan-dhiyan-satkar-second-instalment-1-december-2026.html
+1) 💻 Odisha laptop yojana: ₹30,000, nayi date 10 Dec
+OmmcomNews ke mutabik patra students ab 10 December tak scholarship.odisha.gov.in par apply kar sakte hain. Shartein portal par zaroor jaanchein.
+https://ashayojana.com/khabar/odisha-laptop-scheme-godabarisha-last-date-10-december-2026.html
 Aur yojanayein: https://ashayojana.com
 
-2) 🎀 Gujarat Vahli Dikri: beti ke liye ₹1,10,000
-Beti ke janm ke 1 saal ke andar apply karna zaroori. Pati-patni ki saalana income ₹2 lakh ya kam ho.
-https://ashayojana.com/yojana/gujarat-vahali-dikri-yojana.html
+2) 🔎 Purane bank khate ka paisa kaise dhoondhein?
+RBI ke UDGAM portal par bina daave wali jama search karein, phir apne bank se claim karein. OTP kisi ko na dein.
+https://ashayojana.com/guides/unclaimed-bank-deposit-udgam-guide.html
 Aur yojanayein: https://ashayojana.com
 
-3) 🎓 Gujarat Namo Lakshmi: Class 9-12 ki betiyon ko ₹50,000 tak
-4 saal mein monthly rakam aur board pass karne par ek-musht paisa. Registration school ke zariye, shartein school se poochhein.
-https://ashayojana.com/yojana/gujarat-namo-lakshmi-yojana.html
+3) 👵 Kerala welfare pension abhi ₹2,000 mahina
+₹3,000 ka vaada hua hai, par lagu hone ka koi order hamein nahi mila. Patrata yahan dekhein.
+https://ashayojana.com/yojana/kerala-welfare-pension.html
 Aur yojanayein: https://ashayojana.com

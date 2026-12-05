@@ -316,3 +316,13 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck: 222 items, 0 duplicates, 0 warnings. Build LASTMOD 2026-12-04, 552 pages, PROBLEMS 0.
 - Found on main (not in source): commit a4e8e70 (share label is a tap target). Ported into build.py/style.css so publishing does not revert it.
 - arunachal-cmaay: removed toll-free number after publishing (seen only on non-official copies); official confirmation needed before adding.
+
+## 2026-12-05 (routine)
+- NEW: 0 (candidate Jharkhand Savitribai Phule Kishori Samriddhi searched, sources not opened).
+- REFRESHED (5, verified 5 Dec; source URLs in each page note): delhi-old-age-pension-yojana (socialwelfare.delhi.gov.in/hi/node/1385: extra Rs 500 is ages 60-69 only; some news says all ages), assam-orunodoi (Daily Pioneer, GKToday, EastMojo: regular Rs 1,250, Rs 1,500 Oct only; official portal unread), kerala-welfare-pension (welfarepension.lsgkerala.gov.in FAQ, Onmanorama: Rs 2,000; no Rs 3,000 order), maharashtra-mjpjay (Hitavada, Medical Dialogues: all families since July 2024; transplant amounts one private guide), bihar-asha-incentive-hike-payment (AIR, Aaj Tak, Tarun Mitra, ETV Bharat; no official status check; PFMS part rests on 29 Nov read). Bihar ASHA search-query item: DONE as far as sources allow.
+- KHABAR (1): odisha-laptop-scheme-godabarisha-last-date-10-december-2026 (OmmcomNews 2 Dec is the only readable source for 10 Dec; Education Bytes/News Lens background; govtschemes still shows 19 Nov; department X post/portal unread). Dropped: Maharashtra Swadhar 15 Dec (single local source), Rajasthan/Delhi 31 Dec (outside window), NSP 31 Dec (no notice found), Karnataka ration e-KYC (no new development; could not verify).
+  Queries (23): NSP 31 Dec; Karnataka e-KYC (en, kn); Dec instalments; extensions (en, hi); Swadhar (en, mr); laptop scheme (en, hi); pension verification (en, Bihar hi); Cabinet/PIB; ration e-KYC; Ladki Bahin; Mahtari/Subhadra/Maiya; Mahtari 34th; Ladli Behna 43rd; Maiya Samman; winter session rules.
+- GUIDE: unclaimed-bank-deposit-udgam-guide (PIB 26 Dec 2025, RBI UDGAM FAQ, Free Press Journal; cluster 2; bank count as of Mar 2024).
+- UPDATES (3, media reports only): SBI Card 1% fuel/transport fee; advance tax 15 Dec; belated ITR 31 Dec.
+- Part E: FAQs delhi-old-age-pension, maharashtra-mjpjay; deadlines 10 Dec (Odisha laptop; build.py now allows deadline rows without a scheme).
+- Dupcheck 227 items, 0 duplicates, 0 warnings. Build LASTMOD 2026-12-05, 556 pages, PROBLEMS 0.
