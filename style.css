@@ -275,3 +275,5 @@ h1 .h1t .tic svg{width:24px;height:24px}
 .steps li{animation:stepin linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
 @keyframes stepin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}}}
 .cathero .tshare,.cathero .tshare span,.cathero .tshare .tlab{color:#fff}
+
+.savewa{margin:8px 0 14px;padding:12px;border:1px solid #bfe3c9;background:#effaf1;border-radius:12px;text-align:center}.savewa p{margin:0 0 8px;font-weight:700}.savewa[hidden]{display:none}@media (prefers-color-scheme:dark){.savewa{background:#14281f;border-color:#2c5a3f}}

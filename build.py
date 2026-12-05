@@ -104,7 +104,7 @@ def adscript():
 WA_URL = "https://whatsapp.com/channel/0029Vb93ObIKmCPZX9XLho1U"
 def wabox(lang):
     h = ("रोज़ नई सरकारी योजनाओं की जानकारी WhatsApp पर पाएँ", "WhatsApp चैनल जॉइन करें") if lang=="hi" else ("Get new government scheme updates on WhatsApp every day", "Join our WhatsApp channel")
-    return f'<div class="wabox"><p>{h[0]}</p><a class="btn wabtn" href="{WA_URL}" target="_blank" rel="noopener"><img src="/img/logo-whatsapp-white.png" width="22" height="22" alt="" style="vertical-align:-5px;margin-right:6px">{h[1]}</a></div>'
+    return f'<div class="wabox"><p>{h[0]}</p><a class="btn wabtn" href="{WA_URL}" target="_blank" rel="noopener" onclick="window.clarity&&clarity(&quot;event&quot;,&quot;wa_join_box&quot;)"><img src="/img/logo-whatsapp-white.png" width="22" height="22" alt="" style="vertical-align:-5px;margin-right:6px">{h[1]}</a></div>'
 
 def adslot(t):
     # Auto ads (enabled in AdSense) place ads by themselves; manual slots need a data-ad-slot id, so none for now.
@@ -153,12 +153,13 @@ def _fd(iso, lang):
 
 def _savebtn(slug, lang):
     return (f'<p><button class="savebtn" type="button" data-slug="{slug}" data-on="{"✅ सेव किया गया" if lang=="hi" else "✅ Saved"}" data-off="{"🔖 बाद के लिए सेव करें" if lang=="hi" else "🔖 Save for later"}">'
-            f'{"🔖 बाद के लिए सेव करें" if lang=="hi" else "🔖 Save for later"}</button> <a class="savelink" href="../saved.html">{"मेरी सेव की हुई योजनाएँ" if lang=="hi" else "My saved schemes"}</a></p>')
+            f'{"🔖 बाद के लिए सेव करें" if lang=="hi" else "🔖 Save for later"}</button> <a class="savelink" href="../saved.html">{"मेरी सेव की हुई योजनाएँ" if lang=="hi" else "My saved schemes"}</a></p>'
+            f'<div class="savewa" hidden><p>{"✅ सेव हो गई। इसकी अंतिम तारीख़ या बदलाव की खबर WhatsApp पर चाहिए?" if lang=="hi" else "✅ Saved. Want deadline or rule-change alerts for schemes like this on WhatsApp?"}</p><a class="btn wabtn" href="{WA_URL}" target="_blank" rel="noopener" onclick="window.clarity&&clarity(\'event\',\'wa_join_after_save\')"><img src="/img/logo-whatsapp-white.png" width="22" height="22" alt="" style="vertical-align:-5px;margin-right:6px">{"WhatsApp चैनल जॉइन करें" if lang=="hi" else "Join our WhatsApp channel"}</a></div>')
 
 SAVEJS = ("<script>(function(){var K='ay_saved';function g(){try{return JSON.parse(localStorage.getItem(K)||'[]')}catch(e){return[]}}"
           "function p(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}"
           "document.querySelectorAll('.savebtn').forEach(function(b){var s=b.dataset.slug;function r(){b.textContent=g().indexOf(s)>-1?b.dataset.on:b.dataset.off}r();"
-          "b.addEventListener('click',function(){var a=g(),i=a.indexOf(s);if(i>-1)a.splice(i,1);else a.push(s);p(a);r()})})})()</script>")
+          "b.addEventListener('click',function(){var a=g(),i=a.indexOf(s);var w=document.querySelector('.savewa');if(i>-1)a.splice(i,1);else a.push(s);p(a);r();if(w)w.hidden=i>-1})})})()</script>")
 
 def _gm(sub):
     import urllib.parse as _u
@@ -620,11 +621,11 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
     svh = "मेरी सेव की हुई योजनाएँ" if lang=="hi" else "My saved schemes"
     svsub = "आपने जो योजनाएँ सेव की हैं वे सिर्फ़ इसी फ़ोन/ब्राउज़र में रहती हैं। लॉगिन की ज़रूरत नहीं।" if lang=="hi" else "Schemes you save stay only in this phone/browser. No login needed."
     svd = json.dumps({y0["slug"]: {"t": view(y0, lang)["name"], "s": view(y0, lang)["short"]} for y0 in Y}, ensure_ascii=False)
-    svbody = (f'<nav class="bc"><a href="index.html">{t["home"]}</a> › {e(svh)}</nav><h1><img class="h1i" src="/img/nav-saved.svg" width="40" height="40" alt=""> {e(svh)}</h1><p class="lead">{svsub}</p><div id="svlist" class="grid"></div>'
+    svbody = (f'<nav class="bc"><a href="index.html">{t["home"]}</a> › {e(svh)}</nav><h1><img class="h1i" src="/img/nav-saved.svg" width="40" height="40" alt=""> {e(svh)}</h1><p class="lead">{svsub}</p><p id="svcnt" class="note" style="display:none;font-weight:700"></p><div id="svlist" class="grid"></div>'
               f'<p id="svempty" class="note" style="display:none">{"अभी कुछ सेव नहीं है। किसी योजना के पेज पर “बाद के लिए सेव करें” दबाएँ।" if lang=="hi" else "Nothing saved yet. Tap “Save for later” on any scheme page."}</p>'
               f'<script>(function(){{var D={svd},K="ay_saved",a=[];try{{a=JSON.parse(localStorage.getItem(K)||"[]")}}catch(e){{}}'
               f'var h="",n=0;a.forEach(function(s){{var d=D[s];if(!d)return;n++;var u=\'yojana/\'+s+\'.html\';h+=\'<a class="card" href="\'+u+\'"><h3>\'+d.t+\'</h3><p>\'+d.s+\'</p><span class="more">{t["more"]}</span></a>\'}});'
-              f'document.getElementById("svlist").innerHTML=h;if(!n)document.getElementById("svempty").style.display="block"}})()</script>{wabox(lang)}')
+              f'document.getElementById("svlist").innerHTML=h;if(!n)document.getElementById("svempty").style.display="block";else{{var c=document.getElementById("svcnt");c.textContent=({json.dumps("आपने "+"{n}"+" योजनाएँ सेव की हैं। इनके जैसी योजनाओं की अंतिम तारीख़ और बदलाव की खबर WhatsApp पर पाएँ।",ensure_ascii=False) if lang=="hi" else json.dumps("You saved {n} scheme(s). Get deadline and rule-change news for schemes like these on WhatsApp.")}).replace("{{n}}",n);c.style.display="block"}}}})()</script>{wabox(lang)}')
     p = "saved.html"
     page(lang, p, f"{svh} | {SN}", svsub, svbody, "", noindex=True)
 

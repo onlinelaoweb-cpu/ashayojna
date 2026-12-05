@@ -339,3 +339,7 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 205 photos viewed; 44 mismatched with title. Replaced via auto_photos (REFRESH, two passes); 6 where stock search stayed wrong now use the title card / scene image (NOPHOTO): up-voter drive khabar, passport renewal guide, manipur WE, gujarat namo lakshmi, rajasthan 450 gas, kalibai scooty.
 - Fixed: very wide photos padded with black (apply_photos), broken digits on title cards (make_images font order), generic photo fallback removed.
 - Photos are illustrative stock, not pictures of the actual scheme or state.
+## 2026-12-05 WhatsApp after save
+- Save for later dabane par WhatsApp join prompt (savewa) dikhta hai; unsave par chhup jata hai.
+- Saved page par "N schemes saved" line + WhatsApp message.
+- Clarity custom events: wa_join_box, wa_join_after_save (Clarity > Filters > Custom events). First follower came from the saved page.
