@@ -110,3 +110,13 @@ BOOST["gujarat-namo-lakshmi-yojana"] = {
 
 BOOST["uttarakhand-nanda-gaura"]["hi"].append(("गौरा, गोरा, गोरी या नंदा देवी योजना – क्या ये सब एक ही हैं?", "इस पेज पर जिस योजना की जानकारी है उसका नाम नंदा गौरा देवी कन्या धन योजना (उत्तराखंड) है। लोग इसे गौरा देवी, गोरा देवी, नंदा गौरा या कन्या धन योजना भी लिखते हैं। आवेदन का आधिकारिक पोर्टल nandagaurauk.in है; फॉर्म भरने से पहले वहीं योजना की जानकारी देख लें।"))
 BOOST["uttarakhand-nanda-gaura"]["en"].append(("Gaura, Gora, Gori or Nanda Devi yojana: are they all the same?", "The scheme covered on this page is the Nanda Gaura Devi Kanya Dhan Yojana of Uttarakhand. People also spell or shorten it as Gaura Devi, Gora Devi, Nanda Gaura or Kanya Dhan Yojana. The official application portal is nandagaurauk.in; check the scheme details there before filling the form."))
+
+
+# ================= 2026-12-05 refresh (ab) =================
+# 5 Dec 2026 (ab)
+BOOST.setdefault("delhi-old-age-pension-yojana", {"hi": [], "en": []})
+BOOST["delhi-old-age-pension-yojana"]["hi"].append(("दिल्ली में 70 साल से ऊपर के SC/ST बुज़ुर्ग को ₹3,000 मिलते हैं?", "इस पेज पर लिखे विभागीय नियम के अनुसार ₹500 अतिरिक्त 60-69 साल के SC/ST/अल्पसंख्यक आवेदकों के लिए है; 70+ की राशि ₹2,500 है। कुछ खबरें ₹3,000 बताती हैं, इसलिए ज़िला समाज कल्याण कार्यालय से पक्का करें।"))
+BOOST["delhi-old-age-pension-yojana"]["en"].append(("Do SC/ST senior citizens above 70 get ₹3,000 in Delhi?", "As per the department rule on this page, the extra ₹500 is for SC/ST/minority applicants aged 60-69; the 70+ amount is ₹2,500. Some news reports say ₹3,000, so confirm with the District Social Welfare Office."))
+BOOST.setdefault("maharashtra-mjpjay", {"hi": [], "en": []})
+BOOST["maharashtra-mjpjay"]["hi"].append(("सफ़ेद राशन कार्ड वालों को MJPJAY का लाभ मिलता है?", "हाँ, इस पेज पर दिए स्रोतों के अनुसार 1 जुलाई 2024 से सफ़ेद राशन कार्ड वाले परिवार भी शामिल हैं। इलाज के समय अस्पताल के आरोग्य मित्र से पहचान की जाँच कराएँ।"))
+BOOST["maharashtra-mjpjay"]["en"].append(("Are white ration card holders covered under MJPJAY?", "Yes, as per the sources on this page, white ration card families have been included since 1 July 2024. Get your eligibility verified by the Arogya Mitra at the hospital."))
