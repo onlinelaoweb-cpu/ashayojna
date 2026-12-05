@@ -106,7 +106,7 @@ REFRESH.update({  # second pass: first result was off-topic or unchanged
  "chhattisgarh-mahtari-vandan": "rural indian woman portrait", "mp-ladli-behna-42nd-instalment-13-november-2026": "indian women smiling saree",
  "maharashtra-ladki-bahin-yojana": "maharashtra woman portrait",
 })
-REJECT = {"GTeDMxSmMdA", "E_dEt0lmBJg", "addEU6TScGI", "6hOlSAQ-L98", "0Zx1kdPiBXY", "21Nhd42_1sM", "6WTcS_rECpA", "82KmwUp077k", "8PO0DSilqdM", "BYQrA_uhX2Y", "CTj7uBO03WA", "FY33apL3IR8", "HmZmUZnbJNY", "Ic3DqWiv970", "Jo1do2FgPU0", "K5Mw_ZUoRPc", "KcEdp_sCcYI", "MJ9LRDCL4hM", "MKkLO8NpeO0", "MuYeaGA_nEA", "NW0EAC_l7Hs", "O8GuX9X06Is", "OMd1ukUPAPs", "OPLabX1xpBI", "O_H7BlvtZ8Y", "QodKPA29nVI", "SrMrQuA7yVo", "UA36KzaazB0", "WcFak0SsEjA", "X5iYqzIHkJw", "YsoSh9x5704", "aKI2qiO5TUs", "afy2dUzai-M", "cfoYM6Dl6ZA", "dL2TBiOvrTw", "h2OuCuRXEOI", "h_cXaObOCVo", "kXhseACs6qk", "m0y4bNpABng", "maatU3uQCIk", "n0y5x4dQJtk", "o9CQk3UnGM8", "oAC8L1cEXs4", "oFeQab7EZ_Y", "pQeZmNMRA6A", "uHh3YhMz7S0", "uZ1vTIwyNxc", "w6caoaJzXIE", "4wLLDz5muOs", "7PMGUqYQpYc", "1vpaLARyulI", "Ee0P95h8nW4", "rZdODBdZWj0", "vxUHLRTW-X0", "mQMN0u6Kwp0", "EDpwSPsmLNU", "tQ23YNHU4vE", "Y1ICadjMb0g", "zb-FFqPSLaU", "RPYszGgMRpU", "EJOFqKmIlD4", "oVndAB6NOM0", "oHS2WfgMmrg", "juVmjD_aDaY", "6-PyM8iUiZ8", "SrUuVcjShQo", "dUa8soDql9k", "ry7zt1kbbtg", "KNmtTbVmXn4", "mtDheA4BWPM", "khcMIUH4y2A", "8oevAgGa5Fc", "YIqANSWjCo4", "KT3r730FVkA", "dFSJMba6ctg", "S8MYjkLE9oo", "o1pBVygJwtg", "4Q42gv54Dkc", "D-9ieeKJNFM", "xqIlCBqdWkE", "kjSsAu5juH8", "yxZcYFv51T8", "6qZ0361rZ4w", "_inb075aOqM", "tcppYP5yaKw", "CqaeH9Z4HDg", "utyOEK4GwDM", "Xf1vpE7EVPg", "PShHmsUIMCw", "3UuHCNyvAeI", "Q7PmSgJdn0w", "1hNuvPCMRvs", "EkFbpx9jceE", "vJrLqO-Jw-E", "4F0c6Yyb1FA", "zk1KY3GQEZA", "q_BXcEDVN-4", "NR7HDaV8nLY"}  # photo ids that were replaced on purpose
+REJECT = {"EddF0lavUgA", "rXWB1dF_Mh0", "Rlq0iN1b3Lg", "utKvDtFIXII", "UA36KzaazB0", "GTeDMxSmMdA", "E_dEt0lmBJg", "addEU6TScGI", "6hOlSAQ-L98", "0Zx1kdPiBXY", "21Nhd42_1sM", "6WTcS_rECpA", "82KmwUp077k", "8PO0DSilqdM", "BYQrA_uhX2Y", "CTj7uBO03WA", "FY33apL3IR8", "HmZmUZnbJNY", "Ic3DqWiv970", "Jo1do2FgPU0", "K5Mw_ZUoRPc", "KcEdp_sCcYI", "MJ9LRDCL4hM", "MKkLO8NpeO0", "MuYeaGA_nEA", "NW0EAC_l7Hs", "O8GuX9X06Is", "OMd1ukUPAPs", "OPLabX1xpBI", "O_H7BlvtZ8Y", "QodKPA29nVI", "SrMrQuA7yVo", "UA36KzaazB0", "WcFak0SsEjA", "X5iYqzIHkJw", "YsoSh9x5704", "aKI2qiO5TUs", "afy2dUzai-M", "cfoYM6Dl6ZA", "dL2TBiOvrTw", "h2OuCuRXEOI", "h_cXaObOCVo", "kXhseACs6qk", "m0y4bNpABng", "maatU3uQCIk", "n0y5x4dQJtk", "o9CQk3UnGM8", "oAC8L1cEXs4", "oFeQab7EZ_Y", "pQeZmNMRA6A", "uHh3YhMz7S0", "uZ1vTIwyNxc", "w6caoaJzXIE", "4wLLDz5muOs", "7PMGUqYQpYc", "1vpaLARyulI", "Ee0P95h8nW4", "rZdODBdZWj0", "vxUHLRTW-X0", "mQMN0u6Kwp0", "EDpwSPsmLNU", "tQ23YNHU4vE", "Y1ICadjMb0g", "zb-FFqPSLaU", "RPYszGgMRpU", "EJOFqKmIlD4", "oVndAB6NOM0", "oHS2WfgMmrg", "juVmjD_aDaY", "6-PyM8iUiZ8", "SrUuVcjShQo", "dUa8soDql9k", "ry7zt1kbbtg", "KNmtTbVmXn4", "mtDheA4BWPM", "khcMIUH4y2A", "8oevAgGa5Fc", "YIqANSWjCo4", "KT3r730FVkA", "dFSJMba6ctg", "S8MYjkLE9oo", "o1pBVygJwtg", "4Q42gv54Dkc", "D-9ieeKJNFM", "xqIlCBqdWkE", "kjSsAu5juH8", "yxZcYFv51T8", "6qZ0361rZ4w", "_inb075aOqM", "tcppYP5yaKw", "CqaeH9Z4HDg", "utyOEK4GwDM", "Xf1vpE7EVPg", "PShHmsUIMCw", "3UuHCNyvAeI", "Q7PmSgJdn0w", "1hNuvPCMRvs", "EkFbpx9jceE", "vJrLqO-Jw-E", "4F0c6Yyb1FA", "zk1KY3GQEZA", "q_BXcEDVN-4", "NR7HDaV8nLY"}  # photo ids that were replaced on purpose
 REFRESH["odisha-laptop-scheme-godabarisha-last-date-10-december-2026"] = "student typing on laptop"  # 5 Dec: owner flagged mismatched photo
 REFRESH.update({
  "goa-laadli-laxmi-scheme": "indian mother holding baby girl",
@@ -155,6 +155,8 @@ REFRESH.update({
  "nsc-national-savings-certificate": "rupee notes savings certificate"
 })  # 5 Dec full-site mismatch audit (owner request)
 REFRESH.update({"up-voter-enrolment-special-drive-ssr-2027": "ballot box election", "new-voter-registration-form-6-guide": "inked finger election", "passport-renewal-reissue-online-guide": "india passport", "unclaimed-bank-deposit-udgam-guide": "indian rupee banknotes"})  # second try
+REFRESH.update({"gujarat-namo-lakshmi-yojana": "indian school girls classroom", "rajasthan-rajshri-yojana": "indian mother daughter smiling", "bihar-125-unit-free-bijli-yojana": "power lines india", "sikkim-aama-sashaktikaran-yojana": "indian mother child portrait", "rajasthan-maa-yojana": "doctor patient consultation", "uttarakhand-nanda-gaura-applications-extended-15-december-2026": "indian girl studying books"})  # second try
+PRIORITY = set(list(REFRESH)[-60:])
 OVERRIDE.update(REFRESH)
 def query_for(n):
     if n.get("slug") in OVERRIDE: return OVERRIDE[n["slug"]]
@@ -199,7 +201,7 @@ def items():
         e = build.view(y, "en")
         extra.append(dict(slug=y["slug"], cat=y["cat"], related="", out="img/", en=dict(title=e["name"], summary=e.get("short", ""))))
     random.Random(datetime.date.today().toordinal()).shuffle(extra)
-    extra.sort(key=lambda x: (x["slug"] not in REFRESH, x["out"] != "img/guide-"))  # replacements first  # guides first (shown on the homepage)
+    extra.sort(key=lambda x: (x["slug"] not in PRIORITY, x["out"] != "img/guide-"))  # replacements first  # guides first (shown on the homepage)
     for x in extra: yield x
 def main():
     if not KEY: print("UNSPLASH_KEY missing"); return 0
