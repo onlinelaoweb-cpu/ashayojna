@@ -106,15 +106,61 @@ REFRESH.update({  # second pass: first result was off-topic or unchanged
  "chhattisgarh-mahtari-vandan": "rural indian woman portrait", "mp-ladli-behna-42nd-instalment-13-november-2026": "indian women smiling saree",
  "maharashtra-ladki-bahin-yojana": "maharashtra woman portrait",
 })
-REJECT = {"4wLLDz5muOs", "7PMGUqYQpYc", "1vpaLARyulI", "Ee0P95h8nW4", "rZdODBdZWj0", "vxUHLRTW-X0", "mQMN0u6Kwp0", "EDpwSPsmLNU", "tQ23YNHU4vE", "Y1ICadjMb0g", "zb-FFqPSLaU", "RPYszGgMRpU", "EJOFqKmIlD4", "oVndAB6NOM0", "oHS2WfgMmrg", "juVmjD_aDaY", "6-PyM8iUiZ8", "SrUuVcjShQo", "dUa8soDql9k", "ry7zt1kbbtg", "KNmtTbVmXn4", "mtDheA4BWPM", "khcMIUH4y2A", "8oevAgGa5Fc", "YIqANSWjCo4", "KT3r730FVkA", "dFSJMba6ctg", "S8MYjkLE9oo", "o1pBVygJwtg", "4Q42gv54Dkc", "D-9ieeKJNFM", "xqIlCBqdWkE", "kjSsAu5juH8", "yxZcYFv51T8", "6qZ0361rZ4w", "_inb075aOqM", "tcppYP5yaKw", "CqaeH9Z4HDg", "utyOEK4GwDM", "Xf1vpE7EVPg", "PShHmsUIMCw", "3UuHCNyvAeI", "Q7PmSgJdn0w", "1hNuvPCMRvs", "EkFbpx9jceE", "vJrLqO-Jw-E", "4F0c6Yyb1FA", "zk1KY3GQEZA", "q_BXcEDVN-4", "NR7HDaV8nLY"}  # photo ids that were replaced on purpose
+REJECT = {"0Zx1kdPiBXY", "21Nhd42_1sM", "6WTcS_rECpA", "82KmwUp077k", "8PO0DSilqdM", "BYQrA_uhX2Y", "CTj7uBO03WA", "FY33apL3IR8", "HmZmUZnbJNY", "Ic3DqWiv970", "Jo1do2FgPU0", "K5Mw_ZUoRPc", "KcEdp_sCcYI", "MJ9LRDCL4hM", "MKkLO8NpeO0", "MuYeaGA_nEA", "NW0EAC_l7Hs", "O8GuX9X06Is", "OMd1ukUPAPs", "OPLabX1xpBI", "O_H7BlvtZ8Y", "QodKPA29nVI", "SrMrQuA7yVo", "UA36KzaazB0", "WcFak0SsEjA", "X5iYqzIHkJw", "YsoSh9x5704", "aKI2qiO5TUs", "afy2dUzai-M", "cfoYM6Dl6ZA", "dL2TBiOvrTw", "h2OuCuRXEOI", "h_cXaObOCVo", "kXhseACs6qk", "m0y4bNpABng", "maatU3uQCIk", "n0y5x4dQJtk", "o9CQk3UnGM8", "oAC8L1cEXs4", "oFeQab7EZ_Y", "pQeZmNMRA6A", "uHh3YhMz7S0", "uZ1vTIwyNxc", "w6caoaJzXIE", "4wLLDz5muOs", "7PMGUqYQpYc", "1vpaLARyulI", "Ee0P95h8nW4", "rZdODBdZWj0", "vxUHLRTW-X0", "mQMN0u6Kwp0", "EDpwSPsmLNU", "tQ23YNHU4vE", "Y1ICadjMb0g", "zb-FFqPSLaU", "RPYszGgMRpU", "EJOFqKmIlD4", "oVndAB6NOM0", "oHS2WfgMmrg", "juVmjD_aDaY", "6-PyM8iUiZ8", "SrUuVcjShQo", "dUa8soDql9k", "ry7zt1kbbtg", "KNmtTbVmXn4", "mtDheA4BWPM", "khcMIUH4y2A", "8oevAgGa5Fc", "YIqANSWjCo4", "KT3r730FVkA", "dFSJMba6ctg", "S8MYjkLE9oo", "o1pBVygJwtg", "4Q42gv54Dkc", "D-9ieeKJNFM", "xqIlCBqdWkE", "kjSsAu5juH8", "yxZcYFv51T8", "6qZ0361rZ4w", "_inb075aOqM", "tcppYP5yaKw", "CqaeH9Z4HDg", "utyOEK4GwDM", "Xf1vpE7EVPg", "PShHmsUIMCw", "3UuHCNyvAeI", "Q7PmSgJdn0w", "1hNuvPCMRvs", "EkFbpx9jceE", "vJrLqO-Jw-E", "4F0c6Yyb1FA", "zk1KY3GQEZA", "q_BXcEDVN-4", "NR7HDaV8nLY"}  # photo ids that were replaced on purpose
 REFRESH["odisha-laptop-scheme-godabarisha-last-date-10-december-2026"] = "student typing on laptop"  # 5 Dec: owner flagged mismatched photo
+REFRESH.update({
+ "goa-laadli-laxmi-scheme": "indian mother holding baby girl",
+ "gujarat-namo-lakshmi-yojana": "indian schoolgirls uniform",
+ "himachal-cabinet-rs-1500-women-300-units-13-november-2026": "himalayan village woman",
+ "himachal-sukh-aashray-yojana": "indian orphan children smiling",
+ "passport-apply-online-guide": "passport document travel",
+ "punjab-mawan-dhiyan-satkar-second-instalment-1-december-2026": "indian woman counting rupee notes",
+ "up-voter-enrolment-special-drive-ssr-2027": "voting ink finger india",
+ "uttarakhand-nanda-gaura-applications-extended-15-december-2026": "indian college girl books",
+ "uttarakhand-old-age-pension": "elderly man himalayas portrait",
+ "rajasthan-maa-yojana": "hospital ward nurse patient india",
+ "odisha-subhadra": "indian woman holding money",
+ "arunachal-cmaay": "doctor stethoscope patient",
+ "bihar-125-unit-free-bijli-yojana": "electricity meter",
+ "birth-certificate-online-guide": "newborn baby feet",
+ "central-pm-matsya-sampada-yojana": "indian fisherman net boat",
+ "central-pmvvy-pradhan-mantri-vaya-vandana-yojana": "elderly indian couple sitting",
+ "driving-licence-renewal-duplicate-guide": "steering wheel driving india",
+ "fake-loan-app-check-guide": "smartphone in hand closeup",
+ "karnataka-gruha-jyothi-yojana": "light bulb glowing home",
+ "karnataka-shakti-yojana": "indian city bus women passengers",
+ "karnataka-yuva-nidhi": "indian young graduate job",
+ "manipur-we-women-empowerment-shg-scheme": "indian women group meeting",
+ "nagaland-cmlis": "indian family portrait village",
+ "new-electricity-connection-guide": "electric meter wiring",
+ "new-voter-registration-form-6-guide": "india election voter finger ink",
+ "pan-correction-update-guide": "documents form pen desk",
+ "passport-renewal-reissue-online-guide": "passport in hand",
+ "pm-jan-dhan-yojana": "bank passbook rupee india",
+ "post-office-monthly-income-scheme": "indian rupee coins savings",
+ "post-office-savings-account-guide": "piggy bank coins saving",
+ "ppf-public-provident-fund": "coins jar savings plant",
+ "rajasthan-450-gas-cylinder-yojana": "lpg gas stove flame kitchen",
+ "rajasthan-kalibai-bheel-scooty-yojana": "girl riding scooter helmet",
+ "rajasthan-palanhar-yojana": "indian grandmother with child",
+ "rajasthan-rajshri-yojana": "indian little girl with mother",
+ "rajasthan-shri-annapurna-rasoi-yojana": "indian thali meal",
+ "sikkim-aama-sashaktikaran-yojana": "sikkim woman",
+ "tamilnadu-pudhumai-penn": "indian schoolgirls smiling",
+ "telangana-gruha-jyothi": "ceiling light switch home",
+ "telangana-mahalakshmi-free-bus": "women boarding bus india",
+ "unclaimed-bank-deposit-udgam-guide": "old bank passbook documents",
+ "up-kanya-sumangala-yojana": "indian girl child studying",
+ "pmay-beneficiary-list-name-check-guide": "indian village brick house",
+ "nsc-national-savings-certificate": "rupee notes savings certificate"
+})  # 5 Dec full-site mismatch audit (owner request)
 OVERRIDE.update(REFRESH)
 def query_for(n):
     if n.get("slug") in OVERRIDE: return OVERRIDE[n["slug"]]
     text = " ".join([n.get("slug", ""), n.get("related", ""), n["en"]["title"], n["en"].get("summary", ""), n["en"].get("desc", "")]).lower()
     for pat, q in TOPICS:
         if re.search(pat, text): return q + " india" if "india" not in q else q
-    return CATQ.get(n.get("cat"), "india village people")
+    return CATQ.get(n.get("cat"), "indian government office documents")
 def api(path, **params):
     params["client_id"] = KEY
     req = urllib.request.Request("https://api.unsplash.com" + path + "?" + urllib.parse.urlencode(params), headers={"Accept-Version": "v1"})
@@ -128,7 +174,7 @@ def pick(results, used=()):
 def fetch(n, used=()):
     q0 = query_for(n); r = None
     # specific query first, then the category query, then a generic one (so no page is left without a photo)
-    for q in dict.fromkeys([q0] + ([] if n.get("slug") in OVERRIDE else [CATQ.get(n.get("cat"), q0), "india village people", "india street life"])):
+    for q in dict.fromkeys([q0] + ([] if n.get("slug") in OVERRIDE else [CATQ.get(n.get("cat"), q0)])):  # no generic fallback: it gave unrelated photos
         res = api("/search/photos", query=q, orientation="landscape", per_page=20, content_filter="high").get("results", [])
         r = pick(res, used)
         if r: break
@@ -152,7 +198,7 @@ def items():
         e = build.view(y, "en")
         extra.append(dict(slug=y["slug"], cat=y["cat"], related="", out="img/", en=dict(title=e["name"], summary=e.get("short", ""))))
     random.Random(datetime.date.today().toordinal()).shuffle(extra)
-    extra.sort(key=lambda x: x["out"] != "img/guide-")  # guides first (shown on the homepage)
+    extra.sort(key=lambda x: (x["slug"] not in REFRESH, x["out"] != "img/guide-"))  # replacements first  # guides first (shown on the homepage)
     for x in extra: yield x
 def main():
     if not KEY: print("UNSPLASH_KEY missing"); return 0
