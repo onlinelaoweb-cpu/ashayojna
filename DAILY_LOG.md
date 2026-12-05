@@ -326,3 +326,6 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - UPDATES (3, media reports only): SBI Card 1% fuel/transport fee; advance tax 15 Dec; belated ITR 31 Dec.
 - Part E: FAQs delhi-old-age-pension, maharashtra-mjpjay; deadlines 10 Dec (Odisha laptop; build.py now allows deadline rows without a scheme).
 - Dupcheck 227 items, 0 duplicates, 0 warnings. Build LASTMOD 2026-12-05, 556 pages, PROBLEMS 0.
+
+## 2026-12-05 (owner request: snippets for high-impression low-click pages)
+- Titles rewritten (facts already on pages only): NSP OTR guide hi+en ("forgot/check/make OTR", desc mentions Forgot OTR Number), karnataka-yuva-nidhi hi+en (₹3,000/₹1,500 in title, old title was truncated), pm-matru-vandana-yojana hi+en (₹5,000 in 2 instalments). Nikshay Poshan title already tuned 25 Nov. Karnataka ration e-KYC khabar title left (post-30 Nov status unverified). Re-check CTR on 14 Dec.
