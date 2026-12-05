@@ -343,3 +343,9 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Save for later dabane par WhatsApp join prompt (savewa) dikhta hai; unsave par chhup jata hai.
 - Saved page par "N schemes saved" line + WhatsApp message.
 - Clarity custom events: wa_join_box, wa_join_after_save (Clarity > Filters > Custom events). First follower came from the saved page.
+
+## 2026-12-06 auto-photos paused
+- Owner approved: auto-photos Action now runs only by hand (workflow_dispatch). Push and schedule triggers are commented out.
+- Reason: Unsplash production review pending; API guidelines want non-automated use and hotlinked photo URLs (we self-host crops).
+- Daily routine: do NOT re-enable and do NOT call the Unsplash API. New khabar get the site's own make_images image; owner may send manual photos (Unsplash/Pexels website downloads) for the best 2-3 per week.
+- Revisit after the review result: approved -> hotlink fix then re-enable; rejected -> Pexels/manual only.

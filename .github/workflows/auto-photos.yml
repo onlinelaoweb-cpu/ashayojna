@@ -1,11 +1,13 @@
 name: auto-photos
 on:
-  push:
-    branches: [source]
-    paths: [news.py]   # new khabar pushed by the daily routine -> photo is added within minutes
-  schedule:
-    - cron: "30 7 * * *"   # 13:00 IST daily, after the 11:23 IST content routine
-    - cron: "5 * * * *"    # hourly catch-up, only until CATCHUP_UNTIL below (Unsplash demo limit: 50 req/hour, ~2 per photo)
+  # PAUSED 2026-12-06: Unsplash production review pending; API use must be non-automated and photos hotlinked.
+  # Re-enable the push and schedule triggers below only after the review result (see DAILY_LOG.md).
+  # push:
+  #   branches: [source]
+  #   paths: [news.py]
+  # schedule:
+  #   - cron: "30 7 * * *"
+  #   - cron: "5 * * * *"
   workflow_dispatch:
 permissions: {contents: write}
 concurrency: {group: auto-photos, cancel-in-progress: false}
