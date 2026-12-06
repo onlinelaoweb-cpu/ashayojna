@@ -120,3 +120,11 @@ BOOST["delhi-old-age-pension-yojana"]["en"].append(("Do SC/ST senior citizens ab
 BOOST.setdefault("maharashtra-mjpjay", {"hi": [], "en": []})
 BOOST["maharashtra-mjpjay"]["hi"].append(("सफ़ेद राशन कार्ड वालों को MJPJAY का लाभ मिलता है?", "हाँ, इस पेज पर दिए स्रोतों के अनुसार 1 जुलाई 2024 से सफ़ेद राशन कार्ड वाले परिवार भी शामिल हैं। इलाज के समय अस्पताल के आरोग्य मित्र से पहचान की जाँच कराएँ।"))
 BOOST["maharashtra-mjpjay"]["en"].append(("Are white ration card holders covered under MJPJAY?", "Yes, as per the sources on this page, white ration card families have been included since 1 July 2024. Get your eligibility verified by the Arogya Mitra at the hospital."))
+
+# 6 Dec 2026
+BOOST.setdefault("haryana-old-age-samman-allowance", {"hi": [], "en": []})
+BOOST["haryana-old-age-samman-allowance"]["hi"].append(("क्या प्रोविडेंट फ़ंड से आय या एन्युटी वाले को हरियाणा बुढ़ापा पेंशन मिलेगी?", "इस पेज पर दिए विभाग के नियम के अनुसार 'पेंशन' में प्रोविडेंट फ़ंड से आय और बैंक/बीमा कंपनी की एन्युटी भी गिनी जाती है, और पेंशन पाने वाले पात्र नहीं हैं। अपना मामला ज़िला कार्यालय से पक्का करें।"))
+BOOST["haryana-old-age-samman-allowance"]["en"].append(("Can someone with provident fund income or an annuity get the Haryana old age pension?", "As per the department rule on this page, 'pension' includes provident fund income and annuities from banks or insurers, and those receiving pension are excluded. Confirm your case with the district office."))
+BOOST.setdefault("ap-ntr-bharosa-pension", {"hi": [], "en": []})
+BOOST["ap-ntr-bharosa-pension"]["hi"].append(("NTR भरोसा में दिव्यांग पेंशन के लिए कौन सा प्रमाण पत्र चाहिए?", "इस पेज के अनुसार 40% या अधिक दिव्यांगता वाला SADAREM प्रमाण पत्र।"))
+BOOST["ap-ntr-bharosa-pension"]["en"].append(("Which certificate is needed for the NTR Bharosa disability pension?", "As per this page, a SADAREM certificate showing 40% or more disability."))

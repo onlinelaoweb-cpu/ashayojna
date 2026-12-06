@@ -349,3 +349,14 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Reason: Unsplash production review pending; API guidelines want non-automated use and hotlinked photo URLs (we self-host crops).
 - Daily routine: do NOT re-enable and do NOT call the Unsplash API. New khabar get the site's own make_images image; owner may send manual photos (Unsplash/Pexels website downloads) for the best 2-3 per week.
 - Revisit after the review result: approved -> hotlink fix then re-enable; rejected -> Pexels/manual only.
+
+## 2026-12-06 (routine)
+- NEW: 0. Jharkhand Savitribai Phule Kishori Samriddhi researched, not published: daughter limit and SECC condition conflict across sources, no 2026-27 official notice.
+- REFRESHED (5 + 1, verified 6 Dec; sources in each page note): haryana-old-age-samman-allowance (official dept page), ap-ntr-bharosa-pension (district page, G.O.43, SSP memo), himachal-sukh-samman-nidhi (income limit Rs 2 lakh, age 21-59 per reports; fate vs new scheme unconfirmed), delhi-lakhpati-bitiya-yojana (instalments corrected, 31 Dec 2026 per WCD page circular list; portal/Rules not opened), rajasthan-social-security-pension (private sources for age/income/verification), plus himachal-apna-parivar (now notified, 11 Dec). Also rbi-ombudsman guide updated to RB-IOS 2026 (RBI FAQ).
+- KHABAR (3): NSP 31 Dec (FormSarthi, Buddy4Study, CareerIndia; official list NOT read), Mahtari Vandan 34th (Amar Ujala, Patrika, Navbharat), Himachal Apna Parivar 11 Dec (Amar Ujala, Rozana Spokesman, Himachal Now).
+  Queries: 40 by subagent (PIB cabinet; EPFO; scholarship extensions; PM-KISAN; PMAY; Ayushman; LPG; ration e-KYC; Dec rule changes; recruitment; women instalments; Lok Adalat; NSP/AICTE; PMFBY; Ladki Bahin etc.).
+- GUIDE: free-credit-report-cibil-dispute-guide (RBI CIC Directions 2025, CIBIL, Equifax, Experian, RBI Ombudsman FAQ; cluster 2). CRIF High Mark steps could not be verified.
+- UPDATES (2): Himachal wheat insurance 15 Dec; Delhi Lok Adalat moved to 9 Jan 2027.
+- Part E: FAQs haryana-old-age, ap-ntr-bharosa; deadline 31 Dec NSP.
+- Dupcheck 233 items, 0 duplicates, 0 warnings. LASTMOD 2026-12-06, 564 pages, PROBLEMS 0.
+- Recheck: himachal pages after 11 Dec launch; NSP official list.

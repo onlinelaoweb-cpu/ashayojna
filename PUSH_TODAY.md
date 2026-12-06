@@ -1,8 +1,13 @@
-# Push drafts (khabar dated 2026-12-05)
+# Push drafts (khabar dated 2026-12-06)
 
 OneSignal dashboard > Messages > Push > New push > Audience: Subscribed Users. Max 1-2 pushes per day.
 
-## 💻 odisha-laptop-scheme-godabarisha-last-date-10-december-2026
-- Title: ओडिशा लैपटॉप योजना (₹30,000): आवेदन की तारीख़ 10 दिसंबर…
-- Message: OmmcomNews के अनुसार गोदावरीश विद्यार्थी प्रोत्साहन योजना में जिन पात्र छात्रों ने आवेदन नहीं किया, वे अब 10…
-- Launch URL: https://ashayojana.com/khabar/odisha-laptop-scheme-godabarisha-last-date-10-december-2026.html
+## 🎓 nsp-scholarships-last-date-extended-31-december-2026
+- Title: NSP छात्रवृत्ति: कई योजनाओं में आख़िरी तारीख़ 31 दिसंबर…
+- Message: रिपोर्टों के अनुसार नेशनल स्कॉलरशिप पोर्टल की कई केंद्रीय योजनाओं की तारीख़ 30 नवंबर से बढ़कर 31 दिसंबर 2026…
+- Launch URL: https://ashayojana.com/khabar/nsp-scholarships-last-date-extended-31-december-2026.html
+
+## 👩 chhattisgarh-mahtari-vandan-34th-instalment-5-december-2026
+- Title: महतारी वंदन योजना: 34वीं किस्त 5 दिसंबर को जारी
+- Message: रिपोर्टों के अनुसार करीब 67.42 लाख महिलाओं के खातों में लगभग ₹632 करोड़ भेजे गए; किस्त e-KYC पूरा करने वालों…
+- Launch URL: https://ashayojana.com/khabar/chhattisgarh-mahtari-vandan-34th-instalment-5-december-2026.html
