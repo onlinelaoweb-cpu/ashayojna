@@ -212,3 +212,8 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Auto-photos is paused (no Unsplash API). The owner downloads photos by hand from the Unsplash or Pexels WEBSITES and sends them in chat.
 - After adding khabar posts, send ONE push notification (exception to "push only on failure") wrapped in <routine_summary>: first sentence "Aaj ki khabar ke liye photo chahiye (optional)." then for each new khabar post: slug, Hindi/English title, one-line tagline, 2-3 English search keywords for Unsplash/Pexels (landscape photo, no clear faces, no logos or text), and the filename `photos/<slug>.jpg`. Put the same list in the final message and in SHARE_TODAY.md under a heading "Photo list".
 - Never fetch photos from any API. When the owner sends a photo: save it as `photos/<slug>.jpg`, run tools/apply_photos.py (crops to 1200x630), add a credit line in photos/CREDITS.md (source site, photographer if known), build, check, publish. Without a photo the site's make_images scene stays.
+
+## Part I - AdSense "Low-value content" fix (owner OK 2026-12-06, EVERY daily run until told otherwise)
+- AdSense status: Needs attention, Low-value content. Read ADSENSE_AUDIT.md. In Part B, take the 5 pages from its "30 weakest" list first (tick them off in DAILY_LOG.md), using only verified facts.
+- Khabar posts: 350+ words with "kya matlab hai aapke liye"; no short rewrites. Prefer 1-2 strong posts over 3 thin ones.
+- Do not add new thin pages. Never request AdSense review; owner decides after 3-4 weeks.

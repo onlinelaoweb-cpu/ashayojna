@@ -364,3 +364,6 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-06 more owner photos: ayushman-card-download-guide (Fotos), bank-kyc-update-guide (Zoshua Colah, SBI logo building), up-voter-enrolment khabar (Vishnu Vasu). US passport photo not used (spare).
 - passport-renewal-reissue-online-guide: Sourav Debnath tSOz_Hg2pgc (Indian passport, owner-supplied 6 Dec). Spare unused: Miquel Parera 41J9-JTIP-c (HSBC/Citi night, foreign bank logos) in photos/spare/.
 - bank-kyc-update-guide photo replaced: rupee symbol monument (Zoshua Colah 7ETLZqHyNpE, owner-supplied 6 Dec); old SBI-logo photo moved to photos/spare/.
+
+## 2026-12-06 AdSense audit
+- AdSense: Needs attention (Low-value content). Audit written to ADSENSE_AUDIT.md; AGENT.md Part I makes the daily routine fix the 30 weakest pages first, 5 per day.
