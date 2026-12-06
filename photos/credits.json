@@ -1388,5 +1388,12 @@
   "id": "wzB2ExR-J6A",
   "query": "owner-supplied",
   "out": "img/news-"
+ },
+ "passport-renewal-reissue-online-guide": {
+  "name": "Sourav Debnath",
+  "link": "https://unsplash.com/photos/tSOz_Hg2pgc",
+  "id": "tSOz_Hg2pgc",
+  "query": "owner-supplied",
+  "out": "img/guide-"
  }
 }
