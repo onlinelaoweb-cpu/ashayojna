@@ -367,3 +367,6 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 
 ## 2026-12-06 AdSense audit
 - AdSense: Needs attention (Low-value content). Audit written to ADSENSE_AUDIT.md; AGENT.md Part I makes the daily routine fix the 30 weakest pages first, 5 per day.
+
+## 2026-12-06 Search Console export read
+- Summary in AGENT.md Part I addendum (clicks ramp, top opportunity pages, query clusters). AdSense still Needs attention (low-value content), ads.txt Authorised.

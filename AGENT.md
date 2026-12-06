@@ -217,3 +217,10 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - AdSense status: Needs attention, Low-value content. Read ADSENSE_AUDIT.md. In Part B, take the 5 pages from its "30 weakest" list first (tick them off in DAILY_LOG.md), using only verified facts.
 - Khabar posts: 350+ words with "kya matlab hai aapke liye"; no short rewrites. Prefer 1-2 strong posts over 3 thin ones.
 - Do not add new thin pages. Never request AdSense review; owner decides after 3-4 weeks.
+
+## Part I addendum - Search Console data 2026-12-06 (owner export, 3 months to 4 Dec)
+- Growth: 0 clicks on 19 Nov -> 51 on 30 Nov, then 32-42 a day; 243 clicks, ~26k impressions, average position ~9.5. India 239 clicks, mobile 76%.
+- Biggest impression/low-click pages (improve with verified facts, answer the query in the first lines; titles of 1-3 were already changed 4-5 Dec, do not rewrite again before the 14 Dec re-check): en/guides/nsp-otr-scholarship-status-guide (4,025 imp, 1 click), yojana/uttarakhand-nanda-gaura (2,239 imp, 0.45% CTR, many spellings), guides/birth-certificate-online-guide (650 imp, 0.46%), en/yojana/karnataka-yuva-nidhi (641 imp), en/guides/pm-kisan-ekyc-guide (405 imp, 0 clicks), guides/learner-driving-licence-online-guide (272 imp).
+- Query clusters worth a FAQ or tip (only with verified facts): "pm kisan csc / kyc csc login" (many variants), "birth certificate kitne din me banta hai" (dozens of variants), "karnataka ration card ekyc last date", "tnahschemes.gov.in", "sarathi parivahan state selection", "form 8 voter id correction".
+- Ignore junk queries (pasted SMS texts, single words like yes/ho/up).
+- AdSense (6 Dec): status Needs attention - Low-value content; ads.txt Authorised. Traffic growth helps the "user interest" signal; the content fixes in this part still come first.
