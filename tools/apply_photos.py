@@ -5,7 +5,7 @@ from PIL import Image, ImageFilter, ImageEnhance
 CROPS = {
  "passport-renewal-reissue-online-guide": (0, .20, 1.0),
  "ayushman-card-download-guide": (0, .03, 1.0),
- "bank-kyc-update-guide": (0, .17, 1.0),
+ "bank-kyc-update-guide": (0, .08, 1.0),
  "up-voter-enrolment-special-drive-ssr-2027": (0, .05, 1.0),
  "himachal-apna-parivar-sukhi-parivar-starts-11-december-2026": (0, .50, 1.0),
  "free-credit-report-cibil-dispute-guide": (0, .30, 1.0),
