@@ -3,6 +3,10 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance
 CROPS = {
+ "himachal-apna-parivar-sukhi-parivar-starts-11-december-2026": (0, .50, 1.0),
+ "free-credit-report-cibil-dispute-guide": (0, .30, 1.0),
+ "nsp-scholarships-last-date-extended-31-december-2026": (0, .12, 1.0),
+ "chhattisgarh-mahtari-vandan-34th-instalment-5-december-2026": (0, .08, 1.0),
  "pm-jay-public-hospital-packages-proposal": (0, .45, 1.0),
  "jeevan-pramaan-life-certificate-30-november-2026": (0, .09, 1.0),
  "bihar-pmfby-rabi-2026-27-applications": (0, .12, 1.0),

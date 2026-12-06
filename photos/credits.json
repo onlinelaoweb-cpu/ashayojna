@@ -1339,5 +1339,33 @@
   "id": "5lw6CLBZlCg",
   "query": "indian rupee banknotes",
   "out": "img/guide-"
+ },
+ "nsp-scholarships-last-date-extended-31-december-2026": {
+  "name": "Swastik Arora",
+  "link": "https://unsplash.com/photos/TcKmus54ij0",
+  "id": "TcKmus54ij0",
+  "query": "owner-supplied",
+  "out": "img/news-"
+ },
+ "chhattisgarh-mahtari-vandan-34th-instalment-5-december-2026": {
+  "name": "Wietse Jongsma",
+  "link": "https://unsplash.com/photos/e7xzcIU8SSk",
+  "id": "e7xzcIU8SSk",
+  "query": "owner-supplied",
+  "out": "img/news-"
+ },
+ "himachal-apna-parivar-sukhi-parivar-starts-11-december-2026": {
+  "name": "Sahil Yadav",
+  "link": "https://unsplash.com/photos/uV7UxLPnruU",
+  "id": "uV7UxLPnruU",
+  "query": "owner-supplied",
+  "out": "img/news-"
+ },
+ "free-credit-report-cibil-dispute-guide": {
+  "name": "Avinash Kumar",
+  "link": "https://unsplash.com/photos/FPer9_79vSc",
+  "id": "FPer9_79vSc",
+  "query": "owner-supplied",
+  "out": "img/guide-"
  }
 }

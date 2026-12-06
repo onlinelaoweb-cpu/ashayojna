@@ -6,3 +6,4 @@ Photos from Pexels (free licence, attribution not required; credits kept for ref
 - stand-up-india-extended-2031: Chandi Saha (pexels 18977427)
 - pm-surya-ghar-50-lakh-installations: Nadeem Jafar (pexels 6158868)
 - pm-surya-ghar-archiving-inactive-applications-30-november-2026: Yuma Solar (unsplash 1WDIkQumWtA, owner-supplied)
+- Unsplash, owner-supplied 6 Dec 2026 (downloaded by hand from unsplash.com): nsp-scholarships-last-date-extended-31-december-2026 (Swastik Arora, TcKmus54ij0); chhattisgarh-mahtari-vandan-34th-instalment-5-december-2026 (Wietse Jongsma, e7xzcIU8SSk); himachal-apna-parivar-sukhi-parivar-starts-11-december-2026 (Sahil Yadav, uV7UxLPnruU); guide free-credit-report-cibil-dispute-guide (Avinash Kumar, FPer9_79vSc). Spare, unused, in photos/spare/: Ravi Sharma X7IqxpclN6Q (bookshop), Mohit Mathers QxfJPdORKf4 (hill building).
