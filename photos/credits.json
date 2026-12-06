@@ -1367,5 +1367,26 @@
   "id": "FPer9_79vSc",
   "query": "owner-supplied",
   "out": "img/guide-"
+ },
+ "ayushman-card-download-guide": {
+  "name": "Fotos",
+  "link": "https://unsplash.com/photos/H9lg5Noj660",
+  "id": "H9lg5Noj660",
+  "query": "owner-supplied",
+  "out": "img/guide-"
+ },
+ "bank-kyc-update-guide": {
+  "name": "Zoshua Colah",
+  "link": "https://unsplash.com/photos/sNgCLMYNS9A",
+  "id": "sNgCLMYNS9A",
+  "query": "owner-supplied",
+  "out": "img/guide-"
+ },
+ "up-voter-enrolment-special-drive-ssr-2027": {
+  "name": "Vishnu Vasu",
+  "link": "https://unsplash.com/photos/wzB2ExR-J6A",
+  "id": "wzB2ExR-J6A",
+  "query": "owner-supplied",
+  "out": "img/news-"
  }
 }

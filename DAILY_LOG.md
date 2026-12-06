@@ -361,3 +361,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 233 items, 0 duplicates, 0 warnings. LASTMOD 2026-12-06, 564 pages, PROBLEMS 0.
 - Recheck: himachal pages after 11 Dec launch; NSP official list.
 - 2026-12-06 owner photos (Unsplash, by hand): NSP khabar (Swastik Arora), Mahtari 34th khabar (Wietse Jongsma), Himachal Apna Parivar khabar (Sahil Yadav), free-credit-report guide (Avinash Kumar); credits in photos/credits.json + CREDITS.md. Spare unused: photos/spare/ (Ravi Sharma bookshop, Mohit Mathers hill building).
+- 2026-12-06 more owner photos: ayushman-card-download-guide (Fotos), bank-kyc-update-guide (Zoshua Colah, SBI logo building), up-voter-enrolment khabar (Vishnu Vasu). US passport photo not used (spare).

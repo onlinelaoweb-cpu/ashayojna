@@ -3,6 +3,9 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance
 CROPS = {
+ "ayushman-card-download-guide": (0, .03, 1.0),
+ "bank-kyc-update-guide": (0, .17, 1.0),
+ "up-voter-enrolment-special-drive-ssr-2027": (0, .05, 1.0),
  "himachal-apna-parivar-sukhi-parivar-starts-11-december-2026": (0, .50, 1.0),
  "free-credit-report-cibil-dispute-guide": (0, .30, 1.0),
  "nsp-scholarships-last-date-extended-31-december-2026": (0, .12, 1.0),
