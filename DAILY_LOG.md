@@ -370,3 +370,21 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 
 ## 2026-12-06 Search Console export read
 - Summary in AGENT.md Part I addendum (clicks ramp, top opportunity pages, query clusters). AdSense still Needs attention (low-value content), ads.txt Authorised.
+
+## 2026-12-06 Weekly health and growth check (routine, Sunday)
+- Build/check on source: build.py 564 pages, sitemap 564 urls, check.py PROBLEMS: 0. origin/main = ec136db (2026-12-06 10:15 IST, "Bank KYC guide: rupee symbol photo"); today's routine log has no hash line, so no mismatch found.
+- LIVE SITE CHECK NOT DONE: shell has no route to ashayojana.com (curl fails) and WebFetch refused every URL (PROVENANCE_REQUIRED, permission prompt unanswered in unattended run). Home, sitemap, robots, ads.txt and 5 pages (hi: haryana-lado-lakshmi-yojana, telangana-gruha-jyothi, central-pm-e-drive; en: pm-fasal-bima-yojana, meghalaya-mhis) are UNVERIFIED live. Nothing assumed OK.
+- LINK ROT NOT DONE (rotation week 2, pages 16-30 of 151 alphabetical: bihar-samajik-suraksha-pension-yojana .. central-pm-viksit-bharat-rozgar-yojana). Only pmkisan.gov.in loaded (stored copy, 23rd instalment text, may be stale). Nothing counted broken. NEXT RUN: repeat pages 16-30 (same list), then 31-45.
+- NEWS WATCH: 4 searches (PM-KISAN 25th, Ladki Bahin Dec, Ladli Behna 43rd, Gruha Lakshmi/Mahalakshmi/Ayushman). Only titles/snippets readable, no page opened. Nothing found that proves an existing page wrong: PM-KISAN 24th (30 Oct) still the latest, 25th only 'expected'; Ladli Behna search shows no 43rd date yet; Ladki Bahin results were mostly 2025. No page edited, nothing published to main.
+- Next week priority list (candidates NOT yet on site; each source is a search result, title only, NOT opened - open and verify with a 2nd source before writing; see AGENT.md rules):
+  1. Uttarakhand Baini-Bhuli Yojana (Rs 20,000 in 2 instalments to ~5.23 lakh rural women, first instalment reported for December) - https://www.newkerala.com/news/a/uttarakhand-govt-launch-baini-bhuli-yojana-december-523-lakh-911.htm (also theprint.in/india/dhami-announces-financial-aid-for-over-5-lakh-women-under-baini-bhuli-scheme/3101591/)
+  2. Central NSAP expansion: Cabinet Rs 53,428 cr social assistance programme incl. disability pension eligibility (check IGNDPS page; ignoaps page exists) - https://newsonair.gov.in/cabinet-approves-53428-crore-rupees-for-social-security-net/
+  3. Jharkhand Mahila Kisan Khushali Yojana - https://www.govtschemes.in/jharkhand-mahila-kisan-khushali-yojana
+  4. Chhattisgarh Post Matric Scholarship (SC/ST), last-date page - https://www.indiascholarships.in/scholarships/chhattisgarh-post-matric-scholarship-sc/last-date
+  5. UP Post Matric (outside state) scholarship - https://www.indiascholarships.in/scholarships/up-post-matric-outside-state-general-sc-st/last-date
+  6. Uttarakhand State Merit Scholarship - https://www.indiascholarships.in/scholarships/uttarakhand-state-merit-scholarship/last-date
+  7. MP Mukhyamantri Divyang Shiksha Protsahan Yojana - https://www.govtschemes.in/madhya-pradesh-mukhyamantri-divyang-shiksha-protsahan-yojana
+  8. Delhi Mukhyamantri Digital Education Scheme (laptops/tablets) - https://www.govtschemes.in/delhi-mukhyamantri-digital-education-scheme
+  9. Meghalaya Free Laptop Scheme - https://www.govtschemes.in/meghalaya-free-laptop-scheme
+  10. UP Rani Laxmi Bai Scooty Yojana - https://www.govtschemes.in/uttar-pradesh-rani-laxmi-bai-scooty-yojana?page=2
+  Warning: 'AICTE Free Laptop Yojana 2026' is a viral claim; do not publish without an official AICTE/PIB source. Aggregator sources only so far for 3-10: treat as weak, prefer official dept page.
