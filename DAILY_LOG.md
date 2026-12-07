@@ -404,3 +404,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 240 items, 0 duplicates, 0 warnings. 572 pages, PROBLEMS 0. LASTMOD 2026-12-07.
 - Published main 70cb330 (remote hash confirmed). Share posts in SHARE_TODAY.md, PUSH_TODAY.md written.
 - 2026-12-07 owner photos (Unsplash, by hand): divyang pension khabar (Puru Raj), UP sugarcane khabar (Ashwini Chaudhary), central-pm-janman (Wietse Jongsma); credits in photos/credits.json + CREDITS.md. Build/check PROBLEMS 0.
+- 2026-12-08 owner Search Console export (to 5 Dec) summarised in AGENT.md 'Part I addendum 2': 305 clicks, 30,122 imp, best-performing page types and 6 Part B/E picks.

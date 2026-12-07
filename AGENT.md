@@ -224,3 +224,17 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Query clusters worth a FAQ or tip (only with verified facts): "pm kisan csc / kyc csc login" (many variants), "birth certificate kitne din me banta hai" (dozens of variants), "karnataka ration card ekyc last date", "tnahschemes.gov.in", "sarathi parivahan state selection", "form 8 voter id correction".
 - Ignore junk queries (pasted SMS texts, single words like yes/ho/up).
 - AdSense (6 Dec): status Needs attention - Low-value content; ads.txt Authorised. Traffic growth helps the "user interest" signal; the content fixes in this part still come first.
+
+## Part I addendum 2 - Search Console export 2026-12-08 (owner, 3 months to 5 Dec; Web only)
+- Totals: 305 clicks, 30,122 impressions, CTR ~1%, avg position ~9-10; India 299 clicks; mobile 242 / desktop 62. 19 Nov 0 clicks -> 30 Nov 51 clicks (5,647 imp) -> 32-42/day -> 5 Dec record 62 clicks (CTR 1.56%).
+- What wins: dated Taaza Khabar with a deadline (TN free cow-goat 17 Dec: 20 clicks; Maharashtra rabi crop insurance 15 Dec: 20 clicks, pos 4; CTR 2-5%). Keep posting verified, dated khabar; guides get lower CTR.
+- Do NOT change titles again before the 14 Dec re-check: nsp-otr guide (en 4,324 imp / 3 clicks, query 'nsp otr' 3,099 imp), karnataka-yuva-nidhi en (692 imp / 1 click); both titles changed 5 Dec, effect not yet in this data.
+- Part B/E picks (verified facts only, answer the query in the first lines or FAQ):
+  1. uttarakhand-nanda-gaura hi: 2,291 imp, 10 clicks; spelling variants gaura/gora/gauri/nanda devi/kanya dhan -> FAQ/first-line wording ('Nanda Gaura Devi Kanya Dhan, also written Gaura/Gora Devi').
+  2. birth-certificate-online-guide: 40+ 'kitne din me banta hai' variants (hi 767 imp, 3 clicks, pos 6.8) -> put the verified time answer first; do not invent days, hedge by state.
+  3. central-vb-g-ram-g (hi 421 imp, 16 clicks; en 36 imp): add spelling variants (vb ji ram ji, bb ji ram ji, v ram ji, 'VB-G RAM G') in FAQ/intro; en page needs a stronger first line.
+  4. pm-kisan-ekyc-guide en: 454 imp, 0 clicks, pos 11.5 (queries 'pm kisan kyc csc login'); only verified steps.
+  5. tamil-nadu animal husbandry/free cow-goat: queries 'tnahschemes tn gov in' (73 imp, 5 clicks), 'free goat scheme tamilnadu apply online'; link/steps only if the portal is read.
+  6. maharashtra crop insurance last date queries (pos 2-3): refresh the khabar when dates change.
+- Ignore: pasted SMS texts (Chirayu, PMSBY), 'yes', 'ho', 'up', acronym queries at position 60-90 (pmjjby, pmvvy, pmsby).
+- Next export check: 14 Dec (title changes of 4-5 Dec) and every Monday.
