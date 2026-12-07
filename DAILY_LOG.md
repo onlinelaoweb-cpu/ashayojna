@@ -402,3 +402,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - GUIDE (cluster 2, Mudra): mudra-loan-apply-steps-guide (mudra.org.in home + FAQ; category amounts from private sites, hedged; portal name conflict flagged). Dropped Stand-Up India, e-challan, Aadhaar lock, FASTag, Form 8 (portals unreadable).
 - Part E: FAQs added to seo_boost for the 5 refreshed pages. Part A/B rule: 30-weakest list ticked: uttarakhand-atal-ayushman, nagaland-cmhis, tripura-social-pension, mizoram-health-care, kvp-kisan-vikas-patra.
 - Dupcheck 240 items, 0 duplicates, 0 warnings. 572 pages, PROBLEMS 0. LASTMOD 2026-12-07.
+- Published main 70cb330 (remote hash confirmed). Share posts in SHARE_TODAY.md, PUSH_TODAY.md written.
