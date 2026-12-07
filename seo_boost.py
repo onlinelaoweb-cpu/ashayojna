@@ -128,3 +128,36 @@ BOOST["haryana-old-age-samman-allowance"]["en"].append(("Can someone with provid
 BOOST.setdefault("ap-ntr-bharosa-pension", {"hi": [], "en": []})
 BOOST["ap-ntr-bharosa-pension"]["hi"].append(("NTR भरोसा में दिव्यांग पेंशन के लिए कौन सा प्रमाण पत्र चाहिए?", "इस पेज के अनुसार 40% या अधिक दिव्यांगता वाला SADAREM प्रमाण पत्र।"))
 BOOST["ap-ntr-bharosa-pension"]["en"].append(("Which certificate is needed for the NTR Bharosa disability pension?", "As per this page, a SADAREM certificate showing 40% or more disability."))
+
+# ---- 7 Dec 2026 FAQs ----
+
+FAQ1 = {
+ "uttarakhand-atal-ayushman": {
+  "hi": [("अटल आयुष्मान कार्ड से कितना इलाज मुफ़्त है और क्या राज्य के बाहर भी चलता है?", "राज्य स्वास्थ्य प्राधिकरण के पेज के अनुसार पात्र परिवार को सालाना ₹5 लाख तक कैशलेस इलाज (फ़ैमिली फ़्लोटर) मिलता है, पहले से मौजूद बीमारियाँ पहले दिन से कवर हैं और देश भर के सरकारी या सूचीबद्ध निजी अस्पताल में इलाज हो सकता है। कार्ड बनाने की मौजूदा प्रक्रिया और हेल्पलाइन हम आधिकारिक रूप से पक्की नहीं कर सके।")],
+  "en": [("How much treatment is free on the Atal Ayushman card and does it work outside the state?", "As per the State Health Authority's page an eligible family gets cashless treatment up to ₹5 lakh a year (family floater), pre-existing conditions are covered from day one and treatment is possible at any public or listed private hospital in the country. We could not officially confirm the current card-making process or a helpline.")]},
+ "nagaland-cmhis": {
+  "hi": [("नागालैंड CMHIS में ₹5 लाख और ₹20 लाख का कवर किसे मिलता है?", "सामान्य (GEN) परिवार, यानी निवासी परिवार जो PM-JAY या अन्य सरकारी बीमा में नहीं हैं, को सालाना ₹5 लाख तक; सरकारी कर्मचारी, पेंशनर और उनके आश्रित (EP) को ₹20 लाख तक। 31 अक्तूबर 2026 के आदेश से GEN में आपात मंज़ूरी बंद हो गई है (ईस्टमोजो, 4 नवंबर 2026)।")],
+  "en": [("Who gets the ₹5 lakh and ₹20 lakh cover under Nagaland CMHIS?", "General (GEN) families, meaning resident families not in PM-JAY or another public insurance, get up to ₹5 lakh a year; government employees, pensioners and their dependents (EP) get up to ₹20 lakh. An order of 31 October 2026 ended emergency approval for GEN (EastMojo, 4 Nov 2026).")]},
+ "tripura-social-pension": {
+  "hi": [("त्रिपुरा में वृद्धावस्था, विधवा और दिव्यांग पेंशन कितनी है?", "रिपोर्टों के अनुसार सामाजिक पेंशन ₹2,000 महीना है (सितंबर 2022 से)। अगस्त 2025 में कैबिनेट ने 60% या ज़्यादा दिव्यांगता पर ₹5,000 को मंज़ूरी दी, पर लागू होने की तारीख़ हमें नहीं मिली। आवेदन CDPO कार्यालय में ऑफ़लाइन होता है और आधिकारिक साइट हम खोल नहीं सके।")],
+  "en": [("How much is the old-age, widow and disability pension in Tripura?", "As per reports the social pension is ₹2,000 a month (since September 2022). In August 2025 the cabinet approved ₹5,000 for 60% or more disability, but we found no effective date. Applications are offline at the CDPO office and we could not open the official site.")]},
+}
+
+
+FAQ2 = {
+ "mizoram-health-care": {
+  "hi": [("मिज़ोरम यूनिवर्सल हेल्थ केयर स्कीम (MUHCS) क्या है और इसमें कितना कवर है?", "MUHCS मिज़ोरम सरकार की स्वास्थ्य योजना है, जिसे मिज़ोरम राज्य स्वास्थ्य देखभाल सोसाइटी चलाती है। स्वास्थ्य मंत्री के 19 फ़रवरी 2026 के बयान (इंडिया टुडे NE) के अनुसार इसमें प्रति परिवार साल में ₹5 लाख तक कैशलेस इलाज मिलता है; PM-JAY परिवार बिना अतिरिक्त अंशदान के शामिल हैं और बाकी निवासी ₹2,500 से ₹10,000 सालाना प्रीमियम देते हैं।"),
+         ("मिज़ोरम में आयुष्मान भारत कार्ड और MUHCS में क्या फ़र्क है?", "रिपोर्टों के अनुसार MUHCS PM-JAY से जुड़ी है। PM-JAY (गोल्डन कार्ड) परिवार राष्ट्रीय स्वास्थ्य प्राधिकरण के डेटा से अपने-आप शामिल हैं और कोई अंशदान नहीं देते; बाकी निवासी प्रीमियम देकर नामांकन कराते हैं।")],
+  "en": [("What is the Mizoram Universal Health Care Scheme (MUHCS) and how much cover does it give?", "MUHCS is the Mizoram government's health scheme, run by the Mizoram State Health Care Society. As per the Health Minister's 19 February 2026 statement (India Today NE), it gives up to ₹5 lakh a year cashless per family; PM-JAY families are included with no extra contribution and other residents pay ₹2,500 to ₹10,000 a year."),
+         ("What is the difference between the Ayushman Bharat card and MUHCS in Mizoram?", "Reports say MUHCS is aligned with PM-JAY. PM-JAY (Golden Card) families are included automatically from National Health Authority data and pay nothing; other residents enrol by paying a premium.")]},
+ "kvp-kisan-vikas-patra": {
+  "hi": [("KVP का लॉक-इन कितना है? क्या 30 महीने से पहले पैसा निकल सकता है?", "डाक विभाग की सूची में KVP की समय से पहले निकासी '2 साल 6 महीने के बाद' लिखी है, यानी 30 महीने का लॉक-इन। उससे पहले निकासी केवल मृत्यु, अदालत के आदेश या पात्र गिरवीदार की ज़ब्ती जैसे मामलों में बताई जाती है; डाकघर से पक्का करें।"),
+         ("KVP 7.5% पर कितने महीने में दोगुना होता है?", "अक्टूबर–दिसंबर 2026 तिमाही में KVP पर 7.5% सालाना दर है और रिपोर्टों (वित्त मंत्रालय की अधिसूचना के हवाले से) के अनुसार रकम 115 महीने यानी 9 साल 7 महीने में दोगुनी होती है। दर बदली तो नए प्रमाणपत्रों की अवधि बदल सकती है।")],
+  "en": [("What is the KVP lock-in? Can money be withdrawn before 30 months?", "India Post's list gives KVP premature encashment as 'after 2 years 6 months', i.e. a 30-month lock-in. Before that, encashment is reported only on death, a court order or forfeiture by an eligible pledgee; confirm with the post office."),
+         ("In how many months does KVP double at 7.5%?", "KVP carries 7.5% a year for Oct-Dec 2026 and, as per reports citing the Finance Ministry notification, the money doubles in 115 months, i.e. 9 years 7 months. If the rate changes, the period for new certificates can change.")]},
+}
+
+for _F in (FAQ1, FAQ2):
+    for _k, _v in _F.items():
+        _b = BOOST.setdefault(_k, {"hi": [], "en": []})
+        _b["hi"] += _v["hi"]; _b["en"] += _v["en"]

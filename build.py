@@ -29,7 +29,7 @@ SEO_TITLES = {
  "pm-matru-vandana-yojana": {"hi": "मातृ वंदना योजना (PMMVY): ₹5,000 दो किस्तों में – पात्रता व आवेदन", "en": "PM Matru Vandana Yojana (PMMVY): ₹5,000 in 2 Instalments – Apply"},
  "up-samuhik-vivah-yojana": {"hi": "यूपी मुख्यमंत्री सामूहिक विवाह योजना – पात्रता व आवेदन", "en": "UP Mukhyamantri Samuhik Vivah Yojana: Eligibility & Apply"},
 }
-LASTMOD = "2026-12-06"
+LASTMOD = "2026-12-07"
 PUBLISHER = {"@type":"Organization","name":"Asha Yojana","url":SITE_URL,"logo":{"@type":"ImageObject","url":SITE_URL+"/img/icon-512.png","width":512,"height":512}}
 OUT = "site"
 e = html.escape

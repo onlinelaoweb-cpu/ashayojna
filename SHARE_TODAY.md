@@ -1,19 +1,18 @@
-1) 🎓 NSP scholarship: kai yojanaon ki date 31 Dec
-Reports ke mutabik kai central scholarships ki last date 31 December 2026 dikh rahi hai, par sabki nahi. Portal par apni date check karein.
-https://ashayojana.com/khabar/nsp-scholarships-last-date-extended-31-december-2026.html
+1) ♿ UP: divyang pension ₹1,500, kusht pension ₹3,000
+3 Dec ko CM ne ghoshna ki. Kab se milega aur GO abhi confirm nahi hua, order ka intezaar karein.
+https://ashayojana.com/khabar/up-divyang-leprosy-pension-rs-1500-rs-3000-announced-3-december-2026.html
 Aur yojanayein: https://ashayojana.com
 
-2) 🎀 Delhi Lakhpati Bitiya: 31 Dec last date
-WCD site par date 31 December 2026 tak badhane ka circular hai. Income limit ₹1.20 lakh saalana.
-https://ashayojana.com/yojana/delhi-lakhpati-bitiya-yojana.html
+2) 🌾 UP: ganne ka bhav badha, ageti ₹450/quintal
+Ageti ₹400 se ₹450, samanya ₹390 se ₹430, anupyukt ₹355 se ₹380. Lagu hone ki tareekh reports me nahi.
+https://ashayojana.com/khabar/up-sugarcane-price-hike-rs-450-430-380-3-december-2026.html
 Aur yojanayein: https://ashayojana.com
 
-3) 🏔️ Himachal: ₹1,500 wali nayi yojana 11 Dec se
-Reports ke mutabik verified patra parivaron ki 18-59 saal ki mahilaon ko ₹1,500 mahina aur 300 unit tak bijli.
-https://ashayojana.com/khabar/himachal-apna-parivar-sukhi-parivar-starts-11-december-2026.html
+3) 🏡 PM-JANMAN: 75 PVTG parivaron ke liye ghar, sadak, swasthya
+Janjatiya Karya Mantralaya ka mission. Awas ₹2 lakh se (suvidhaon ke saath ₹2.39 lakh). Block/zila tribal office se poochhein.
+https://ashayojana.com/yojana/central-pm-janman.html
 Aur yojanayein: https://ashayojana.com
 
 ## Photo list (optional; Unsplash/Pexels website se, landscape, no clear faces/logos/text)
-- nsp-scholarships-last-date-extended-31-december-2026 | NSP scholarship 31 Dec | "Apni yojana ki date check karein" | search: student study desk, books laptop, library books | photos/nsp-scholarships-last-date-extended-31-december-2026.jpg
-- chhattisgarh-mahtari-vandan-34th-instalment-5-december-2026 | Mahtari Vandan 34vi kist | "e-KYC walon ko kist" | search: indian rupee notes, hands mobile phone saree, village india house | photos/chhattisgarh-mahtari-vandan-34th-instalment-5-december-2026.jpg
-- himachal-apna-parivar-sukhi-parivar-starts-11-december-2026 | Himachal Apna Parivar 11 Dec se | "₹1,500 aur 300 unit" | search: himachal village, mountain houses india, shimla hills homes | photos/himachal-apna-parivar-sukhi-parivar-starts-11-december-2026.jpg
+- up-divyang-leprosy-pension-rs-1500-rs-3000-announced-3-december-2026 | UP divyang pension ₹1,500 | "Order ka intezaar" | search: wheelchair accessibility ramp, disability support | photos/up-divyang-leprosy-pension-rs-1500-rs-3000-announced-3-december-2026.jpg
+- up-sugarcane-price-hike-rs-450-430-380-3-december-2026 | UP ganna bhav badha | "Ageti ₹450" | search: sugarcane field, sugarcane harvest India | photos/up-sugarcane-price-hike-rs-450-430-380-3-december-2026.jpg
