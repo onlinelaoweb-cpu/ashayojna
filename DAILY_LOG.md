@@ -403,3 +403,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs added to seo_boost for the 5 refreshed pages. Part A/B rule: 30-weakest list ticked: uttarakhand-atal-ayushman, nagaland-cmhis, tripura-social-pension, mizoram-health-care, kvp-kisan-vikas-patra.
 - Dupcheck 240 items, 0 duplicates, 0 warnings. 572 pages, PROBLEMS 0. LASTMOD 2026-12-07.
 - Published main 70cb330 (remote hash confirmed). Share posts in SHARE_TODAY.md, PUSH_TODAY.md written.
+- 2026-12-07 owner photos (Unsplash, by hand): divyang pension khabar (Puru Raj), UP sugarcane khabar (Ashwini Chaudhary), central-pm-janman (Wietse Jongsma); credits in photos/credits.json + CREDITS.md. Build/check PROBLEMS 0.

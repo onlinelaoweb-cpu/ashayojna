@@ -1395,5 +1395,26 @@
   "id": "tSOz_Hg2pgc",
   "query": "owner-supplied",
   "out": "img/guide-"
+ },
+ "up-divyang-leprosy-pension-rs-1500-rs-3000-announced-3-december-2026": {
+  "name": "Puru Raj",
+  "link": "https://unsplash.com/photos/mSMyrI-iJYg",
+  "id": "mSMyrI-iJYg",
+  "query": "wheelchair accessibility ramp",
+  "out": "img/news-"
+ },
+ "up-sugarcane-price-hike-rs-450-430-380-3-december-2026": {
+  "name": "Ashwini Chaudhary (Monty)",
+  "link": "https://unsplash.com/photos/egeN7GYoONs",
+  "id": "egeN7GYoONs",
+  "query": "sugarcane field",
+  "out": "img/news-"
+ },
+ "central-pm-janman": {
+  "name": "Wietse Jongsma",
+  "link": "https://unsplash.com/photos/oTiCiMY9YDg",
+  "id": "oTiCiMY9YDg",
+  "query": "rural village houses India",
+  "out": "img/"
  }
 }
