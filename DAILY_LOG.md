@@ -405,3 +405,15 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Published main 70cb330 (remote hash confirmed). Share posts in SHARE_TODAY.md, PUSH_TODAY.md written.
 - 2026-12-07 owner photos (Unsplash, by hand): divyang pension khabar (Puru Raj), UP sugarcane khabar (Ashwini Chaudhary), central-pm-janman (Wietse Jongsma); credits in photos/credits.json + CREDITS.md. Build/check PROBLEMS 0.
 - 2026-12-08 owner Search Console export (to 5 Dec) summarised in AGENT.md 'Part I addendum 2': 305 clicks, 30,122 imp, best-performing page types and 6 Part B/E picks.
+
+## 2026-12-08 (routine)
+- NEW (1): central-pm-divyangjan-pension (PIB backgrounder 22 Oct 2026, Business Standard 14 Oct). Unconfirmed: guideline date, state top-ups, online apply. Rename note added to IGNOAPS and NFBS pages (not a full re-verify).
+- REFRESHED (5, verified 8 Dec; sources in each page note): nsc-national-savings-certificate, rajasthan-shri-annapurna-rasoi-yojana (unofficial toll-free removed), gujarat-ma-yojana-pmjay (official state portal unread; income limits from private sites), mp-samajik-suraksha-pension-yojana (Rs 1,200 is only a proposal), central-vb-g-ram-g (PIB FAQ, spelling variants). 30-weakest ticked: nsc, rajasthan-annapurna, gujarat-ma, mp-pension.
+- CORRECTION: birth + death certificate guides updated for Amendment Act 2026 late-registration rules (in force 1 Oct 2026 per AIR; commencement gazette not seen). Birth guide title/intro now answers 'kitne din' (7 days after registration, s.12 India Code). CRS FAQ not re-read today.
+- KHABAR (2): karnataka-ration-card-ekyc-extended-15-december-2026 (Vishwavani, Pratidhvani, JustKannada; no circular seen; old 30 Nov post + ration guide updated), rajasthan-rabi-crop-insurance-31-december-2026 (Rural Voice, Gaon Junction, Pratahkal). Held: Rajasthan pension verification 31 Dec (only Patrika), Bihar cluster horticulture 31 Dec (possible tomorrow), Ladli Behna 43rd (no date).
+  Queries (31, subagent): state scheme last dates Dec 2026 (en/hi/mr/ta); scholarship extensions; Ladli Behna 43rd; Karnataka e-KYC (en/kn); PM-KISAN; women instalments; pension verification; PMAY; PMFBY rabi; training/loan windows; UP scholarship; Bihar horticulture; LPG/Aadhaar/PIB deadlines.
+- GUIDE (cluster 3): apaar-id-student-guide (apaar.education.gov.in + FAQs, Supreme Court order 20 Jul 2026, MediaNama, CareerIndia). Consent-form PDFs not read; fee not stated officially.
+- UPDATES (3): SIM binding from 1 Jan 2027; post office SB-CIF/SB-AOF forms from 1 Apr 2027; BIS mark order for electrical appliances.
+- Part E: FAQs central-vb-g-ram-g (rewritten, spelling variants), central-ignoaps (rename). Deadlines: 15 Dec Karnataka, 31 Dec Rajasthan. Quarter rates due 1 Jan.
+- Dupcheck 247 items, 0 duplicates, 0 warnings (one birth/death duplicate found and rewritten). 580 pages, PROBLEMS 0. LASTMOD 2026-12-08.
+- Recheck: Himachal pages after 11 Dec launch; 14 Dec title CTR re-check; Karnataka e-KYC after 15 Dec; PM Divyangjan guidelines (~mid-Jan).

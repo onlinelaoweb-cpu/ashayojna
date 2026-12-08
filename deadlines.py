@@ -34,3 +34,8 @@ DEADLINES = [
  {'date': '2026-12-10', 'news': 'odisha-laptop-scheme-godabarisha-last-date-10-december-2026', 'related': '', 'hi': ('ओडिशा: लैपटॉप योजना (₹30,000)', 'रिपोर्ट के अनुसार scholarship.odisha.gov.in पर आवेदन की तारीख़ 10 दिसंबर 2026 तक बढ़ाई गई है।'), 'en': ('Odisha: laptop scheme (Rs 30,000)', 'A report says applications on scholarship.odisha.gov.in are extended to 10 December 2026.')},
  {'date': '2026-12-31', 'news': 'nsp-scholarships-last-date-extended-31-december-2026', 'related': 'central-post-matric-scholarship-sc', 'hi': ('NSP छात्रवृत्तियाँ (कई केंद्रीय योजनाएँ)', 'रिपोर्टों के अनुसार कई योजनाओं की आख़िरी तारीख़ 31 दिसंबर 2026; अपनी योजना की तारीख़ पोर्टल पर देखें।'), 'en': ('NSP scholarships (many central schemes)', 'Reports say many schemes close on 31 December 2026; check your scheme on the portal.')},
 ]
+
+DEADLINES += [
+ {'date': '2026-12-15', 'news': 'karnataka-ration-card-ekyc-extended-15-december-2026', 'related': '', 'hi': ('कर्नाटक: राशन कार्ड e-KYC', 'रिपोर्टों के अनुसार बढ़ाई गई आख़िरी तारीख़; राशन दुकान या ऐप से कराएँ।'), 'en': ('Karnataka: ration card e-KYC', 'Extended last date as per reports; do it at the ration shop or through the app.')},
+ {'date': '2026-12-31', 'news': 'rajasthan-rabi-crop-insurance-31-december-2026', 'related': 'pm-fasal-bima-yojana', 'hi': ('राजस्थान: रबी फसल बीमा', 'ऋणी किसान बीमा से बाहर रहना चाहें तो 24 दिसंबर तक बैंक को लिखित में दें; Farmer ID ज़रूरी।'), 'en': ('Rajasthan: rabi crop insurance', 'Loanee farmers opting out must tell the bank in writing by 24 December; Farmer ID required.')},
+]

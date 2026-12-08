@@ -70,8 +70,8 @@ BOOST["ap-annadata-sukhibhava"] = {
  "hi": [("अन्नदाता सुखीभव में PM-किसान के ₹6,000 अलग से मिलते हैं या शामिल हैं?", "इस पेज पर दी गई रिपोर्टों के अनुसार ₹20,000 सालाना में PM-किसान के ₹6,000 शामिल हैं (राज्य का हिस्सा ₹14,000), अलग से नहीं। 2026 में दो किस्तें 20 जून और 30 अक्टूबर को आईं। आधिकारिक पोर्टल हम नहीं पढ़ सके।")],
  "en": [("Is the PM-KISAN Rs 6,000 paid separately from Annadata Sukhibhava?", "As per the reports on this page, the Rs 20,000 a year includes the PM-KISAN Rs 6,000 (state share Rs 14,000); it is not extra. Two instalments came in 2026, on 20 June and 30 October. We could not read the official portal.")]}
 BOOST["central-vb-g-ram-g"] = {
- "hi": [("VB-G RAM G में कितने दिन काम मिलता है?", "इस पेज पर दी गई रिपोर्टों के अनुसार साल में 125 दिन का काम; कानून 1 जुलाई 2026 से लागू और मनरेगा निरस्त। काम माँगने की प्रक्रिया और हेल्पलाइन हमने सत्यापित नहीं की, ग्राम पंचायत से पूछें।")],
- "en": [("How many days of work does VB-G RAM G give?", "As per the reports on this page, 125 days of work a year; the Act is in force from 1 July 2026 and MGNREGA is repealed. We have not verified the process for demanding work or a helpline, so ask your gram panchayat.")]}
+ "hi": [("वीबी जी राम जी, VB G Ram Ji और मनरेगा में क्या फ़र्क है?", "वीबी जी राम जी या VB G Ram Ji, VB-G RAM G कानून का ही बोलचाल वाला नाम है। 1 जुलाई 2026 से इसने मनरेगा की जगह ली है और साल की गारंटी 100 से बढ़कर 125 दिन हुई है। काम ग्राम पंचायत में मौखिक, लिखित या डिजिटल रूप से माँगा जाता है।")],
+ "en": [("What is VB G Ram Ji and how is it different from MGNREGA?", "VB G Ram Ji is how people write the VB-G RAM G Act. It replaced MGNREGA from 1 July 2026 and raised the yearly guarantee from 100 to 125 days. Work is demanded at the gram panchayat orally, in writing or digitally.")]}
 
 BOOST["kerala-priyadarshini-free-bus"] = {
  "hi": [("केरल में महिलाओं के लिए मुफ़्त बस योजना का नाम क्या है और कब से शुरू हुई?", "इसका नाम प्रियदर्शिनी है और यह 15 जून 2026 से शुरू है। इस पेज के अनुसार KSRTC की साधारण (ऑर्डिनरी) बसों में महिलाएँ और ट्रांसजेंडर व्यक्ति मुफ़्त सफ़र करते हैं और कंडक्टर शून्य-मूल्य टिकट देता है। दूसरी श्रेणी की बसें पहले चरण में शामिल नहीं हैं।")],
@@ -161,3 +161,8 @@ for _F in (FAQ1, FAQ2):
     for _k, _v in _F.items():
         _b = BOOST.setdefault(_k, {"hi": [], "en": []})
         _b["hi"] += _v["hi"]; _b["en"] += _v["en"]
+
+# 8 Dec 2026
+BOOST["central-ignoaps-old-age-pension"] = BOOST.get("central-ignoaps-old-age-pension", {"hi": [], "en": []})
+BOOST["central-ignoaps-old-age-pension"]["hi"].append(("क्या वृद्धावस्था पेंशन (IGNOAPS) का नाम बदल गया है?", "PIB (22 अक्टूबर 2026) के अनुसार कैबिनेट ने इसे प्रधानमंत्री वृद्धावस्था पेंशन योजना नाम देने को मंज़ूरी दी है। वृद्धावस्था वाली उप-योजना का ढाँचा पहले जैसा बताया गया है; नया आवेदन करने की कोई बात उस पेज पर नहीं है।"))
+BOOST["central-ignoaps-old-age-pension"]["en"].append(("Has the old age pension (IGNOAPS) been renamed?", "According to PIB (22 October 2026) the Cabinet has approved renaming it Pradhan Mantri Vridhavastha Pension Yojana. The old-age component is said to continue in its existing form; that page says nothing about having to apply again."))

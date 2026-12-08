@@ -347,3 +347,69 @@ dict(slug="mudra-loan-apply-steps-guide", icon="💼", rel=["pm-mudra-yojana","p
   docs=["Identity proof (Aadhaar / voter ID / driving licence / PAN / passport, as the lender accepts)","Address proof (recent bill or other valid document)","Business proof (Udyam registration, trade licence, shop certificate etc., whichever the lender asks)","Recent bank statements and a short business plan/project report (usually asked for larger amounts)","Passport-size photographs"],
   tips=["Per MUDRA's FAQ, banks are mandated not to insist on collateral security for loans up to Rs 10 lakh to micro and small units. Still, ask what your bank is actually demanding.","The FAQ says interest rates are deregulated and banks are advised to charge reasonable rates; there is no single fixed rate. Compare rate, processing charges and any insurance condition across lenders. MUDRA's page did not mention a processing fee.","MUDRA states it uses no agents or middlemen. Stay away from anyone posing as a 'Mudra agent' and never pay an advance 'fee' to get a loan sanctioned.","If your application is not considered, MUDRA's FAQ says you can complain to the bank's Regional, Zonal or Head Office. If that fails, see our guide on the RBI Ombudsman complaint process.","Repay on time. A missed instalment hurts your credit score and makes the next loan harder.","Farming and large corporates are outside this scheme; other schemes exist for them."])),
 ]
+
+# ---- 8 Dec 2026: birth/death late-registration law change (Amendment Act 2026) ----
+def _g(slug): return next(g for g in GUIDES if g["slug"] == slug)
+_LATE = ("21 दिन के बाद पंजीकरण 'विलंबित पंजीकरण' (धारा 13) है और शुल्क लगता है। 21 दिन के बाद के 30 दिन तक विलंब शुल्क से; उसके बाद एक साल तक ज़िला रजिस्ट्रार या तय अधिकारी की लिखित अनुमति से। 1 अक्टूबर 2026 से नया नियम (आकाशवाणी): एक साल से ज़्यादा और दो साल तक की देरी पर DM, SDM या अधिकृत कार्यकारी मजिस्ट्रेट का आदेश, और दो साल से ज़्यादा देरी पर प्रथम श्रेणी न्यायिक मजिस्ट्रेट का आदेश चाहिए।",
+         "Registration after 21 days is 'delayed registration' (Section 13) and carries a fee. For 30 days after the 21-day period a late fee is enough; after that and up to one year you need written permission of the District Registrar or prescribed authority. New rule from 1 October 2026 (All India Radio): for a delay of more than one year and up to two years you need an order of a DM, SDM or authorised Executive Magistrate; beyond two years, an order of a Judicial Magistrate of the first class.")
+_SRC8 = [("India Code – Registration of Births and Deaths Act 1969 (as amended 2023)", "https://www.indiacode.nic.in/bitstream/123456789/1682/1/A1969-18.pdf"),
+         ("All India Radio – Amendment Act in force from 1 October (17 Sep 2026)", "https://newsonair.gov.in/registration-of-births-and-deaths-amendment-act-to-come-into-force-from-october-1/"),
+         ("LiveLaw – Gazette copy of Amendment Act 2026", "https://www.livelaw.in/pdf_upload/2026/08/07/registraton-of-birth-and-deaths-act-692315.pdf")]
+_b = _g("birth-certificate-online-guide")
+_b["src"] = _b["src"] + _SRC8
+_b["hi"]["title"] = "जन्म प्रमाणपत्र कितने दिन में बनता है? 7 दिन का नियम, देरी के नए नियम और आवेदन"
+_b["en"]["title"] = "How many days does a birth certificate take? The 7-day rule, new late-registration rules and how to apply"
+_b["hi"]["desc"] = "कानून के अनुसार पंजीकरण पूरा होने के 7 दिन के भीतर जन्म प्रमाणपत्र मिलना चाहिए। 21 दिन, 1 साल और 2 साल की देरी पर क्या लगता है, जानिए।"
+_b["en"]["desc"] = "By law a birth certificate is due within 7 days after registration is complete. See what is needed when you are late by 21 days, one year or two years."
+_b["hi"]["intro"] = "छोटा जवाब: जन्म-मृत्यु पंजीकरण अधिनियम की धारा 12 (2023 में बदली गई) के अनुसार पंजीकरण पूरा होते ही, और अधिकतम 7 दिन के भीतर, सूचना देने वाले को प्रमाणपत्र निःशुल्क मिलना चाहिए। देरी वाले मामलों में पहले अनुमति या मजिस्ट्रेट का आदेश लगता है, इसलिए कुल समय बढ़ जाता है और उसका कोई एक पक्का देशव्यापी आँकड़ा नहीं है। " + _b["hi"]["intro"]
+_b["en"]["intro"] = "Short answer: Section 12 of the Registration of Births and Deaths Act (replaced in 2023) says the certificate must be given free to the informant as soon as registration is complete, and no later than 7 days. Delayed cases need permission or a magistrate's order first, so they take longer and there is no single confirmed all-India figure for that. " + _b["en"]["intro"]
+_b["hi"]["steps"][5], _b["en"]["steps"][5] = _LATE
+_b["hi"]["tips"][0] = "प्रमाणपत्र 7 दिन में न मिले तो आवेदन की पावती लेकर रजिस्ट्रार से लिखित में पूछें; आपके राज्य के सेवा गारंटी कानून में अलग समय-सीमा और अपील हो सकती है।"
+_b["en"]["tips"][0] = "If you do not get it in 7 days, take your acknowledgement to the Registrar and ask in writing; your state's service-guarantee law may have its own time limit and appeal."
+_d = _g("death-certificate-registration-guide")
+_d["src"] = _d["src"] + _SRC8
+_d["hi"]["steps"][4] = "मृत्यु 21 दिन में दर्ज न हुई हो तो भी पंजीकरण हो सकता है। देरी के हिसाब से रास्ता बदलता है: शुरू के अतिरिक्त 30 दिन सिर्फ़ विलंब शुल्क; साल भर के भीतर ज़िला रजिस्ट्रार की लिखित मंज़ूरी; और 1 अक्टूबर 2026 से लागू संशोधन के बाद, साल भर से पुराने मामले में कार्यकारी मजिस्ट्रेट (DM/SDM) का आदेश तथा दो साल से पुराने मामले में न्यायिक मजिस्ट्रेट (प्रथम श्रेणी) का आदेश। पुरानी मृत्यु दर्ज कराने वाले परिवार अस्पताल, श्मशान या पंचायत के कागज़ जुटाकर रखें।"
+_d["en"]["steps"][4] = "A death not recorded within 21 days can still be registered, but the route depends on how old it is: a late fee alone for the next 30 days; the District Registrar's written approval within the year; and, since the amendment that took effect on 1 October 2026, an Executive Magistrate's (DM/SDM) order for a death more than a year old and a first-class Judicial Magistrate's order beyond two years. Families registering an old death should gather hospital, cremation ground or panchayat papers."
+
+# ---- 8 Dec 2026: Karnataka extension line on ration guide ----
+_r = _g("ration-card-ekyc-name-add")
+_r["src"] = _r["src"] + [("Vishwavani – Karnataka e-KYC extended (5 Dec 2026)", "https://vishwavani.news/karnataka/good-news-for-ration-card-holders-deadline-for-ration-card-e-kyc-extended-once-again-96306.html")]
+_r["hi"]["tips"].append("कर्नाटक: 5 दिसंबर 2026 की रिपोर्टों के अनुसार राशन कार्ड e-KYC की तारीख़ 15 दिसंबर 2026 तक बढ़ाई गई है।")
+_r["en"]["tips"].append("Karnataka: reports of 5 December 2026 say the ration card e-KYC date has been extended to 15 December 2026.")
+
+# ---- 8 Dec 2026: APAAR ID guide ----
+GUIDES += [dict(slug="apaar-id-student-guide", icon="🎓", rel=["central-post-matric-scholarship-sc", "central-nmmss-scholarship"],
+ src=[("APAAR – official portal", "https://apaar.education.gov.in/"), ("APAAR – official FAQs", "https://apaar.education.gov.in/faqs"),
+      ("Supreme Court order, 20 July 2026 (consent form)", "https://api.sci.gov.in/supremecourt/2026/28929/28929_2026_1_12_72179_Order_20-Jul-2026.pdf"),
+      ("MediaNama – APAAR and parents (2 Sep 2026)", "https://www.medianama.com/2026/09/223-indias-apaar-student-parents/"),
+      ("CareerIndia – APAAR ID 2026 (15 Sep 2026)", "https://www.careerindia.com/news/apaar-id-2026-student-registration-privacy-rights-011-65627.html")],
+ hi=dict(title="APAAR ID कैसे बनाएँ और डाउनलोड करें: माता-पिता की सहमति और सुधार",
+  desc="स्कूल और कॉलेज के छात्रों की APAAR ID (One Nation One Student ID) कैसे बनती है, क्या यह ज़रूरी है, DigiLocker से कार्ड और गलती सुधार।",
+  intro="APAAR (Automated Permanent Academic Account Registry) छात्र का स्थायी शैक्षणिक पहचान नंबर है, जिसे 'वन नेशन, वन स्टूडेंट ID' कहा जाता है और जो Academic Bank of Credits से जुड़ा है। नाबालिग के लिए माता-पिता की सहमति ली जाती है। सुप्रीम कोर्ट ने 20 जुलाई 2026 को निर्देश दिया कि सहमति फ़ॉर्म में मना करने का साफ़ विकल्प हो। फिर भी कुछ बोर्ड और पोर्टल इसे माँगते हैं (जैसे CBSE का कक्षा 9 और 11 पंजीकरण डेटा), और ABC पोर्टल का FAQ हर छात्र के लिए पंजीकरण ज़रूरी लिखता है। इसलिए फ़ैसला लेने से पहले अपने स्कूल से लिखित में पूछें।",
+  steps=["स्कूल छात्र: स्कूल का सहमति फ़ॉर्म पढ़ें और 'हाँ' या 'मना' का विकल्प सोच-समझकर भरें।",
+   "सहमति देने पर स्कूल नाम, जन्मतिथि आदि का आधार से मिलान करता है और UDISE+ के PEN नंबर के साथ APAAR ID बनती है।",
+   "ID बनी या नहीं, यह DigiLocker के 'Issued Documents' में या स्कूल से पूछकर देखें।",
+   "कॉलेज छात्र या 18+: DigiLocker में लॉगिन करके 'Academic Bank of Credits' खोजें और 'APAAR/ABC ID Card' चुनें।",
+   "संस्थान और दाखिले का विवरण भरें, सहमति पर टिक करें और 'Get Document' दबाएँ; कार्ड 'Issued Documents' में आता है, वहाँ से PDF डाउनलोड करें।",
+   "गलती हो तो पहले मूल रिकॉर्ड (आधार या स्कूल रिकॉर्ड) सुधरवाएँ, फिर स्कूल से दोबारा जमा करवाएँ या DigiLocker में दस्तावेज़ रिफ़्रेश करें।"],
+  docs=["आधार विवरण", "स्कूल का PEN (Permanent Education Number) और छात्र का नाम, जन्मतिथि, लिंग", "माता-पिता के नाम और मोबाइल नंबर", "नाबालिग के लिए माता-पिता का सहमति फ़ॉर्म", "कॉलेज छात्र: संस्थान का नाम और दाखिले का विवरण"],
+  tips=["APAAR नहीं बन रही तो अक्सर वजह आधार और स्कूल रिकॉर्ड के नाम या जन्मतिथि का अंतर होता है।",
+   "मना करना हो तो लिखित में दें और उसकी पावती रखें। पोर्टल पर सहमति बदलने/ID निष्क्रिय करने का अलग फ़ॉर्म सूचीबद्ध है।",
+   "रिपोर्ट में छपे सहमति फ़ॉर्म के अनुसार APAAR से मना करने पर दाखिले, अगली कक्षा या सरकारी लाभ पर असर नहीं पड़ना चाहिए; ऐसा हो तो स्कूल से लिखित कारण माँगें।",
+   "APAAR बनवाने के नाम पर OTP या पैसे माँगने वाले अनजान कॉल पर भरोसा न करें; हमें किसी आधिकारिक पेज पर शुल्क का ज़िक्र नहीं मिला।",
+   "आधिकारिक पोर्टल पर दी हेल्पलाइन: 1800-889-3511।"]),
+ en=dict(title="How to create and download an APAAR ID: parental consent and corrections",
+  desc="How school and college students get an APAAR ID (One Nation One Student ID), whether it is compulsory, the DigiLocker card and how to fix mistakes.",
+  intro="APAAR (Automated Permanent Academic Account Registry) is a student's permanent academic ID, called 'One Nation, One Student ID', and it is linked to the Academic Bank of Credits. Parents' consent is taken for minors. On 20 July 2026 the Supreme Court directed that the consent form must give a clear option to refuse. Some boards and portals still ask for it (for example CBSE's Class 9 and 11 registration data), and the ABC portal FAQ says every student is required to register. So ask your school in writing before deciding.",
+  steps=["School students: read the school's consent form and choose to agree or refuse after understanding it.",
+   "If you consent, the school matches name, date of birth etc. with Aadhaar and the APAAR ID is generated against the UDISE+ PEN number.",
+   "Check whether it has been made under 'Issued Documents' in DigiLocker or by asking the school.",
+   "College students or 18+: log in to DigiLocker, search 'Academic Bank of Credits' and choose 'APAAR/ABC ID Card'.",
+   "Fill in institution and admission details, tick consent and press 'Get Document'; the card appears under 'Issued Documents', from where you can download the PDF.",
+   "For mistakes, first correct the source record (Aadhaar or school record), then have the school resubmit or refresh the document in DigiLocker."],
+  docs=["Aadhaar details", "The school PEN (Permanent Education Number) with the student's name, date of birth and gender", "Parents' names and mobile number", "Parental consent form for a minor", "College students: institution name and admission details"],
+  tips=["When generation fails, the usual reason is a mismatch in name or date of birth between Aadhaar and school records.",
+   "If you refuse, do it in writing and keep the acknowledgement. The portal lists a separate form to change consent or deactivate the ID.",
+   "According to the consent form wording quoted in a report, refusing APAAR should not affect admission, promotion or government benefits; if it does, ask the school for the reason in writing.",
+   "Do not trust unknown callers asking for an OTP or money to make an APAAR ID; we found no fee mentioned on an official page.",
+   "Helpline shown on the official portal: 1800-889-3511."]))]
