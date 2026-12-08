@@ -417,3 +417,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs central-vb-g-ram-g (rewritten, spelling variants), central-ignoaps (rename). Deadlines: 15 Dec Karnataka, 31 Dec Rajasthan. Quarter rates due 1 Jan.
 - Dupcheck 247 items, 0 duplicates, 0 warnings (one birth/death duplicate found and rewritten). 580 pages, PROBLEMS 0. LASTMOD 2026-12-08.
 - Recheck: Himachal pages after 11 Dec launch; 14 Dec title CTR re-check; Karnataka e-KYC after 15 Dec; PM Divyangjan guidelines (~mid-Jan).
+- Published main 95a86ca (remote hash confirmed). SHARE_TODAY.md and PUSH_TODAY.md written; photo list sent.

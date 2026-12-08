@@ -1,13 +1,13 @@
-# Push drafts (khabar dated 2026-12-07)
+# Push drafts (khabar dated 2026-12-08)
 
 OneSignal dashboard > Messages > Push > New push > Audience: Subscribed Users. Max 1-2 pushes per day.
 
-## ♿ up-divyang-leprosy-pension-rs-1500-rs-3000-announced-3-december-2026
-- Title: यूपी: दिव्यांगजन पेंशन ₹1,500 और कुष्ठ रोगियों की ₹3,000…
-- Message: 3 दिसंबर 2026 को मुख्यमंत्री योगी आदित्यनाथ ने विश्व दिव्यांग दिवस समारोह में लगभग 12 लाख दिव्यांग…
-- Launch URL: https://ashayojana.com/khabar/up-divyang-leprosy-pension-rs-1500-rs-3000-announced-3-december-2026.html
+## 🍚 karnataka-ration-card-ekyc-extended-15-december-2026
+- Title: कर्नाटक राशन कार्ड e-KYC की आख़िरी तारीख़ अब 15 दिसंबर 2026
+- Message: 30 नवंबर की तारीख़ निकलने के बाद रिपोर्टों के अनुसार कर्नाटक में राशन कार्ड e-KYC 15 दिसंबर 2026 तक बढ़ाई गई…
+- Launch URL: https://ashayojana.com/khabar/karnataka-ration-card-ekyc-extended-15-december-2026.html
 
-## 🌾 up-sugarcane-price-hike-rs-450-430-380-3-december-2026
-- Title: यूपी: गन्ने का मूल्य बढ़ा, अगेती किस्म ₹450 प्रति क्विंटल;…
-- Message: 3 दिसंबर 2026 को मुख्यमंत्री योगी आदित्यनाथ ने गन्ना मूल्य बढ़ाया: अगेती ₹400 से ₹450, सामान्य ₹390 से ₹430…
-- Launch URL: https://ashayojana.com/khabar/up-sugarcane-price-hike-rs-450-430-380-3-december-2026.html
+## 🌾 rajasthan-rabi-crop-insurance-31-december-2026
+- Title: राजस्थान रबी फसल बीमा: 31 दिसंबर आख़िरी तारीख़, ऋणी किसान…
+- Message: रबी 2026-27 के PMFBY बीमा के लिए राजस्थान में 31 दिसंबर 2026 आख़िरी तारीख़ बताई गई है; Farmer ID ज़रूरी है।
+- Launch URL: https://ashayojana.com/khabar/rajasthan-rabi-crop-insurance-31-december-2026.html
