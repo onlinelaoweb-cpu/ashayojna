@@ -418,3 +418,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 247 items, 0 duplicates, 0 warnings (one birth/death duplicate found and rewritten). 580 pages, PROBLEMS 0. LASTMOD 2026-12-08.
 - Recheck: Himachal pages after 11 Dec launch; 14 Dec title CTR re-check; Karnataka e-KYC after 15 Dec; PM Divyangjan guidelines (~mid-Jan).
 - Published main 95a86ca (remote hash confirmed). SHARE_TODAY.md and PUSH_TODAY.md written; photo list sent.
+- 2026-12-08 owner photos (Unsplash, by hand): Karnataka e-KYC khabar (Haydn), Rajasthan fasal bima khabar (Abhi Verma), central-pm-divyangjan-pension (Towfiqu Barbhuiya). Build/check PROBLEMS 0, dupcheck 0.

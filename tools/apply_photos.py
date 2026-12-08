@@ -3,6 +3,9 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance
 CROPS = {
+ "central-pm-divyangjan-pension": (0, 0.04, 1.0),
+ "rajasthan-rabi-crop-insurance-31-december-2026": (0, 0.02, 1.0),
+ "karnataka-ration-card-ekyc-extended-15-december-2026": (0.3, 0.38, 0.62),
  "central-pm-janman": (0, 0.15, 1.0),
  "up-sugarcane-price-hike-rs-450-430-380-3-december-2026": (0, 0.1, 1.0),
  "up-divyang-leprosy-pension-rs-1500-rs-3000-announced-3-december-2026": (0, 0.36, 1.0),

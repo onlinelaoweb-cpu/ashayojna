@@ -1416,5 +1416,26 @@
   "id": "oTiCiMY9YDg",
   "query": "rural village houses India",
   "out": "img/"
+ },
+ "karnataka-ration-card-ekyc-extended-15-december-2026": {
+  "name": "Haydn",
+  "link": "https://unsplash.com/photos/xiV6ld82kI0",
+  "id": "xiV6ld82kI0",
+  "query": "rice sacks",
+  "out": "img/news-"
+ },
+ "rajasthan-rabi-crop-insurance-31-december-2026": {
+  "name": "Abhi Verma",
+  "link": "https://unsplash.com/photos/u5Jb5tTfSa4",
+  "id": "u5Jb5tTfSa4",
+  "query": "mustard field india",
+  "out": "img/news-"
+ },
+ "central-pm-divyangjan-pension": {
+  "name": "Towfiqu Barbhuiya",
+  "link": "https://unsplash.com/photos/B3PxVCnbsSI",
+  "id": "B3PxVCnbsSI",
+  "query": "crutches",
+  "out": "img/"
  }
 }

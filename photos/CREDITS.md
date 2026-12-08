@@ -11,3 +11,5 @@ Photos from Pexels (free licence, attribution not required; credits kept for ref
 - passport-renewal-reissue-online-guide: Sourav Debnath tSOz_Hg2pgc (Indian passport, owner-supplied 6 Dec). Spare unused: Miquel Parera 41J9-JTIP-c (HSBC/Citi night, foreign bank logos) in photos/spare/.
 - bank-kyc-update-guide photo replaced: rupee symbol monument (Zoshua Colah 7ETLZqHyNpE, owner-supplied 6 Dec); old SBI-logo photo moved to photos/spare/.
 - Unsplash, owner-supplied 7 Dec 2026: up-divyang-leprosy-pension-rs-1500-rs-3000-announced-3-december-2026 (Puru Raj, mSMyrI-iJYg); up-sugarcane-price-hike-rs-450-430-380-3-december-2026 (Ashwini Chaudhary (Monty), egeN7GYoONs); central-pm-janman (Wietse Jongsma, oTiCiMY9YDg; village lane, illustrative only).
+
+- Unsplash, owner-supplied 8 Dec 2026: karnataka-ration-card-ekyc-extended-15-december-2026 (Haydn, xiV6ld82kI0; market grain sacks, foreign packaging, illustrative only); rajasthan-rabi-crop-insurance-31-december-2026 (Abhi Verma, u5Jb5tTfSa4); central-pm-divyangjan-pension (Towfiqu Barbhuiya, B3PxVCnbsSI).
