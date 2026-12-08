@@ -419,3 +419,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Recheck: Himachal pages after 11 Dec launch; 14 Dec title CTR re-check; Karnataka e-KYC after 15 Dec; PM Divyangjan guidelines (~mid-Jan).
 - Published main 95a86ca (remote hash confirmed). SHARE_TODAY.md and PUSH_TODAY.md written; photo list sent.
 - 2026-12-08 owner photos (Unsplash, by hand): Karnataka e-KYC khabar (Haydn), Rajasthan fasal bima khabar (Abhi Verma), central-pm-divyangjan-pension (Towfiqu Barbhuiya). Build/check PROBLEMS 0, dupcheck 0.
+- 2026-12-08 (owner OK): GA4 event whatsapp_join_click on every WhatsApp channel link (param position: box/footer/after_save/other). Tested locally; owner to mark it as key event in GA. Supermetrics trial ended 6 Dec (free daily allowance still answers).

@@ -98,7 +98,7 @@ ONESIGNAL = """<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.
 
 CLARITY = """<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zfpiaxq0te");</script>"""
 GA_SNIPPET = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-MGNDZDNDG8"></script>
-<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-MGNDZDNDG8');</script>"""
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-MGNDZDNDG8');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="whatsapp.com/channel/"]');if(!a)return;gtag('event','whatsapp_join_click',{position:a.closest('.savewa')?'after_save':a.closest('.wabox')?'box':a.closest('.fcta')?'footer':'other',transport_type:'beacon'});},true);</script>"""
 def adscript():
     return f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_PUB}" crossorigin="anonymous"></script>' if ADSENSE_PUB else ""
 WA_URL = "https://whatsapp.com/channel/0029Vb93ObIKmCPZX9XLho1U"
