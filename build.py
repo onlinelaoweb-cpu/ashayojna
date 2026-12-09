@@ -256,7 +256,7 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
     btm = [("index.html",'<img src="/img/nav-home.svg" width="32" height="32" alt="">',"होम" if H else "Home"),("find.html",'<img src="/img/nav-find.svg" width="32" height="32" alt="">',"खोजक" if H else "Find"),("deadlines.html",'<img src="/img/nav-dates.svg" width="32" height="32" alt="">',"तारीख़ें" if H else "Dates"),("guides/index.html",'<img src="/img/nav-guides.svg" width="32" height="32" alt="">',"गाइड" if H else "Guides"),("calculators.html",'<img src="/img/nav-calc.svg" width="32" height="32" alt="">',"कैलकुलेटर" if H else "Calculators"),("saved.html",'<img src="/img/nav-saved.svg" width="32" height="32" alt="">',"सेव" if H else "Saved")]
     mnav = "".join(f'<a href="{base}{u}"><span>{i}</span> {e(l)}</a>' for u,i,l in mains)
     nav = "".join(f'<a href="{base}category/{k}.html">{v[1]} {e(cname(k,lang))}</a>' for k,v in CATS.items())
-    nav = f'<a class="navst" href="{base}index.html#states">📍 {"राज्य चुनें" if H else "Choose state"} ▾</a>' + nav
+    nav = f'<button type="button" class="navall" aria-label="{"सभी श्रेणियाँ" if H else "All categories"}" onclick="var n=this.parentNode;n.classList.toggle(&quot;open&quot;);this.textContent=n.classList.contains(&quot;open&quot;)?&quot;{"बंद करें ▴" if H else "Close ▴"}&quot;:&quot;{"सभी ▾" if H else "All ▾"}&quot;">{"सभी ▾" if H else "All ▾"}</button>' + f'<a class="navst" href="{base}index.html#states">📍 {"राज्य चुनें" if H else "Choose state"} ▾</a>' + nav
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""
     url = f"{SITE_URL}/{pfx}{path}"
     sw = f"{base}en/{path}" if lang=="hi" else f"{base}../{path}"

@@ -446,3 +446,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-10: AdSense loader removed from 404/saved/checklist/contact (NOADS in build.py).
 - 2026-12-10: WhatsApp box moved to after 2nd paragraph on khabar posts and after Steps on guides (was at bottom). Compare whatsapp_join_click after 7 days.
 - 2026-12-10: mobile header category chips now wrap (all visible) instead of hidden horizontal scroll (style.css v9).
+- 2026-12-10: mobile header: one compact chip row + 'सभी ▾' toggle (replaces wrapped 3-row version; reading space).
