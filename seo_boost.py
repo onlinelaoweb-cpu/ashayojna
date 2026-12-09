@@ -84,6 +84,10 @@ BOOST["maharashtra-mahila-shetkari-praman-patra"] = {
 BOOST["central-vb-g-ram-g"]["hi"].append(("VB-G RAM G, VB Ji Ram Ji या V Ram Ji — ये सब एक ही योजना हैं?", "इस पेज के अनुसार हाँ। लोग इसे VB-G RAM G, वीबी जी राम जी, VB G Ram Ji जैसे अलग-अलग नामों से लिखते हैं, पर कानून एक ही है जिसने 1 जुलाई 2026 से मनरेगा की जगह ली। आवेदन और काम की माँग अपनी ग्राम पंचायत में होती है।"))
 BOOST["central-vb-g-ram-g"]["en"].append(("Are VB-G RAM G, VB Ji Ram Ji and V Ram Ji the same scheme?", "As per this page, yes. People spell it VB-G RAM G, VB G Ram Ji and similar variants, but it is one Act that replaced MGNREGA from 1 July 2026. Work is demanded at your gram panchayat."))
 
+BOOST["ayushman-bharat-pmjay"] = {
+ "hi": [("क्या आयुष्मान कार्ड हर साल रिन्यू कराना पड़ता है?", "हमें किसी आधिकारिक स्रोत में सालाना रिन्यूअल की शर्त नहीं मिली। लोकसभा के एक जवाब (नवंबर 2024) के अनुसार पात्र लाभार्थी कार्ड साल भर में कभी भी बनवा सकते हैं और पैनल वाले अस्पतालों में इलाज साल भर मिलता है। कुछ निजी पन्ने हर साल 31 मई तक रिन्यू लिखते हैं, पर हम इसकी पुष्टि नहीं कर सके। पक्का करने के लिए beneficiary.nha.gov.in पर स्टेटस देखें या NHA हेल्पलाइन 14555 पर पूछें।")],
+ "en": [("Does the Ayushman card need yearly renewal?", "We found no official source that sets a yearly renewal condition. As per a Lok Sabha answer (November 2024), eligible beneficiaries can create the card at any time of the year and get treatment in empanelled hospitals throughout the year. Some private pages say renew by 31 May every year, but we could not confirm this. To be sure, check your status on beneficiary.nha.gov.in or ask the NHA helpline 14555.")]}
+
 def apply(Y, EN):
     by = {y["slug"]: y for y in Y}
     for slug, b in BOOST.items():
