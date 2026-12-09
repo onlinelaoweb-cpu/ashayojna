@@ -441,4 +441,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - AGENT.md addendum 3 added; VB-G RAM G spelling-variant FAQ (hi/en) added in seo_boost.py. Site audit in SITE_AUDIT.md.
 - 2026-12-09 pm: state hub intros (30 pages x2 langs) added in build.py; UTM on WhatsApp share links (rule in AGENT.md).
 - 2026-12-09: extra WhatsApp join box on home after Taaza Khabar (was only at 63% and footer).
-- 2026-12-09: About page (hi/en) now has who-runs-it (Prabhash, since Nov 2026), editorial policy (incl. AI-assist disclosure) and corrections policy. Owner may refine name/background.
+- 2026-12-09: About page (hi/en) now has who-runs-it (first name Prabhash only, since Nov 2026; owner wants no personal profile), editorial policy (incl. AI-assist disclosure) and corrections policy. Owner may refine name/background.
