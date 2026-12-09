@@ -249,3 +249,4 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Keep the 14 Dec re-check for nsp-otr and birth-certificate titles; no title rewrites before it.
 - UTM rule (owner OK 2026-12-09): every ashayojana.com link in SHARE_TODAY.md and in the report's share posts ends with `?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily` (homepage: `/?utm_...`). Do not put UTM in canonical URLs, sitemap or internal links.
 - State hub pages now get a data-driven intro from build.py (count, categories, first 6 schemes, verification note); never replace it with invented text.
+- AdSense loader is NOT included on 404, saved, checklist, contact (hi+en): see NOADS in build.py (owner OK 2026-12-10). Do not re-add.

@@ -240,6 +240,7 @@ def _echeck(items, lang):
               '(H?n+"/"+m+" शर्तें पूरी। बाकी शर्तें विभाग या आधिकारिक पोर्टल से पक्की करें।":n+"/"+m+" conditions met. Confirm the rest with the department or official portal."))}'
               'b.forEach(function(x){x.addEventListener("change",u)})})()</script>').replace('@H@', '1' if hi else '0')
 
+NOADS = {"404.html","saved.html","checklist.html","contact.html"}  # no AdSense loader on thin utility pages (policy: no ads on screens without publisher content)
 def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=True, img=None):
     if len(title) > 70 and " | " in title:
         title = title.rsplit(" | ", 1)[0]
@@ -302,7 +303,7 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
 <meta name="theme-color" content="#0f5a4a">
 <meta name="msvalidate.01" content="E396DD12CB7E02BFB4486E78FD592C97" />
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans:wght@400;600;700;800&display=swap"><link rel="icon" href="/img/favicon-48.png" type="image/png" sizes="48x48"><link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<style>{CSS}</style>{ldj}{GA_SNIPPET}{CLARITY}{ONESIGNAL}{adscript()}</head><body>
+<style>{CSS}</style>{ldj}{GA_SNIPPET}{CLARITY}{ONESIGNAL}{"" if path in NOADS else adscript()}</head><body>
 <header class="hd"><div class="w hdr"><a class="logo" href="{base}index.html"><span class="lg"><img src="/img/logo-icon.png" width="42" height="42" alt=""></span><span class="lt">{sn}<small>{"सरकारी योजनाएँ, आसान भाषा में" if lang=="hi" else "Government schemes, made simple"}</small></span></a>
 <nav class="mnav">{mnav}</nav>{swlink}</div>
 <nav class="w nav">{nav}</nav></header>
