@@ -445,3 +445,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-09: user query 'ayushman card yearly renewal?' answered (no official renewal rule found; Lok Sabha Q868 says card can be made any time; private sites claim 31 May, unverified) in guide tips + PMJAY FAQ. pmjay.gov.in/faq unreadable by fetch (ROBOTS_UNREACHABLE).
 - 2026-12-10: AdSense loader removed from 404/saved/checklist/contact (NOADS in build.py).
 - 2026-12-10: WhatsApp box moved to after 2nd paragraph on khabar posts and after Steps on guides (was at bottom). Compare whatsapp_join_click after 7 days.
+- 2026-12-10: mobile header category chips now wrap (all visible) instead of hidden horizontal scroll (style.css v9).
