@@ -1,7 +1,7 @@
 # Crops photos/<slug>.jpg (originals) to 1200x630 -> img/news-<slug>-{hi,en}.jpg. Run from repo root BEFORE build.py.
 # CROPS: slug -> (x0 fraction, y0 fraction, width fraction); height follows the 1200:630 ratio. BLUR: fractional boxes (x0,y0,x1,y1).
 import os, json
-from PIL import Image, ImageFilter, ImageEnhance
+from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
  "rajasthan-pension-annual-verification-31-december-2026": (0, .31, 1.0),
  "bihar-cluster-horticulture-subsidy-apply-31-december-2026": (0, .17, 1.0),
@@ -31,6 +31,8 @@ BLUR = {"pm-jay-public-hospital-packages-proposal": [(.30, .735, .40, .775), (.6
 BRIGHT = {"pm-jay-public-hospital-packages-proposal": 1.25}
 # FIT: tall subjects a wide crop would cut off. slug -> (y0, y1) fractions kept; shown whole over a blurred copy.
 FIT = {"rajasthan-scholarship-scooty-last-date-31-december-2026": (.215, .87)}
+# OVAL: soft-edged oval blur for faces, fractional boxes (x0,y0,x1,y1).
+OVAL = {"rajasthan-scholarship-scooty-last-date-31-december-2026": [(.545, .262, .775, .456)]}
 def run():
     import glob
     slugs = [os.path.basename(f)[:-4] for f in sorted(glob.glob("photos/*.jpg"))]
@@ -43,6 +45,9 @@ def run():
         for (a, b, c, d) in BLUR.get(slug, []):
             box = (int(a*W), int(b*H), int(c*W), int(d*H))
             im.paste(im.crop(box).filter(ImageFilter.GaussianBlur(25)), box)
+        for (a, b, c, d) in OVAL.get(slug, []):
+            mask = Image.new("L", im.size, 0); ImageDraw.Draw(mask).ellipse((int(a*W), int(b*H), int(c*W), int(d*H)), fill=255)
+            im = Image.composite(im.filter(ImageFilter.GaussianBlur(W//45)), im, mask.filter(ImageFilter.GaussianBlur(W//150)))
         pre = cred.get(slug, {}).get("out", "img/news-")  # news default; guides -> img/guide-, schemes -> img/
         if slug in FIT:
             a, b = FIT[slug]; part = im.crop((0, int(a*H), W, int(b*H)))

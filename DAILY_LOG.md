@@ -435,3 +435,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Recheck: Himachal pages after 11 Dec; 14 Dec title CTR re-check; Karnataka e-KYC after 15 Dec; PM Divyangjan guidelines (~mid-Jan). 17 Dec: /updates.html trial report.
 - 2026-12-09 owner photos (Unsplash, by hand): Rajasthan scooty khabar (Parimal Jain), Rajasthan pension khabar (Vedant Chopra), Bihar bagwani khabar (A. Perry); credits added. Build/check PROBLEMS 0, dupcheck 0.
 - 2026-12-09: Rajasthan scooty khabar photo replaced (Frill Dhanistic, owner-supplied).
+- 2026-12-09: face blurred in Rajasthan scooty khabar photo (owner request).
