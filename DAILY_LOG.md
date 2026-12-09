@@ -420,3 +420,16 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Published main 95a86ca (remote hash confirmed). SHARE_TODAY.md and PUSH_TODAY.md written; photo list sent.
 - 2026-12-08 owner photos (Unsplash, by hand): Karnataka e-KYC khabar (Haydn), Rajasthan fasal bima khabar (Abhi Verma), central-pm-divyangjan-pension (Towfiqu Barbhuiya). Build/check PROBLEMS 0, dupcheck 0.
 - 2026-12-08 (owner OK): GA4 event whatsapp_join_click on every WhatsApp channel link (param position: box/footer/after_save/other). Tested locally; owner to mark it as key event in GA. Supermetrics trial ended 6 Dec (free daily allowance still answers).
+
+## 2026-12-09 (routine)
+- NEW (1): punjab-ashirwad-scheme (Pathankot + Faridkot district pages, Patiala Politics 26 Jul, Desh Click 22 Aug, Punjabi Jagran 29 Jan 2026). Unconfirmed: current official guidelines (portal/PDF unreadable), income limit revision, self online apply. Rejected: Haryana Vivah Shagun (BC amount 41k vs 51k conflict).
+- REFRESHED (5, AdSense weakest list, ticked): caste-domicile-certificate-guide, income-certificate-guide, aadhaar-update-guide (CORRECTION: name/DOB/gender are not online; fees; free online document update till 14 Jun 2027), aadhaar-bank-dbt-seeding, fake-scheme-website-check. Sources in each guide.
+  Could not verify: child biometric waiver advisory itself (2 news reports), UIDAI pages disagree on online mobile change, Check Suspect steps (one article), certificate validity periods.
+- CORRECTION: rajasthan-kalibai-bheel-scooty-yojana: Rs 70,000 cash claim found in no source -> removed (scooty); last date 31 Dec. Official order unread; helpline not re-checked.
+- KHABAR (3): rajasthan-scholarship-scooty-last-date-31-december-2026 (First India, Pratahkal), rajasthan-pension-annual-verification-31-december-2026 (Patrika + 2 private), bihar-cluster-horticulture-subsidy-apply-31-december-2026 (Kisan India, Subkuz, NPG; same release). No official circulars read.
+  Queries (21, subagent): Bihar cluster horticulture (hi/en); Rajasthan pension verification (hi/en); 31 Dec last-date extensions; Ladli Behna 43rd; ration e-KYC; scholarship extensions; Kalibai/Devnarayan; farm subsidy; UP farm equipment; makhana; Baini-Bhuli; Himachal Apna Parivar. Held: Ladli Behna 43rd (no date), UP farm equipment 11 Dec (one source).
+- UPDATES (2): Vande Bharat meal charge on 39 trains (circular 3 Dec, start date not given); Supreme Court 48-hour release of frozen fraud money. Left out RRB NTPC / CTET dates (no official page opened).
+- GUIDE (cluster 3): apprenticeship-registration-naps-nats-guide (gazette GSR 610(E), PIB 2157511/2226495, NATS page, NAPS DBT FAQ). NATS continuation beyond 2025-26 unconfirmed.
+- Part E: FAQs rajasthan-social-security-pension, pm-internship-scheme; 3 deadlines (31 Dec). Small-savings rates due 1 Jan.
+- Dupcheck 254 items, 0 duplicates, 0 warnings. 590 pages, PROBLEMS 0. LASTMOD 2026-12-09. Published main eee41eb (remote hash confirmed).
+- Recheck: Himachal pages after 11 Dec; 14 Dec title CTR re-check; Karnataka e-KYC after 15 Dec; PM Divyangjan guidelines (~mid-Jan). 17 Dec: /updates.html trial report.

@@ -413,3 +413,300 @@ GUIDES += [dict(slug="apaar-id-student-guide", icon="🎓", rel=["central-post-m
    "According to the consent form wording quoted in a report, refusing APAAR should not affect admission, promotion or government benefits; if it does, ask the school for the reason in writing.",
    "Do not trust unknown callers asking for an OTP or money to make an APAAR ID; we found no fee mentioned on an official page.",
    "Helpline shown on the official portal: 1800-889-3511."]))]
+
+# ---- 9 Dec 2026: re-verified replacement text for 5 thin guides ----
+_UIDAI_FEES = "https://mndc.uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf"
+
+_UPD9 = {
+
+"aadhaar-update-guide": dict(
+ src=[("UIDAI – Aadhaar enrolment and update charges (poster)", _UIDAI_FEES),
+      ("UIDAI – Enrolment & Update", "https://uidai.gov.in/en/enrolment-and-update"),
+      ("UIDAI – Aadhaar App FAQ", "https://uidai.gov.in/en/aadhaar-app-faq"),
+      ("UIDAI FAQ – how many times details can be changed", "https://www.uidai.gov.in/en/1017-english-uk/faqs/enrolment-update/date-of-birth-update-in-aadhaar/18730-how-many-times-demographic-details-can-be-updated-such-as-name-dob-gender-mobile-and-address.html"),
+      ("UIDAI FAQ – why an online request is rejected", "https://uidai.gov.in/en/1045-english-uk/faqs/enrolment-update/myaadhaar-online-update-service/13891-my-update-request-got-rejected-for-invalid-documents-what-does-this-mean-2.html"),
+      ("Elets eGov – free child biometric update till September 2027", "https://egov.eletsonline.com/2026/11/uidai-extends-free-aadhaar-biometric-update-for-children-until/"),
+      ("The Live Nagpur – UIDAI advisory of 20 November 2026", "https://thelivenagpur.com/2026/11/23/aadhaar-biometric-update-for-children-now-free-check-deadline-age-wise-rules-and-whether-adults-can-avail-the-benefit/")],
+ hi=dict(
+  title="आधार अपडेट: नाम, पता, मोबाइल, जन्मतिथि कैसे बदलें और फीस कितनी",
+  desc="कौन सा आधार बदलाव ऐप या ऑनलाइन होता है, किसके लिए केंद्र जाना पड़ता है, मौजूदा फीस और रिजेक्ट होने के कारण।",
+  intro="पता और मोबाइल नंबर कुछ शर्तों पर घर से बदले जा सकते हैं, पर नाम, जन्मतिथि और लिंग के लिए आधार केंद्र जाना पड़ता है। myAadhaar पर पहचान/पते के दस्तावेज़ दोबारा अपलोड करना 14 जून 2027 तक मुफ्त है – यह पता बदलने से अलग सेवा है।",
+  steps=[
+   "दस्तावेज़ अपडेट (विवरण वही, सिर्फ़ पहचान और पते का सबूत नया करना): myaadhaar.uidai.gov.in पर OTP से लॉगिन करके अपलोड करें। UIDAI के अनुसार ऑनलाइन यह 14 जून 2027 तक मुफ्त है; आधार केंद्र पर ₹75 लगते हैं।",
+   "पता बदलना: myAadhaar पोर्टल या Aadhaar App (Services → Address Update) से करें, पते के सबूत की साफ़ रंगीन स्कैन लगाएँ। ऐप में फेस ऑथेंटिकेशन होता है और फीस ₹75 है। अपने नाम पर पता प्रमाण न हो तो परिवार के मुखिया (Head of Family) की सहमति वाला विकल्प है।",
+   "मोबाइल नंबर: Aadhaar App में नए नंबर पर OTP और फेस ऑथेंटिकेशन से बदला जा सकता है (शुल्क लगता है)। पुराना रजिस्टर्ड नंबर आपके पास न हो, या कभी जुड़ा ही न हो, तो आधार केंद्र जाएँ। (UIDAI का एक पुराना पेज अब भी ऑनलाइन मोबाइल बदलने से मना करता है; ऐप में विकल्प न दिखे तो केंद्र जाएँ।)",
+   "नाम, जन्मतिथि, लिंग: सही दस्तावेज़ की मूल प्रति लेकर आधार सेवा केंद्र जाएँ; ये ऑनलाइन नहीं बदलते। अकेले ऐसा बदलाव कराने पर ₹75 लगते हैं, बायोमेट्रिक अपडेट के साथ कराने पर अलग से नहीं।",
+   "फोटो, फिंगरप्रिंट या आइरिस: केंद्र पर ₹125। बच्चों का अनिवार्य बायोमेट्रिक अपडेट (5 साल और फिर 15 साल की उम्र पर) UIDAI की नवंबर 2026 की सूचना के अनुसार 5 से 17 साल की उम्र में 30 सितंबर 2027 तक मुफ्त बताया गया है।",
+   "SRN वाली रसीद संभालें और उसी से स्टेटस देखें। UIDAI के अनुसार आमतौर पर 90% अनुरोध 30 दिन में पूरे हो जाते हैं; कुछ में ज़्यादा समय (90 दिन तक) लग सकता है। बदलाव दिखने पर नया e-Aadhaar डाउनलोड करें।"],
+  docs=[
+   "UIDAI की 'List of Supporting Documents' में शामिल दस्तावेज़, आपके अपने नाम का",
+   "पता बदलने के लिए वही पता छपा हुआ सबूत जो आप फॉर्म में भरेंगे",
+   "आधार से जुड़ा मोबाइल (ऑनलाइन तरीकों के लिए)"],
+  tips=[
+   "बदलाव की सीमा: नाम दो बार, जन्मतिथि और लिंग सिर्फ़ एक-एक बार। पते और मोबाइल पर ऐसी तय सीमा नहीं है, पर सबूत देना होता है।",
+   "ऑनलाइन अनुरोध रिजेक्ट होने के आम कारण: दस्तावेज़ मान्य सूची में नहीं, किसी और के नाम पर है, लिखा गया पता दस्तावेज़ से अलग है, या स्कैन धुंधली/ब्लैक-एंड-व्हाइट है।",
+   "कोई सवाल हो तो UIDAI का टोल-फ्री नंबर 1947 या help@uidai.gov.in इस्तेमाल करें। 'आधार अपडेट' के नाम पर आए लिंक या कॉल पर OTP न दें।",
+   "स्रोत जाँचे गए: 9 दिसंबर 2026। फीस और मुफ्त अवधि बदल सकती है, भुगतान से पहले uidai.gov.in पर देख लें।"]),
+ en=dict(
+  title="Aadhaar Update: How to Change Name, Address, Mobile or DOB, and the Fees",
+  desc="Which Aadhaar changes work on the app or online, which need a centre, current fees and why requests get rejected.",
+  intro="Address and mobile number can be changed from home under certain conditions, but name, date of birth and gender need an Aadhaar centre. Re-uploading identity and address documents on myAadhaar is free until 14 June 2027 – that is a different service from changing your address.",
+  steps=[
+   "Document update (details stay the same, you only refresh the proof of identity and address): log in with OTP at myaadhaar.uidai.gov.in and upload. UIDAI says this is free online until 14 June 2027; at an Aadhaar centre it costs ₹75.",
+   "Address change: use the myAadhaar portal or the Aadhaar App (Services → Address Update) and attach a clear colour scan of the address proof. The app uses face authentication and charges ₹75. If you have no proof in your own name, there is a Head of Family consent route.",
+   "Mobile number: it can be changed in the Aadhaar App with an OTP on the new number plus face authentication (a charge applies). If you no longer have the old registered number, or never registered one, visit an Aadhaar centre. (One older UIDAI page still says mobile cannot be changed online; if the app does not offer it, go to a centre.)",
+   "Name, date of birth, gender: take the original supporting document to an Aadhaar Seva Kendra; these cannot be changed online. On its own such a change costs ₹75, with no extra charge when done together with a biometric update.",
+   "Photo, fingerprints or iris: ₹125 at a centre. The compulsory child biometric update (at age 5 and again at 15) is reported free for ages 5 to 17 until 30 September 2027, as per UIDAI's November 2026 advisory.",
+   "Keep the acknowledgement with the SRN and track the request with it. UIDAI says 90% of requests are normally completed within 30 days; some may take longer (up to 90). Once the change shows, download a fresh e-Aadhaar."],
+  docs=[
+   "A document from UIDAI's 'List of Supporting Documents', in your own name",
+   "For an address change, proof showing the same address you will type in the form",
+   "Mobile linked to Aadhaar (for the online routes)"],
+  tips=[
+   "Change limits: name twice, date of birth and gender only once each. Address and mobile have no such fixed limit, but proof is required.",
+   "Common reasons an online request is rejected: the document is not on the accepted list, it belongs to someone else, the typed address differs from the document, or the scan is blurred or black-and-white.",
+   "For queries use UIDAI's toll-free number 1947 or help@uidai.gov.in. Do not give an OTP to links or callers offering an 'Aadhaar update'.",
+   "Sources checked: 9 December 2026. Fees and free windows can change, so look at uidai.gov.in before paying."])),
+
+"aadhaar-bank-dbt-seeding": dict(
+ src=[("UIDAI – Direct Benefit Transfer FAQ", "https://uidai.gov.in/en/direct-benefit-transfer"),
+      ("NPCI – customer FAQs on Aadhaar mapper", "https://npci.org.in/what-we-do/nach/faqs/customers"),
+      ("Indian Bank – Bharat Aadhaar Seeding Enabler (BASE) note", "https://indianbank.bank.in/documents/d/guest/base-web-portal-1")],
+ hi=dict(
+  title="आधार-बैंक DBT सीडिंग स्टेटस कैसे जाँचें और DBT खाता कैसे बदलें",
+  desc="सरकारी पैसा किस बैंक खाते में आएगा, स्टेटस कहाँ देखें, खाता कैसे बदलें और पेमेंट क्यों अटकता है।",
+  intro="कई बैंक खाते आधार से जुड़े हो सकते हैं, पर आधार से भेजा गया DBT पैसा एक समय में सिर्फ़ एक खाते में आता है – जो NPCI मैपर में आखिरी बार सीड हुआ। इसलिए 'आधार लिंक है' दिखना काफी नहीं है।",
+  steps=[
+   "myaadhaar.uidai.gov.in पर आधार नंबर और OTP से लॉगिन करके 'Bank Seeding Status' खोलें। देखें कि कौन सा बैंक दिख रहा है और स्थिति active है या नहीं।",
+   "यही जाँच NPCI के BASE पेज (base.npci.org.in) पर भी हो सकती है, जहाँ मैपिंग का पुराना इतिहास भी देखा जा सकता है।",
+   "कुछ न दिखे या गलत बैंक दिखे तो जिस खाते में पैसा चाहिए उस बैंक की शाखा में आधार सीडिंग / DBT का सहमति (mandate) फॉर्म जमा करें और रसीद लें।",
+   "बैंक बदलना हो तो नए बैंक के फॉर्म में पुराने बैंक का नाम लिखें। NPCI के अनुसार पहले पुराने बैंक से हटवाना ज़रूरी नहीं है।",
+   "NPCI के BASE पर नई सीडिंग, खाता/बैंक बदलने और डी-सीडिंग के विकल्प भी बताए गए हैं; आपके बैंक के लिए विकल्प न मिले तो शाखा वाला तरीका अपनाएँ।",
+   "NPCI के अनुसार मैपर अपडेट में आमतौर पर कुछ कार्य-दिवस लगते हैं। इसके बाद स्टेटस दोबारा देखें और फिर योजना के पोर्टल पर भुगतान स्थिति जाँचें।"],
+  docs=["आधार कार्ड","बैंक पासबुक","आधार से जुड़ा चालू मोबाइल","बैंक का भरा हुआ सीडिंग सहमति फॉर्म"],
+  tips=[
+   "बैंक कहे कि 'आधार लिंक है' पर स्टेटस में न दिखे तो पूछें कि NPCI मैपर पर अपलोड हुआ या नहीं। मैपर अपडेट करना बैंक का काम है, NPCI खुद नहीं करता; शाखा से हल न हो तो बैंक के नोडल अधिकारी के पास जाएँ।",
+   "किसी और बैंक में नया खाता खोलते समय DBT सहमति पर टिक करने से सरकारी पैसा नए खाते में जाने लग सकता है – फॉर्म पढ़कर ही हाँ करें।",
+   "बंद या निष्क्रिय (dormant) खाता और आधार-बैंक में अलग नाम जैसी बातें भी भुगतान अटका सकती हैं; पहले इन्हें ठीक कराएँ।",
+   "पैसा आने का पता चलता रहे, इसलिए बैंक SMS अलर्ट चालू रखें। सीडिंग के नाम पर कोई OTP या पिन माँगे तो न दें।",
+   "स्रोत जाँचे गए: 9 दिसंबर 2026 (UIDAI, NPCI)।"]),
+ en=dict(
+  title="How to Check Aadhaar–Bank DBT Seeding Status and Change Your DBT Account",
+  desc="Which bank account government money will reach, where to check, how to switch it and why payments get stuck.",
+  intro="Several of your bank accounts can be linked to Aadhaar, but Aadhaar-based DBT money reaches only one at a time – the one seeded last in the NPCI mapper. So seeing 'Aadhaar linked' is not enough.",
+  steps=[
+   "Log in at myaadhaar.uidai.gov.in with Aadhaar number and OTP and open 'Bank Seeding Status'. Note which bank is shown and whether it is active.",
+   "The same check is possible on NPCI's BASE page (base.npci.org.in), which can also show your past mapping history.",
+   "If nothing or the wrong bank appears, submit the Aadhaar seeding / DBT consent (mandate) form at the branch where you want the money and take an acknowledgement.",
+   "To switch banks, write the old bank's name on the new bank's form. NPCI says you do not have to remove the old bank's seeding first.",
+   "NPCI's BASE also lists fresh seeding, moving between accounts or banks, and de-seeding; if the option is not available for your bank, use the branch route.",
+   "NPCI says a mapper update normally takes a couple of working days. Check the status again after that, then look at the payment status on the scheme's own portal."],
+  docs=["Aadhaar card","Bank passbook","Working mobile number linked to Aadhaar","The bank's filled seeding consent form"],
+  tips=[
+   "If the bank says 'Aadhaar is linked' but the status does not show it, ask whether it was uploaded to the NPCI mapper. Updating the mapper is the bank's job, not NPCI's; if the branch cannot fix it, escalate to the bank's nodal officer.",
+   "Ticking DBT consent while opening an account at another bank can move your government payments to that new account – read the form before agreeing.",
+   "A closed or dormant account, or different names in Aadhaar and bank records, can also stall a payment; get these fixed first.",
+   "Keep bank SMS alerts on so you know when money arrives. Refuse anyone asking for an OTP or PIN in the name of seeding.",
+   "Sources checked: 9 December 2026 (UIDAI, NPCI)."])),
+
+"income-certificate-guide": dict(
+ src=[("District North West Delhi – Income Certificate", "https://dmnorthwest.delhi.gov.in/service/income-certificate/"),
+      ("District Surajpur (Chhattisgarh) – Income Certificate", "https://surajpur.nic.in/en/service/income-certificate/"),
+      ("District Nalanda (Bihar) – RTPS caste/income/residence", "https://nalanda.nic.in/en/service/caste-income-residential-certificate/"),
+      ("Odisha Revenue Services – income certificate SOP", "https://odisharevenueservices.nic.in/OnlineServices/Doc/Income-Certificate-sop.pdf"),
+      ("District Tumakuru (Karnataka) – Income Certificate", "https://tumkur.nic.in/en/service/apply-for-income-certificate/"),
+      ("District Ganderbal (J&K) – separate EWS Income and Assets Certificate service", "https://ganderbal.nic.in/service/income-and-assets-certificate-for-economically-weaker-sections/"),
+      ("PIB – ₹8 lakh limit for EWS", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1796870&reg=48&lang=2")],
+ hi=dict(
+  title="आय प्रमाण पत्र कैसे बनवाएँ: दस्तावेज़, फीस, समय और रिजेक्शन",
+  desc="आय प्रमाण पत्र का आवेदन, किस तरह की कमाई का क्या सबूत लगता है, कुछ राज्यों की फीस व समय-सीमा और आम गलतियाँ।",
+  intro="आय प्रमाण पत्र राज्य का राजस्व (तहसील/अंचल) विभाग जारी करता है, इसलिए फॉर्म, फीस और समय हर राज्य में अलग हैं। सरकारी ज़िला वेबसाइटों पर दिए उदाहरण: सूरजपुर (छत्तीसगढ़) में ₹30 और लगभग 15 दिन; नालंदा (बिहार) में 10 कार्य-दिवस की समय-सीमा।",
+  steps=[
+   "पहले पूछें कि प्रमाण पत्र किस काम के लिए और किस वित्त वर्ष का चाहिए। छात्रवृत्ति, राशन या भर्ती का विज्ञापन अक्सर जारी होने की तारीख़ की शर्त रखता है।",
+   "कमाई के हिसाब से सबूत जुटाएँ: नौकरी वाले वेतन पर्ची/वेतन प्रमाण पत्र, कारोबार या टैक्स भरने वाले ITR, किसान ज़मीन का रिकॉर्ड (जैसे RoR या खसरा-B1)। बिना पक्की आय वालों से आमतौर पर स्व-घोषणा और स्थानीय जाँच रिपोर्ट ली जाती है।",
+   "राज्य के e-District/सेवा पोर्टल या CSC/लोक सेवा केंद्र से आवेदन करें। परिवार की सभी स्रोतों की आय फॉर्म में माँगे गए तरीके से भरें।",
+   "आवेदन के बाद जाँच होती है – जैसे पटवारी, ग्राम लेखाकार या राजस्व निरीक्षक की रिपोर्ट। उनके पूछने पर मूल कागज़ दिखाएँ।",
+   "दिल्ली में ऑनलाइन आवेदन करने पर हस्ताक्षर किया हुआ मूल स्व-घोषणा पत्र पावती नंबर के साथ SDM/तहसीलदार कार्यालय या CSC में खुद या स्पीड/रजिस्टर्ड पोस्ट से पहुँचाना होता है। अपने राज्य में भी ऐसी शर्त देख लें।",
+   "मंज़ूरी के बाद डिजिटल हस्ताक्षर वाला प्रमाण पत्र पोर्टल से डाउनलोड करें और नाम, पिता/पति का नाम, पता और रकम तुरंत मिलाएँ।"],
+  docs=[
+   "पहचान प्रमाण (आधार, वोटर ID, राशन कार्ड आदि – राज्य की सूची के अनुसार)",
+   "पते का प्रमाण",
+   "आय का सबूत (वेतन पर्ची, ITR, ज़मीन रिकॉर्ड – जो लागू हो)",
+   "स्व-घोषणा पत्र",
+   "पासपोर्ट फोटो"],
+  tips=[
+   "वैधता हर राज्य में एक जैसी नहीं है। पुराना प्रमाण पत्र लगाने से पहले उस पर लिखी तारीख़/वैधता और जहाँ जमा करना है उसकी शर्त, दोनों देखें।",
+   "EWS आरक्षण के लिए साधारण आय प्रमाण पत्र काफी नहीं माना जाता; अलग 'Income and Asset Certificate' बनता है, जिसमें आय के साथ संपत्ति भी देखी जाती है। EWS के लिए परिवार की आय सीमा ₹8 लाख सालाना बताई गई है।",
+   "अटकने या लौटने से बचने के लिए: घोषित आय और लगाए गए कागज़ आपस में मेल खाएँ, हर स्कैन पढ़ने लायक हो और मूल घोषणा पत्र वाली शर्त न छूटे।",
+   "रिजेक्ट हो तो कारण लिखित में देखें। गलती सुधारकर दोबारा आवेदन करें या राज्य के तय अपीलीय अधिकारी के पास अपील करें (कर्नाटक में सहायक आयुक्त)।",
+   "स्रोत जाँचे गए: 9 दिसंबर 2026। ऊपर की फीस/समय सिर्फ़ नाम लिए गए ज़िलों के पेज से हैं।"]),
+ en=dict(
+  title="Income Certificate: How to Apply, Documents, Fee, Time and Rejections",
+  desc="Applying for an income certificate, what proof each kind of earning needs, sample fees and time limits, and common mistakes.",
+  intro="Income certificates come from the state revenue (tehsil/circle) department, so the form, fee and time differ by state. Examples from official district websites: ₹30 and about 15 days in Surajpur (Chhattisgarh); a limit of 10 working days in Nalanda (Bihar).",
+  steps=[
+   "First ask what the certificate is for and which financial year it must cover. Scholarship, ration or recruitment notices often set a condition on the date of issue.",
+   "Collect proof to match how you earn: salary slip or salary certificate for employees, ITR for business owners and taxpayers, land records (such as RoR or Khasra B-1) for farmers. People without a fixed income are usually asked for a self-declaration and a local enquiry report.",
+   "Apply on the state's e-District/service portal or through a CSC/public service centre. Enter the family's income from all sources the way the form asks.",
+   "A verification follows – for example a report by the patwari, village accountant or revenue inspector. Show originals when they ask.",
+   "In Delhi, an online applicant must also deliver the signed original self-declaration, with the acknowledgement number, to the SDM/Tehsildar office or a CSC by hand or speed/registered post. See whether your state has a similar condition.",
+   "After approval, download the digitally signed certificate and check the name, father's/husband's name, address and amount straight away."],
+  docs=[
+   "Identity proof (Aadhaar, voter ID, ration card etc., as per the state's list)",
+   "Address proof",
+   "Income proof (salary slip, ITR, land record – whichever applies)",
+   "Self-declaration",
+   "Passport photo"],
+  tips=[
+   "Validity is not the same in every state. Before reusing an old certificate, check the date or validity printed on it and the rule of the office receiving it.",
+   "For the EWS quota an ordinary income certificate is not treated as enough; a separate 'Income and Asset Certificate' is issued, which looks at property as well. The EWS family income limit is stated as ₹8 lakh a year.",
+   "To avoid delay or return: the declared income and the attached papers should agree, every scan should be readable, and the original-declaration condition should not be missed.",
+   "If rejected, read the written reason. Correct it and apply again, or appeal to the state's appellate officer (in Karnataka, the Assistant Commissioner).",
+   "Sources checked: 9 December 2026. The fee and time figures above apply only to the districts named."])),
+
+"caste-domicile-certificate-guide": dict(
+ src=[("PIB – SC/ST/OBC certificates for migrants", "https://pib.gov.in/PressReleasePage.aspx?PRID=1497972"),
+      ("PIB (2025) – OBC certificate after moving state", "https://pib.gov.in/PressReleasePage.aspx?PRID=2157942&reg=3&lang=2"),
+      ("District Surajpur (Chhattisgarh) – Caste Certificate", "https://surajpur.nic.in/en/service/caste-certificate/"),
+      ("District Chhindwara (MP) – Caste Certificate", "https://chhindwara.nic.in/en/service/caste-certificate/"),
+      ("West Bengal caste certificate portal – how to apply", "https://castcertificatewb.gov.in/how_to_apply"),
+      ("Delhi Revenue Department – Domicile Certificate", "https://revenue.delhi.gov.in/revenue/domicile-certificate"),
+      ("PIB – OBC creamy layer income limit", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1796870&reg=48&lang=2")],
+ hi=dict(
+  title="जाति और निवास प्रमाण पत्र कैसे बनवाएँ: कौन से पुराने रिकॉर्ड लगते हैं",
+  desc="जाति और डोमिसाइल प्रमाण पत्र के राज्यवार रिकॉर्ड के उदाहरण, दूसरे राज्य में रहने वालों का नियम, OBC-NCL और आम गलतियाँ।",
+  intro="ये दो अलग प्रमाण पत्र हैं। जाति प्रमाण पत्र परिवार की जाति के पुराने रिकॉर्ड पर टिका होता है, जबकि निवास (डोमिसाइल) प्रमाण पत्र यह देखता है कि आप राज्य में कब से और कैसे रह रहे हैं। शर्तें हर राज्य की अपनी हैं।",
+  steps=[
+   "जाति के लिए सबसे पहले परिवार का रिकॉर्ड ढूँढें: पिता या सगे रिश्तेदार का पुराना जाति प्रमाण पत्र, ज़मीन/मकान की रजिस्ट्री या राजस्व रिकॉर्ड जिसमें जाति लिखी हो, या स्कूल दाखिला रजिस्टर।",
+   "देखें कि राज्य किस साल से पहले का सबूत माँगता है। जैसे छत्तीसगढ़ (सूरजपुर पेज) SC/ST के लिए 1950 से पहले और OBC के लिए 1984 से पहले का रिकॉर्ड माँगता है; ज़मीन न होने पर SC/ST के लिए ग्राम सभा प्रस्ताव का विकल्प लिखा है।",
+   "निवास के लिए लगातार रहने का सबूत रखें। जैसे दिल्ली राजस्व विभाग के पेज पर पिछले 3 साल लगातार रहने का प्रमाण (पढ़ाई का प्रमाण पत्र, बिजली/पानी बिल आदि) माँगा गया है, 14 दिन में जारी करने और कोई शुल्क न होने की बात लिखी है।",
+   "राज्य के e-District/जाति पोर्टल या लोक सेवा केंद्र से सही श्रेणी (SC, ST या OBC) और सही सेवा चुनकर आवेदन करें। परिवार में पहले से बने प्रमाण पत्र का विवरण भी भरें।",
+   "पावती संभालें। स्थानीय जाँच में पटवारी, सरपंच/पार्षद या दूसरे अधिकारी की रिपोर्ट लग सकती है।",
+   "जारी प्रमाण पत्र में जाति/उप-जाति की वर्तनी, श्रेणी और जारी करने वाला अधिकारी जाँचें; गलती हो तो इस्तेमाल से पहले सुधार कराएँ।"],
+  docs=[
+   "पहचान प्रमाण",
+   "जन्म या स्कूल प्रमाण पत्र",
+   "पिता/परिवार का जाति रिकॉर्ड (जाति प्रमाण पत्र के लिए)",
+   "लगातार निवास का सबूत (डोमिसाइल के लिए)",
+   "स्व-घोषणा पत्र और पासपोर्ट फोटो"],
+  tips=[
+   "दूसरे राज्य में बस गए SC/ST परिवार: नए राज्य का तय अधिकारी माता या पिता को उनके मूल राज्य से मिले असली प्रमाण पत्र के आधार पर प्रमाण पत्र दे सकता है, या मूल राज्य से जाँच करा सकता है। प्रमाण पत्र मिलना और नए राज्य के लाभ मिलना अलग बातें हैं – लाभ के लिए उस राज्य की सूची और नियम पूछें।",
+   "दूसरे राज्य में OBC: पिता को मूल राज्य से मिले प्रमाण पत्र पर आधारित प्रमाण पत्र मिल सकता है। आपकी जाति नए राज्य की OBC सूची में न हो तो उस राज्य के लाभ नहीं मिलते; मूल राज्य और केंद्र के लाभ बने रहते हैं।",
+   "OBC आरक्षण में आमतौर पर 'नॉन-क्रीमी लेयर' स्थिति भी देखी जाती है। इसमें माता-पिता का पद/दर्जा और अन्य शर्तें भी मायने रखती हैं, सिर्फ़ ₹8 लाख की आय सीमा नहीं; केंद्र और राज्य के फॉर्मेट अलग हो सकते हैं।",
+   "आम चूक: आवेदक और पिता के नाम की अलग-अलग वर्तनी, रिश्ते को साबित करने वाला कागज़ न होना, या मायके/पुराने गाँव का रिकॉर्ड बिना जोड़े लगा देना।",
+   "स्रोत जाँचे गए: 9 दिसंबर 2026। राज्य के उदाहरण बाकी राज्यों पर लागू न मानें।"]),
+ en=dict(
+  title="Caste and Domicile Certificates: How to Apply and Which Old Records Count",
+  desc="State examples of records needed for caste and domicile certificates, the rule for families who moved state, OBC-NCL and common mistakes.",
+  intro="These are two separate certificates. A caste certificate rests on older records of the family's caste, while a domicile (residence) certificate looks at how long and in what way you have lived in the state. Each state sets its own conditions.",
+  steps=[
+   "For caste, trace family records first: a father's or close relative's earlier caste certificate, a land/house registry or revenue record that names the caste, or a school admission register.",
+   "Find the cut-off year your state uses for proof. Chhattisgarh (Surajpur page), for instance, asks for a pre-1950 record for SC/ST and a pre-1984 record for OBC, and mentions a Gram Sabha resolution for landless SC/ST applicants.",
+   "For domicile, keep evidence of continuous stay. The Delhi Revenue Department page, for example, asks for proof of the last 3 years' continuous residence (education certificate, electricity or water bills and so on), states issue within 14 days and says there is no fee.",
+   "Apply on the state's e-District or caste portal, or at a public service centre, choosing the correct category (SC, ST or OBC) and service. Mention any certificate already issued in the family.",
+   "Keep the acknowledgement. Local verification may involve a report from the patwari, sarpanch/ward councillor or another officer.",
+   "On the issued certificate, check the spelling of caste/sub-caste, the category and the issuing authority; get errors corrected before using it."],
+  docs=[
+   "Identity proof",
+   "Birth or school certificate",
+   "Father's/family caste record (for the caste certificate)",
+   "Proof of continuous residence (for domicile)",
+   "Self-declaration and passport photo"],
+  tips=[
+   "SC/ST families settled in another state: the prescribed officer there can issue a certificate on the strength of a genuine one given to the father or mother by the home state, or may order an enquiry through that state. Getting the certificate and getting the new state's benefits are different matters – ask about that state's list and rules.",
+   "OBC after moving: a certificate can be issued based on the father's certificate from the home state. If your caste is not on the new state's OBC list, that state's benefits do not apply; home-state and central benefits continue.",
+   "OBC reservation usually also looks at 'non-creamy layer' status. The parents' post or status and other conditions count, not only the ₹8 lakh income limit; central and state formats can differ.",
+   "Frequent slips: different spellings of the applicant's and father's names, no paper proving the relationship, or attaching a record from a maternal home or old village without linking it.",
+   "Sources checked: 9 December 2026. Do not assume a state example applies elsewhere."])),
+
+"fake-scheme-website-check": dict(
+ src=[("PIB Fact Check – FAQ (how to send a claim)", "https://pib.gov.in/FAQ_fact.aspx"),
+      ("PIB Fact Check portal", "https://factcheck.pib.gov.in/"),
+      ("Sanchar Saathi (Chakshu)", "https://www.sancharsaathi.gov.in/"),
+      ("PIB – National Cyber Crime Reporting Portal and 1930", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290366&reg=3&lang=1"),
+      ("India TV – how to use Check Suspect on the cyber crime portal", "https://www.indiatvnews.com/technology/news/tired-of-ever-evolving-scams-this-government-website-will-help-you-avoid-online-fraud-and-become-scam-proof-2025-05-20-991141")],
+ hi=dict(
+  title="सरकारी योजना का लिंक या मैसेज असली है या फर्जी? ऐसे जाँचें",
+  desc="योजना के नाम पर आए लिंक की जाँच, PIB Fact Check को भेजने का तरीका और पैसा कटने या न कटने पर शिकायत कहाँ करें।",
+  intro="योजना के नाम पर कई नकली वेबसाइट, WhatsApp लिंक और 'फॉर्म भरो पैसा पाओ' संदेश चलते हैं। ये आपका आधार, बैंक या OTP लेकर पैसे निकाल सकते हैं। क्लिक करने से पहले दो मिनट की जाँच करें।",
+  steps=[
+   "वेबसाइट का पता अक्षर-अक्षर पढ़ें: सरकारी साइट आमतौर पर .gov.in या .nic.in पर होती है। (कुछ वैध सेवाएँ दूसरे डोमेन पर भी होती हैं, इसलिए आधिकारिक पोर्टल पर मिले लिंक से ही जाएँ।)",
+   "'रजिस्ट्रेशन फीस', 'प्रोसेसिंग चार्ज' या APK ऐप इंस्टॉल करने की माँग हो तो रुक जाएँ। OTP, बैंक पिन, UPI पिन या CVV कभी न दें।",
+   "केंद्र सरकार से जुड़े दावे की पुष्टि के लिए PIB Fact Check को WhatsApp 8799711259, ईमेल factcheck@pib.gov.in या factcheck.pib.gov.in पर भेजें। राज्य की योजना के लिए राज्य के विभाग की आधिकारिक साइट देखें।",
+   "पैसे माँगने वाले का मोबाइल नंबर, UPI ID, खाता या ईमेल cybercrime.gov.in के 'Report & Check Suspect' हिस्से में खोज सकते हैं। रिकॉर्ड न मिलने का मतलब यह नहीं कि वह सुरक्षित है।",
+   "शक वाला कॉल, SMS या WhatsApp आया पर पैसा नहीं गया: Sanchar Saathi (sancharsaathi.gov.in) के Chakshu में रिपोर्ट करें।",
+   "पैसा कट गया: Chakshu पर समय न गँवाएँ – तुरंत 1930 पर कॉल करें, बैंक को बताएँ और cybercrime.gov.in पर शिकायत दर्ज करें।"],
+  docs=[],
+  tips=[
+   "शिकायत के लिए सबूत बचाएँ: मैसेज और वेबसाइट के स्क्रीनशॉट, लिंक, कॉल करने वाले का नंबर, लेनदेन ID, रकम और समय।",
+   "'सभी को ₹10,000 मिल रहे हैं' जैसे संदेश अक्सर झूठे होते हैं; आधिकारिक घोषणा देखें और जाँच के बिना आगे न भेजें।",
+   "ठगी के बाद 'पैसा वापस दिलाने' के नाम पर फीस माँगने वाले से भी बचें।",
+   "Asha Yojana सरकारी वेबसाइट नहीं है – हम जानकारी देते हैं और आधिकारिक लिंक बताते हैं।",
+   "स्रोत जाँचे गए: 9 दिसंबर 2026।"]),
+ en=dict(
+  title="Is That Government Scheme Link or Message Real or Fake? How to Check",
+  desc="Testing a scheme link, sending a claim to PIB Fact Check, and where to complain whether or not money was taken.",
+  intro="Many fake websites, WhatsApp links and 'fill the form and get money' messages circulate in the name of schemes. They can take your Aadhaar, bank details or OTP and drain money. Spend two minutes checking before you click.",
+  steps=[
+   "Read the web address letter by letter: government sites are usually on .gov.in or .nic.in. (Some genuine services use other domains, so reach them through links on the official portal.)",
+   "Stop if you are asked for a 'registration fee' or 'processing charge', or to install an APK app. Never give an OTP, bank PIN, UPI PIN or CVV.",
+   "To verify a claim about the central government, send it to PIB Fact Check on WhatsApp 8799711259, by email to factcheck@pib.gov.in, or at factcheck.pib.gov.in. For a state scheme, look at the state department's official site.",
+   "A mobile number, UPI ID, account or email asking for money can be searched under 'Report & Check Suspect' on cybercrime.gov.in. No record there does not mean it is safe.",
+   "Suspicious call, SMS or WhatsApp message but no money lost: report it in Chakshu on Sanchar Saathi (sancharsaathi.gov.in).",
+   "Money already gone: do not spend time on Chakshu – call 1930 at once, inform your bank and file a complaint on cybercrime.gov.in."],
+  docs=[],
+  tips=[
+   "Save evidence for the complaint: screenshots of the message and website, the link, the caller's number, transaction ID, amount and time.",
+   "Messages like 'everyone is getting ₹10,000' are often false; look for the official announcement and do not forward unchecked.",
+   "After a fraud, also beware of anyone charging a fee to 'recover your money'.",
+   "Asha Yojana is not a government website – we give information and point to official links.",
+   "Sources checked: 9 December 2026."])),
+}
+
+for _g in GUIDES:
+    if _g["slug"] in _UPD9:
+        _g.update(_UPD9[_g["slug"]])
+
+# ---- 9 Dec 2026: new guide (cluster 3, education) ----
+GUIDES.append(dict(slug="apprenticeship-registration-naps-nats-guide", icon="🛠️", rel=["pm-internship-scheme"],
+ src=[("गज़ट G.S.R. 610(E) – Apprenticeship (Amendment) Rules, 2025", "https://naps-cdn.s3.ap-south-1.amazonaws.com/miscellaneous/Gazette_Notification_on_Apprenticeship+(Amendment)+Ru+les,+2025-Regarding.pdf"),
+      ("PIB (18 Aug 2025) – NAPS eligibility and process", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2157511&reg=3&lang=2"),
+      ("PIB (11 Feb 2026) – government share of stipend", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226495&reg=48&lang=2"),
+      ("NATS – student registration page", "https://nats.education.gov.in/student_register.php"),
+      ("NAPS – DBT FAQ (2023)", "https://naps-cdn.s3.ap-south-1.amazonaws.com/NAPS_DBT_Communication_Plan_and_FAQs_26th+September'23.pdf")],
+ hi=dict(
+  title="अप्रेंटिसशिप रजिस्ट्रेशन कैसे करें (NAPS/NATS) और स्टाइपेंड कितना मिलता है",
+  desc="apprenticeshipindia.gov.in और NATS पर पंजीकरण, योग्यता, पढ़ाई के हिसाब से न्यूनतम स्टाइपेंड और DBT हिस्सा न आने पर क्या देखें।",
+  intro="अप्रेंटिसशिप में कंपनी या संस्थान में काम सीखते हुए हर महीने स्टाइपेंड मिलता है। दो रास्ते हैं: NAPS (कौशल विकास मंत्रालय, कक्षा 5 पास से) और NATS (शिक्षा मंत्रालय, डिग्री/डिप्लोमा वालों के लिए)। सितंबर 2025 के नियमों में न्यूनतम स्टाइपेंड ₹6,800 से ₹12,300 महीना है।",
+  steps=[
+   "रास्ता चुनें: डिप्लोमा या डिग्री पास हैं तो NATS देखें; कक्षा 5 से 12 पास या ITI/कौशल प्रमाण पत्र वाले NAPS। NAPS में कम से कम 14 साल उम्र (खतरनाक उद्योग में 18) और ट्रेड की पढ़ाई व शारीरिक शर्तें चाहिए।",
+   "NAPS: apprenticeshipindia.gov.in पर आधार से कैंडिडेट के रूप में रजिस्टर करें, प्रोफ़ाइल पूरी भरें, कागज़ अपलोड करें और e-KYC करें।",
+   "ज़िले, ट्रेड और कंपनी के हिसाब से खुली जगहें खोजकर आवेदन करें। चयन पर पोर्टल पर ऑफ़र लेटर आता है; उसे स्वीकार करके कॉन्ट्रैक्ट ऑनलाइन साइन करें।",
+   "NATS: nats.education.gov.in के छात्र रजिस्ट्रेशन में आधार, निजी ईमेल और मोबाइल से खाता बनाएँ; ईमेल से खाता चालू होता है। सैंडविच कोर्स के छात्र अपने कॉलेज से नामांकन कराएँ।",
+   "न्यूनतम महीना स्टाइपेंड (गज़ट): कक्षा 5-9 पास ₹6,800; 10वीं ₹8,200; 12वीं, राष्ट्रीय/राज्य या वोकेशनल प्रमाण पत्र ₹9,600; डिप्लोमा ₹10,900; डिग्री ₹12,300। दूसरे साल 10% और तीसरे साल 15% और बढ़ोतरी का नियम है। कंपनी इससे ज़्यादा भी दे सकती है।",
+   "इस स्टाइपेंड में सरकार का हिस्सा DBT से आता है (अलग से अतिरिक्त पैसा नहीं): NAPS में न्यूनतम का 25%, अधिकतम ₹1,500 महीना; NATS में 50%, अधिकतम ₹4,500। इसके लिए बैंक खाता आधार से सीड होना चाहिए।"],
+  docs=["आधार कार्ड","10वीं/आगे की मार्कशीट और ITI, डिप्लोमा या डिग्री प्रमाण पत्र (जो लागू हो)","आधार से सीड बैंक खाता और पासबुक का पहला पन्ना","निजी ईमेल और चालू मोबाइल","पासपोर्ट फोटो (NATS में JPEG, 1 MB से कम; PDF कागज़ भी 1 MB से कम)"],
+  tips=[
+   "नियमों के अनुसार एक व्यक्ति अधिकतम दो अप्रेंटिसशिप कर सकता है, एक ही ट्रेड में नहीं, और दोनों के बीच एक साल का अंतर रखना होता है।",
+   "सरकारी हिस्सा न आए तो DBT सीडिंग और e-KYC जाँचें, ट्रेनिंग के बीच बैंक खाता न बदलें, और PFMS के 'Know Your Payment' में स्थिति देखें।",
+   "अप्रेंटिसशिप ट्रेनिंग है, पक्की नौकरी का वादा नहीं। 'सीट पक्की' कराने के नाम पर पैसे माँगने वाले एजेंट से बचें।",
+   "यह PM इंटर्नशिप योजना से अलग कार्यक्रम है।",
+   "स्रोत जाँचे गए: 9 दिसंबर 2026। पुष्टि नहीं: PIB के अनुसार NATS की मंज़ूरी 2025-26 तक थी; आगे का आदेश हमें नहीं मिला। apprenticeshipindia.gov.in का होम पेज हम खोल नहीं पाए, इसलिए मेन्यू के नाम अलग हो सकते हैं।"]),
+ en=dict(
+  title="Apprenticeship Registration (NAPS/NATS): How to Apply and What Stipend You Get",
+  desc="Registering on apprenticeshipindia.gov.in or NATS, who qualifies, minimum stipend by education and what to check if the government share is missing.",
+  intro="An apprentice learns on the job at a company or institution and is paid a monthly stipend. There are two routes: NAPS (skill development ministry, from Class 5 pass) and NATS (education ministry, for degree and diploma holders). Under the September 2025 rules the minimum stipend runs from ₹6,800 to ₹12,300 a month.",
+  steps=[
+   "Pick the route: diploma and degree pass-outs can look at NATS; Class 5 to 12 pass-outs and ITI or skill certificate holders use NAPS. NAPS needs a minimum age of 14 (18 for hazardous industries) plus the education and physical standards of the trade.",
+   "NAPS: register as a candidate on apprenticeshipindia.gov.in with Aadhaar, complete the profile, upload papers and do e-KYC.",
+   "Search openings by district, trade and company and apply. If selected, an offer letter appears on the portal; accept it and sign the contract online.",
+   "NATS: create an account in the student registration on nats.education.gov.in with Aadhaar, a personal email and mobile; the email activates the account. Sandwich course students enrol through their college.",
+   "Minimum monthly stipend (gazette): Class 5-9 pass ₹6,800; Class 10 ₹8,200; Class 12, national/state or vocational certificate ₹9,600; diploma ₹10,900; degree ₹12,300. The rules add 10% in the second year and a further 15% in the third. A company may pay more.",
+   "The government's part of this stipend comes by DBT (it is not extra money): under NAPS 25% of the minimum, up to ₹1,500 a month; under NATS 50%, up to ₹4,500. The bank account must be Aadhaar-seeded for it."],
+  docs=["Aadhaar card","Class 10 or higher marksheet and ITI, diploma or degree certificate (as applicable)","Aadhaar-seeded bank account and passbook first page","Personal email and working mobile","Passport photo (NATS: JPEG under 1 MB; PDF papers also under 1 MB)"],
+  tips=[
+   "The rules allow a person at most two apprenticeships, not in the same trade, with a gap of one year between them.",
+   "If the government share does not arrive, check DBT seeding and e-KYC, do not change your bank account mid-training, and look up the payment in PFMS 'Know Your Payment'.",
+   "An apprenticeship is training, not a promise of a permanent job. Avoid agents who ask for money to 'confirm a seat'.",
+   "This is a different programme from the PM Internship Scheme.",
+   "Sources checked: 9 December 2026. Not confirmed: PIB says NATS was approved up to 2025-26; we found no later order. We could not open the apprenticeshipindia.gov.in home page, so menu names may differ."])))

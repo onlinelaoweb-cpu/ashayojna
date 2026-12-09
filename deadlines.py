@@ -39,3 +39,9 @@ DEADLINES += [
  {'date': '2026-12-15', 'news': 'karnataka-ration-card-ekyc-extended-15-december-2026', 'related': '', 'hi': ('कर्नाटक: राशन कार्ड e-KYC', 'रिपोर्टों के अनुसार बढ़ाई गई आख़िरी तारीख़; राशन दुकान या ऐप से कराएँ।'), 'en': ('Karnataka: ration card e-KYC', 'Extended last date as per reports; do it at the ration shop or through the app.')},
  {'date': '2026-12-31', 'news': 'rajasthan-rabi-crop-insurance-31-december-2026', 'related': 'pm-fasal-bima-yojana', 'hi': ('राजस्थान: रबी फसल बीमा', 'ऋणी किसान बीमा से बाहर रहना चाहें तो 24 दिसंबर तक बैंक को लिखित में दें; Farmer ID ज़रूरी।'), 'en': ('Rajasthan: rabi crop insurance', 'Loanee farmers opting out must tell the bank in writing by 24 December; Farmer ID required.')},
 ]
+
+DEADLINES += [
+ {'date': '2026-12-31', 'news': 'rajasthan-scholarship-scooty-last-date-31-december-2026', 'related': 'rajasthan-kalibai-bheel-scooty-yojana', 'hi': ('राजस्थान: स्कूटी और उच्च शिक्षा छात्रवृत्ति', 'रिपोर्टों के अनुसार बढ़ाई गई तारीख़; जन आधार पहले अपडेट करें।'), 'en': ('Rajasthan: scooty and higher education scholarships', 'Extended date as per reports; update Jan Aadhaar first.')},
+ {'date': '2026-12-31', 'news': 'rajasthan-pension-annual-verification-31-december-2026', 'related': 'rajasthan-social-security-pension', 'hi': ('राजस्थान: पेंशन वार्षिक सत्यापन', 'ई-मित्र या RajSSP ऐप से सत्यापन कराएँ।'), 'en': ('Rajasthan: annual pension verification', 'Verify at e-Mitra or through the RajSSP app.')},
+ {'date': '2026-12-31', 'news': 'bihar-cluster-horticulture-subsidy-apply-31-december-2026', 'related': '', 'hi': ('बिहार: क्लस्टर बागवानी अनुदान', 'कृषि विभाग के DBT पोर्टल से आवेदन; 30 दिसंबर से पहले कर लें।'), 'en': ('Bihar: cluster horticulture subsidy', 'Apply on the Agriculture Department DBT portal; do it before 30 December.')},
+]

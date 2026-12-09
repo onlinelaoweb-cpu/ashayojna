@@ -166,3 +166,11 @@ for _F in (FAQ1, FAQ2):
 BOOST["central-ignoaps-old-age-pension"] = BOOST.get("central-ignoaps-old-age-pension", {"hi": [], "en": []})
 BOOST["central-ignoaps-old-age-pension"]["hi"].append(("क्या वृद्धावस्था पेंशन (IGNOAPS) का नाम बदल गया है?", "PIB (22 अक्टूबर 2026) के अनुसार कैबिनेट ने इसे प्रधानमंत्री वृद्धावस्था पेंशन योजना नाम देने को मंज़ूरी दी है। वृद्धावस्था वाली उप-योजना का ढाँचा पहले जैसा बताया गया है; नया आवेदन करने की कोई बात उस पेज पर नहीं है।"))
 BOOST["central-ignoaps-old-age-pension"]["en"].append(("Has the old age pension (IGNOAPS) been renamed?", "According to PIB (22 October 2026) the Cabinet has approved renaming it Pradhan Mantri Vridhavastha Pension Yojana. The old-age component is said to continue in its existing form; that page says nothing about having to apply again."))
+
+# 9 Dec 2026
+_b = BOOST.setdefault("rajasthan-social-security-pension", {"hi": [], "en": []})
+_b["hi"].append(("राजस्थान पेंशन सत्यापन 2026 की आख़िरी तारीख़ क्या है?", "रिपोर्टों के अनुसार वार्षिक भौतिक सत्यापन 31 दिसंबर 2026 तक, ई-मित्र पर बायोमेट्रिक या RajSSP ऐप से चेहरे की पहचान से।"))
+_b["en"].append(("What is the last date for Rajasthan pension verification 2026?", "Reports say annual physical verification closes on 31 December 2026, by fingerprint at e-Mitra or face recognition in the RajSSP app."))
+_b = BOOST.setdefault("pm-internship-scheme", {"hi": [], "en": []})
+_b["hi"].append(("क्या अप्रेंटिसशिप (NAPS) और PM इंटर्नशिप एक ही हैं?", "नहीं। अप्रेंटिसशिप अप्रेंटिस अधिनियम के तहत ट्रेनिंग है जिसमें पढ़ाई के हिसाब से न्यूनतम स्टाइपेंड तय है; इसका पंजीकरण apprenticeshipindia.gov.in पर अलग से होता है।"))
+_b["en"].append(("Are an apprenticeship (NAPS) and the PM Internship the same?", "No. An apprenticeship is training under the Apprentices Act with a minimum stipend set by education level, and it has its own registration on apprenticeshipindia.gov.in."))
