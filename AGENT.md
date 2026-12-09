@@ -238,3 +238,6 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
   6. maharashtra crop insurance last date queries (pos 2-3): refresh the khabar when dates change.
 - Ignore: pasted SMS texts (Chirayu, PMSBY), 'yes', 'ho', 'up', acronym queries at position 60-90 (pmjjby, pmvvy, pmsby).
 - Next export check: 14 Dec (title changes of 4-5 Dec) and every Monday.
+
+## WhatsApp share posts in Hindi (owner decision 2026-12-09)
+- SHARE_TODAY.md posts and the share posts in the final report are written in pure Hindi (Devanagari), not Hinglish. Names of apps/portals (e.g. RajSSP) may stay as they are. Last line: 'और योजनाएँ: https://ashayojana.com'. Same limits as before (2-3 posts, under 400 characters, verified facts only). The rest of the report to the owner stays Hinglish.
