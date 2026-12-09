@@ -277,8 +277,11 @@ h1 .h1t .tic svg{width:24px;height:24px}
 .cathero .tshare,.cathero .tshare span,.cathero .tshare .tlab{color:#fff}
 
 .savewa{margin:8px 0 14px;padding:12px;border:1px solid #bfe3c9;background:#effaf1;border-radius:12px;text-align:center}.savewa p{margin:0 0 8px;font-weight:700}.savewa[hidden]{display:none}@media (prefers-color-scheme:dark){.savewa{background:#14281f;border-color:#2c5a3f}}
-/* v9 mobile: show ALL category chips (wrap into rows) instead of a hidden horizontal scroll */
+/* v9 mobile: one compact chip row (scrolls, right edge fades) + "all" button that opens every chip in rows */
+.navall{display:none}
 @media(max-width:860px){
- .hd .nav{flex-wrap:wrap;overflow:visible;gap:6px;padding:4px 12px 10px}
- .hd .nav a{font-size:13px;padding:5px 10px}
+ .hd .nav{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:2px 12px 8px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+ .hd .nav a{font-size:13px;padding:4px 10px}
+ .hd .nav .navall{display:inline-block;flex:none;font:inherit;font-size:13px;font-weight:700;padding:4px 11px;border-radius:99px;border:1.5px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);color:#fff;white-space:nowrap}
+ .hd .nav.open{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none}
 }
