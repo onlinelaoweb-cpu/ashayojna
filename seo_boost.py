@@ -80,6 +80,10 @@ BOOST["maharashtra-mahila-shetkari-praman-patra"] = {
  "hi": [("महिला शेतकरी प्रमाणपत्र (Mahila Shetkari Praman Patra) के लिए ऑनलाइन आवेदन कहाँ करें?", "इस पेज के अनुसार आवेदन महाराष्ट्र कृषि विभाग के महिला किसान सेवा पोर्टल (mahakrushi.maharashtra.gov.in/mahila-shetkari-service/) पर होता है। ज़मीन नाम पर होना ज़रूरी नहीं; ग्राम सभा या नगर पंचायत फ़ैसला करती है और मंज़ूरी के बाद प्रमाणपत्र 15 दिन में जारी होना बताया गया है। दस्तावेज़ों की सूची पोर्टल पर नहीं मिली, पक्का करें।")],
  "en": [("Where do I apply online for the Mahila Shetkari Praman Patra (woman farmer certificate)?", "As per this page, apply on the Maharashtra Agriculture Department woman-farmer service portal (mahakrushi.maharashtra.gov.in/mahila-shetkari-service/). Land in your name is not required; the Gram Sabha or Nagar Panchayat decides and the certificate is said to be issued within 15 days of approval. The portal page lists no documents, so confirm.")]}
 
+
+BOOST["central-vb-g-ram-g"]["hi"].append(("VB-G RAM G, VB Ji Ram Ji या V Ram Ji — ये सब एक ही योजना हैं?", "इस पेज के अनुसार हाँ। लोग इसे VB-G RAM G, वीबी जी राम जी, VB G Ram Ji जैसे अलग-अलग नामों से लिखते हैं, पर कानून एक ही है जिसने 1 जुलाई 2026 से मनरेगा की जगह ली। आवेदन और काम की माँग अपनी ग्राम पंचायत में होती है।"))
+BOOST["central-vb-g-ram-g"]["en"].append(("Are VB-G RAM G, VB Ji Ram Ji and V Ram Ji the same scheme?", "As per this page, yes. People spell it VB-G RAM G, VB G Ram Ji and similar variants, but it is one Act that replaced MGNREGA from 1 July 2026. Work is demanded at your gram panchayat."))
+
 def apply(Y, EN):
     by = {y["slug"]: y for y in Y}
     for slug, b in BOOST.items():

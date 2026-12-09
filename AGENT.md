@@ -241,3 +241,9 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 
 ## WhatsApp share posts in Hindi (owner decision 2026-12-09)
 - SHARE_TODAY.md posts and the share posts in the final report are written in pure Hindi (Devanagari), not Hinglish. Names of apps/portals (e.g. RajSSP) may stay as they are. Last line: 'और योजनाएँ: https://ashayojana.com'. Same limits as before (2-3 posts, under 400 characters, verified facts only). The rest of the report to the owner stays Hinglish.
+
+## Part I addendum 3 - Search Console export 2026-12-09 (owner, 28 days to 7 Dec; Web)
+- Totals: 446 clicks, 40,753 impressions; 7 Dec record 81 clicks. Growth continues; dated khabar with deadlines still win (TN free cow-goat, Maharashtra rabi insurance).
+- Done 9 Dec: central-vb-g-ram-g got a spelling-variant FAQ (VB-G RAM G / VB Ji Ram Ji / V Ram Ji), hi + en, only page facts.
+- Still open (verified facts only): nanda-gaura spellings, birth-certificate 'kitne din' answer first, pm-kisan-ekyc en, TN goat scheme steps, karnataka yuva nidhi en.
+- Keep the 14 Dec re-check for nsp-otr and birth-certificate titles; no title rewrites before it.

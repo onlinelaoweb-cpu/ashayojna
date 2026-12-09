@@ -436,3 +436,6 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-09 owner photos (Unsplash, by hand): Rajasthan scooty khabar (Parimal Jain), Rajasthan pension khabar (Vedant Chopra), Bihar bagwani khabar (A. Perry); credits added. Build/check PROBLEMS 0, dupcheck 0.
 - 2026-12-09: Rajasthan scooty khabar photo replaced (Frill Dhanistic, owner-supplied).
 - 2026-12-09: face blurred in Rajasthan scooty khabar photo (owner request).
+
+## 2026-12-09 - Search Console 28-day export
+- AGENT.md addendum 3 added; VB-G RAM G spelling-variant FAQ (hi/en) added in seo_boost.py. Site audit in SITE_AUDIT.md.
