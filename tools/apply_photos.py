@@ -3,7 +3,6 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance
 CROPS = {
- "rajasthan-scholarship-scooty-last-date-31-december-2026": (0, .47, 1.0),
  "rajasthan-pension-annual-verification-31-december-2026": (0, .31, 1.0),
  "bihar-cluster-horticulture-subsidy-apply-31-december-2026": (0, .17, 1.0),
  "central-pm-divyangjan-pension": (0, 0.04, 1.0),
@@ -30,6 +29,8 @@ CROPS = {
 }
 BLUR = {"pm-jay-public-hospital-packages-proposal": [(.30, .735, .40, .775), (.67, .755, .77, .79)]}
 BRIGHT = {"pm-jay-public-hospital-packages-proposal": 1.25}
+# FIT: tall subjects a wide crop would cut off. slug -> (y0, y1) fractions kept; shown whole over a blurred copy.
+FIT = {"rajasthan-scholarship-scooty-last-date-31-december-2026": (.215, .87)}
 def run():
     import glob
     slugs = [os.path.basename(f)[:-4] for f in sorted(glob.glob("photos/*.jpg"))]
@@ -42,11 +43,19 @@ def run():
         for (a, b, c, d) in BLUR.get(slug, []):
             box = (int(a*W), int(b*H), int(c*W), int(d*H))
             im.paste(im.crop(box).filter(ImageFilter.GaussianBlur(25)), box)
+        pre = cred.get(slug, {}).get("out", "img/news-")  # news default; guides -> img/guide-, schemes -> img/
+        if slug in FIT:
+            a, b = FIT[slug]; part = im.crop((0, int(a*H), W, int(b*H)))
+            bh = int(W*630/1200); mid = int((a+b)/2*H)
+            bg = im.crop((0, mid-bh//2, W, mid-bh//2+bh)).resize((1200, 630)).filter(ImageFilter.GaussianBlur(30))
+            fg = part.resize((int(part.width*630/part.height), 630), Image.LANCZOS)
+            bg.paste(fg, ((1200-fg.width)//2, 0))
+            for lang in ("hi", "en"): bg.save(f"{pre}{slug}-{lang}.jpg", quality=86)
+            continue
         w = int(wf*W); h = int(w*630/1200); x0 = int(x0f*W)
         if h > H: h = H; w = int(h*1200/630); x0 = (W-w)//2  # very wide photo: trim the sides, never pad with black
         y0 = min(int((y0f if y0f is not None else max(0.0, (H-h)*0.4/H))*H), H-h)
         out = im.crop((x0, y0, x0+w, y0+h)).resize((1200, 630), Image.LANCZOS)
         if slug in BRIGHT: out = ImageEnhance.Brightness(out).enhance(BRIGHT[slug])
-        pre = cred.get(slug, {}).get("out", "img/news-")  # news default; guides -> img/guide-, schemes -> img/
         for lang in ("hi", "en"): out.save(f"{pre}{slug}-{lang}.jpg", quality=86)
 if __name__ == "__main__": run()

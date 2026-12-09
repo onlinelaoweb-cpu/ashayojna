@@ -14,3 +14,4 @@ Photos from Pexels (free licence, attribution not required; credits kept for ref
 
 - Unsplash, owner-supplied 8 Dec 2026: karnataka-ration-card-ekyc-extended-15-december-2026 (Haydn, xiV6ld82kI0; market grain sacks, foreign packaging, illustrative only); rajasthan-rabi-crop-insurance-31-december-2026 (Abhi Verma, u5Jb5tTfSa4); central-pm-divyangjan-pension (Towfiqu Barbhuiya, B3PxVCnbsSI).
 - Unsplash, owner-supplied 9 Dec 2026: rajasthan-scholarship-scooty-last-date-31-december-2026 (Parimal Jain, 9nDdGgPxPvo; street scooter, illustrative only); rajasthan-pension-annual-verification-31-december-2026 (Vedant Chopra, uKz4N0TRqRM); bihar-cluster-horticulture-subsidy-apply-31-december-2026 (A. Perry, 5tm2EnWxliQ; lemon tree, illustrative only).
+- rajasthan-scholarship-scooty-last-date-31-december-2026 photo replaced 9 Dec (owner): Frill Dhanistic, FbDP0QwYh1k (illustrative only, not a scheme beneficiary). Earlier Parimal Jain street photo moved to photos/spare/.
