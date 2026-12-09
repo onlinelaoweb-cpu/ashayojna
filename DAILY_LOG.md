@@ -440,3 +440,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 ## 2026-12-09 - Search Console 28-day export
 - AGENT.md addendum 3 added; VB-G RAM G spelling-variant FAQ (hi/en) added in seo_boost.py. Site audit in SITE_AUDIT.md.
 - 2026-12-09 pm: state hub intros (30 pages x2 langs) added in build.py; UTM on WhatsApp share links (rule in AGENT.md).
+- 2026-12-09: extra WhatsApp join box on home after Taaza Khabar (was only at 63% and footer).
