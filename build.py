@@ -418,7 +418,15 @@ def build(lang):
         nm = sname(k,lang)
         h1 = f"{nm} की सरकारी योजनाएँ" if lang=="hi" else f"Government schemes of {nm}"
         cards = "".join(card(y,"../",lang) for y in items)
-        body = f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › {e(nm)}</nav><h1>📍 {e(h1)}</h1><p class="lead">{t["statenote"]}</p>{adslot(t)}<div class="grid">{cards}</div><p style="margin-top:18px"><a class="btn" href="../index.html#central">{t["seecentral"]}</a></p>'
+        _cats = {}
+        for y in items: _cats[y["cat"]] = _cats.get(y["cat"],0)+1
+        _cl = ", ".join(f"{cname(c,lang)} ({n})" for c,n in sorted(_cats.items(), key=lambda x:-x[1]))
+        _nm = [view(y,lang)["name"] for y in items[:6]]
+        if lang=="hi":
+            intro = f"<p>इस पेज पर {nm} की {len(items)} योजनाएँ सूचीबद्ध हैं। श्रेणियाँ: {e(_cl)}। शुरुआत के लिए: {e('; '.join(_nm))}।</p><p>हर योजना के पेज पर पात्रता, ज़रूरी दस्तावेज़, आवेदन का तरीका और सवाल-जवाब हैं, और जहाँ मिला वहाँ आधिकारिक पोर्टल का लिंक। जो जानकारी हम आधिकारिक स्रोत से पढ़ नहीं सके, उसे पेज पर साफ़ लिखा गया है। आवेदन से पहले संबंधित विभाग या पोर्टल पर नियम और तारीख़ ज़रूर जाँच लें।</p>"
+        else:
+            intro = f"<p>This page lists {len(items)} schemes of {nm}. Categories: {e(_cl)}. To start with: {e('; '.join(_nm))}.</p><p>Each scheme page covers eligibility, documents, how to apply and FAQs, with the official portal link where we found one. Whatever we could not read from an official source is stated plainly on the page. Check rules and dates with the department or portal before applying.</p>"
+        body = f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › {e(nm)}</nav><h1>📍 {e(h1)}</h1><p class="lead">{t["statenote"]}</p>{intro}{adslot(t)}<div class="grid">{cards}</div><p style="margin-top:18px"><a class="btn" href="../index.html#central">{t["seecentral"]}</a></p>'
         p = f"state/{k}.html"; reg(p)
         desc = (f"{nm} की पेंशन, बेटियों, किसान, स्वास्थ्य और रोज़गार से जुड़ी सरकारी योजनाओं की सरल जानकारी।" if lang=="hi" else f"Simple information on {nm} government schemes for pension, girls, farmers, health and jobs.")
         page(lang, p, f"{h1} | {SN}", desc, body, "../")
