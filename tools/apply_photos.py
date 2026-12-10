@@ -3,6 +3,8 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "haryana-sc-farmer-tractor-subsidy-3-lakh-last-date-15-december-2026": (0, .20, 1.0),
+ "west-bengal-krishak-bandhu-renamed-atal-krishak-samriddhi-8-december-2026": (0, .08, 1.0),
  "rajasthan-pension-annual-verification-31-december-2026": (0, .31, 1.0),
  "bihar-cluster-horticulture-subsidy-apply-31-december-2026": (0, .17, 1.0),
  "central-pm-divyangjan-pension": (0, 0.04, 1.0),

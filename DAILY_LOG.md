@@ -460,3 +460,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs central-pm-divyangjan-pension (UDID fee), SGNY (income limit); removed older duplicate Nanda Gaura date FAQ. Deadline: 15 Dec Haryana tractor. Small-savings rates due 1 Jan.
 - Dupcheck 262 items, 0 duplicates, 0 warnings. 598 pages, PROBLEMS 0. LASTMOD 2026-12-10. Published main 2dd01dc (remote hash confirmed).
 - Recheck: Himachal pages after 11 Dec; 14 Dec title CTR re-check; Karnataka e-KYC and Nanda Gaura after 15 Dec; Ladli Behna 43rd date; PM Divyangjan guidelines (~mid-Jan). 17 Dec: /updates.html trial report.
+- 2026-12-10 owner photos (Unsplash, by hand): Haryana tractor subsidy khabar (Chris Ensminger), Bengal Krishak Bandhu khabar (Sourav Satpati); credits added.
