@@ -250,3 +250,12 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - UTM rule (owner OK 2026-12-09): every ashayojana.com link in SHARE_TODAY.md and in the report's share posts ends with `?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily` (homepage: `/?utm_...`). Do not put UTM in canonical URLs, sitemap or internal links.
 - State hub pages now get a data-driven intro from build.py (count, categories, first 6 schemes, verification note); never replace it with invented text.
 - AdSense loader is NOT included on 404, saved, checklist, contact (hi+en): see NOADS in build.py (owner OK 2026-12-10). Do not re-add.
+
+## Part I addendum 4 - Search Console export 2026-12-10 (owner, 3 months to 8 Dec; Web)
+- Totals: 511 clicks, 45,253 impressions, CTR 1.13%; last 7 days 378 clicks / 28,779 imp; 7 Dec 81 clicks, 8 Dec 65. India 501 clicks; mobile 426 / desktop 83.
+- Indexing (Page indexing report): Indexed 491, Not indexed 170 (5-7 Dec); was 322 indexed on 17 Nov, 400 on 28 Nov. Not-indexed reasons: Discovered - currently not indexed 66 (validation started), Alternative page with proper canonical 61, Page with redirect 32 (http->https URLs; normal), Crawled - currently not indexed 9, Excluded by noindex 2 (404/saved pages; intended).
+- Action: add internal links (khabar/guides/home) to scheme pages that are only 'Discovered'; do NOT add new thin pages. Ask owner for the per-reason URL lists (Page indexing > reason > Export) when deciding which pages to improve.
+- Top pages: central-vb-g-ram-g 90 clicks; EN TN free cow-goat khabar 41 clicks (English queries dominate; hi khabar only 6 imp); EN Maharashtra rabi insurance 22; new-electricity guide 16; death-certificate guide 12 (21-day answer already on page).
+- VB-G RAM G: many misspellings (vv/bb/vbg/vb ji ram ji, 'वी बी जी राम जी नरेगा' CTR 21.9%). Variants added to FAQ 10 Dec. Do not add more FAQ rows; page is fine.
+- Still open: nanda-gaura (2,291 imp, 10 clicks), nsp-otr en (4,834 imp, 4 clicks), karnataka-yuva-nidhi en (912 imp, 4 clicks); titles stay unchanged until the 14 Dec re-check.
+- Junk queries to ignore: pasted SMS texts (HKRNL Chirayu, PMSBY), 'yes', 'ha', 'ho', 'up', 'test 123 pmmvy', pmjjby/pmsby acronyms at position 50-90.
