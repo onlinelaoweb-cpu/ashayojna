@@ -1472,5 +1472,12 @@
   "id": "vJye-XA-2iE",
   "query": "paddy field",
   "out": "img/news-"
+ },
+ "udid-card-disability-certificate-online-guide": {
+  "name": "Ajith S",
+  "link": "https://unsplash.com/photos/lx77PWgOfkA",
+  "id": "lx77PWgOfkA",
+  "query": "wheelchair",
+  "out": "img/guide-"
  }
 }

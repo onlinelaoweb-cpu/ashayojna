@@ -3,6 +3,7 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "udid-card-disability-certificate-online-guide": (0, .158, 1.0),
  "haryana-sc-farmer-tractor-subsidy-3-lakh-last-date-15-december-2026": (0, .20, 1.0),
  "west-bengal-krishak-bandhu-renamed-atal-krishak-samriddhi-8-december-2026": (0, .08, 1.0),
  "rajasthan-pension-annual-verification-31-december-2026": (0, .31, 1.0),
@@ -34,7 +35,7 @@ BRIGHT = {"pm-jay-public-hospital-packages-proposal": 1.25}
 # FIT: tall subjects a wide crop would cut off. slug -> (y0, y1) fractions kept; shown whole over a blurred copy.
 FIT = {"rajasthan-scholarship-scooty-last-date-31-december-2026": (.215, .87)}
 # OVAL: soft-edged oval blur for faces, fractional boxes (x0,y0,x1,y1).
-OVAL = {"rajasthan-scholarship-scooty-last-date-31-december-2026": [(.545, .262, .775, .456)]}
+OVAL = {"udid-card-disability-certificate-online-guide": [(.482, .567, .526, .649)], "rajasthan-scholarship-scooty-last-date-31-december-2026": [(.545, .262, .775, .456)]}
 def run():
     import glob
     slugs = [os.path.basename(f)[:-4] for f in sorted(glob.glob("photos/*.jpg"))]
