@@ -60,8 +60,8 @@ EXTRA = {
   ["जनवरी 2026 की एक रिपोर्ट (Free Press Journal) के अनुसार e-KYC अनिवार्य किया गया था, और बाद की किस्त वित्त विभाग की मंज़ूरी और चुनाव की वजह से देर से बताई गई थी। ताज़ा स्थिति पोर्टल पर देखें।"],
   ["A January 2026 report (Free Press Journal) said e-KYC had been made mandatory and a later instalment was reported delayed due to finance department approval and elections. Check the latest on the portal."]),
  "bihar-kanya-utthan-yojana": mk(
-  ["medhasoft.bih.nic.in खोलें।","अपना आवेदन/योजना चुनकर स्थिति देखें।","कॉलेज/विभाग की ओर से सत्यापन बाकी हो तो अपने संस्थान के कार्यालय में पूछें।"],
-  ["Open medhasoft.bih.nic.in.","Choose your application/scheme and view the status.","If verification from the college/department is pending, ask at your institution's office."],
+  ["medhasoft.bihar.gov.in खोलें।","अपना आवेदन/योजना चुनकर स्थिति देखें।","कॉलेज/विभाग की ओर से सत्यापन बाकी हो तो अपने संस्थान के कार्यालय में पूछें।"],
+  ["Open medhasoft.bihar.gov.in.","Choose your application/scheme and view the status.","If verification from the college/department is pending, ask at your institution's office."],
   ["कॉलेज या विभाग का सत्यापन लंबित है।"],
   ["College or department verification is pending."]),
  "bihar-mahila-rozgar-yojana": mk(
@@ -70,8 +70,8 @@ EXTRA = {
   ["समूह स्तर पर सत्यापन या दस्तावेज़ अधूरे हैं।"],
   ["Group-level verification or documents are incomplete."]),
  "bihar-student-credit-card-yojana": mk(
-  ["7nishchay-yojana.bihar.gov.in खोलें।","लॉग इन करके आवेदन की स्थिति देखें।","स्थिति 'बैंक को भेजा गया' हो तो बैंक शाखा से स्वीकृति के बारे में पूछें।"],
-  ["Open 7nishchay-yojana.bihar.gov.in.","Log in and view the application status.","If the status says 'sent to bank', ask the bank branch about sanction."],
+  ["7nishchay-yuvaupmission.bihar.gov.in खोलें।","लॉग इन करके आवेदन की स्थिति देखें।","स्थिति 'बैंक को भेजा गया' हो तो बैंक शाखा से स्वीकृति के बारे में पूछें।"],
+  ["Open 7nishchay-yuvaupmission.bihar.gov.in.","Log in and view the application status.","If the status says 'sent to bank', ask the bank branch about sanction."],
   ["बैंक स्वीकृति या दस्तावेज़ों की जाँच बाकी है।"],
   ["Bank sanction or document checks are pending."]),
  "up-kanya-sumangala-yojana": mk(

@@ -3909,3 +3909,163 @@ _full("rajasthan-kalibai-bheel-scooty-yojana",
  note=("स्रोत जाँचे (9 दिसंबर 2026): फ़र्स्ट इंडिया न्यूज़ (6 दिसंबर), प्रातःकाल (7 दिसंबर), rajasthanvacancy.in और Buddy4Study (निजी साइट)। आधिकारिक आदेश हम नहीं पढ़ पाए; हेल्पलाइन नंबर भी आज दोबारा जाँचा नहीं गया।",
        "Sources checked (9 Dec 2026): First India News (6 Dec), Pratahkal (7 Dec), rajasthanvacancy.in and Buddy4Study (private sites). We could not read the official order, and the helpline number was not re-checked today."))
 VERIFIED["rajasthan-kalibai-bheel-scooty-yojana"] = _D9
+
+# ================= 2026-12-10 =================
+_D10 = {"hi": "10 दिसंबर 2026", "en": "10 December 2026", "iso": "2026-12-10"}
+
+# ---- Part A: Maharashtra Sanjay Gandhi Niradhar ----
+B("maharashtra-sanjay-gandhi-niradhar-yojana", "maharashtra", "bima", "🤝", "https://sjsa.maharashtra.gov.in/en/scheme/sanjay-gandhi-niradhar-anudan-yojana/",
+ ("संजय गांधी निराधार अनुदान योजना: ₹1,500 महीना, दिव्यांग को ₹2,500", "Sanjay Gandhi Niradhar Anudan Yojana: ₹1,500 a month, ₹2,500 for disabled persons"),
+ ("महाराष्ट्र के निराधार, विधवा, दिव्यांग और गंभीर बीमारी वाले पात्र लोगों को ₹1,500 महीना; दिव्यांग लाभार्थियों को अक्टूबर 2025 से ₹2,500।", "₹1,500 a month for eligible destitute people, widows, disabled persons and the seriously ill in Maharashtra; disabled beneficiaries get ₹2,500 from October 2025."),
+ ("महाराष्ट्र · निराधार पेंशन", "Maharashtra · Destitute assistance"), ("सामाजिक न्याय और विशेष सहायता विभाग, महाराष्ट्र", "Social Justice and Special Assistance Department, Maharashtra"),
+ [(("मासिक सहायता", "Monthly aid"), ("₹1,500 (बैंक खाते में DBT)", "₹1,500 (by DBT to the bank account)")),
+  (("दिव्यांग लाभार्थी", "Disabled beneficiaries"), ("₹2,500 महीना, अक्टूबर 2025 से", "₹2,500 a month from October 2025")),
+  (("उम्र", "Age"), ("18 से 65 वर्ष; अनाथ बच्चे भी पात्र", "18 to 65 years; orphan children also covered")),
+  (("आय सीमा", "Income limit"), ("BPL सूची में नाम या ₹21,000 सालाना तक (दिव्यांग: ₹50,000)", "BPL list, or up to ₹21,000 a year (disabled: ₹50,000)"))],
+ ("संजय गांधी निराधार अनुदान योजना महाराष्ट्र सरकार की मासिक सहायता योजना है, उन लोगों के लिए जिनके पास गुज़ारे का सहारा नहीं है। सामाजिक न्याय विभाग के पेज पर ₹1,500 महीना लिखा है; ठाणे ज़िले के सरकारी पेज के अनुसार दिव्यांग लाभार्थियों को अक्टूबर 2025 से ₹2,500 महीना मिलता है। कुछ ज़िलों के पुराने सरकारी पेज अब भी ₹600 या ₹900 दिखाते हैं; वे पुरानी दरें हैं।",
+  "Sanjay Gandhi Niradhar Anudan Yojana is the Maharashtra government's monthly assistance for people with no means of support. The Social Justice Department page gives ₹1,500 a month; the Thane district government page says disabled beneficiaries get ₹2,500 a month from October 2025. Some older district pages still show ₹600 or ₹900, which are old rates."),
+ [("पात्र व्यक्ति को ₹1,500 महीना", "₹1,500 a month for an eligible person"), ("दिव्यांग लाभार्थी को ₹2,500 महीना", "₹2,500 a month for a disabled beneficiary"), ("पैसा सीधे बैंक खाते में", "Paid straight into the bank account")],
+ [("18 से 65 वर्ष के निराधार पुरुष और महिलाएँ, और अनाथ बच्चे", "Destitute men and women aged 18 to 65, and orphan children"),
+  ("सभी श्रेणी के दिव्यांग", "Persons with disabilities of all categories"),
+  ("TB, कैंसर, AIDS, कुष्ठ या सिकल सेल जैसी गंभीर बीमारी के कारण कमाने में असमर्थ लोग", "People unable to earn because of serious illness such as TB, cancer, AIDS, leprosy or sickle cell disease"),
+  ("निराधार विधवा, बिना गुज़ारा भत्ते वाली तलाकशुदा या परित्यक्त महिलाएँ, 35 से अधिक उम्र की अविवाहित महिलाएँ", "Destitute widows, divorced or deserted women without maintenance, unmarried women over 35"),
+  ("ट्रांसजेंडर व्यक्ति, देवदासी और विभाग की सूची की अन्य श्रेणियाँ", "Transgender persons, devadasis and other categories listed by the department"),
+  ("परिवार BPL सूची में हो या सालाना आय ₹21,000 तक हो (दिव्यांग आवेदक के लिए ₹50,000)", "Family on the BPL list, or annual income up to ₹21,000 (₹50,000 for a disabled applicant)")],
+ [("BPL सूची से बाहर और आय सीमा से अधिक आय वाले परिवार", "Families off the BPL list with income above the limit"),
+  ("65 वर्ष या अधिक उम्र वालों के लिए श्रावण बाल या वृद्धावस्था पेंशन देखी जाती है", "People aged 65 or more are covered by the Shravan Bal or old-age pension schemes instead")],
+ [AADHAAR, ("आधार से जुड़े बैंक खाते की पासबुक", "Passbook of an Aadhaar-linked bank account"), ("निवास प्रमाण पत्र", "Residence certificate"), ("तहसीलदार से आय प्रमाण पत्र या BPL का प्रमाण", "Income certificate from the Tehsildar, or BPL proof"), ("उम्र का प्रमाण, राशन कार्ड और 2 फ़ोटो", "Proof of age, ration card and 2 photos"), ("लागू होने पर: सिविल सर्जन का दिव्यांगता/बीमारी प्रमाण पत्र, पति का मृत्यु प्रमाण पत्र, अनाथ प्रमाण पत्र", "If applicable: Civil Surgeon's disability or illness certificate, husband's death certificate, orphan certificate")],
+ [("तलाठी कार्यालय या तहसील कार्यालय की संजय गांधी योजना शाखा में जाएँ", "Go to the Talathi office or the Sanjay Gandhi Yojana branch of the Tehsil office"),
+  ("आवेदन फ़ॉर्म भरकर फ़ोटो और कागज़ लगाएँ", "Fill the application form and attach the photo and documents"),
+  ("सेतु, महा ई-सेवा या आपले सरकार सेवा केंद्र से भी आवेदन किया जा सकता है", "You can also apply through a Setu, Maha e-Seva or Aaple Sarkar Seva Kendra"),
+  ("जमा करने की रसीद संभालकर रखें", "Keep the receipt"),
+  ("मंज़ूरी के बाद हर साल जीवन प्रमाण पत्र (हयात दाखला) समय पर दें", "After approval, submit the yearly life certificate on time")],
+ ("सामाजिक न्याय विभाग, महाराष्ट्र – योजना पेज", "Social Justice Department, Maharashtra – scheme page"),
+ ("आधिकारिक पेज पर हमें इस योजना की कोई हेल्पलाइन नहीं मिली; तहसील की संजय गांधी योजना शाखा से पूछें", "We found no helpline for this scheme on the official page; ask the Sanjay Gandhi Yojana branch at the Tehsil"),
+ [(("संजय गांधी निराधार योजना में कितना पैसा मिलता है?", "How much does Sanjay Gandhi Niradhar Yojana pay?"), ("₹1,500 महीना। ठाणे ज़िले के सरकारी पेज के अनुसार दिव्यांग लाभार्थियों को अक्टूबर 2025 से ₹2,500।", "₹1,500 a month. The Thane district government page says disabled beneficiaries get ₹2,500 from October 2025.")),
+  (("पैसा बंद क्यों हो सकता है?", "Why can the payment stop?"), ("रिपोर्टों के अनुसार दो आम कारण हैं: जीवन प्रमाण पत्र जमा न होना, और DBT पर आधार का सत्यापन न होना। बैंक में आधार लिंक जाँचें और तहसील शाखा से पूछें।", "Reports point to two common causes: the life certificate not being submitted, and Aadhaar not being validated for DBT. Check the Aadhaar link at your bank and ask the Tehsil branch.")),
+  (("हयात दाखला (जीवन प्रमाण) कैसे दें?", "How do I give the life certificate?"), ("2026 की रिपोर्टों के अनुसार डिजिटल जीवन प्रमाण 'Beneficiary Satyapan App' और 'Aadhaar Face RD' ऐप से चेहरे की पहचान आदि से दिया जा सकता है; तलाठी या सेवा केंद्र से मदद लें। अंतिम तारीख़ ज़िले में अलग-अलग रही है।", "Reports from 2026 say a digital life certificate can be given with the 'Beneficiary Satyapan App' and 'Aadhaar Face RD' app using face or other Aadhaar checks; take help from the Talathi or a service centre. Last dates have differed by district.")),
+  (("विधवा महिला आवेदन कर सकती है?", "Can a widow apply?"), ("हाँ, निराधार विधवा पात्र श्रेणी में है, आय की शर्त पूरी होनी चाहिए।", "Yes, a destitute widow is an eligible category if the income condition is met.")),
+  (("65 साल के बाद क्या होगा?", "What about people over 65?"), ("ज़िले के सरकारी पेज के अनुसार 65 से ऊपर के लोग श्रावण बाल सेवा या वृद्धावस्था पेंशन योजना में आते हैं।", "District government pages say people over 65 fall under the Shravan Bal Seva or old-age pension schemes."))],
+ ("स्रोत जाँचे (10 दिसंबर 2026): सामाजिक न्याय विभाग का योजना पेज (अंतिम अपडेट 25 अप्रैल 2025), ठाणे, अमरावती, लातूर और गडचिरोली के ज़िला पेज, फ्री प्रेस जर्नल (सितंबर 2025), The Live Nagpur (28 मई 2026), तरुण भारत (22 सितंबर 2026)। हमने ₹2,500 और जीवन प्रमाण पत्र के सरकारी निर्णय (GR) खुद नहीं पढ़े। आवेदन से पहले तहसील में पक्का करें; किसी एजेंट को पैसा न दें।",
+  "Sources checked (10 Dec 2026): Social Justice Department scheme page (last updated 25 April 2025), district pages of Thane, Amravati, Latur and Gadchiroli, Free Press Journal (September 2025), The Live Nagpur (28 May 2026), Tarun Bharat (22 September 2026). We did not read the government resolutions on the ₹2,500 rate or the life certificate. Confirm at the Tehsil before applying and do not pay any agent."))
+tags.TAGS["maharashtra-sanjay-gandhi-niradhar-yojana"] = "wid dis w g"
+VERIFIED["maharashtra-sanjay-gandhi-niradhar-yojana"] = _D10
+
+# ---- Part B 1: Bihar Kanya Utthan (correction: no marriage condition for graduation) ----
+_name("bihar-kanya-utthan-yojana", "मुख्यमंत्री कन्या उत्थान योजना बिहार: इंटर पर ₹25,000, स्नातक पर ₹50,000", "Bihar Mukhyamantri Kanya Utthan Yojana: ₹25,000 after Inter, ₹50,000 after graduation", "समाज कल्याण, स्वास्थ्य और शिक्षा विभाग, बिहार", "Social Welfare, Health and Education Departments, Bihar")
+_full("bihar-kanya-utthan-yojana",
+ short=("बिहार की बेटियों को इंटर पास करने पर ₹25,000 (अविवाहित होना ज़रूरी) और स्नातक पास करने पर ₹50,000 (विवाह की कोई शर्त नहीं)।", "Girls in Bihar get ₹25,000 after passing Inter (must be unmarried) and ₹50,000 after graduation (no marriage condition)."),
+ about=("कन्या उत्थान योजना में जन्म से लेकर स्नातक तक अलग-अलग चरणों पर बेटियों के लिए पैसा दिया जाता है। बिहार सरकार के महिला सशक्तिकरण पेज के अनुसार इंटर वाली ₹25,000 की राशि के लिए छात्रा का अविवाहित होना ज़रूरी है, जबकि स्नातक वाली ₹50,000 की राशि पर विवाह की कोई शर्त नहीं है। इस पेज पर पहले दोनों के लिए अविवाहित होना लिखा था; वह ग़लत था और ठीक कर दिया गया है।",
+        "Kanya Utthan pays money for daughters at several stages from birth to graduation. According to the Bihar government's women empowerment page, the ₹25,000 Inter amount requires the girl to be unmarried, while the ₹50,000 graduation amount has no marriage condition. This page earlier said both needed the girl to be unmarried; that was wrong and has been corrected."),
+ facts=[(("इंटर पास करने पर", "After Inter"), ("₹25,000, अविवाहित छात्रा", "₹25,000, unmarried girl")),
+        (("स्नातक पास करने पर", "After graduation"), ("₹50,000, विवाह की शर्त नहीं", "₹50,000, no marriage condition")),
+        (("पूरी यात्रा", "All stages"), ("जन्म से स्नातक तक लगभग ₹94,100 (सरकारी पेज)", "About ₹94,100 from birth to graduation (government page)")),
+        (("भुगतान", "Payment"), ("सीधे बैंक खाते में", "Straight to the bank account"))],
+ benefits=[("इंटरमीडिएट पास करने पर ₹25,000 (अविवाहित छात्रा)", "₹25,000 on passing Intermediate (unmarried girl)"),
+           ("स्नातक पास करने पर ₹50,000", "₹50,000 on passing graduation"),
+           ("जन्म पंजीकरण पर ₹2,000, एक साल पर आधार बनने पर ₹1,000 और दो साल पर पूरा टीकाकरण होने पर ₹2,000", "₹2,000 at birth registration, ₹1,000 on Aadhaar registration at age one and ₹2,000 on full immunisation at age two"),
+           ("स्कूल के सालों में पोशाक और सेनेटरी पैड की अलग राशियाँ", "Separate uniform and sanitary-pad amounts during the school years")],
+ elig=[("बिहार की निवासी बेटी", "A girl resident of Bihar"),
+       ("इंटर की राशि: इंटर पास और अविवाहित", "Inter amount: passed Inter and unmarried"),
+       ("स्नातक की राशि: स्नातक पास; विवाहित होने से अपात्र नहीं", "Graduation amount: passed graduation; being married does not disqualify"),
+       ("निजी स्रोतों के अनुसार एक परिवार की अधिकतम दो बेटियाँ और खाता छात्रा के अपने नाम, आधार से जुड़ा", "Private sources say at most two daughters per family, with an Aadhaar-linked account in the girl's own name")],
+ notelig=[("इंटर की ₹25,000 के लिए विवाहित छात्रा", "A married girl, for the ₹25,000 Inter amount"), ("जिन्होंने संबंधित परीक्षा पास नहीं की", "Those who have not passed the relevant exam")],
+ docs=[("आधार कार्ड", "Aadhaar card"), ("आधार से जुड़े अपने बैंक खाते की पासबुक", "Passbook of your own Aadhaar-linked account"), ("मार्कशीट और प्रमाण पत्र", "Marksheet and certificates"), ("निवास प्रमाण पत्र", "Residence certificate"), ("इंटर की राशि के लिए अविवाहित होने की घोषणा", "A declaration of being unmarried, for the Inter amount")],
+ steps=[("मेधासॉफ्ट पोर्टल पर अपने चरण (इंटर या स्नातक) का लिंक देखें", "Look for the link for your stage (Inter or graduation) on the Medhasoft portal"),
+        ("स्नातक वाली राशि के लिए पहले जाँचें कि विश्वविद्यालय की भेजी सूची में आपका नाम और विवरण सही है", "For the graduation amount, first check that your name and details are correct in the list sent by your university"),
+        ("आवेदन भरकर कागज़ अपलोड करें और जमा करने के बाद रसीद रखें", "Fill the application, upload documents and keep the acknowledgement"),
+        ("सत्यापन के बाद राशि बैंक खाते में आती है; देरी हो तो कॉलेज और आधार-बैंक लिंक जाँचें", "The money comes after verification; if delayed, check with your college and the Aadhaar-bank link")],
+ link=("https://medhasoft.bihar.gov.in", ("medhasoft.bihar.gov.in – मेधासॉफ्ट पोर्टल", "medhasoft.bihar.gov.in – Medhasoft portal")),
+ faq=[(("क्या शादीशुदा छात्रा को कन्या उत्थान का पैसा मिलेगा?", "Will a married girl get Kanya Utthan money?"), ("स्नातक वाली ₹50,000 पर विवाह की कोई शर्त नहीं है। इंटर वाली ₹25,000 के लिए अविवाहित होना ज़रूरी है।", "The ₹50,000 graduation amount has no marriage condition. The ₹25,000 Inter amount requires her to be unmarried.")),
+      (("कुल कितना पैसा मिलता है?", "How much is paid in total?"), ("सरकारी पेज के अनुसार जन्म से स्नातक तक सभी चरण मिलाकर लगभग ₹94,100।", "The government page puts the total across all stages, birth to graduation, at about ₹94,100.")),
+      (("स्नातक का आवेदन अभी खुला है?", "Is the graduation application open now?"), ("इस पर स्रोत एक जैसे नहीं हैं (8 नवंबर 2026 की एक निजी रिपोर्ट के अनुसार नए आवेदन की आधिकारिक सूचना नहीं आई थी)। पोर्टल पर ही देखें।", "Sources do not agree (a private report of 8 November 2026 said no official notice for fresh applications had appeared). Check the portal itself."))],
+ note=("स्रोत जाँचे (10 दिसंबर 2026): बिहार सरकार का महिला सशक्तिकरण पेज (betastate.bihar.gov.in), Buddy4Study (5 अक्टूबर 2026), SkillUpBihar और BiharHelp (निजी साइट)। मेधासॉफ्ट पोर्टल खुद नहीं खुल सका; आवेदन की तारीख़ें और हेल्पलाइन पक्की नहीं हो सकीं। निजी साइटों पर दिए मोबाइल नंबरों पर भरोसा न करें।",
+       "Sources checked (10 Dec 2026): Bihar government women empowerment page (betastate.bihar.gov.in), Buddy4Study (5 October 2026), SkillUpBihar and BiharHelp (private sites). We could not open the Medhasoft portal; application dates and a helpline could not be confirmed. Do not rely on mobile numbers posted on private sites."))
+VERIFIED["bihar-kanya-utthan-yojana"] = _D10
+
+# ---- Part B 2: Bihar Student Credit Card (2026 structure, correct portal) ----
+_name("bihar-student-credit-card-yojana", "बिहार स्टूडेंट क्रेडिट कार्ड 2026: ₹4 लाख तक शिक्षा ऋण, नया नियम", "Bihar Student Credit Card 2026: education loan up to ₹4 lakh and the new structure", "शिक्षा विभाग, बिहार (सात निश्चय)", "Education Department, Bihar (Saat Nishchay)")
+_full("bihar-student-credit-card-yojana",
+ short=("12वीं पास बिहार के विद्यार्थियों को ₹4 लाख तक शिक्षा ऋण। 2026 से ₹2 लाख तक राज्य के शिक्षा वित्त निगम से और ₹2-4 लाख बैंक से बताया गया है।", "Class 12 passouts in Bihar can borrow up to ₹4 lakh. From 2026, up to ₹2 lakh is reported to come from the state education finance corporation and ₹2-4 lakh from banks."),
+ about=("बिहार स्टूडेंट क्रेडिट कार्ड योजना उच्च शिक्षा के लिए ऋण देती है। अगस्त 2026 में इसकी बनावट बदली: रिपोर्टों के अनुसार कुल सीमा ₹4 लाख ही है, पर ₹2 लाख तक की रकम बिहार राज्य शिक्षा वित्त निगम देगा और ₹2 लाख से ₹4 लाख तक की रकम अनुसूचित वाणिज्यिक बैंकों से मिलेगी। शुरू में सीमा घटने की खबरें आई थीं, जिसका सरकार ने खंडन किया।",
+        "The Bihar Student Credit Card gives loans for higher education. Its structure changed in August 2026: reports say the overall limit stays at ₹4 lakh, but up to ₹2 lakh comes from the Bihar State Education Finance Corporation and ₹2 lakh to ₹4 lakh from scheduled commercial banks. Early reports of a cut in the limit were denied by the government."),
+ facts=[(("ऋण सीमा", "Loan limit"), ("₹4 लाख तक", "Up to ₹4 lakh")), (("2026 से बँटवारा", "Split from 2026"), ("₹2 लाख तक निगम से, उससे ऊपर बैंक से", "Up to ₹2 lakh from the corporation, above that from banks")), (("उम्र", "Age"), ("आवेदन की तारीख़ पर 25 वर्ष से अधिक नहीं", "Not over 25 on the date of application")), (("टोल-फ्री", "Toll-free"), ("1800 3456 444", "1800 3456 444"))],
+ benefits=[("पढ़ाई के लिए ₹4 लाख तक का शिक्षा ऋण", "Education loan up to ₹4 lakh for studies"),
+           ("सितंबर 2025 में सरकार ने इस योजना का ऋण ब्याज-मुक्त करने की घोषणा की थी; 2026 के बाद ₹2 लाख से ऊपर वाले बैंक हिस्से पर ब्याज की रिपोर्ट है", "In September 2025 the government announced the loans would be interest-free; after the 2026 change, reports say the bank portion above ₹2 lakh carries interest"),
+           ("मंत्रिमंडल ने 2 सितंबर 2026 को योजना 2030-31 तक जारी रखने को मंज़ूरी दी (रिपोर्ट)", "The cabinet approved continuing the scheme up to 2030-31 on 2 September 2026 (reported)")],
+ elig=[("बिहार के निवासी, जिन्होंने बिहार के मान्यता प्राप्त संस्थान से 12वीं पास की हो", "Residents of Bihar who passed Class 12 from a recognised institution in Bihar"),
+       ("मान्यता प्राप्त उच्च शिक्षा संस्थान में दाख़िला या चयन", "Admitted or selected at a recognised higher education institution"),
+       ("आवेदन की तारीख़ पर उम्र 25 साल से अधिक न हो", "Age not above 25 on the date of application")],
+ notelig=[("जो किसी दूसरे स्रोत से भत्ता, छात्रवृत्ति, शिक्षा ऋण या सरकारी मदद ले रहे हैं", "Those already getting an allowance, scholarship, education loan or government aid from another source"),
+          ("25 वर्ष से अधिक उम्र के आवेदक", "Applicants over 25")],
+ docs=[("आधार कार्ड", "Aadhaar card"), ("निवास प्रमाण पत्र", "Residence certificate"), ("10वीं और 12वीं के प्रमाण पत्र", "Class 10 and 12 certificates"), ("दाख़िले का प्रमाण और फीस का ब्योरा", "Proof of admission and fee details"), ("बैंक खाता विवरण और फ़ोटो", "Bank account details and photo")],
+ steps=[("7nishchay-yuvaupmission.bihar.gov.in पर पंजीकरण करके ऑनलाइन आवेदन भरें", "Register at 7nishchay-yuvaupmission.bihar.gov.in and fill the online application"),
+        ("पोर्टल के FAQ के अनुसार ऑनलाइन कोई कागज़ अपलोड नहीं करना होता; आवेदन की PDF निकालें", "The portal FAQ says no documents are uploaded online; take the PDF of your application"),
+        ("PDF और सभी मूल कागज़ लेकर ज़िला निबंधन एवं परामर्श केंद्र (DRCC) जाएँ, किसी भी कार्य दिवस पर सुबह 10 से शाम 6 बजे", "Take the PDF and all originals to the District Registration and Counselling Centre (DRCC) on a working day, 10 am to 6 pm"),
+        ("सत्यापन के बाद ऋण की आगे की मंज़ूरी निगम या बैंक से होती है", "After verification, the loan is processed by the corporation or the bank")],
+ link=("https://www.7nishchay-yuvaupmission.bihar.gov.in/", ("7nishchay-yuvaupmission.bihar.gov.in – आधिकारिक पोर्टल", "7nishchay-yuvaupmission.bihar.gov.in – official portal")),
+ helpline=("1800 3456 444 (पोर्टल के FAQ पेज पर दिया टोल-फ्री नंबर)", "1800 3456 444 (toll-free number on the portal's FAQ page)"),
+ faq=[(("क्या बिहार स्टूडेंट क्रेडिट कार्ड की सीमा ₹2 लाख हो गई है?", "Has the Bihar Student Credit Card limit been cut to ₹2 lakh?"), ("रिपोर्टों के अनुसार नहीं। कुल सीमा ₹4 लाख है; ₹2 लाख तक निगम से और बाकी बैंक से।", "Reports say no. The total stays ₹4 lakh: up to ₹2 lakh from the corporation and the rest from banks.")),
+      (("ब्याज लगेगा या नहीं?", "Is there interest?"), ("2025 की घोषणा में ऋण ब्याज-मुक्त था। 2026 के बदलाव के बाद बैंक वाले हिस्से (₹2-4 लाख) पर ब्याज और आंशिक सब्सिडी की रिपोर्ट है। सही शर्तें DRCC या बैंक से लिखित में पूछें।", "The 2025 announcement made the loan interest-free. After the 2026 change, reports mention interest on the bank portion (₹2-4 lakh) with a partial subsidy. Get the exact terms in writing from the DRCC or bank.")),
+      (("आवेदन के लिए उम्र सीमा क्या है?", "What is the age limit?"), ("आवेदन की तारीख़ पर 25 साल से अधिक नहीं।", "Not more than 25 on the date of application.")),
+      (("क्या ऑनलाइन कागज़ अपलोड करने होते हैं?", "Do I upload documents online?"), ("पोर्टल के FAQ के अनुसार नहीं; मूल कागज़ DRCC में दिखाए जाते हैं।", "The portal FAQ says no; originals are shown at the DRCC."))],
+ note=("स्रोत जाँचे (10 दिसंबर 2026): योजना पोर्टल का FAQ पेज, आउटलुक मनी (25 अगस्त 2026), ETV भारत (अगस्त 2026), Careers360 और फ्री प्रेस जर्नल (सितंबर 2025), GKToday (सितंबर 2026)। 2026 की अधिसूचना, बैंक हिस्से की ब्याज दर और नई चुकाने की अवधि हम पक्की नहीं कर सके।",
+       "Sources checked (10 Dec 2026): the scheme portal's FAQ page, Outlook Money (25 August 2026), ETV Bharat (August 2026), Careers360 and Free Press Journal (September 2025), GKToday (September 2026). We could not confirm the 2026 notification, the interest rate on the bank portion or the new repayment period."))
+VERIFIED["bihar-student-credit-card-yojana"] = _D10
+
+# ---- Part B 3: Rajasthan MAA ----
+_name("rajasthan-maa-yojana", "राजस्थान MAA योजना: ₹25 लाख मुफ़्त इलाज, ₹850 वाला रजिस्ट्रेशन किसके लिए", "Rajasthan MAA Yojana: ₹25 lakh cashless cover, who is free and who pays ₹850", "चिकित्सा एवं स्वास्थ्य विभाग, राजस्थान", "Medical & Health Department, Rajasthan")
+_full("rajasthan-maa-yojana",
+ short=("जन आधार वाले परिवारों को ₹25 लाख तक कैशलेस इलाज। NFSA, SECC-2011, लघु-सीमांत किसान जैसे वर्गों के लिए मुफ़्त; बाकी के लिए ₹850 सालाना।", "Cashless treatment up to ₹25 lakh for families with Jan Aadhaar. Free for groups such as NFSA, SECC-2011 and small or marginal farmers; ₹850 a year for others."),
+ about=("मुख्यमंत्री आयुष्मान आरोग्य (MAA) योजना राजस्थान की स्वास्थ्य बीमा योजना है, जिसमें परिवार को साल में ₹25 लाख तक का कैशलेस इलाज बताया गया है। इसमें असली बात जन आधार के तहत रजिस्ट्रेशन है। मुफ़्त श्रेणी वाले परिवार अपने-आप जुड़ते हैं, बाकी परिवार प्रीमियम भरकर जुड़ सकते हैं।",
+        "Mukhyamantri Ayushman Arogya (MAA) is Rajasthan's health cover scheme with cashless treatment reported up to ₹25 lakh per family a year. What matters is registration under Jan Aadhaar. Families in free categories are enrolled automatically; others can join by paying a premium."),
+ facts=[(("कवर", "Cover"), ("₹25 लाख तक सालाना, प्रति परिवार", "Up to ₹25 lakh a year per family")), (("प्रीमियम", "Premium"), ("मुफ़्त श्रेणी: कुछ नहीं; अन्य: ₹850 सालाना", "Free categories: nil; others: ₹850 a year")), (("ज़रूरी", "Needed"), ("जन आधार", "Jan Aadhaar")), (("रजिस्ट्रेशन", "Registration"), ("ई-मित्र या अपनी SSO ID से", "At e-Mitra or with your own SSO ID"))],
+ benefits=[("सूचीबद्ध सरकारी और निजी अस्पतालों में ₹25 लाख तक कैशलेस इलाज", "Cashless treatment up to ₹25 lakh at listed government and private hospitals"),
+           ("भर्ती से 5 दिन पहले और छुट्टी के 15 दिन बाद तक का खर्च शामिल बताया गया", "Costs 5 days before admission and 15 days after discharge are reported as covered"),
+           ("जुड़ी दुर्घटना बीमा योजना में ₹10 लाख तक का कवर बताया गया", "A linked accident insurance scheme with cover up to ₹10 lakh is reported"),
+           ("दूसरे राज्यों के सूचीबद्ध अस्पतालों में पोर्टेबिलिटी (जनवरी 2026 की रिपोर्ट: तमिलनाडु और कर्नाटक को छोड़कर)", "Portability to listed hospitals in other states (January 2026 report: except Tamil Nadu and Karnataka)")],
+ elig=[("राजस्थान का परिवार जिसके पास जन आधार हो", "A Rajasthan family with Jan Aadhaar"),
+       ("मुफ़्त: NFSA परिवार, SECC-2011 परिवार, लघु और सीमांत किसान, राज्य के संविदा कर्मी, कोविड अनुग्रह राशि पाने वाले निराश्रित परिवार", "Free: NFSA families, SECC-2011 families, small and marginal farmers, state contract workers, destitute families that received Covid ex gratia"),
+       ("बाकी परिवार: ₹850 सालाना देकर", "Other families: by paying ₹850 a year")],
+ notelig=[("जिस परिवार का योजना में रजिस्ट्रेशन नहीं या अभी शुरू नहीं हुआ", "A family not registered, or whose cover has not started"), ("पैकेज या सूचीबद्ध अस्पताल से बाहर का इलाज", "Treatment outside the packages or listed hospitals")],
+ docs=[("जन आधार कार्ड या उसकी रसीद", "Jan Aadhaar card or its receipt"), ("सदस्यों का आधार", "Aadhaar of members"), ("आधार से जुड़ा मोबाइल नंबर", "Aadhaar-linked mobile number"), ("किसान के लिए ज़मीन के कागज़; संविदा कर्मी के लिए नौकरी का प्रमाण", "Land papers for farmers; job proof for contract workers")],
+ steps=[("जाँचें कि आपका परिवार मुफ़्त श्रेणी में है या नहीं", "Check whether your family is in a free category"),
+        ("ई-मित्र पर जाएँ या sso.rajasthan.gov.in की अपनी SSO ID से रजिस्टर करें; आधार e-KYC होगी", "Visit e-Mitra or register with your own SSO ID at sso.rajasthan.gov.in; Aadhaar e-KYC is done"),
+        ("भुगतान वाली श्रेणी हो तो ₹850 जमा करें और रसीद रखें", "In the paid category, deposit ₹850 and keep the receipt"),
+        ("देखें कि पॉलिसी किस तारीख़ से शुरू होगी; रजिस्ट्रेशन के तुरंत बाद कवर ज़रूरी नहीं मिलता", "Check the date your cover starts; it may not begin immediately after registration"),
+        ("इलाज के समय सूचीबद्ध अस्पताल के MAA काउंटर पर जन आधार दिखाएँ", "At the time of treatment show Jan Aadhaar at the MAA desk of a listed hospital")],
+ link=("https://maayojana.rajasthan.gov.in", ("maayojana.rajasthan.gov.in – योजना पोर्टल", "maayojana.rajasthan.gov.in – scheme portal")),
+ helpline=("181 (निजी स्रोतों के अनुसार; आधिकारिक पेज से पुष्टि नहीं)", "181 (as per private sources; not confirmed on an official page)"),
+ faq=[(("MAA योजना में ₹850 किसे देने होते हैं?", "Who pays ₹850 under MAA Yojana?"), ("जो परिवार मुफ़्त श्रेणी (NFSA, SECC-2011, लघु-सीमांत किसान, संविदा कर्मी आदि) में नहीं हैं।", "Families outside the free categories (NFSA, SECC-2011, small and marginal farmers, contract workers and others).")),
+      (("आज रजिस्ट्रेशन कराया तो इलाज कब से?", "If I register today, when does cover start?"), ("जुलाई 2026 की रिपोर्टों के अनुसार 31 जुलाई तक रजिस्टर करने वालों का कवर 1 अगस्त से था और बाद वालों का 1 नवंबर से, यानी भुगतान वाली श्रेणी में कवर अगली अवधि से शुरू हो सकता है। अपनी रसीद या ई-मित्र पर शुरू होने की तारीख़ पूछें।", "July 2026 reports said those registering by 31 July were covered from 1 August and later ones from 1 November, so in the paid category cover can start only from the next period. Ask at e-Mitra for your start date.")),
+      (("क्या दूसरे राज्य में इलाज हो सकता है?", "Can I be treated in another state?"), ("रिपोर्ट के अनुसार हाँ, सूचीबद्ध अस्पतालों में; जनवरी 2026 तक तमिलनाडु और कर्नाटक शामिल नहीं थे।", "Reports say yes, at listed hospitals; as of January 2026 Tamil Nadu and Karnataka were not included."))],
+ note=("स्रोत जाँचे (10 दिसंबर 2026): प्रातःकाल (25 और 29 जुलाई 2026), The Harawal (3 सितंबर 2026), govtschemes (निजी साइट), ThePrint (जनवरी 2026)। कोई आधिकारिक पेज नहीं खुल सका, इसलिए रजिस्ट्रेशन से पहले ई-मित्र या स्वास्थ्य विभाग से पक्का करें।",
+       "Sources checked (10 Dec 2026): Pratahkal (25 and 29 July 2026), The Harawal (3 September 2026), govtschemes (private site), ThePrint (January 2026). No official page could be opened, so confirm at e-Mitra or the health department before registering."))
+VERIFIED["rajasthan-maa-yojana"] = _D10
+
+# ---- Part B 4: Nanda Gaura (15 Dec confirmed by more reports; phase 2 conditions; spellings) ----
+_y2, _e2 = _y("uttarakhand-nanda-gaura"), _EN["uttarakhand-nanda-gaura"]
+_y2["short"] = "नंदा गौरा देवी कन्या धन (गौरा/गौरी देवी) योजना: जन्म पर ₹11,000, 12वीं के बाद ₹51,000। 12वीं वाली किस्त के आवेदन 15 दिसंबर 2026 तक।"
+_e2["short"] = "Nanda Gaura Devi Kanya Dhan (also written Gaura or Gauri Devi): ₹11,000 at birth, ₹51,000 after Class 12. Class 12 stage applications are open till 15 December 2026."
+_full("uttarakhand-nanda-gaura",
+ about=("यह उत्तराखंड के महिला सशक्तिकरण एवं बाल विकास विभाग की योजना है, जिसे पोर्टल पर 'नंदा गौरा योजना' कहा गया है। लोग इसे गौरा देवी कन्या धन, गौरी देवी कन्याधन या नंदा गौरा देवी योजना नाम से भी खोजते हैं। इसमें दो चरण हैं: बेटी के जन्म पर ₹11,000 और 12वीं पास करने पर ₹51,000। अमर उजाला (30 नवंबर और 8 दिसंबर 2026) की रिपोर्टों के अनुसार 2026-27 में 12वीं वाले चरण के आवेदन की तारीख़ 15 दिसंबर 2026 तक बढ़ाई गई है; विभाग का मूल आदेश हमने नहीं देखा।",
+        "This is a scheme of the Uttarakhand Women Empowerment and Child Development Department, called 'Nanda Gaura Yojana' on its portal. People also search for it as Gaura Devi Kanya Dhan, Gauri Devi Kanyadhan or Nanda Gaura Devi scheme. It has two stages: ₹11,000 on a girl's birth and ₹51,000 on passing Class 12. Amar Ujala reports (30 November and 8 December 2026) say the 2026-27 date for the Class 12 stage has been extended to 15 December 2026; we have not seen the department's original order."),
+ elig=[("उत्तराखंड की मूल/स्थायी निवासी बेटी; परिवार की अधिकतम दो बेटियाँ", "A girl who is a native or permanent resident of Uttarakhand; at most two daughters per family"),
+       ("बैंक खाता चालू और आधार से जुड़ा हो; पोर्टल के अनुसार जन-धन खाता नहीं चलेगा", "An active Aadhaar-linked bank account; the portal says a Jan Dhan account will not do"),
+       ("चरण 1: जन्म के 6 महीने के भीतर आवेदन", "Stage 1: apply within 6 months of birth"),
+       ("चरण 2: 12वीं पास, स्नातक या कम से कम 1 साल के डिप्लोमा में दाख़िला, और अविवाहित (अमर उजाला व Education For All की रिपोर्ट)", "Stage 2: passed Class 12, enrolled in graduation or a diploma of at least one year, and unmarried (Amar Ujala and Education For All reports)"),
+       ("निजी स्रोत के अनुसार पारिवारिक आय ₹72,000 सालाना से अधिक न हो; पोर्टल पर हमें यह सीमा नहीं दिखी थी", "A private source gives a family income ceiling of ₹72,000 a year; we did not see it on the portal"),
+       ("लाभ पहले आओ-पहले पाओ और बजट के अधीन (पोर्टल)", "Benefit is first come, first served and subject to budget (portal)")],
+ steps=[("nandagaurauk.in खोलें और नए आवेदक के रूप में पंजीकरण करें", "Open nandagaurauk.in and register as a new applicant"),
+        ("लॉग-इन करके अपने चरण का फ़ॉर्म भरें और दस्तावेज़ अपलोड करें", "Log in, fill the form for your stage and upload documents"),
+        ("12वीं वाले चरण का आवेदन 15 दिसंबर 2026 से पहले अंतिम रूप से जमा करें", "Finally submit the Class 12 stage application before 15 December 2026"),
+        ("चंपावत से अमर उजाला की रिपोर्ट के अनुसार 15 तक जमा आवेदनों में सुधार 18 दिसंबर तक हो सकता है; अपने ब्लॉक कार्यालय से पक्का करें", "An Amar Ujala report from Champawat says applications filed by the 15th can be corrected till 18 December; confirm with your block office"),
+        ("किसी को पैसे देने की ज़रूरत नहीं; OTP और पासवर्ड किसी को न बताएँ", "You need not pay anyone; never share your OTP or password")],
+ faq=[(("गौरा देवी कन्या धन योजना की अंतिम तारीख़ 2026 क्या है?", "What is the 2026 last date for Gaura Devi Kanya Dhan Yojana?"), ("12वीं वाले चरण के लिए रिपोर्टों के अनुसार 15 दिसंबर 2026। जन्म वाले चरण में जन्म के 6 महीने के भीतर आवेदन करें।", "For the Class 12 stage, reports say 15 December 2026. For the birth stage, apply within 6 months of birth.")),
+      (("कितनी राशि मिलती है?", "How much money is paid?"), ("जन्म पर ₹11,000 और 12वीं पास करने पर ₹51,000, कुल ₹62,000।", "₹11,000 at birth and ₹51,000 after Class 12, ₹62,000 in all.")),
+      (("क्या गौरा देवी और नंदा गौरा एक ही योजना है?", "Are Gaura Devi and Nanda Gaura the same scheme?"), ("हाँ, रिपोर्टों में इसे गौरा देवी कन्याधन और नंदा गौरा दोनों कहा गया है; पोर्टल का नाम नंदा गौरा योजना है। एक रिपोर्ट के अनुसार नाम 2017 में बदला।", "Yes, reports use both names; the portal calls it Nanda Gaura Yojana. One report says the name changed in 2017.")),
+      (("आवेदन कहाँ होता है?", "Where do I apply?"), ("ऑनलाइन, nandagaurauk.in पर।", "Online at nandagaurauk.in.")),
+      (("कितनी बेटियों को लाभ मिलता है?", "How many daughters can benefit?"), ("परिवार की अधिकतम दो बेटियों को।", "At most two daughters of a family."))],
+ note=("स्रोत जाँचे (10 दिसंबर 2026): अमर उजाला पिथौरागढ़ (30 नवंबर) और चंपावत (8 दिसंबर), Education For All (1 दिसंबर)। पोर्टल nandagaurauk.in को हमने आख़िरी बार 26 नवंबर 2026 को पढ़ा था। आय सीमा, मूल आदेश और 18 दिसंबर वाली सुधार तारीख़ की स्वतंत्र पुष्टि नहीं हुई।",
+       "Sources checked (10 Dec 2026): Amar Ujala Pithoragarh (30 November) and Champawat (8 December), Education For All (1 December). We last read the portal nandagaurauk.in on 26 November 2026. The income ceiling, the original order and the 18 December correction date are not independently confirmed."))
+VERIFIED["uttarakhand-nanda-gaura"] = _D10

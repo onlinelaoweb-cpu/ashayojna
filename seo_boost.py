@@ -182,3 +182,14 @@ _b["en"].append(("What is the last date for Rajasthan pension verification 2026?
 _b = BOOST.setdefault("pm-internship-scheme", {"hi": [], "en": []})
 _b["hi"].append(("क्या अप्रेंटिसशिप (NAPS) और PM इंटर्नशिप एक ही हैं?", "नहीं। अप्रेंटिसशिप अप्रेंटिस अधिनियम के तहत ट्रेनिंग है जिसमें पढ़ाई के हिसाब से न्यूनतम स्टाइपेंड तय है; इसका पंजीकरण apprenticeshipindia.gov.in पर अलग से होता है।"))
 _b["en"].append(("Are an apprenticeship (NAPS) and the PM Internship the same?", "No. An apprenticeship is training under the Apprentices Act with a minimum stipend set by education level, and it has its own registration on apprenticeshipindia.gov.in."))
+
+# 10 Dec 2026: update Nanda Gaura date/spelling FAQs (newer reports)
+_b = BOOST["uttarakhand-nanda-gaura"]
+_b["hi"] = [x for x in _b["hi"] if "आखिरी तारीख" not in x[0]]
+_b["en"] = [x for x in _b["en"] if "last date" not in x[0].lower()]
+_b = BOOST.setdefault("central-pm-divyangjan-pension", {"hi": [], "en": []})
+_b["hi"].append(("UDID कार्ड बनवाने की फीस कितनी है?", "दिव्यांगजन सशक्तिकरण विभाग के पेज के अनुसार कोई फीस नहीं है और कार्ड स्पीड पोस्ट से घर मुफ़्त भेजा जाता है। आवेदन swavlambancard.gov.in पर होता है। UDID कार्ड बनने से पेंशन अपने-आप शुरू नहीं होती; पेंशन की अलग पात्रता है।"))
+_b["en"].append(("What is the fee for a UDID card?", "The Department of Empowerment of Persons with Disabilities page says there is no fee and the card is sent free by speed post. Apply at swavlambancard.gov.in. A UDID card does not start a pension by itself; the pension has its own eligibility."))
+_b = BOOST.setdefault("maharashtra-sanjay-gandhi-niradhar-yojana", {"hi": [], "en": []})
+_b["hi"].append(("निराधार योजना की आय सीमा क्या है?", "परिवार का नाम BPL सूची में हो या सालाना आय ₹21,000 तक हो; दिव्यांग आवेदक के लिए ज़िला पेज ₹50,000 बताते हैं।"))
+_b["en"].append(("What is the income limit for the Niradhar scheme?", "The family should be on the BPL list or earn up to ₹21,000 a year; district pages give ₹50,000 for a disabled applicant."))

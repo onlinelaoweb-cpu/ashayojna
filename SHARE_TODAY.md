@@ -1,27 +1,26 @@
-# Share posts - 9 Dec 2026
+# Share posts - 10 Dec 2026
 
 ## 1
-👵 राजस्थान पेंशन सत्यापन: अंतिम तारीख़ 31 दिसंबर
-वृद्धावस्था, विधवा और दिव्यांग पेंशन पाने वाले ई-मित्र केंद्र या RajSSP ऐप से सत्यापन कराएँ।
-समय पर न कराने पर पेंशन रुक सकती है।
-https://ashayojana.com/khabar/rajasthan-pension-annual-verification-31-december-2026.html?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
+🚜 हरियाणा: ट्रैक्टर पर ₹3 लाख तक सब्सिडी
+अनुसूचित जाति के किसान 45 HP से ऊपर के नए ट्रैक्टर के लिए 15 दिसंबर तक आवेदन करें।
+आवेदन ज़्यादा होने पर लॉटरी से चयन होगा।
+https://ashayojana.com/khabar/haryana-sc-farmer-tractor-subsidy-3-lakh-last-date-15-december-2026.html?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 और योजनाएँ: https://ashayojana.com/?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 
 ## 2
-🛵 राजस्थान स्कूटी योजना और छात्रवृत्ति: तारीख़ बढ़ी
-समाचारों के अनुसार अब 31 दिसंबर तक आवेदन कर सकते हैं।
-पहले जन आधार में बैंक, मोबाइल, जाति और निवास की जानकारी सही कराएँ।
-https://ashayojana.com/khabar/rajasthan-scholarship-scooty-last-date-31-december-2026.html?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
+🎀 उत्तराखंड नंदा गौरा (गौरा देवी) योजना
+12वीं पास बेटियों के ₹51,000 वाले आवेदन की तारीख़, रिपोर्टों के अनुसार, 15 दिसंबर तक है।
+आवेदन nandagaurauk.in पर करें।
+https://ashayojana.com/yojana/uttarakhand-nanda-gaura.html?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 और योजनाएँ: https://ashayojana.com/?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 
 ## 3
-🌳 बिहार बागवानी अनुदान: आवेदन 31 दिसंबर तक
-समाचारों के अनुसार समूह में फल की खेती पर प्रति एकड़ ₹1 लाख तक और ड्रैगन फ्रूट पर ₹2 लाख तक मदद।
-30 दिसंबर से पहले ही आवेदन कर लें।
-https://ashayojana.com/khabar/bihar-cluster-horticulture-subsidy-apply-31-december-2026.html?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
+♿ UDID (दिव्यांग) कार्ड कैसे बनवाएँ
+आवेदन swavlambancard.gov.in पर होता है, कोई फीस नहीं।
+अस्पताल में जाँच के बाद कार्ड डाक से घर आता है। एजेंट को पैसे न दें।
+https://ashayojana.com/guides/udid-card-disability-certificate-online-guide.html?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 और योजनाएँ: https://ashayojana.com/?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 
 ## Photo list (optional, Unsplash/Pexels website se; landscape, no clear faces/logos/text)
-1. photos/rajasthan-scholarship-scooty-last-date-31-december-2026.jpg - Rajasthan scooty/scholarship 31 Dec - "college chhatraon ke liye scooty ki date badhi" - keywords: scooter parked india, college campus india, books desk
-2. photos/rajasthan-pension-annual-verification-31-december-2026.jpg - Rajasthan pension verification 31 Dec - "pension chalu rakhne ke liye satyapan" - keywords: elderly hands smartphone, old hands india, fingerprint scanner
-3. photos/bihar-cluster-horticulture-subsidy-apply-31-december-2026.jpg - Bihar bagwani anudan - "phal ki kheti par subsidy" - keywords: dragon fruit farm, guava orchard, lemon tree farm
+1. photos/haryana-sc-farmer-tractor-subsidy-3-lakh-last-date-15-december-2026.jpg - Haryana tractor subsidy 15 Dec - "SC kisanon ko naye tractor par madad" - keywords: tractor field india, tractor farming punjab haryana, red tractor wheat field
+2. photos/west-bengal-krishak-bandhu-renamed-atal-krishak-samriddhi-8-december-2026.jpg - Bengal Krishak Bandhu ka naya naam - "kisan sahayata, naya naam aur ek kist" - keywords: paddy field bengal, rice harvest india, paddy transplanting aerial
