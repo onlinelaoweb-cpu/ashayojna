@@ -463,3 +463,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-10 owner photos (Unsplash, by hand): Haryana tractor subsidy khabar (Chris Ensminger), Bengal Krishak Bandhu khabar (Sourav Satpati); credits added.
 - 2026-12-10: Search Console 3-month export (to 8 Dec) read; addendum 4 in AGENT.md; VB-G RAM G variants extended.
 - 2026-12-10: GSC lists: 'Discovered not indexed' fell 270->83->76->66 (17 Nov-7 Dec) = Google indexing gradually; 'Page with redirect' 32 are http:// URLs (sitemap/canonicals are https). 66 URLs mostly Hindi state yojana pages; no code change needed. Owner may use Request Indexing on top-value URLs.
+- 2026-12-10: 'Crawled not indexed' 9 URLs reviewed (AGENT.md Part I note); no code change.
