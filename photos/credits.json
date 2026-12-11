@@ -1479,5 +1479,40 @@
   "id": "lx77PWgOfkA",
   "query": "wheelchair",
   "out": "img/guide-"
+ },
+ "rajasthan-ambedkar-dbt-voucher-last-date-31-december-2026": {
+  "name": "Haseeb Modi",
+  "link": "https://unsplash.com/photos/MiVLXnJalnw",
+  "id": "MiVLXnJalnw",
+  "query": "school corridor",
+  "out": "img/news-"
+ },
+ "haryana-sugarcane-subsidy-10-acre-last-date-31-december-2026": {
+  "name": "Ashwini Chaudhary (Monty)",
+  "link": "https://unsplash.com/photos/dXoEk6gfV50",
+  "id": "dXoEk6gfV50",
+  "query": "sugarcane field",
+  "out": "img/news-"
+ },
+ "jharkhand-savitribai-phule-kishori-samriddhi-yojana": {
+  "name": "Ratul Pal",
+  "link": "https://unsplash.com/photos/2kAppmlZ7ds",
+  "id": "2kAppmlZ7ds",
+  "query": "girls bicycle",
+  "out": "img/"
+ },
+ "epf-balance-passbook-check-guide": {
+  "name": "Matus Gocman",
+  "link": "https://unsplash.com/photos/NfMlfIhikXk",
+  "id": "NfMlfIhikXk",
+  "query": "hand smartphone",
+  "out": "img/guide-"
+ },
+ "himachal-sukh-shiksha": {
+  "name": "Muhammad Zaid",
+  "link": "https://unsplash.com/photos/Hg-ZgKIOdpw",
+  "id": "Hg-ZgKIOdpw",
+  "query": "children books",
+  "out": "img/"
  }
 }

@@ -478,3 +478,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 270 items, 0 duplicates, 0 warnings. 606 pages, PROBLEMS 0. LASTMOD 2026-12-11.
 - Recheck: Himachal new function date; Ladli Behna 43rd; 14 Dec title CTR re-check; after 15 Dec Karnataka e-KYC and Nanda Gaura; 17 Dec /updates.html trial report; PM Divyangjan guidelines (~mid-Jan).
 - Published main 5f3e125 (remote hash confirmed). SHARE_TODAY.md and PUSH_TODAY.md written; photo list sent.
+- 2026-12-11 owner photos (Unsplash, by hand): Rajasthan Ambedkar voucher khabar, Haryana sugarcane khabar, Jharkhand Savitribai page, EPF guide (screen text blurred), Himachal Sukh Shiksha (cropped to out-of-focus children); credits added.

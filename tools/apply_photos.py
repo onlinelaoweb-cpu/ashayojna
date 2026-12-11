@@ -3,6 +3,10 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "rajasthan-ambedkar-dbt-voucher-last-date-31-december-2026": (0, .10, 1.0),
+ "haryana-sugarcane-subsidy-10-acre-last-date-31-december-2026": (0, .20, 1.0),
+ "jharkhand-savitribai-phule-kishori-samriddhi-yojana": (0, .34, 1.0),
+ "himachal-sukh-shiksha": (.05, .38, .60),
  "udid-card-disability-certificate-online-guide": (0, .158, 1.0),
  "haryana-sc-farmer-tractor-subsidy-3-lakh-last-date-15-december-2026": (0, .20, 1.0),
  "west-bengal-krishak-bandhu-renamed-atal-krishak-samriddhi-8-december-2026": (0, .08, 1.0),
@@ -33,7 +37,9 @@ CROPS = {
 BLUR = {"pm-jay-public-hospital-packages-proposal": [(.30, .735, .40, .775), (.67, .755, .77, .79)]}
 BRIGHT = {"pm-jay-public-hospital-packages-proposal": 1.25}
 # FIT: tall subjects a wide crop would cut off. slug -> (y0, y1) fractions kept; shown whole over a blurred copy.
-FIT = {"rajasthan-scholarship-scooty-last-date-31-december-2026": (.215, .87)}
+FIT = {"epf-balance-passbook-check-guide": (.24, .73), "rajasthan-scholarship-scooty-last-date-31-december-2026": (.215, .87)}
+# POLY: soft blur inside a polygon (fractional points), e.g. a tilted phone screen with app text.
+POLY = {"epf-balance-passbook-check-guide": [(.455, .280), (.756, .312), (.583, .693), (.266, .641)]}
 # OVAL: soft-edged oval blur for faces, fractional boxes (x0,y0,x1,y1).
 OVAL = {"udid-card-disability-certificate-online-guide": [(.482, .567, .526, .649)], "rajasthan-scholarship-scooty-last-date-31-december-2026": [(.545, .262, .775, .456)]}
 def run():
@@ -48,6 +54,9 @@ def run():
         for (a, b, c, d) in BLUR.get(slug, []):
             box = (int(a*W), int(b*H), int(c*W), int(d*H))
             im.paste(im.crop(box).filter(ImageFilter.GaussianBlur(25)), box)
+        if slug in POLY:
+            mask = Image.new("L", im.size, 0); ImageDraw.Draw(mask).polygon([(int(a*W), int(b*H)) for a, b in POLY[slug]], fill=255)
+            im = Image.composite(im.filter(ImageFilter.GaussianBlur(W//60)), im, mask.filter(ImageFilter.GaussianBlur(W//250)))
         for (a, b, c, d) in OVAL.get(slug, []):
             mask = Image.new("L", im.size, 0); ImageDraw.Draw(mask).ellipse((int(a*W), int(b*H), int(c*W), int(d*H)), fill=255)
             im = Image.composite(im.filter(ImageFilter.GaussianBlur(W//45)), im, mask.filter(ImageFilter.GaussianBlur(W//150)))
