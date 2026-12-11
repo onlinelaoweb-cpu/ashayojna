@@ -464,3 +464,17 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-10: Search Console 3-month export (to 8 Dec) read; addendum 4 in AGENT.md; VB-G RAM G variants extended.
 - 2026-12-10: GSC lists: 'Discovered not indexed' fell 270->83->76->66 (17 Nov-7 Dec) = Google indexing gradually; 'Page with redirect' 32 are http:// URLs (sitemap/canonicals are https). 66 URLs mostly Hindi state yojana pages; no code change needed. Owner may use Request Indexing on top-value URLs.
 - 2026-12-10: 'Crawled not indexed' 9 URLs reviewed (AGENT.md Part I note); no code change.
+
+## 2026-12-11 (routine)
+- NEW (1): jharkhand-savitribai-phule-kishori-samriddhi-yojana (myscheme.gov.in/schemes/spksy, seraikela.nic.in, CM Secretariat release 28 Jul 2024, The Jharkhand Story, The Photon News Oct/Nov 2026). Hedged: two-daughter limit, SECC/Antyodaya, private-school RTE. Portal not readable; no helpline or 2026-27 last date.
+- REFRESHED (5, verified 11 Dec; sources in each page): mp-mukhyamantri-kisan-kalyan-yojana (CORRECTION: Rs 6,000/year in 3 instalments, not Rs 4,000 in 2; cmhelpline.mp.gov.in), punjab-free-electricity (unsupported FAQ claims removed; helpline 1912 non-official), telangana-mahalakshmi-free-bus (CORRECTION: City Ordinary + Metro Express are free; Deluxe/Super Luxury/AC not), himachal-sukh-shiksha (18-27 education support, Rs 1 lakh limit; order read from a copy on a private site), guide post-office-savings-account-guide (expanded; GSC 'crawled not indexed' item DONE).
+  Also: himachal-apna-parivar page + 6 Dec khabar updated (11 Dec launch function postponed; new date 14/15 not final).
+  Could not verify: pspcl.in, TGSRTC site/GO, HP department site, saara.mp.gov.in, MP 16th instalment date.
+- KHABAR (2): rajasthan-ambedkar-dbt-voucher-last-date-31-december-2026 (KhasKhabar + private portals; no order read), haryana-sugarcane-subsidy-10-acre-last-date-31-december-2026 (Amar Ujala x2, Udaipur Times, Gaon Junction; no order read). Held: Ladli Behna 43rd (no official date).
+  Queries (37, subagent): Himachal Apna Parivar/Sujanpur (hi/en); Ladli Behna 43rd; 31 Dec and 15 Jan last-date extensions (en/hi); Cabinet decisions; scholarship extensions; PM Awas/Ayushman/Kisan rules; bijli bill 31 Dec; ESIC/EPFO; Ladki Bahin; instalments (Mahtari/Subhadra/Maiya); paddy/wheat registration; Haryana sugarcane; Ambedkar DBT voucher.
+- GUIDE (cluster 2): epf-balance-passbook-check-guide (PIB x3, EPFO FAQ/Help, EPFiGMS). New missed-call and WhatsApp numbers NOT published (not read on an official page). passbook portal not readable.
+- UPDATES (4): motor insurance four-part format 15 Dec; National Lok Adalat 12 Dec (not Delhi); CTET 12-13 Dec; UGC NET admit card. Media sources only.
+- Part E: FAQs punjab-free-electricity, telangana bus (replaced), mp-kisan-kalyan; 2 deadlines (31 Dec). Small-savings rates due 1 Jan.
+- Dupcheck 270 items, 0 duplicates, 0 warnings. 606 pages, PROBLEMS 0. LASTMOD 2026-12-11.
+- Recheck: Himachal new function date; Ladli Behna 43rd; 14 Dec title CTR re-check; after 15 Dec Karnataka e-KYC and Nanda Gaura; 17 Dec /updates.html trial report; PM Divyangjan guidelines (~mid-Jan).
+- Published main 5f3e125 (remote hash confirmed). SHARE_TODAY.md and PUSH_TODAY.md written; photo list sent.
