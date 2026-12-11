@@ -46,3 +46,8 @@ DEADLINES += [
  {'date': '2026-12-31', 'news': 'bihar-cluster-horticulture-subsidy-apply-31-december-2026', 'related': '', 'hi': ('बिहार: क्लस्टर बागवानी अनुदान', 'कृषि विभाग के DBT पोर्टल से आवेदन; 30 दिसंबर से पहले कर लें।'), 'en': ('Bihar: cluster horticulture subsidy', 'Apply on the Agriculture Department DBT portal; do it before 30 December.')},
  {'date': '2026-12-15', 'news': 'haryana-sc-farmer-tractor-subsidy-3-lakh-last-date-15-december-2026', 'related': '', 'hi': ('हरियाणा: SC किसान ट्रैक्टर सब्सिडी', 'agriharyana.gov.in पर आवेदन; 45 HP से ऊपर के ट्रैक्टर पर ₹3 लाख तक।'), 'en': ('Haryana: SC farmer tractor subsidy', 'Apply on agriharyana.gov.in; up to ₹3 lakh on a tractor above 45 HP.')},
 ]
+
+DEADLINES += [
+ {'date': '2026-12-31', 'news': 'rajasthan-ambedkar-dbt-voucher-last-date-31-december-2026', 'related': '', 'hi': ('राजस्थान: अंबेडकर DBT वाउचर', 'किराए पर रहने वाले पात्र कॉलेज छात्र SSO पोर्टल या ई-मित्र से आवेदन करें।'), 'en': ('Rajasthan: Ambedkar DBT Voucher', 'Eligible male college students living on rent apply via the SSO portal or e-Mitra.')},
+ {'date': '2026-12-31', 'news': 'haryana-sugarcane-subsidy-10-acre-last-date-31-december-2026', 'related': '', 'hi': ('हरियाणा: गन्ना अनुदान आवेदन', 'agriharyana.gov.in पर ऑनलाइन आवेदन करें।'), 'en': ('Haryana: sugarcane subsidy application', 'Apply online at agriharyana.gov.in.')},
+]

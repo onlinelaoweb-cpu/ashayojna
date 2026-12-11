@@ -792,3 +792,49 @@ _g['en'].update(title='Ration card e-KYC on mobile: steps, status check and addi
        'We found no single national last date for e-KYC; states set their own dates.',
        'Karnataka: reports of 5 December 2026 say the ration card e-KYC date has been extended to 15 December 2026.',
        'Never share an OTP or pay anyone for e-KYC. Sources checked: 10 December 2026.'])
+
+GUIDES += [dict(slug="epf-balance-passbook-check-guide", icon="📒", rel=["central-pm-viksit-bharat-rozgar-yojana","ppf-public-provident-fund","atal-pension-yojana"],
+ src=[("PIB – EPFO services on WhatsApp (1 Nov 2026)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2331157&reg=48&lang=2"), ("PIB – Passbook Lite (18 Sep 2025)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168059&reg=48&lang=2"), ("PIB – missed call and SMS service (12 Mar 2018)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1523909&reg=48&lang=2"), ("EPFO – FAQ", "https://www.epfindia.gov.in/site_en/FAQ.php"), ("EPFO – Help", "https://www.epfindia.gov.in/site_en/Help.php"), ("EPFiGMS – grievance portal", "https://epfigms.gov.in/")],
+ hi=dict(title="PF बैलेंस कैसे चेक करें: SMS, पासबुक पोर्टल और WhatsApp (EPF Passbook)",
+  desc="बिना इंटरनेट SMS से PF बैलेंस, ऑनलाइन पासबुक, Passbook Lite, और पासबुक में पैसा न दिखे तो क्या करें।",
+  intro="सबसे आसान तरीका: UAN से जुड़े मोबाइल से EPFOHO UAN HIN लिखकर 7738299899 पर SMS भेजें। इंटरनेट हो तो मेंबर पोर्टल की Passbook Lite या पासबुक पोर्टल पर पूरा हिसाब देखें। शर्त यह है कि आपका UAN चालू (activated) हो।",
+  steps=["पहले पक्का करें कि UAN चालू है और आपका मौजूदा मोबाइल उसी में दर्ज है। चालू नहीं है तो पहले UAN एक्टिवेशन वाली हमारी गाइड देखें।",
+   "SMS से: दर्ज मोबाइल से EPFOHO UAN लिखकर 7738299899 पर भेजें। हिंदी में जवाब के लिए EPFOHO UAN HIN लिखें। 'UAN' शब्द वैसे ही लिखें, अपना नंबर नहीं।",
+   "ऑनलाइन सार: मेंबर पोर्टल unifiedportal-mem.epfindia.gov.in पर लॉग-इन करके Passbook Lite में योगदान, निकासी और बैलेंस देखें।",
+   "पूरी पासबुक: passbook.epfindia.gov.in पर UAN, पासवर्ड और कैप्चा से लॉग-इन करें और Member ID चुनें। नौकरी बदली हो तो हर Member ID देखें।",
+   "WhatsApp: EPFO ने 1 नवंबर 2026 को बैलेंस, आख़िरी 5 लेन-देन और पासबुक जानकारी की WhatsApp सेवा शुरू की है। PIB की विज्ञप्ति में नंबर नहीं छपा, इसलिए नंबर EPFO के आधिकारिक माध्यम से ही लें।",
+   "हर महीने का कर्मचारी और नियोक्ता योगदान अपनी सैलरी स्लिप से मिलाएँ। कोई महीना गायब हो तो पहले नियोक्ता से पूछें, फिर epfigms.gov.in पर शिकायत करें या 14470 पर बात करें।"],
+  docs=["UAN (12 अंकों का)", "UAN में दर्ज चालू मोबाइल नंबर", "पोर्टल पासबुक के लिए पासवर्ड", "SMS सेवा के लिए UAN से जुड़ा बैंक खाता, आधार या PAN"],
+  tips=["मिस्ड कॉल सेवा भी है, पर EPFO के पुराने पेज पर 011-22901406 लिखा है जबकि 2026 की रिपोर्टें नया नंबर बताती हैं। जवाब न आए तो SMS वाला तरीका अपनाएँ।",
+   "आपकी कंपनी का अपना PF ट्रस्ट (exempted establishment) है तो UAN पोर्टल पर पासबुक नहीं दिखेगी; कंपनी/ट्रस्ट से माँगें।",
+   "ब्याज पासबुक में देर से चढ़े तो घबराएँ नहीं: EPFO के FAQ के अनुसार इससे नुक़सान नहीं, क्लेम के समय ब्याज गिनकर दिया जाता है।",
+   "PF ट्रांसफ़र के बाद मेंबर पोर्टल से Annexure K (ट्रांसफ़र प्रमाण) डाउनलोड करके रखें।",
+   "OTP, UAN पासवर्ड या बैंक जानकारी किसी 'PF एजेंट' को न दें। स्रोत जाँचे: 11 दिसंबर 2026।"]),
+ en=dict(title="How to check PF balance: SMS, EPF passbook portal and WhatsApp",
+  desc="Check PF balance by SMS without internet, view the passbook online or Passbook Lite, and what to do if money is missing.",
+  intro="The simplest way: from the mobile linked to your UAN, send EPFOHO UAN to 7738299899. With internet, see the full account in Passbook Lite on the Member Portal or on the passbook portal. Your UAN must be activated.",
+  steps=["First make sure your UAN is activated and your current mobile is registered with it. If not, see our UAN activation guide first.",
+   "By SMS: send EPFOHO UAN from the registered mobile to 7738299899. For a Hindi reply send EPFOHO UAN HIN. Type the letters 'UAN' as they are, not your number.",
+   "Online summary: sign in to the Member Portal at unifiedportal-mem.epfindia.gov.in and open Passbook Lite to see contributions, withdrawals and balance.",
+   "Full passbook: sign in at passbook.epfindia.gov.in with UAN, password and captcha, then pick the Member ID. If you have changed jobs, check every Member ID.",
+   "WhatsApp: on 1 November 2026 EPFO started a WhatsApp service for balance, the latest 5 transactions and passbook information. The PIB release does not print the number, so take it only from an official EPFO channel.",
+   "Match each month's employee and employer contribution with your salary slip. If a month is missing, ask the employer first, then complain on epfigms.gov.in or call 14470."],
+  docs=["UAN (12 digits)", "Working mobile number registered with the UAN", "Password for the portal passbook", "A bank account, Aadhaar or PAN seeded with the UAN for the SMS service"],
+  tips=["There is also a missed call service, but older EPFO pages show 011-22901406 while 2026 reports give a newer number. If no reply comes, use SMS.",
+   "If your employer runs its own PF trust (an exempted establishment), the UAN portal shows no passbook; ask the employer or trust.",
+   "Do not worry if interest is entered late: EPFO's FAQ says there is no loss, as interest is calculated and paid when a claim is settled.",
+   "After a PF transfer, download Annexure K (the transfer certificate) from the Member Portal and keep it.",
+   "Never give an OTP, UAN password or bank details to a 'PF agent'. Sources checked: 11 December 2026."]))]
+
+# 11 Dec 2026: Post office savings account guide expanded (India Post / DoP rules)
+for _g in GUIDES:
+    if _g["slug"] == "post-office-savings-account-guide":
+        _g["src"] = [("India Post – Post Office Savings Account Scheme 2019 (original gazette text)", "https://www.indiapost.gov.in/documents/offerings/schemesandservices/posb/PostOfficeSavingsAccountScheme2019English.pdf"), ("India Post – Government Savings Promotion Rules 2018", "https://www.indiapost.gov.in/documents/offerings/schemesandservices/posb/GSPREnglish2018.pdf"), ("Department of Posts – SB Order 16/2023 (amendments)", "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=8894"), ("India Post e-Banking FAQ", "https://ebanking.indiapost.gov.in/corp/L001/consumer/Common/FAQ.html"), ("PIB – Post office banking services (28 Nov 2024)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2078393&reg=3&lang=2"), ("Department of Posts POSB CBS Manual (copy on a postal union site)", "https://www.fnpo.org/files/POSB_CBS_Manual_2026_Part_1.pdf"), ("Upstox – new forms from April 2027", "https://upstox.com/news/personal-finance/investing/post-office-small-savings-schemes-new-account-opening-forms-from-april-2027-what-will-change/article-204248/")]
+        _g["hi"]["intro"] = "डाकघर बचत खाता ₹500 से खुलता है और इस पर 4% सालाना ब्याज है (दरें बदल सकती हैं)। एक वयस्क, तीन तक वयस्क मिलकर, या नाबालिग के लिए अभिभावक खाता खोल सकते हैं; 10 साल से बड़ा नाबालिग ख़ुद भी। सरकारी कल्याण योजना के लाभार्थी बिना पैसे वाला बेसिक बचत खाता भी खोल सकते हैं।"
+        _g["hi"]["docs"] = ["आधार (खाता खोलते समय न दिया तो विभाग के मैनुअल के अनुसार 6 महीने में देना होता है, वरना खाता रुक सकता है)", "PAN या Form 60", "पासपोर्ट साइज़ फोटो और डाकघर का खाता-खोलने व KYC फ़ॉर्म", "नाबालिग खाते में जन्म प्रमाण और अभिभावक का KYC", "ज़ीरो-बैलेंस खाते के लिए योजना का कार्ड/पत्र जिसमें लाभार्थी का नाम हो"]
+        _g["hi"]["steps"] += ["ATM कार्ड चाहिए तो डाकघर में SB-ATM1 फ़ॉर्म दें; शुल्क पूछ लें।", "इंटरनेट बैंकिंग के लिए सक्रिय बचत खाता, डाकघर का ATM कार्ड, अलग मोबाइल नंबर, ईमेल और PAN चाहिए; होम ब्रांच में आवेदन करें।"]
+        _g["hi"]["tips"] += ["PAN बाद में भी ज़रूरी हो जाता है: बैलेंस ₹50,000 से ऊपर, साल में जमा ₹1 लाख से ऊपर या महीने में निकासी ₹10,000 से ऊपर होने पर 2 महीने में दें (विभाग का मैनुअल)।", "निष्क्रिय खाता चालू कराने के लिए आवेदन, पासबुक, नया खाता-खोलने व KYC फ़ॉर्म और पहचान के काग़ज़ दें।", "नामांकन में चार तक लोग रख सकते हैं और बाद में बदल सकते हैं।", "खाता दूसरे डाकघर में ट्रांसफ़र हो सकता है; बंद कराते समय पासबुक, ATM कार्ड और बची चेक जमा करें।", "रिपोर्ट के अनुसार 1 अप्रैल 2027 से खाता खोलने का एक फ़ॉर्म दो फ़ॉर्मों (SB-CIF और SB-AOF) में बदलने का प्रस्ताव है। मूल पत्र हमने नहीं पढ़ा। स्रोत जाँचे: 11 दिसंबर 2026।"]
+        _g["en"]["intro"] = "A post office savings account opens with Rs 500 and pays 4% a year (rates can change). It can be held by one adult, jointly by up to three adults, or by a guardian for a minor; a minor above 10 can also hold one. Beneficiaries of government welfare schemes can also open a zero-balance Basic Savings Account."
+        _g["en"]["docs"] = ["Aadhaar (if not given at opening, the department manual allows 6 months, after which the account can stop operating)", "PAN or Form 60", "Passport-size photographs with the post office opening and KYC forms", "For a minor: birth proof and guardian's KYC", "For a zero-balance account: the scheme card or letter naming the beneficiary"]
+        _g["en"]["steps"] += ["For an ATM card, submit form SB-ATM1 at the post office and ask about charges.", "Internet banking needs an active savings account, a post office ATM card, a unique mobile number, email and PAN; apply at your home branch."]
+        _g["en"]["tips"] += ["PAN can become compulsory later: give it within 2 months once the balance exceeds Rs 50,000, credits in a year exceed Rs 1 lakh or monthly withdrawals exceed Rs 10,000 (department manual).", "To revive a silent account, give an application, passbook, fresh opening and KYC forms and identity papers.", "You can name up to four nominees and change them later.", "The account can be moved to another post office; to close it, hand in the passbook, ATM card and unused cheques.", "A report says the single opening form is proposed to be replaced by two forms (SB-CIF and SB-AOF) from 1 April 2027. We did not read the original letter. Sources checked: 11 December 2026."]

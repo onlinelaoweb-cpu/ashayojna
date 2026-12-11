@@ -193,3 +193,16 @@ _b["en"].append(("What is the fee for a UDID card?", "The Department of Empowerm
 _b = BOOST.setdefault("maharashtra-sanjay-gandhi-niradhar-yojana", {"hi": [], "en": []})
 _b["hi"].append(("निराधार योजना की आय सीमा क्या है?", "परिवार का नाम BPL सूची में हो या सालाना आय ₹21,000 तक हो; दिव्यांग आवेदक के लिए ज़िला पेज ₹50,000 बताते हैं।"))
 _b["en"].append(("What is the income limit for the Niradhar scheme?", "The family should be on the BPL list or earn up to ₹21,000 a year; district pages give ₹50,000 for a disabled applicant."))
+
+# 11 Dec 2026: Punjab "conditions" FAQ rewritten (old one had unsupported claims); Telangana bus-type FAQ tightened
+BOOST["punjab-free-electricity"] = {
+ "hi": [("पंजाब में 300 यूनिट मुफ़्त बिजली की शर्तें क्या हैं?", "कनेक्शन घरेलू हो और खपत महीने में 300 यूनिट (दो महीने के बिल पर 600) के भीतर हो। सामान्य श्रेणी में सीमा पार होने पर पूरी खपत का बिल बनता है; SC/BC/BPL/स्वतंत्रता सेनानी परिवारों के लिए 2022 की अधिसूचना में अलग नियम और स्व-घोषणा है।")],
+ "en": [("What are the conditions for 300 free units in Punjab?", "The connection must be domestic and use within 300 units a month (600 on a two-month bill). General category consumers who cross the limit are billed for all units; the 2022 notification gives SC/BC/BPL and freedom fighter families a different rule with a self-declaration.")]}
+BOOST["telangana-mahalakshmi-free-bus"] = {
+ "hi": [("हैदराबाद की सिटी बस और मेट्रो एक्सप्रेस में महिलाओं का सफ़र मुफ़्त है?", "हाँ, सिटी ऑर्डिनरी और मेट्रो एक्सप्रेस पात्र बसों में हैं। मेट्रो डीलक्स और AC बसों में टिकट लेना होता है।")],
+ "en": [("Are Hyderabad city buses and Metro Express free for women?", "Yes, City Ordinary and Metro Express are eligible types. Metro Deluxe and AC buses need a ticket.")]}
+
+# 11 Dec 2026
+_b = BOOST.setdefault("mp-mukhyamantri-kisan-kalyan-yojana", {"hi": [], "en": []})
+_b["hi"].append(("किसान कल्याण और PM किसान मिलाकर साल में कितना पैसा मिलता है?", "₹12,000: PM किसान के ₹6,000 और राज्य की किसान कल्याण योजना के ₹6,000, दोनों में पात्र होने पर।"))
+_b["en"].append(("How much a year from Kisan Kalyan and PM Kisan together?", "₹12,000 if eligible for both: ₹6,000 from PM Kisan and ₹6,000 from the state's Kisan Kalyan scheme."))
