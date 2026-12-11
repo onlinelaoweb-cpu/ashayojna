@@ -260,3 +260,9 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Still open: nanda-gaura (2,291 imp, 10 clicks), nsp-otr en (4,834 imp, 4 clicks), karnataka-yuva-nidhi en (912 imp, 4 clicks); titles stay unchanged until the 14 Dec re-check.
 - Junk queries to ignore: pasted SMS texts (HKRNL Chirayu, PMSBY), 'yes', 'ha', 'ho', 'up', 'test 123 pmmvy', pmjjby/pmsby acronyms at position 50-90.
 - 10 Dec GSC 'Crawled - currently not indexed' (9 URLs, crawled 8-9 Dec = recent, wait): en/updates, en guides pmay-beneficiary-list / post-office-savings-account / jan-dhan-account-opening, en post-office-monthly-income, apaar-id-student-guide (hi+en), feed.xml (hi+en; feeds are not meant to be indexed). Pages are 400-2,200 words, not thin. Only post-office-savings-account-guide (~415 words) is short: in a Part B slot expand it (hi+en) with verified facts from indiapost.gov.in only. Re-check these 9 on 24 Dec; do not rewrite the rest.
+
+## Part I addendum 5 - Search Console export 2026-12-11 (owner, 3 months to 9 Dec; Web)
+- Totals: 574 clicks, 48,681 impressions (mobile 487 / desktop 85 / tablet 2; India 564). Daily clicks 7 Dec 81, 8 Dec 65, 9 Dec 63; CTR up to 1.84% on 9 Dec, but impressions fell 5,645 -> 4,500 -> 3,428 and avg position 9.0 -> 11.9 (latest day may be partial; re-check on 14 Dec before reacting).
+- Top pages: central-vb-g-ram-g 123 clicks (2.7% CTR); EN TN cow-goat khabar 44; EN Maharashtra rabi insurance 22; death-certificate guide hi 17 (+en 8); new-electricity guide 16; pm-matru-vandana 12.
+- Top queries: 'vb ji ram ji' 18 clicks, 'वीबी जी राम जी' 16, tnahschemes 9, 'वी बी जी राम जी नरेगा' 7. Everything else is long-tail with 1 click.
+- Keep: dated khabar with a deadline; VB-G RAM G page as is; do not touch nsp-otr / nanda-gaura / yuva-nidhi titles before the 14 Dec re-check.

@@ -479,3 +479,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Recheck: Himachal new function date; Ladli Behna 43rd; 14 Dec title CTR re-check; after 15 Dec Karnataka e-KYC and Nanda Gaura; 17 Dec /updates.html trial report; PM Divyangjan guidelines (~mid-Jan).
 - Published main 5f3e125 (remote hash confirmed). SHARE_TODAY.md and PUSH_TODAY.md written; photo list sent.
 - 2026-12-11 owner photos (Unsplash, by hand): Rajasthan Ambedkar voucher khabar, Haryana sugarcane khabar, Jharkhand Savitribai page, EPF guide (screen text blurred), Himachal Sukh Shiksha (cropped to out-of-focus children); credits added.
+- 2026-12-11: GSC export to 9 Dec read (addendum 5 in AGENT.md): 574 clicks/48.7k imp; impressions dipped on 8-9 Dec, re-check 14 Dec.
