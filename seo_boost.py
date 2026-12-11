@@ -206,3 +206,8 @@ BOOST["telangana-mahalakshmi-free-bus"] = {
 _b = BOOST.setdefault("mp-mukhyamantri-kisan-kalyan-yojana", {"hi": [], "en": []})
 _b["hi"].append(("किसान कल्याण और PM किसान मिलाकर साल में कितना पैसा मिलता है?", "₹12,000: PM किसान के ₹6,000 और राज्य की किसान कल्याण योजना के ₹6,000, दोनों में पात्र होने पर।"))
 _b["en"].append(("How much a year from Kisan Kalyan and PM Kisan together?", "₹12,000 if eligible for both: ₹6,000 from PM Kisan and ₹6,000 from the state's Kisan Kalyan scheme."))
+
+# ---- 11 Dec 2026: Yuva Nidhi spelling variants (body only; title untouched) ----
+BOOST.setdefault("karnataka-yuva-nidhi", {"hi": [], "en": []})
+BOOST["karnataka-yuva-nidhi"]["hi"].append(("युवा निधि, Yuvanidhi, Yuva Nidhi One — क्या ये सब एक ही योजना हैं?", "इस पेज पर जिस योजना की जानकारी है वह कर्नाटक की युवा निधि योजना है। लोग इसे Yuvanidhi, Yuva Nidhi, Yuvanidi या Yuva Nidhi One जैसे अलग-अलग नामों से लिखते या खोजते हैं। आवेदन और भुगतान की स्थिति के लिए इस पेज पर दिए आधिकारिक स्रोत देखें।"))
+BOOST["karnataka-yuva-nidhi"]["en"].append(("Yuvanidhi, Yuva Nidhi, Yuvanidi, Yuva Nidhi One: are these the same scheme?", "The scheme covered on this page is Karnataka's Yuva Nidhi Yojana. People also write or search it as Yuvanidhi, Yuva Nidhi, Yuvanidi or Yuva Nidhi One. For how to apply and payment status, use the official sources listed on this page."))
