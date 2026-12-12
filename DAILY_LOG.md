@@ -493,3 +493,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs maharashtra-lek-ladki, up-samuhik-vivah (old myscheme pointer removed); 2 deadlines (22 Dec CM Kamal, 31 Dec CG RTE). UP title override updated. CSS: long links wrap in lists. Small-savings rates due 1 Jan.
 - Dupcheck 278 items, 0 duplicates, 0 warnings. 616 pages, PROBLEMS 0. LASTMOD 2026-12-12. Published main 63787d9 (remote hash confirmed). SHARE_TODAY.md (Hindi, per 9 Dec owner rule) and PUSH_TODAY.md written; photo list sent.
 - Recheck: CM Kamal GO/portal and official document list from 14 Dec; 14 Dec title CTR re-check; after 15 Dec Karnataka e-KYC and Nanda Gaura; Himachal new function date; 17 Dec /updates.html trial report; PM Divyangjan guidelines (~mid-Jan).
+- 2026-12-12: read GSC export to 10 Dec (597 clicks); AGENT.md addendum 6. No site change.

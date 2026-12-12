@@ -266,3 +266,10 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Top pages: central-vb-g-ram-g 123 clicks (2.7% CTR); EN TN cow-goat khabar 44; EN Maharashtra rabi insurance 22; death-certificate guide hi 17 (+en 8); new-electricity guide 16; pm-matru-vandana 12.
 - Top queries: 'vb ji ram ji' 18 clicks, 'वीबी जी राम जी' 16, tnahschemes 9, 'वी बी जी राम जी नरेगा' 7. Everything else is long-tail with 1 click.
 - Keep: dated khabar with a deadline; VB-G RAM G page as is; do not touch nsp-otr / nanda-gaura / yuva-nidhi titles before the 14 Dec re-check.
+
+## Part I addendum 6 - Search Console export 2026-12-12 (owner, 3 months to 10 Dec; Web)
+- Totals: 597 clicks, 49.7k impressions (mobile 508 / desktop 87; India 587). Daily 10 Dec: 23 clicks, 2,414 impressions, pos 11.4. Impressions have now fallen 4 days in a row (7 Dec 5,645 -> 4,500 -> 3,428 -> 2,414); latest day may be partial and 30 Nov-7 Dec may have been a news/VB-G spike decaying. Do NOT react before the 14 Dec export; if 11-13 Dec stay near 2-3k impressions, the plateau is the real baseline.
+- Top pages: central-vb-g-ram-g 128 clicks; EN TN cow-goat khabar 45; EN Maharashtra rabi insurance 22; death-certificate guide hi 20 (+en 8, up after the 11 Dec short answer was added only from 11 Dec, so too early to credit); new-electricity guide 16; uttarakhand-old-age-pension 14.
+- Biggest CTR gap: EN nsp-otr guide 5,043 impressions, 6 clicks (0.12%, pos 9.6); 'nsp otr' query 3,349 impressions 1 click. Title decision still waits for 14 Dec.
+- Other gaps (impressions, ~0 clicks): hi guide birth-certificate 929 imp / 4 clicks; EN yuva-nidhi 1,032 imp / 4 clicks; uttarakhand-nanda-gaura hi 2,291 imp / 10 clicks (0.44%); EN pm-kisan-ekyc guide 676 imp / 0 clicks (pos 10.8).
+- Core Web Vitals shows no data in GSC (too little traffic), not an error.
