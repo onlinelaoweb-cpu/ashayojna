@@ -494,3 +494,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 278 items, 0 duplicates, 0 warnings. 616 pages, PROBLEMS 0. LASTMOD 2026-12-12. Published main 63787d9 (remote hash confirmed). SHARE_TODAY.md (Hindi, per 9 Dec owner rule) and PUSH_TODAY.md written; photo list sent.
 - Recheck: CM Kamal GO/portal and official document list from 14 Dec; 14 Dec title CTR re-check; after 15 Dec Karnataka e-KYC and Nanda Gaura; Himachal new function date; 17 Dec /updates.html trial report; PM Divyangjan guidelines (~mid-Jan).
 - 2026-12-12: read GSC export to 10 Dec (597 clicks); AGENT.md addendum 6. No site change.
+- 2026-12-12: owner sent iGOOD (dip.goa.gov.in) DWCD directory screenshot; Goa Griha Aadhar office phones added. Rs 5 lakh limit still from one report.
