@@ -51,3 +51,8 @@ DEADLINES += [
  {'date': '2026-12-31', 'news': 'rajasthan-ambedkar-dbt-voucher-last-date-31-december-2026', 'related': '', 'hi': ('राजस्थान: अंबेडकर DBT वाउचर', 'किराए पर रहने वाले पात्र कॉलेज छात्र SSO पोर्टल या ई-मित्र से आवेदन करें।'), 'en': ('Rajasthan: Ambedkar DBT Voucher', 'Eligible male college students living on rent apply via the SSO portal or e-Mitra.')},
  {'date': '2026-12-31', 'news': 'haryana-sugarcane-subsidy-10-acre-last-date-31-december-2026', 'related': '', 'hi': ('हरियाणा: गन्ना अनुदान आवेदन', 'agriharyana.gov.in पर ऑनलाइन आवेदन करें।'), 'en': ('Haryana: sugarcane subsidy application', 'Apply online at agriharyana.gov.in.')},
 ]
+
+DEADLINES += [
+ {'date': '2026-12-22', 'news': 'up-cm-kamal-yojana-forms-14-22-december-2026', 'related': '', 'hi': ('उत्तर प्रदेश: CM कमल योजना के फ़ॉर्म', 'रिपोर्टों के अनुसार महिलाओं के फ़ॉर्म 14 से 22 दिसंबर 2026 के बीच ग्राम सचिवालय, CSC या नगर निकाय केंद्र पर। दिन पहले पक्का करें।'), 'en': ('Uttar Pradesh: CM Kamal Yojana forms', 'Reports say women can submit forms between 14 and 22 December 2026 at the Gram Sachivalaya, CSC or urban body centre. Confirm the days first.')},
+ {'date': '2026-12-31', 'news': 'chhattisgarh-rte-admission-2027-28-apply-31-december-2026', 'related': '', 'hi': ('छत्तीसगढ़: RTE दाख़िला 2027-28', 'निजी स्कूल की RTE सीटों के लिए ऑनलाइन आवेदन की आख़िरी तारीख़ 31 दिसंबर 2026 बताई गई है।'), 'en': ('Chhattisgarh: RTE admission 2027-28', 'The last date to apply online for RTE seats in private schools is reported as 31 December 2026.')},
+]

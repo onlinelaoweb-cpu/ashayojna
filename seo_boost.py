@@ -33,8 +33,8 @@ BOOST = {
   "hi": [("नंदा गौरा योजना का ऑनलाइन फॉर्म कहाँ भरें?", "आवेदन ऑनलाइन nandagaurauk.in पर होता है: नए आवेदक के रूप में पंजीकरण करें, फ़ॉर्म भरें और अपने चरण के दस्तावेज़ अपलोड करें। मदद के लिए बाल विकास कार्यालय से संपर्क करें।")],
   "en": [("Where do I fill the Nanda Gaura online form?", "Apply online at nandagaurauk.in: register as a new applicant, fill the form and upload the documents for your phase. For help, contact the child development office.")]},
  "up-samuhik-vivah-yojana": {
-  "hi": [("सामूहिक विवाह योजना का आवेदन पत्र (फॉर्म) कहाँ से मिलेगा?", "इस पेज के अनुसार अपने ज़िले के समाज कल्याण अधिकारी या ब्लॉक कार्यालय से योजना की स्थिति और आवेदन की तारीख़ पूछें। फॉर्म ऑनलाइन या ऑफ़लाइन भरा जाता है, यह ज़िले के अनुसार अलग हो सकता है। योजना की जानकारी myscheme.gov.in पर भी देखें।")],
-  "en": [("Where do I get the Samuhik Vivah Yojana application form?", "As per this page, ask your district social welfare officer or block office about the scheme status and application dates. The form is filled online or offline depending on the district. You can also see scheme details on myscheme.gov.in.")]},
+  "hi": [("सामूहिक विवाह योजना का आवेदन पत्र (फॉर्म) कहाँ से मिलेगा?", "इस पेज के अनुसार अपने ज़िले के समाज कल्याण अधिकारी या ब्लॉक कार्यालय से योजना की स्थिति और आवेदन की तारीख़ पूछें। फॉर्म ऑनलाइन या ऑफ़लाइन भरा जाता है, यह ज़िले के अनुसार अलग हो सकता है। सामूहिक विवाह पोर्टल cmsvy.upsdc.gov.in बताया गया है; प्रिंट शहर में नगर निकाय या गाँव में खंड विकास कार्यालय में जमा करना होता है।")],
+  "en": [("Where do I get the Samuhik Vivah Yojana application form?", "As per this page, ask your district social welfare officer or block office about the scheme status and application dates. The form is filled online or offline depending on the district. The mass marriage portal is reported as cmsvy.upsdc.gov.in; the printout goes to the municipal body (urban) or block development office (rural).")]},
  "punjab-free-electricity": {
   "hi": [("पंजाब में 300 यूनिट मुफ़्त बिजली की शर्तें क्या हैं?", "इस पेज के अनुसार यह घरेलू बिजली उपभोक्ताओं के लिए है: कनेक्शन घरेलू हो, मीटर चालू और सही हो, और खपत 300 यूनिट के नियम के भीतर हो। व्यावसायिक या औद्योगिक कनेक्शन पात्र नहीं हैं। अलग आवेदन की ज़रूरत नहीं बताई गई, छूट बिल में अपने आप लगती है। सटीक नियम PSPCL (pspcl.in) से पक्का करें।")],
   "en": [("What are the conditions for 300 units of free electricity in Punjab?", "As per this page, it is for domestic electricity consumers: the connection should be domestic, the meter working and correct, and consumption within the 300-unit rule. Commercial or industrial connections are not eligible. No separate application is mentioned; the benefit is applied in the bill automatically. Confirm the exact rules with PSPCL (pspcl.in).")]},
@@ -211,3 +211,12 @@ _b["en"].append(("How much a year from Kisan Kalyan and PM Kisan together?", "�
 BOOST.setdefault("karnataka-yuva-nidhi", {"hi": [], "en": []})
 BOOST["karnataka-yuva-nidhi"]["hi"].append(("युवा निधि, Yuvanidhi, Yuva Nidhi One — क्या ये सब एक ही योजना हैं?", "इस पेज पर जिस योजना की जानकारी है वह कर्नाटक की युवा निधि योजना है। लोग इसे Yuvanidhi, Yuva Nidhi, Yuvanidi या Yuva Nidhi One जैसे अलग-अलग नामों से लिखते या खोजते हैं। आवेदन और भुगतान की स्थिति के लिए इस पेज पर दिए आधिकारिक स्रोत देखें।"))
 BOOST["karnataka-yuva-nidhi"]["en"].append(("Yuvanidhi, Yuva Nidhi, Yuvanidi, Yuva Nidhi One: are these the same scheme?", "The scheme covered on this page is Karnataka's Yuva Nidhi Yojana. People also write or search it as Yuvanidhi, Yuva Nidhi, Yuvanidi or Yuva Nidhi One. For how to apply and payment status, use the official sources listed on this page."))
+
+
+# ---- 12 Dec 2026 ----
+_b = BOOST.setdefault("maharashtra-lek-ladki-yojana", {"hi": [], "en": []})
+_b["hi"].append(("लेक लाडकी के लिए कौन-सा राशन कार्ड चाहिए?", "पीला या केसरी राशन कार्ड, साथ में परिवार की सालाना आय ₹1 लाख तक।"))
+_b["en"].append(("Which ration card is needed for Lek Ladki?", "A yellow or orange ration card, with annual family income up to ₹1 lakh."))
+_b = BOOST.setdefault("up-samuhik-vivah-yojana", {"hi": [], "en": []})
+_b["hi"].append(("सामूहिक विवाह में ₹51,000 मिलते हैं या ₹1 लाख?", "₹51,000 पुरानी राशि थी। अब कुल ₹1 लाख प्रति जोड़ा बताया गया है, जिसमें ₹64,000 दुल्हन के खाते में।"))
+_b["en"].append(("Is it ₹51,000 or ₹1 lakh now?", "₹51,000 was the old figure. It is now reported as ₹1 lakh per couple, of which ₹64,000 goes to the bride's account."))

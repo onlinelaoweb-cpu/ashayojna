@@ -27,9 +27,9 @@ SEO_TITLES = {
  "central-nikshay-poshan-yojana": {"hi": "नि-क्षय पोषण योजना ₹1,000 महीना – पात्रता व आवेदन", "en": "Ni-kshay Poshan Yojana ₹1,000 a Month: Eligibility & Apply"},
  "karnataka-yuva-nidhi": {"hi": "कर्नाटक युवा निधि: स्नातक ₹3,000, डिप्लोमा ₹1,500 महीना – आवेदन", "en": "Karnataka Yuva Nidhi: ₹3,000 Graduate, ₹1,500 Diploma a Month – Apply"},
  "pm-matru-vandana-yojana": {"hi": "मातृ वंदना योजना (PMMVY): ₹5,000 दो किस्तों में – पात्रता व आवेदन", "en": "PM Matru Vandana Yojana (PMMVY): ₹5,000 in 2 Instalments – Apply"},
- "up-samuhik-vivah-yojana": {"hi": "यूपी मुख्यमंत्री सामूहिक विवाह योजना – पात्रता व आवेदन", "en": "UP Mukhyamantri Samuhik Vivah Yojana: Eligibility & Apply"},
+ "up-samuhik-vivah-yojana": {"hi": "यूपी सामूहिक विवाह योजना: ₹1 लाख, दुल्हन को ₹64,000 – आवेदन", "en": "UP Samuhik Vivah Yojana: ₹1 Lakh, ₹64,000 to Bride – Apply"},
 }
-LASTMOD = "2026-12-11"
+LASTMOD = "2026-12-12"
 PUBLISHER = {"@type":"Organization","name":"Asha Yojana","url":SITE_URL,"logo":{"@type":"ImageObject","url":SITE_URL+"/img/icon-512.png","width":512,"height":512}}
 OUT = "site"
 e = html.escape
