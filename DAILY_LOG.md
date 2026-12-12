@@ -505,3 +505,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-12: full site audit (SITE_AUDIT.md); khabar/guide listing thumbnails 600x315 (khabar index 7.9MB -> 1.6MB).
 - 2026-12-12: PageSpeed home (mobile 87/96/100/100, CWV passed): fonts stylesheet non-blocking; WhatsApp button and .pcr text contrast fixed (axe: 0 violations).
 - 2026-12-12: PageSpeed (scheme page CWV failed on LCP 2.6s): hero img fetchpriority high + 600w srcset; first listing-card image no longer lazy; khabar/guides index card titles h2 (heading order).
+- 2026-12-12: desktop audit: hero capped at 360px and article text max 840px on >=900px screens; compact header brand nowrap.
