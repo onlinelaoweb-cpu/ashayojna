@@ -38,3 +38,34 @@
 - Infolinks, PropellerAds, ylliX: "fast approval" claims by a review site; low quality/payout risk, can hurt user experience.
 - Non-ad income not needing approval: affiliate links (clearly labelled), own WhatsApp channel sponsorships.
 Sources: ppc.land article 2026-01-03; newormedia.com vendor blog; hostadvice.com review.
+
+---
+# Full audit - 12 Dec 2026 (build of 616 pages / 619 html files)
+
+## Passed (checked by script on the built site)
+- Pages: 158 schemes, 44 khabar, 45 guides, 30 state hubs, 7 categories, hi + en each; hi/en pairs match.
+- 0 broken internal links (check.py), 0 duplicate titles, 0 duplicate descriptions, no missing titles/descriptions.
+- Exactly one H1 on every page; viewport, lang attribute and Open Graph tags on every page.
+- Canonical on every indexable page (https://ashayojana.com); noindex only on saved/404 (hi+en).
+- hreflang on every scheme, khabar and guide page; sitemap lists all 616 indexable pages; no orphan pages (every page has inbound links).
+- Structured data: Organization, Article, BreadcrumbList, FAQPage on 316 pages, HowTo on 90, NewsArticle on 88.
+- Descriptive alt text on the content image of all 226 detail pages. Empty alt remains only on decorative icons and on listing-card thumbnails that sit inside a link with a heading (acceptable).
+- robots.txt allows all and lists the sitemap; ads.txt authorised; HTTPS everywhere.
+- Content depth (median words): schemes ~1,100 (hi) / ~1,085 (en); guides ~597; khabar ~480; categories ~825.
+
+## Fixed in this audit
+- Listing pages loaded full 1200x630 photos. khabar index image weight 7.9 MB -> 1.6 MB, guides index -> 1.1 MB, home 903 -> 353 KB, by generating 600x315 thumbnails (img/t/) at build time. Originals are untouched (used on the article pages and og tags).
+
+## Weak spots (priority order)
+1. State hubs are the thinnest pages: 21 of 30 (hi) are under 300 words. Arunachal, Meghalaya, Tripura have only 1 scheme; Assam, J&K, Manipur, Mizoram, Nagaland, Sikkim, West Bengal have 2. Fill from official sources, 1-2 states per daily run.
+2. Short khabar: 1 hi and 3 en posts under 300 words. Expand with the same verified sources.
+3. Heavy HTML on two pages: checklist.html 290 KB and index.html 211 KB (home). Not an indexing problem; trim if mobile speed data shows an issue.
+4. Core Web Vitals: Search Console has no data (traffic too low). Owner can run PageSpeed Insights on home, one scheme page and khabar index and send a screenshot; nothing measured by us.
+5. Third-party scripts on each page: Google Tag Manager (gtag), OneSignal, AdSense loader. Not removed; they are the main remaining speed cost.
+6. Search Console: 66 URLs Discovered-not-indexed and 9 Crawled-not-indexed (re-check 24 Dec); 32 http:// redirect URLs are old external links, expected.
+
+## Search performance snapshot (to 10 Dec)
+- 597 clicks, ~49.7k impressions, CTR ~1.2%; mobile 508 of 597 clicks. Impressions fell 4 days in a row after the 30 Nov-7 Dec spike; re-check on 14 Dec.
+
+## Not verified by us
+- Real page speed, Core Web Vitals, and whether the AdSense loader appears live (the fetch tool strips scripts).

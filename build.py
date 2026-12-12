@@ -41,6 +41,25 @@ CSSV = hashlib.md5(CSS.encode()).hexdigest()[:8]
 open(OUT+"/style.css","w",encoding="utf-8").write(CSS)
 shutil.copy("og-image.png", OUT+"/og-image.png")
 if os.path.isdir("img"): shutil.copytree("img", OUT+"/img")
+# listing-card thumbnails (600x315) so khabar/guide lists do not load full 1200x630 photos
+def _make_thumbs():
+    try:
+        from PIL import Image
+    except Exception:
+        return
+    os.makedirs(OUT+"/img/t", exist_ok=True)
+    for fn in os.listdir(OUT+"/img"):
+        if fn.endswith(".jpg") and fn.startswith(("news-","guide-")):
+            try:
+                im = Image.open(OUT+"/img/"+fn).convert("RGB")
+                if im.width > 600:
+                    im = im.resize((600, round(im.height*600/im.width)), Image.LANCZOS)
+                im.save(OUT+"/img/t/"+fn, "JPEG", quality=72, optimize=True, progressive=True)
+            except Exception:
+                pass
+_make_thumbs()
+def _timg(name):
+    return "/img/t/"+name if os.path.exists(OUT+"/img/t/"+name) else "/img/"+name
 shutil.copy("BingSiteAuth.xml", OUT+"/BingSiteAuth.xml")
 open(OUT+"/a8f45ee04a54231a085577bbe7ae63ec.txt","w").write("a8f45ee04a54231a085577bbe7ae63ec")  # IndexNow key file
 open(OUT+"/OneSignalSDKWorker.js","w").write('importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");\n')
@@ -339,10 +358,10 @@ def build(lang):
     ol = lambda a: "<ol class='steps'>"+"".join(f"<li>{e(i)}</li>" for i in a)+"</ol>"
     def ncard(n, base):
         d = n[lang]
-        return f'<a class="card ncard" href="{base}khabar/{n["slug"]}.html"><img class="nimg" src="/img/news-{n["slug"]}-{lang}.jpg" alt="" width="600" height="315" loading="lazy"><span class="tg">{n["icon"]} {_fd(n["date"], lang)}</span><h3>{e(d["title"])}</h3><p>{e(d["summary"])}</p><span class="more">{t["more"]}</span></a>'
+        return f'<a class="card ncard" href="{base}khabar/{n["slug"]}.html"><img class="nimg" src="{_timg("news-"+n["slug"]+"-"+lang+".jpg")}" alt="" width="600" height="315" loading="lazy"><span class="tg">{n["icon"]} {_fd(n["date"], lang)}</span><h3>{e(d["title"])}</h3><p>{e(d["summary"])}</p><span class="more">{t["more"]}</span></a>'
     def gcard(g, base):
         d = g[lang]
-        gimg = f'<img class="nimg" src="/img/guide-{g["slug"]}-{lang}.jpg" alt="" width="600" height="315" loading="lazy">' if _hasimg(g['slug']) else ""
+        gimg = f'<img class="nimg" src="{_timg("guide-"+g["slug"]+"-"+lang+".jpg")}" alt="" width="600" height="315" loading="lazy">' if _hasimg(g['slug']) else ""
         return f'<a class="card" href="{base}guides/{g["slug"]}.html">{gimg}{gicon(g)}<h3>{e(d["title"])}</h3><p>{e(d["desc"])}</p><span class="more">{t["more"]}</span></a>'
     # ---------- Yojana pages ----------
     for y0 in Y:
