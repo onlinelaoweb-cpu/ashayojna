@@ -49,7 +49,7 @@ def _make_thumbs():
         return
     os.makedirs(OUT+"/img/t", exist_ok=True)
     for fn in os.listdir(OUT+"/img"):
-        if fn.endswith(".jpg") and fn.startswith(("news-","guide-")):
+        if fn.endswith((("-hi.jpg","-en.jpg"))):
             try:
                 im = Image.open(OUT+"/img/"+fn).convert("RGB")
                 if im.width > 600:
@@ -344,7 +344,27 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
 </body></html>"""
     full = os.path.join(OUT, pfx+path)
     os.makedirs(os.path.dirname(full) or ".", exist_ok=True)
+    h = _perf_tune(h, path)
     open(full, "w", encoding="utf-8").write(h)
+
+def _perf_tune(h, path):
+    # first listing-card image is usually the LCP: do not lazy-load it
+    h = re.sub(r'(<img class="nimg"[^>]*?) loading="lazy"', r'\1 fetchpriority="high"', h, count=1)
+    # article hero: prioritise it and offer a 600px version for phones
+    def _hero(m):
+        tag = m.group(0)
+        src = re.search(r'src="(/img/([^"/]+\.jpg))"', tag)
+        if not src or "srcset" in tag: return tag
+        tn = "/img/t/" + src.group(2)
+        extra = ' fetchpriority="high"'
+        if os.path.exists(OUT + tn):
+            extra += f' srcset="{tn} 600w, {src.group(1)} 1200w" sizes="(max-width:760px) 100vw, 760px"'
+        return tag.replace("<img class=\"nhero\"", "<img class=\"nhero\"" + extra, 1)
+    h = re.sub(r'<img class="nhero"[^>]*>', _hero, h, count=1)
+    # listing pages: cards sit directly under the h1, so use h2 to keep heading order
+    if path in ("khabar/index.html", "guides/index.html"):
+        h = h.replace("<h3>", "<h2>").replace("</h3>", "</h2>")
+    return h
 
 def card(y, base, lang):
     v = view(y, lang); t = T[lang]

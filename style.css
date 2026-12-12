@@ -288,3 +288,5 @@ h1 .h1t .tic svg{width:24px;height:24px}
 
 /* long links inside steps/tips wrap on phones */
 li{overflow-wrap:anywhere}
+
+.card h2{font-size:18px;line-height:1.45;margin:6px 0 4px}.ncard h2{margin-left:16px;margin-right:16px}
