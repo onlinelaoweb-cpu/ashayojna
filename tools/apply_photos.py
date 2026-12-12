@@ -3,6 +3,8 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "up-cm-kamal-yojana-forms-14-22-december-2026": (.40, .468, .50),
+ "chhattisgarh-rte-admission-2027-28-apply-31-december-2026": (0, .14, 1.0),
  "rajasthan-ambedkar-dbt-voucher-last-date-31-december-2026": (0, .10, 1.0),
  "haryana-sugarcane-subsidy-10-acre-last-date-31-december-2026": (0, .20, 1.0),
  "jharkhand-savitribai-phule-kishori-samriddhi-yojana": (0, .34, 1.0),
