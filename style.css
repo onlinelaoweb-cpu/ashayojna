@@ -285,3 +285,6 @@ h1 .h1t .tic svg{width:24px;height:24px}
  .hd .nav .navall{display:inline-block;flex:none;font:inherit;font-size:13px;font-weight:700;padding:4px 11px;border-radius:99px;border:1.5px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);color:#fff;white-space:nowrap}
  .hd .nav.open{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none}
 }
+
+/* long links inside steps/tips wrap on phones */
+li{overflow-wrap:anywhere}
