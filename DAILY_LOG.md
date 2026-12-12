@@ -495,3 +495,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Recheck: CM Kamal GO/portal and official document list from 14 Dec; 14 Dec title CTR re-check; after 15 Dec Karnataka e-KYC and Nanda Gaura; Himachal new function date; 17 Dec /updates.html trial report; PM Divyangjan guidelines (~mid-Jan).
 - 2026-12-12: read GSC export to 10 Dec (597 clicks); AGENT.md addendum 6. No site change.
 - 2026-12-12: owner sent iGOOD (dip.goa.gov.in) DWCD directory screenshot; Goa Griha Aadhar office phones added. Rs 5 lakh limit still from one report.
+- 2026-12-12: owner screenshot of The Goan (12 Dec, same group as Prudent) added to Goa Griha Aadhar: Rs 5 lakh, approval 19 Nov / finance 2 Dec, certificate rule. Notification still not seen.
