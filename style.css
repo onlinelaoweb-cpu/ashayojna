@@ -290,3 +290,6 @@ h1 .h1t .tic svg{width:24px;height:24px}
 li{overflow-wrap:anywhere}
 
 .card h2{font-size:18px;line-height:1.45;margin:6px 0 4px}.ncard h2{margin-left:16px;margin-right:16px}
+/* desktop readability: shorter hero so key facts show on the first screen, shorter text lines */
+@media(min-width:900px){.nhero{max-height:360px;object-fit:cover;object-position:50% 40%}article>p,article>ul,article>ol{max-width:840px}}
+.hd.shr .lt{white-space:nowrap}
