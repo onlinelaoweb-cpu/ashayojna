@@ -124,10 +124,12 @@ WA_URL = "https://whatsapp.com/channel/0029Vb93ObIKmCPZX9XLho1U"
 FB_URL = "https://www.facebook.com/ashayojana"
 def fbbtn(lang, short=False):
     tx = (("फ़ॉलो करें" if short else "Facebook पेज फ़ॉलो करें") if lang=="hi" else ("Follow" if short else "Follow us on Facebook"))
-    return f'<a class="btn fbbtn" href="{FB_URL}" target="_blank" rel="noopener"><img src="/img/logo-facebook.png" width="22" height="22" alt="" style="vertical-align:-5px;margin-right:6px;background:#fff;border-radius:50%">{tx}</a>'
+    return f'<a class="btn fbbtn" href="{FB_URL}" target="_blank" rel="noopener"><img src="/img/logo-facebook.png" width="22" height="22" alt="" style="background:#fff;border-radius:50%">{tx}</a>'
 def wabox(lang):
-    h = ("रोज़ नई सरकारी योजनाओं की जानकारी WhatsApp पर पाएँ", "WhatsApp चैनल जॉइन करें") if lang=="hi" else ("Get new government scheme updates on WhatsApp every day", "Join our WhatsApp channel")
-    return f'<div class="wabox"><p>{h[0]}</p><div class="wbtns"><a class="btn wabtn" href="{WA_URL}" target="_blank" rel="noopener" onclick="window.clarity&&clarity(&quot;event&quot;,&quot;wa_join_box&quot;)"><img src="/img/logo-whatsapp-white.png" width="22" height="22" alt="" style="vertical-align:-5px;margin-right:6px">{h[1]}</a>{fbbtn(lang)}</div></div>'
+    h = ("रोज़ नई सरकारी योजनाओं की जानकारी पाएँ", "नई योजनाएँ, नियम में बदलाव और आख़िरी तारीख़ की खबर, मुफ़्त।", "WhatsApp चैनल जॉइन करें") if lang=="hi" else ("Get new government scheme updates every day", "New schemes, rule changes and deadline alerts, free.", "Join our WhatsApp channel")
+    return (f'<div class="wabox"><p class="wbt">{h[0]}</p><p class="wbs">{h[1]}</p><div class="wbtns">'
+            f'<a class="btn wabtn" href="{WA_URL}" target="_blank" rel="noopener" onclick="window.clarity&&clarity(&quot;event&quot;,&quot;wa_join_box&quot;)"><img src="/img/logo-whatsapp-white.png" width="24" height="24" alt="">{h[2]}</a>'
+            f'{fbbtn(lang)}</div></div>')
 
 def adslot(t):
     # Auto ads (enabled in AdSense) place ads by themselves; manual slots need a data-ad-slot id, so none for now.
