@@ -293,3 +293,6 @@ li{overflow-wrap:anywhere}
 /* desktop readability: shorter hero so key facts show on the first screen, shorter text lines */
 @media(min-width:900px){.nhero{max-height:360px;object-fit:cover;object-position:50% 40%}article>p,article>ul,article>ol{max-width:840px}}
 .hd.shr .lt{white-space:nowrap}
+.wbtns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}.wbtns .btn{margin:0}
+.btn.fbbtn,.fcta .btn.fbbtn,.wabox .btn.fbbtn{background:#1560c7;color:#fff;box-shadow:none}
+.fcta .wbtns{justify-content:flex-end}
