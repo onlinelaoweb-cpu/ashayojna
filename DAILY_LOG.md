@@ -519,3 +519,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 286 items, 0 duplicates, 0 warnings. 624 pages, PROBLEMS 0. LASTMOD 2026-12-13. Mobile 390px spot check: no overflow.
 - Recheck: Ladli Behna 43rd receipt; MP Udyam Kranti closure order; Assam/Bihar official letters; 14 Dec title CTR re-check; 15 Dec Karnataka e-KYC and Nanda Gaura; 17 Dec /updates.html trial report.
 - Published main 0084ade (remote hash confirmed). SHARE_TODAY.md (Hindi) and PUSH_TODAY.md written; photo list sent.
+- 2026-12-13 owner photos (Unsplash, by hand): Ladli Behna 43rd khabar, Palanhar page (replaced old auto photo), TN elderly insurance page; credits added. Build/check PROBLEMS 0, dupcheck 0.

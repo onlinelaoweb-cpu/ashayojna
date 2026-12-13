@@ -196,10 +196,10 @@
   "out": "img/"
  },
  "rajasthan-palanhar-yojana": {
-  "name": "Wietse Jongsma",
-  "link": "https://unsplash.com/@wietsej",
-  "id": "GbXtBrul0sM",
-  "query": "indian grandmother with child",
+  "name": "Janardan Mahto",
+  "link": "https://unsplash.com/photos/Okx9dkBVT6M",
+  "id": "Okx9dkBVT6M",
+  "query": "owner-supplied",
   "out": "img/"
  },
  "jk-integrated-social-security-pension": {
@@ -1513,6 +1513,20 @@
   "link": "https://unsplash.com/photos/Hg-ZgKIOdpw",
   "id": "Hg-ZgKIOdpw",
   "query": "children books",
+  "out": "img/"
+ },
+ "mp-ladli-behna-43rd-instalment-13-december-2026": {
+  "name": "Ravi Sharma",
+  "link": "https://unsplash.com/photos/3U3tVDPnG3k",
+  "id": "3U3tVDPnG3k",
+  "query": "owner-supplied",
+  "out": "img/news-"
+ },
+ "tamilnadu-cm-elderly-health-insurance": {
+  "name": "Tom Claes",
+  "link": "https://unsplash.com/photos/CfdzNybONzc",
+  "id": "CfdzNybONzc",
+  "query": "owner-supplied",
   "out": "img/"
  }
 }
