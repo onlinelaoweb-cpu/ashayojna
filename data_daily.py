@@ -4624,3 +4624,37 @@ _full(_s,
  note=("स्रोत जाँचे (13 दिसंबर 2026): जागीरोड कॉलेज का नोटिस (4 अगस्त 2026), असम ट्रिब्यून (9 जुलाई और 6 अगस्त 2026), सेंटिनल (9 जुलाई 2026)। निदेशालय की गाइडलाइन PDF हम नहीं पढ़ सके और आवेदन की आख़िरी तारीख़ नहीं मिली।",
   "Sources checked (13 Dec 2026): the Jagiroad College notice (4 August 2026), Assam Tribune (9 July and 6 August 2026) and The Sentinel (9 July 2026). We could not read the directorate's guideline PDF and found no last date."))
 VERIFIED[_s] = _D13
+
+# ---------------- 2026-12-13 weekly check: news corrections ----------------
+def _swap(lst, has, new):
+    i = next(i for i, x in enumerate(lst) if has in (x[0] if isinstance(x, tuple) else x))
+    lst[i] = new
+
+# Ladki Bahin: October instalment crediting (ETV Bharat 9 Dec, Saam TV 10 + 13 Dec, eSakal 10 Dec 2026)
+_s = "maharashtra-ladki-bahin-yojana"; y = _y(_s); e = _EN[_s]
+_swap(y["benefits"], "साम टीवी (22 नवंबर 2026)", "साम टीवी और ई-सकाळ (10 दिसंबर 2026) के अनुसार अक्टूबर 2026 की ₹1,500 की किस्त चरणों में खातों में आनी शुरू हो गई है; नवंबर की किस्त की कोई आधिकारिक तारीख़ नहीं मिली")
+_swap(e["benefits"], "As per Saam TV (22 Nov 2026)", "As per Saam TV and eSakal (10 Dec 2026) the October 2026 instalment of ₹1,500 has started reaching accounts in phases; we found no official date for November")
+_swap(y["faq"], "अक्टूबर-नवंबर", ("क्या अक्टूबर और नवंबर की किस्त आ गई?", "रिपोर्टों के अनुसार (साम टीवी, 10 और 13 दिसंबर 2026) अक्टूबर की ₹1,500 की किस्त 9-10 दिसंबर से चरणों में जमा होनी शुरू हुई है, इसलिए सबके खाते में एक ही दिन नहीं आती। नवंबर की किस्त अभी लंबित बताई गई है; इसकी या ₹3,000 एक साथ देने की कोई आधिकारिक घोषणा हमें नहीं मिली।"))
+_swap(e["faq"], "October-November", ("Have the October and November instalments arrived?", "Reports (Saam TV, 10 and 13 Dec 2026) say the October instalment of ₹1,500 started being credited in phases from 9-10 December, so not everyone gets it on the same day. November is reported as still pending; we found no official announcement about it or about a combined ₹3,000."))
+y["note"] = y["note"].replace("स्रोत जाँचे (24 नवंबर 2026): ", "स्रोत जाँचे (13 दिसंबर 2026): ईटीवी भारत (9 दिसंबर), साम टीवी (10 और 13 दिसंबर), ई-सकाळ (10 दिसंबर 2026); पुराने तथ्य: ")
+e["note"] = e["note"].replace("Sources checked (24 Nov 2026): ", "Sources checked (13 Dec 2026): ETV Bharat (9 Dec), Saam TV (10 and 13 Dec), eSakal (10 Dec 2026); earlier facts: ")
+VERIFIED[_s] = _D13
+
+# Gruha Lakshmi: re-verification order and Council reply (Udayavani/PTI 29 Aug 2026, Deccan Herald 6 Nov + 6 Dec 2026, Organiser 4 Dec 2026)
+_s = "karnataka-gruha-lakshmi-yojana"; y = _y(_s); e = _EN[_s]
+y["about"] += " 28 अगस्त 2026 के सरकारी आदेश से घर-घर पुनः सत्यापन को मंज़ूरी दी गई थी (उदयवाणी/PTI)। 6 दिसंबर 2026 की डेक्कन हेराल्ड रिपोर्ट के अनुसार मुख्यमंत्री ने विधान परिषद में लिखित जवाब में कहा कि पुनः सत्यापन जल्द शुरू होगा और उसके बाद पहचान पत्र दिए जाएँगे।"
+e["about"] += " A government order of 28 August 2026 approved door-to-door re-verification (Udayavani/PTI). As per Deccan Herald (6 Dec 2026), the Chief Minister said in a written reply in the Legislative Council that re-verification will be initiated soon, followed by identity cards."
+y["benefits"].append("डेक्कन हेराल्ड (6 नवंबर 2026) के अनुसार 34वीं, 35वीं और 36वीं किस्त के ₹7,405.86 करोड़ एक साथ जारी किए गए")
+e["benefits"].append("As per Deccan Herald (6 Nov 2026), ₹7,405.86 crore for the 34th, 35th and 36th instalments was released together")
+_swap(y["steps"], "जून 2026 की रिपोर्टों", "पुनः सत्यापन के आदेश (अगस्त 2026) में घर-घर फ़ॉर्म और राशन दुकान, कर्नाटक वन, ग्राम वन, बेंगलुरु वन या CSC पर बायोमेट्रिक जाँच की बात है। आपके इलाक़े में यह शुरू हुआ या नहीं, महिला एवं बाल विकास कार्यालय से पूछें")
+_swap(e["steps"], "June 2026 reports", "The re-verification order (August 2026) provides for household forms and biometric checks at Fair Price Shops, Karnataka One, Grama One, Bengaluru One or CSC centres. Ask your Women and Child Development office whether it has started in your area")
+_swap(y["faq"], "दोबारा आवेदन", ("क्या मुझे पुनः सत्यापन कराना होगा?", "अगस्त 2026 के सरकारी आदेश में लाभार्थियों के पुनः सत्यापन (फ़ॉर्म और बायोमेट्रिक) की बात है। 6 दिसंबर 2026 को इसे 'जल्द शुरू' होने वाला बताया गया, इसलिए तारीख़ अपने इलाक़े में पूछें। इसके लिए किसी एजेंट को पैसा या OTP न दें।"))
+_swap(e["faq"], "reapply", ("Will I have to be re-verified?", "A government order of August 2026 provides for re-verification of beneficiaries (forms and biometrics). On 6 December 2026 it was described as starting 'soon', so ask locally about dates. Do not pay an agent or share an OTP for it."))
+y["note"] = y["note"].replace("स्रोत जाँचे (25 नवंबर 2026): ", "स्रोत जाँचे (13 दिसंबर 2026): डेक्कन हेराल्ड (6 दिसंबर और 6 नवंबर 2026), उदयवाणी/PTI (29 अगस्त 2026); पुराने तथ्य: ").replace("पुनः सत्यापन की प्रक्रिया, तारीख़,", "पुनः सत्यापन के शुरू होने की तारीख़,")
+e["note"] = e["note"].replace("Sources checked (25 Nov 2026): ", "Sources checked (13 Dec 2026): Deccan Herald (6 Dec and 6 Nov 2026), Udayavani/PTI (29 Aug 2026); earlier facts: ").replace("the re-verification process, dates,", "the re-verification start date,")
+VERIFIED[_s] = _D13
+
+# Ladli Behna: 43rd instalment scheduled 13 Dec (Amar Ujala 13 Dec 2026; see khabar)
+_s = "mp-ladli-behna-yojana"; y = _y(_s); e = _EN[_s]
+_swap(y["faq"], "ताज़ा किस्त", ("ताज़ा किस्त कौन-सी है?", "द प्रिंट/PTI के अनुसार 42वीं किस्त 13 नवंबर 2026 को जारी हुई। अमर उजाला (13 दिसंबर 2026) के अनुसार 43वीं किस्त 13 दिसंबर को सिंगरौली से जारी होनी तय थी; पैसा पहुँचा या नहीं, अपने खाते में जाँचें।"))
+_swap(e["faq"], "Which instalment came last", ("Which is the latest instalment?", "As per ThePrint/PTI the 42nd instalment was released on 13 Nov 2026. As per Amar Ujala (13 Dec 2026), the 43rd was scheduled for release from Singrauli on 13 December; check your account to confirm it has arrived."))
