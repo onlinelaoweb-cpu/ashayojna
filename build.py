@@ -123,7 +123,7 @@ def adscript():
 WA_URL = "https://whatsapp.com/channel/0029Vb93ObIKmCPZX9XLho1U"
 FB_URL = "https://www.facebook.com/ashayojana"
 def fbbtn(lang, short=False):
-    tx = (("फ़ॉलो करें" if short else "Facebook पेज फ़ॉलो करें") if lang=="hi" else ("Follow" if short else "Follow us on Facebook"))
+    tx = ("Facebook" if short else ("Facebook पेज फ़ॉलो करें" if lang=="hi" else "Follow us on Facebook"))
     return f'<a class="btn fbbtn" href="{FB_URL}" target="_blank" rel="noopener"><img src="/img/logo-facebook.png" width="22" height="22" alt="" style="background:#fff;border-radius:50%">{tx}</a>'
 def wabox(lang):
     h = ("रोज़ नई सरकारी योजनाओं की जानकारी पाएँ", "नई योजनाएँ, नियम में बदलाव और आख़िरी तारीख़ की खबर, मुफ़्त।", "WhatsApp चैनल जॉइन करें") if lang=="hi" else ("Get new government scheme updates every day", "New schemes, rule changes and deadline alerts, free.", "Join our WhatsApp channel")
@@ -337,7 +337,7 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
 <nav class="mnav">{mnav}</nav>{swlink}</div>
 <nav class="w nav">{nav}</nav></header>
 <main class="w">{body}{share}</main>
-<footer class="ft"><div class="w"><div class="fcta"><div><b>{"रोज़ नई योजनाओं की खबर चाहिए?" if lang=="hi" else "Want daily scheme updates?"}</b><span>{"WhatsApp चैनल जॉइन करें – मुफ्त" if lang=="hi" else "Join our WhatsApp channel – free"}</span></div><div class="wbtns"><a class="btn wabtn" href="{WA_URL}" target="_blank" rel="noopener"><img src="/img/logo-whatsapp-white.png" width="22" height="22" alt="" style="vertical-align:-5px;margin-right:6px"> {"जॉइन करें" if lang=="hi" else "Join now"}</a>{fbbtn(lang, True)}</div></div>
+<footer class="ft"><div class="w"><div class="fcta"><div><b>{"रोज़ नई योजनाओं की खबर चाहिए?" if lang=="hi" else "Want daily scheme updates?"}</b><span>{"हमारे WhatsApp चैनल या Facebook पेज से जुड़ें, मुफ़्त" if lang=="hi" else "Join our WhatsApp channel or Facebook page, free"}</span></div><div class="wbtns"><a class="btn wabtn" href="{WA_URL}" target="_blank" rel="noopener"><img src="/img/logo-whatsapp-white.png" width="22" height="22" alt="" > WhatsApp</a>{fbbtn(lang, True)}</div></div>
 <div class="fgrid"><div><b class="fb"><img src="/img/logo-icon.png" width="30" height="30" alt="" style="vertical-align:-8px;margin-right:8px">{sn}</b><p>{t['tagline']}</p><p class="fd"><i>{t['ded']}</i></p><p class="fsoc"><a href="{base}khabar/index.html">📰 {"खबर" if lang=="hi" else "Updates"}</a><a href="{FB_URL}" target="_blank" rel="noopener">👍 Facebook</a><a href="{SITE_URL}/{pfx}feed.xml">📡 RSS</a><a href="#" id="pushbtn">🔔 {"नई खबर की सूचना" if lang=="hi" else "Get alerts"}</a></p></div>
 <div><b>{t['info']}</b><a href="{base}about.html">{t['aboutl']}</a><a href="{base}contact.html">{t['contactl']}</a><a href="{base}privacy-policy.html">{t['privl']}</a><a href="{base}disclaimer.html">{t['disl']}</a></div>
 <div><b>{"उपयोगी टूल" if lang=="hi" else "Tools"}</b><a href="{base}find.html">🔎 {t["findl"]}</a><a href="{base}calculators.html">🧮 {"कैलकुलेटर" if lang=="hi" else "Calculators"}</a><a href="{base}guides/index.html">📘 {"गाइड" if lang=="hi" else "Guides"}</a><a href="{base}status.html">📋 {"स्टेटस जाँचें" if lang=="hi" else "Check status"}</a><a href="{base}checklist.html">📝 {"दस्तावेज़ चेकलिस्ट" if lang=="hi" else "Document checklist"}</a><a href="{base}how-we-verify.html">🔍 {"हम कैसे जाँचते हैं" if lang=="hi" else "How we verify"}</a></div>

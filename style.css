@@ -305,3 +305,8 @@ li{overflow-wrap:anywhere}
 @media(min-width:560px){.wabox .wbtns{grid-template-columns:1fr 1fr}}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .wabox{background:linear-gradient(160deg,#14281f,#14232f);border-color:#2c5a3f}:root:not([data-theme="light"]) .wabox .wbs{color:#a9bbb3}}
 :root[data-theme="dark"] .wabox{background:linear-gradient(160deg,#14281f,#14232f);border-color:#2c5a3f}:root[data-theme="dark"] .wabox .wbs{color:#a9bbb3}
+/* footer follow banner */
+.fcta .wbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1 1 300px;max-width:380px;margin-left:auto}
+.fcta .wbtns .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:14px;margin:0;font-size:16px;box-sizing:border-box;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.fcta .wbtns .btn img{flex:none;margin:0}.fcta .wbtns .wabtn{background:#0a2a23;color:#fff}
+@media(max-width:640px){.fcta .wbtns{max-width:none;margin-left:0;flex-basis:100%}}
