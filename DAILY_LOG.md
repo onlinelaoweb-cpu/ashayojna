@@ -546,3 +546,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
   10. Delhi PM-JAY for transgender persons (Rs 10 lakh, cabinet approved; start date not stated) - https://theprint.in/india/delhi-extends-health-cover-of-up-to-rs-10-lakh-under-pm-jay-to-transgender-persons-families/3101522/
 - Watch: Ladki Bahin November GR (reports expect month-end); Ladli Behna 43rd receipt; Karnataka re-verification start; Gruha Lakshmi PIL hearing 6 Jan 2027.
 - 2026-12-13: owner sent the original Unsplash file for the Ladki Bahin October khabar photo; credit added (Dileesh Kumar, dBpPQnKhC7U).
+- 2026-12-13: owner asked to credit all photos: added visible credit to 9 khabar photos (6 Pexels, 3 Unsplash); build.py now names Pexels or Unsplash. Only aadhaar-bank-dbt-seeding (own blurred image) has no credit.
