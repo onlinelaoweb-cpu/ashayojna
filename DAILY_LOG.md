@@ -545,3 +545,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
   9. Uttarakhand Baini-Bhuli (first Rs 10,000 reported for December; recheck for GO) - https://theprint.in/india/first-instalment-of-rs-10000-under-baini-bhuli-scheme-to-be-released-in-dec-ukhand-minister/3106453/ (title only, not read)
   10. Delhi PM-JAY for transgender persons (Rs 10 lakh, cabinet approved; start date not stated) - https://theprint.in/india/delhi-extends-health-cover-of-up-to-rs-10-lakh-under-pm-jay-to-transgender-persons-families/3101522/
 - Watch: Ladki Bahin November GR (reports expect month-end); Ladli Behna 43rd receipt; Karnataka re-verification start; Gruha Lakshmi PIL hearing 6 Jan 2027.
+- 2026-12-13: owner sent the original Unsplash file for the Ladki Bahin October khabar photo; credit added (Dileesh Kumar, dBpPQnKhC7U).
