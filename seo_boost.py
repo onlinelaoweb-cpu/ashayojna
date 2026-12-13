@@ -220,3 +220,11 @@ _b["en"].append(("Which ration card is needed for Lek Ladki?", "A yellow or oran
 _b = BOOST.setdefault("up-samuhik-vivah-yojana", {"hi": [], "en": []})
 _b["hi"].append(("सामूहिक विवाह में ₹51,000 मिलते हैं या ₹1 लाख?", "₹51,000 पुरानी राशि थी। अब कुल ₹1 लाख प्रति जोड़ा बताया गया है, जिसमें ₹64,000 दुल्हन के खाते में।"))
 _b["en"].append(("Is it ₹51,000 or ₹1 lakh now?", "₹51,000 was the old figure. It is now reported as ₹1 lakh per couple, of which ₹64,000 goes to the bride's account."))
+
+# ---- 13 Dec 2026 ----
+_b = BOOST.setdefault("mp-ladli-behna-yojana", {"hi": [], "en": []})
+_b["hi"].append(("लाड़ली बहना की 43वीं किस्त कब है?", "रिपोर्टों के अनुसार 13 दिसंबर 2026 को सिंगरौली के कार्यक्रम से ₹1,500 की 43वीं किस्त जारी होनी है। पहुँचने की पुष्टि अपने खाते या cmladlibahna.mp.gov.in पर करें।"))
+_b["en"].append(("When is the 43rd Ladli Behna instalment?", "Reports say the 43rd instalment of ₹1,500 is due to be released on 13 December 2026 from an event in Singrauli. Confirm receipt in your account or on cmladlibahna.mp.gov.in."))
+_b = BOOST.setdefault("maharashtra-ladki-bahin-yojana", {"hi": [], "en": []})
+_b["hi"].append(("SC महिलाओं की अक्टूबर की लाडकी बहीण किस्त आई क्या?", "दिसंबर 2026 की रिपोर्टों के अनुसार इसके लिए ₹319.26 करोड़ जारी हुए हैं और ₹1,500 चरणों में भेजे जा रहे हैं। अपने बैंक खाते में जाँचें।"))
+_b["en"].append(("Has the October Ladki Bahin instalment for SC women been paid?", "December 2026 reports say ₹319.26 crore was released for it and ₹1,500 is going out in phases. Check your bank account."))
