@@ -1,20 +1,20 @@
 # Share posts - 13 Dec 2026
 
 ## 1
-👩 लाड़ली बहना: 43वीं किस्त
-मध्य प्रदेश की महिलाओं के लिए ₹1,500 की किस्त 13 दिसंबर को जारी होनी है। अपना खाता जाँचें, गुप्त कोड किसी को न बताएँ।
+👩 लाड़ली बहना की 43वीं किस्त
+13 दिसंबर को मध्य प्रदेश की बहनों को ₹1,500 भेजे जाने हैं। अपना खाता जाँच लें और गुप्त कोड किसी को न बताएँ।
 https://ashayojana.com/khabar/mp-ladli-behna-43rd-instalment-13-december-2026.html?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 और योजनाएँ: https://ashayojana.com/?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 
 ## 2
-👶 राजस्थान पालनहार योजना
-ख़बरों के अनुसार अनाथ बच्चे के लिए हर महीने ₹1,500 से ₹2,500। हर साल सत्यापन ज़रूर कराएँ।
+👧 पालनहार योजना (राजस्थान)
+ख़बरों के अनुसार अनाथ बच्चों की परवरिश के लिए हर महीने ₹1,500 से ₹2,500 मिलते हैं। हर साल सत्यापन ज़रूरी है।
 https://ashayojana.com/yojana/rajasthan-palanhar-yojana.html?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 और योजनाएँ: https://ashayojana.com/?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 
 ## 3
-🧓 तमिलनाडु: बुज़ुर्गों का इलाज
-70 साल या अधिक के परिवार कार्ड वाले बुज़ुर्ग बिना नकद दिए इलाज पा सकते हैं। आय की कोई सीमा नहीं।
+🧓 तमिलनाडु के बुज़ुर्गों के लिए
+70 वर्ष या अधिक आयु के परिवार कार्ड धारकों को बिना पैसे दिए अस्पताल में इलाज। आय की कोई सीमा नहीं।
 https://ashayojana.com/yojana/tamilnadu-cm-elderly-health-insurance.html?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 और योजनाएँ: https://ashayojana.com/?utm_source=whatsapp&utm_medium=channel&utm_campaign=daily
 
