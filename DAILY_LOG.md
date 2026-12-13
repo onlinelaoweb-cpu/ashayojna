@@ -518,3 +518,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs mp-ladli-behna, maharashtra-ladki-bahin. No new deadline row (no dated future last date in today's khabar). Small-savings rates due 1 Jan.
 - Dupcheck 286 items, 0 duplicates, 0 warnings. 624 pages, PROBLEMS 0. LASTMOD 2026-12-13. Mobile 390px spot check: no overflow.
 - Recheck: Ladli Behna 43rd receipt; MP Udyam Kranti closure order; Assam/Bihar official letters; 14 Dec title CTR re-check; 15 Dec Karnataka e-KYC and Nanda Gaura; 17 Dec /updates.html trial report.
+- Published main 0084ade (remote hash confirmed). SHARE_TODAY.md (Hindi) and PUSH_TODAY.md written; photo list sent.
