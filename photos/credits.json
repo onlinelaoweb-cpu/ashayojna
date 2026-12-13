@@ -1604,5 +1604,40 @@
   "id": "T921iC2fkJk",
   "query": "owner-supplied",
   "out": "img/news-"
+ },
+ "ayushman-bharat-pmjay": {
+  "name": "Mufid Majnun",
+  "link": "https://unsplash.com/photos/J12RfFH-2ZE",
+  "id": "J12RfFH-2ZE",
+  "query": "owner-supplied",
+  "out": "img/"
+ },
+ "pm-surya-ghar-muft-bijli-yojana": {
+  "name": "Zoshua Colah",
+  "link": "https://unsplash.com/photos/K5Mw_ZUoRPc",
+  "id": "K5Mw_ZUoRPc",
+  "query": "owner-supplied",
+  "out": "img/"
+ },
+ "rajasthan-450-gas-cylinder-yojana": {
+  "name": "Marina Zvada",
+  "link": "https://unsplash.com/photos/zENzDOsA2XA",
+  "id": "zENzDOsA2XA",
+  "query": "owner-supplied",
+  "out": "img/"
+ },
+ "maharashtra-lek-ladki-yojana": {
+  "name": "Rashmi Bhatia",
+  "link": "https://unsplash.com/photos/l2S599EOErE",
+  "id": "l2S599EOErE",
+  "query": "owner-supplied",
+  "out": "img/"
+ },
+ "mudra-loan-apply-steps-guide": {
+  "name": "Fabio Sasso",
+  "link": "https://unsplash.com/photos/_JoQO3ekCt8",
+  "id": "_JoQO3ekCt8",
+  "query": "owner-supplied",
+  "out": "img/guide-"
  }
 }

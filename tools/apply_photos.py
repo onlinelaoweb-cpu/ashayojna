@@ -3,6 +3,11 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "ayushman-bharat-pmjay": (0, .12, 1.0),
+ "pm-surya-ghar-muft-bijli-yojana": (.25, .02, .75),
+ "rajasthan-450-gas-cylinder-yojana": (0, .36, 1.0),
+ "maharashtra-lek-ladki-yojana": (0, .06, 1.0),
+ "mudra-loan-apply-steps-guide": (.22, .25, .78),
  "maharashtra-ladki-bahin-october-instalment-sc-women-319-crore-gr": (0, .09, 1.0),
  "mp-ladli-behna-43rd-instalment-13-december-2026": (0, .39, 1.0),
  "rajasthan-palanhar-yojana": (0, .211, 1.0),
@@ -47,7 +52,7 @@ FIT = {"epf-balance-passbook-check-guide": (.24, .73), "rajasthan-scholarship-sc
 # POLY: soft blur inside a polygon (fractional points), e.g. a tilted phone screen with app text.
 POLY = {"epf-balance-passbook-check-guide": [(.455, .280), (.756, .312), (.583, .693), (.266, .641)]}
 # OVAL: soft-edged oval blur for faces, fractional boxes (x0,y0,x1,y1).
-OVAL = {"udid-card-disability-certificate-online-guide": [(.482, .567, .526, .649)], "rajasthan-scholarship-scooty-last-date-31-december-2026": [(.545, .262, .775, .456)]}
+OVAL = {"ayushman-bharat-pmjay": [(.465, .515, .568, .640)], "maharashtra-lek-ladki-yojana": [(.345, .368, .405, .488), (.606, .345, .670, .452)], "mudra-loan-apply-steps-guide": [(.325, .366, .380, .450), (.390, .408, .432, .478), (.624, .408, .672, .490)], "udid-card-disability-certificate-online-guide": [(.482, .567, .526, .649)], "rajasthan-scholarship-scooty-last-date-31-december-2026": [(.545, .262, .775, .456)]}
 def run():
     import glob
     slugs = [os.path.basename(f)[:-4] for f in sorted(glob.glob("photos/*.jpg"))]
