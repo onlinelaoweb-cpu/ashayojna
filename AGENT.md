@@ -273,3 +273,10 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Biggest CTR gap: EN nsp-otr guide 5,043 impressions, 6 clicks (0.12%, pos 9.6); 'nsp otr' query 3,349 impressions 1 click. Title decision still waits for 14 Dec.
 - Other gaps (impressions, ~0 clicks): hi guide birth-certificate 929 imp / 4 clicks; EN yuva-nidhi 1,032 imp / 4 clicks; uttarakhand-nanda-gaura hi 2,291 imp / 10 clicks (0.44%); EN pm-kisan-ekyc guide 676 imp / 0 clicks (pos 10.8).
 - Core Web Vitals shows no data in GSC (too little traffic), not an error.
+
+## Part I addendum 7 - Facebook share posts (owner OK 2026-12-13)
+- The owner now has a Facebook Page (facebook.com/ashayojana). Every day SHARE_TODAY.md has TWO sections: "# WHATSAPP (channel)" (2-3 posts) and "# FACEBOOK (Asha Yojana Page ...)" with the SAME 2-3 posts as FB-1..FB-3.
+- Facebook UTM: `?utm_source=facebook&utm_medium=page&utm_campaign=daily` (homepage as `/?utm_...`). WhatsApp keeps `utm_source=whatsapp&utm_medium=channel&utm_campaign=daily`. Same Hindi text, same verified-facts rule, last line 'और योजनाएँ: <homepage + UTM>'.
+- The final report to the owner shows both sets, each in its own code block, WhatsApp first.
+- Never mention the owner's name, phone, other Pages or ATMI/Guide House in any post. The Page is anonymous. Do not suggest sharing from his personal profile, adding friends, boosting, or connecting WhatsApp/Instagram to the Page.
+- Facebook Page cannot be posted to by the agent; the owner pastes the text by hand.

@@ -520,3 +520,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Recheck: Ladli Behna 43rd receipt; MP Udyam Kranti closure order; Assam/Bihar official letters; 14 Dec title CTR re-check; 15 Dec Karnataka e-KYC and Nanda Gaura; 17 Dec /updates.html trial report.
 - Published main 0084ade (remote hash confirmed). SHARE_TODAY.md (Hindi) and PUSH_TODAY.md written; photo list sent.
 - 2026-12-13 owner photos (Unsplash, by hand): Ladli Behna 43rd khabar, Palanhar page (replaced old auto photo), TN elderly insurance page; credits added. Build/check PROBLEMS 0, dupcheck 0.
+- 2026-12-13: owner created anonymous Facebook Page (facebook.com/ashayojana); SHARE_TODAY.md now has WhatsApp + Facebook sections (facebook UTM); AGENT.md addendum 7.
