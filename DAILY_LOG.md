@@ -525,3 +525,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-13 owner photo (Rs 500 notes in hand) added to maharashtra-ladki-bahin-october khabar (CROPS 0,.09,1.0). Source/photographer not given: ask owner. Build 624, PROBLEMS 0, dupcheck 0.
 - 2026-12-13: follow box redesigned (title + subtitle, equal-width WhatsApp/Facebook buttons, stacked on mobile, side by side >=560px, light+dark). axe 0, no overflow.
 - 2026-12-13: footer CTA banner redesigned (equal WhatsApp/Facebook buttons, new subtitle). axe 0, no overflow.
+- 2026-12-13: home state cards redesigned (state-code badge UP/BR/..., name + count, chevron; removed repeated 'पूरी जानकारी'). axe 0, no overflow, light+dark.

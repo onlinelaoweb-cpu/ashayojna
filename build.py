@@ -484,7 +484,8 @@ def build(lang):
     # ---------- Home ----------
     chips = "".join(f'<a class="chip" href="category/{k}.html">{v[1]} {e(cname(k,lang))}</a>' for k,v in CATS.items())
     central = [y for y in Y if not y.get("state")]
-    schips = "".join(f'<a class="card statecard" href="state/{k}.html"><span class="ic">📍</span><h3>{e(sname(k,lang))}</h3><p>{_cn(sum(1 for y in Y if y.get("state")==k), lang, t)}</p><span class="more">{t["more"]}</span></a>' for k in STATES)
+    SCODE = {"up":"UP","bihar":"BR","mp":"MP","rajasthan":"RJ","maharashtra":"MH","gujarat":"GJ","delhi":"DL","haryana":"HR","karnataka":"KA","westbengal":"WB","tamilnadu":"TN","ap":"AP","arunachal":"AR","assam":"AS","chhattisgarh":"CG","goa":"GA","himachal":"HP","jharkhand":"JH","kerala":"KL","manipur":"MN","meghalaya":"ML","mizoram":"MZ","nagaland":"NL","odisha":"OD","punjab":"PB","sikkim":"SK","telangana":"TS","tripura":"TR","uttarakhand":"UK","jk":"JK"}
+    schips = "".join(f'<a class="card statecard" href="state/{k}.html"><span class="sbd sc{n%5}" aria-hidden="true">{SCODE.get(k,k[:2].upper())}</span><span class="st"><h3>{e(sname(k,lang))}</h3><p>{_cn(sum(1 for y in Y if y.get("state")==k), lang, t)}</p></span><span class="ch" aria-hidden="true">›</span></a>' for n,k in enumerate(STATES))
     ccards = "".join(card(y,"",lang) for y in central)
     toolcards = (f'<a class="card" href="find.html">{ticon("find","🔎")}<h3>{t["findl"]}</h3><p>{t["findp"]}</p><span class="more">{t["more"]}</span></a>'
                  f'<a class="card" href="ssy-calculator.html">{ticon("ssy","👧")}<h3>{"सुकन्या समृद्धि कैलकुलेटर" if lang=="hi" else "Sukanya Samriddhi calculator"}</h3><p>{"जमा रकम पर परिपक्वता राशि का हिसाब" if lang=="hi" else "See the maturity amount on your deposits"}</p><span class="more">{t["more"]}</span></a>'
