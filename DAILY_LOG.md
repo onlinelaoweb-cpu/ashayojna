@@ -522,3 +522,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-13 owner photos (Unsplash, by hand): Ladli Behna 43rd khabar, Palanhar page (replaced old auto photo), TN elderly insurance page; credits added. Build/check PROBLEMS 0, dupcheck 0.
 - 2026-12-13: owner created anonymous Facebook Page (facebook.com/ashayojana); SHARE_TODAY.md now has WhatsApp + Facebook sections (facebook UTM); AGENT.md addendum 7.
 - 2026-12-13: Facebook follow buttons (wabox + footer CTA + footer link, FB_URL facebook.com/ashayojana), GA4 event facebook_follow_click. axe contrast 0, build 624, PROBLEMS 0, dupcheck 0.
+- 2026-12-13 owner photo (Rs 500 notes in hand) added to maharashtra-ladki-bahin-october khabar (CROPS 0,.09,1.0). Source/photographer not given: ask owner. Build 624, PROBLEMS 0, dupcheck 0.
