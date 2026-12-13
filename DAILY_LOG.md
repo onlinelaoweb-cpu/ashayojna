@@ -526,3 +526,22 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-13: follow box redesigned (title + subtitle, equal-width WhatsApp/Facebook buttons, stacked on mobile, side by side >=560px, light+dark). axe 0, no overflow.
 - 2026-12-13: footer CTA banner redesigned (equal WhatsApp/Facebook buttons, new subtitle). axe 0, no overflow.
 - 2026-12-13: home state cards redesigned (state-code badge UP/BR/..., name + count, chevron; removed repeated 'पूरी जानकारी'). axe 0, no overflow, light+dark.
+
+## 2026-12-13 Weekly health and growth check (routine, Sunday)
+- Build/check on source: 624 pages, sitemap 624, PROBLEMS 0, dupcheck 0. Before the fix, main (667b9bb) was identical to the build of source 30f424f (newer than the 0084ade in the daily entry: later UI publishes). All built home/scheme pages have canonical, hreflang, og:image, GA and AdSense tags; ads.txt and robots.txt correct.
+- LIVE (web fetch): home, sitemap.xml, robots.txt, ads.txt and jharkhand-sarvajan-pension, en/central-stand-up-india, himachal-sukh-shiksha, en/up-scholarship, kisan-credit-card all HTTP 200 with canonical + og:image on the HTML pages. Home/sitemap/robots/ads were stored copies (29 Nov - 6 Dec), so their current live state is not confirmed. hreflang/GA/AdSense are stripped by the fetch tool: checked in the build only.
+- LINK ROT (rotation week 2b, pages 31-45: central-pm-vidyalaxmi .. e-shram-card): 9 pages OK (licindia.in, scholarships.gov.in x2, pmindia Stand-Up page, revenue.cg.nic.in/ddubkmky, wcd.delhi.gov.in, delhi.gov.in, edistrict.delhigovt.nic.in [stored copy], eshram.gov.in). 6 unreadable, not counted broken: education.gov.in, labour.gov.in, vbgramg.dord.gov.in, cg.gov.in, mahtarivandan.cgstate.gov.in, beneficiary.nha.gov.in. DEAD: none. NEXT RUN: pages 46-60 (alphabetical, 159 scheme pages now).
+- FIXED (published main 0983e8a, remote hash confirmed; source 8fd590f): maharashtra-ladki-bahin (page said October unpaid; credit started in phases ~9-10 Dec per Saam TV 10+13 Dec, eSakal 10 Dec, ETV Bharat 9 Dec; November pending, no official date); mp-ladli-behna FAQ (said no date for the next instalment; 43rd was scheduled 13 Dec, Amar Ujala; receipt not confirmed); karnataka-gruha-lakshmi (28 Aug re-verification order, Udayavani/PTI; CM Council reply "to be initiated soon", Deccan Herald 6 Dec; instalments 34-36, DH 6 Nov).
+- NEWS, no change needed: PM-KISAN (no official 25th date), Telangana Mahalakshmi, PM-JAY (Delhi transgender cover approved 17 Nov, older than the window; possible addition to the Delhi page or a new page).
+- Next week priority list (10; none has its own page; verify with a 2nd source, one official if possible, before writing). Deadline-bound first:
+  1. UP CM Kamal Yojana scheme page (forms 14-22 Dec; only a khabar exists) - https://www.freepressjournal.in/business/up-announces-cm-kamal-yojana-with-20000-aid-for-women-check-eligibility-first-instalment-date
+  2. PM-USP Central Sector Scholarship (college students, 31 Dec) - https://www.careerindia.com/news/nsp-scholarship-2026-27-last-date-central-schemes-application-guide-011-70047.html
+  3. AICTE Pragati (girls, 31 Dec; skipped 4 Dec as closed, now reported open) - same CareerIndia article, check scholarships.gov.in
+  4. AICTE Saksham (students with disabilities, 31 Dec) - same article
+  5. AICTE Swanath (31 Dec) - same article
+  6. Top Class Education scholarship SC/ST (31 Dec) - same article
+  7. PM-YASASVI Top Class school (31 Dec, article has an unexplained asterisk) - same article
+  8. PM Scholarship for CAPF/police wards and ex-servicemen wards (PMSS) - https://myscheme.gov.in/schemes/pmss (title only, not read)
+  9. Uttarakhand Baini-Bhuli (first Rs 10,000 reported for December; recheck for GO) - https://theprint.in/india/first-instalment-of-rs-10000-under-baini-bhuli-scheme-to-be-released-in-dec-ukhand-minister/3106453/ (title only, not read)
+  10. Delhi PM-JAY for transgender persons (Rs 10 lakh, cabinet approved; start date not stated) - https://theprint.in/india/delhi-extends-health-cover-of-up-to-rs-10-lakh-under-pm-jay-to-transgender-persons-families/3101522/
+- Watch: Ladki Bahin November GR (reports expect month-end); Ladli Behna 43rd receipt; Karnataka re-verification start; Gruha Lakshmi PIL hearing 6 Jan 2027.
