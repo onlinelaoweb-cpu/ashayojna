@@ -3,6 +3,9 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "gujarat-namo-lakshmi-yojana": (0, .37, 1.0),
+ "apaar-id-student-guide": (.045, .21, .91),
+ "cbse-duplicate-marksheet-migration-certificate-guide": (0, .12, 1.0),
  "ayushman-bharat-pmjay": (0, .12, 1.0),
  "pm-surya-ghar-muft-bijli-yojana": (.25, .02, .75),
  "rajasthan-450-gas-cylinder-yojana": (0, .36, 1.0),
@@ -48,11 +51,11 @@ CROPS = {
 BLUR = {"pm-jay-public-hospital-packages-proposal": [(.30, .735, .40, .775), (.67, .755, .77, .79)]}
 BRIGHT = {"pm-jay-public-hospital-packages-proposal": 1.25}
 # FIT: tall subjects a wide crop would cut off. slug -> (y0, y1) fractions kept; shown whole over a blurred copy.
-FIT = {"epf-balance-passbook-check-guide": (.24, .73), "rajasthan-scholarship-scooty-last-date-31-december-2026": (.215, .87)}
+FIT = {"rajasthan-kalibai-bheel-scooty-yojana": (.09, .93), "apprenticeship-registration-naps-nats-guide": (.352, .815), "epf-balance-passbook-check-guide": (.24, .73), "rajasthan-scholarship-scooty-last-date-31-december-2026": (.215, .87)}
 # POLY: soft blur inside a polygon (fractional points), e.g. a tilted phone screen with app text.
 POLY = {"epf-balance-passbook-check-guide": [(.455, .280), (.756, .312), (.583, .693), (.266, .641)]}
 # OVAL: soft-edged oval blur for faces, fractional boxes (x0,y0,x1,y1).
-OVAL = {"ayushman-bharat-pmjay": [(.465, .515, .568, .640)], "maharashtra-lek-ladki-yojana": [(.345, .368, .405, .488), (.606, .345, .670, .452)], "mudra-loan-apply-steps-guide": [(.325, .366, .380, .450), (.390, .408, .432, .478), (.624, .408, .672, .490)], "udid-card-disability-certificate-online-guide": [(.482, .567, .526, .649)], "rajasthan-scholarship-scooty-last-date-31-december-2026": [(.545, .262, .775, .456)]}
+OVAL = {"gujarat-namo-lakshmi-yojana": [(0.28, 0.412, 0.342, 0.474)], "rajasthan-kalibai-bheel-scooty-yojana": [(0.35, 0.37, 0.412, 0.42), (0.39, 0.505, 0.43, 0.532)], "apaar-id-student-guide": [(0.16, 0.535, 0.2, 0.612), (0.085, 0.432, 0.12, 0.495), (0.122, 0.37, 0.148, 0.415), (0.306, 0.352, 0.329, 0.39), (0.342, 0.371, 0.364, 0.413), (0.394, 0.413, 0.422, 0.472), (0.499, 0.468, 0.534, 0.537), (0.513, 0.336, 0.535, 0.372), (0.608, 0.346, 0.63, 0.38), (0.725, 0.378, 0.75, 0.425), (0.903, 0.386, 0.939, 0.444)], "apprenticeship-registration-naps-nats-guide": [(0.3, 0.432, 0.408, 0.5), (0.672, 0.416, 0.762, 0.482), (0.528, 0.598, 0.612, 0.664)], "ayushman-bharat-pmjay": [(.465, .515, .568, .640)], "maharashtra-lek-ladki-yojana": [(.345, .368, .405, .488), (.606, .345, .670, .452)], "mudra-loan-apply-steps-guide": [(.325, .366, .380, .450), (.390, .408, .432, .478), (.624, .408, .672, .490)], "udid-card-disability-certificate-online-guide": [(.482, .567, .526, .649)], "rajasthan-scholarship-scooty-last-date-31-december-2026": [(.545, .262, .775, .456)]}
 def run():
     import glob
     slugs = [os.path.basename(f)[:-4] for f in sorted(glob.glob("photos/*.jpg"))]

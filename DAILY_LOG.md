@@ -548,3 +548,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-13: owner sent the original Unsplash file for the Ladki Bahin October khabar photo; credit added (Dileesh Kumar, dBpPQnKhC7U).
 - 2026-12-13: owner asked to credit all photos: added visible credit to 9 khabar photos (6 Pexels, 3 Unsplash); build.py now names Pexels or Unsplash. Only aadhaar-bank-dbt-seeding (own blurred image) has no credit.
 - 2026-12-13: owner sent 5 Unsplash photos: added to PM-JAY, PM Surya Ghar, Rajasthan 450 gas cylinder, Lek Ladki pages and Mudra guide (faces blurred where people appear; credits shown).
+- 2026-12-13: 5 more owner photos (Unsplash): Gujarat Namo Lakshmi, Rajasthan Kalibai scooty, APAAR, CBSE marksheet and apprenticeship guides (blurs noted in photos/CREDITS.md).

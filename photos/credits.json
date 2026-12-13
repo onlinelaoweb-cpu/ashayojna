@@ -1639,5 +1639,40 @@
   "id": "_JoQO3ekCt8",
   "query": "owner-supplied",
   "out": "img/guide-"
+ },
+ "gujarat-namo-lakshmi-yojana": {
+  "name": "Saeed Siddiqui",
+  "link": "https://unsplash.com/photos/zvEsUUC2weA",
+  "id": "zvEsUUC2weA",
+  "query": "owner-supplied",
+  "out": "img/"
+ },
+ "rajasthan-kalibai-bheel-scooty-yojana": {
+  "name": "Ather Energy",
+  "link": "https://unsplash.com/photos/LeavJNm2lFw",
+  "id": "LeavJNm2lFw",
+  "query": "owner-supplied",
+  "out": "img/"
+ },
+ "apaar-id-student-guide": {
+  "name": "Avel Chuklanov",
+  "link": "https://unsplash.com/photos/5iseEuoW7mw",
+  "id": "5iseEuoW7mw",
+  "query": "owner-supplied",
+  "out": "img/guide-"
+ },
+ "cbse-duplicate-marksheet-migration-certificate-guide": {
+  "name": "Quilia",
+  "link": "https://unsplash.com/photos/lJvU6RQno0g",
+  "id": "lJvU6RQno0g",
+  "query": "owner-supplied",
+  "out": "img/guide-"
+ },
+ "apprenticeship-registration-naps-nats-guide": {
+  "name": "Zoshua Colah",
+  "link": "https://unsplash.com/photos/V7BRdLkbzpY",
+  "id": "V7BRdLkbzpY",
+  "query": "owner-supplied",
+  "out": "img/guide-"
  }
 }
