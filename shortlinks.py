@@ -1,0 +1,11 @@
+# Short share links for social posts, so viewers do not see UTM tags.
+# /w/<code>/ = WhatsApp channel, /f/<code>/ = Facebook Page. build.py writes a small noindex redirect page for each
+# (not in sitemap) that adds the UTM tags and copies the target page's preview card. "" = home page.
+# Keep old codes: links already posted must keep working.
+LINKS = {
+    "": "",
+    "gaura": "yojana/uttarakhand-nanda-gaura.html",
+    "kamal": "yojana/up-cm-kamal-yojana.html",
+    "pmusp": "yojana/central-pm-usp-csss-scholarship.html",
+}
+CHANNELS = {"w": ("whatsapp", "channel"), "f": ("facebook", "page")}

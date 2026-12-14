@@ -566,3 +566,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 293 items, 0 duplicates, 0 warnings. PROBLEMS 0. LASTMOD 2026-12-14. Mobile 390px: no overflow. SHARE_TODAY.md, PUSH_TODAY.md written; photo list sent.
 - Recheck: 16 Dec Nanda Gaura wording and Karnataka e-KYC; CM Kamal GO/portal; Delhi cabinet decision; 17 Dec /updates.html trial report; Himachal new function date; PM Divyangjan guidelines (~mid-Jan).
 - Published main 72b564c (remote hash confirmed).
+- Owner: UTM links visible in share posts. Added short share links (shortlinks.py: /w/<code>/ WhatsApp, /f/<code>/ Facebook; noindex redirect adds UTM); today's SHARE_TODAY.md uses them.

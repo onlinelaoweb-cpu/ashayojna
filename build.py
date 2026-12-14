@@ -797,6 +797,21 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
 build("hi"); build("en")
 page("hi", "404.html", f"पेज नहीं मिला | {SITE_NAME}", "पेज नहीं मिला", '<article class="static"><h1>पेज नहीं मिला 🙏</h1><p>यह पेज मौजूद नहीं है। <a href="index.html">होम पेज</a> पर जाएँ।</p><p>Page not found. Go to the <a href="en/index.html">English home page</a>.</p></article>', noindex=True, alt=False)
 
+# ---------- short share links (shortlinks.py) ----------
+import shortlinks, re as _re
+for _ch, (_src, _med) in shortlinks.CHANNELS.items():
+    for _code, _path in shortlinks.LINKS.items():
+        _page = open(os.path.join(OUT, _path or "index.html"), encoding="utf-8").read()
+        _og = "".join(_re.findall(r'<meta (?:property="og:(?:title|description|image|type|site_name)"|name="twitter:card")[^>]*>', _page))
+        _title = _re.search(r"<title>.*?</title>", _page, _re.S).group(0)
+        _to = f"{SITE_URL}/{_path}?utm_source={_src}&utm_medium={_med}&utm_campaign=daily"
+        _short = f"{SITE_URL}/{_ch}/{_code + '/' if _code else ''}"
+        _d = os.path.join(OUT, _ch, _code); os.makedirs(_d, exist_ok=True)
+        open(os.path.join(_d, "index.html"), "w", encoding="utf-8").write(
+            f'<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<meta name="robots" content="noindex">{_title}<meta property="og:url" content="{_short}">{_og}'
+            f'<script>location.replace("{_to}")</script></head><body><p><a href="{_to.replace("&", "&amp;")}">आगे बढ़ें / Continue</a></p></body></html>')
+
 # ---------- sitemap, robots, ads.txt ----------
 if not PH:
     def alts(u):
