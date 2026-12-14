@@ -568,3 +568,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Published main 72b564c (remote hash confirmed).
 - Owner: UTM links visible in share posts. Added short share links (shortlinks.py: /w/<code>/ WhatsApp, /f/<code>/ Facebook; noindex redirect adds UTM); today's SHARE_TODAY.md uses them.
 - Owner approved short share links for all future runs; rule added to AGENT.md.
+- 14 Dec owner photos (Unsplash): up-cm-kamal-yojana (Raj Adhikari) and central-pm-usp-csss-scholarship (Dollar Gill) added; faces and machine brand name blurred.

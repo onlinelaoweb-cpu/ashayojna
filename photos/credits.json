@@ -1674,5 +1674,19 @@
   "id": "NsPDiPFTp4c",
   "query": "owner-supplied",
   "out": "img/"
+ },
+ "central-pm-usp-csss-scholarship": {
+  "name": "Dollar Gill",
+  "link": "https://unsplash.com/photos/QKb25xDmxxA",
+  "id": "QKb25xDmxxA",
+  "query": "owner supplied",
+  "out": "img/"
+ },
+ "up-cm-kamal-yojana": {
+  "name": "Raj Adhikari",
+  "link": "https://unsplash.com/photos/XcsFNBAeb9k",
+  "id": "XcsFNBAeb9k",
+  "query": "owner supplied",
+  "out": "img/"
  }
 }
