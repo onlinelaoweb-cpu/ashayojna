@@ -565,3 +565,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 14 Dec title re-check (GSC 5-12 Dec): EN nsp-otr guide 6 clicks / 1,192 impressions (pos 9.5), EN birth guide 1 / 193; titles left unchanged. Top: VB-G RAM G 137 clicks, TN cow-goat 38, death certificate 26.
 - Dupcheck 293 items, 0 duplicates, 0 warnings. PROBLEMS 0. LASTMOD 2026-12-14. Mobile 390px: no overflow. SHARE_TODAY.md, PUSH_TODAY.md written; photo list sent.
 - Recheck: 16 Dec Nanda Gaura wording and Karnataka e-KYC; CM Kamal GO/portal; Delhi cabinet decision; 17 Dec /updates.html trial report; Himachal new function date; PM Divyangjan guidelines (~mid-Jan).
+- Published main 72b564c (remote hash confirmed).
