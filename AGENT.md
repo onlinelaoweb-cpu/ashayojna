@@ -280,3 +280,8 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - The final report to the owner shows both sets, each in its own code block, WhatsApp first.
 - Never mention the owner's name, phone, other Pages or ATMI/Guide House in any post. The Page is anonymous. Do not suggest sharing from his personal profile, adding friends, boosting, or connecting WhatsApp/Instagram to the Page.
 - Facebook Page cannot be posted to by the agent; the owner pastes the text by hand.
+
+## Short share links (owner OK 2026-12-14; replaces the long UTM links in Part I addenda 3 and 7)
+- Share posts (SHARE_TODAY.md and the final report) must NOT show UTM tags. Use short links: WhatsApp `https://ashayojana.com/w/<code>/`, Facebook `https://ashayojana.com/f/<code>/`; last line `और योजनाएँ: https://ashayojana.com/w/` (Facebook: `/f/`).
+- For every page shared today add `"<code>": "<site path>"` to `shortlinks.py` LINKS (short lowercase English code, not used before). build.py creates the redirect pages, which add the same UTM tags as before. So pick the share posts and add the codes BEFORE the build and publish.
+- Never remove or reuse an old code: links already posted must keep working.

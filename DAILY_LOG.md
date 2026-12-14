@@ -567,3 +567,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Recheck: 16 Dec Nanda Gaura wording and Karnataka e-KYC; CM Kamal GO/portal; Delhi cabinet decision; 17 Dec /updates.html trial report; Himachal new function date; PM Divyangjan guidelines (~mid-Jan).
 - Published main 72b564c (remote hash confirmed).
 - Owner: UTM links visible in share posts. Added short share links (shortlinks.py: /w/<code>/ WhatsApp, /f/<code>/ Facebook; noindex redirect adds UTM); today's SHARE_TODAY.md uses them.
+- Owner approved short share links for all future runs; rule added to AGENT.md.
