@@ -4658,3 +4658,225 @@ VERIFIED[_s] = _D13
 _s = "mp-ladli-behna-yojana"; y = _y(_s); e = _EN[_s]
 _swap(y["faq"], "ताज़ा किस्त", ("ताज़ा किस्त कौन-सी है?", "द प्रिंट/PTI के अनुसार 42वीं किस्त 13 नवंबर 2026 को जारी हुई। अमर उजाला (13 दिसंबर 2026) के अनुसार 43वीं किस्त 13 दिसंबर को सिंगरौली से जारी होनी तय थी; पैसा पहुँचा या नहीं, अपने खाते में जाँचें।"))
 _swap(e["faq"], "Which instalment came last", ("Which is the latest instalment?", "As per ThePrint/PTI the 42nd instalment was released on 13 Nov 2026. As per Amar Ujala (13 Dec 2026), the 43rd was scheduled for release from Singrauli on 13 December; check your account to confirm it has arrived."))
+
+
+# ===== 14 Dec 2026 =====
+_D14 = {"hi": "14 दिसंबर 2026", "en": "14 December 2026", "iso": "2026-12-14"}
+
+# ---- Part A 1: UP CM Kamal Yojana (announced 11 Dec 2026; forms 14-22 Dec) ----
+B("up-cm-kamal-yojana", "up", "mahila", "👩‍💼", "https://up.gov.in",
+ ("मुख्यमंत्री कमल योजना (CM-KAMAL), उत्तर प्रदेश: महिलाओं को ₹20,000", "CM Kamal Yojana (CM-KAMAL), Uttar Pradesh: ₹20,000 for women"),
+ ("18 से 60 साल की पात्र महिलाओं को काम शुरू करने के लिए ₹10,000 की दो किस्तें और बिना ब्याज कर्ज़ की सुविधा घोषित। फ़ॉर्म 14 से 22 दिसंबर 2026 के बीच बताए गए हैं।",
+  "Announced: two instalments of ₹10,000 for eligible women aged 18 to 60 to start work, plus interest-free loans. Forms are reported for 14 to 22 December 2026."),
+ ("यूपी · महिला रोज़गार", "UP · Women's livelihood"), ("उत्तर प्रदेश सरकार", "Government of Uttar Pradesh"),
+ [(("सहायता", "Support"), ("₹20,000 (₹10,000 की दो किस्तें)", "₹20,000 (two instalments of ₹10,000)")),
+  (("उम्र", "Age"), ("18 से 60 वर्ष (1 जनवरी 2027 को)", "18 to 60 years (as on 1 January 2027)")),
+  (("फ़ॉर्म की तारीख़", "Form dates"), ("14 से 22 दिसंबर 2026 (रिपोर्ट)", "14 to 22 December 2026 (reported)")),
+  (("परिवार", "Family"), ("एक परिवार से एक महिला", "One woman per family"))],
+ ("उत्तर प्रदेश सरकार ने 11 दिसंबर 2026 को मुख्यमंत्री कर्मशील आत्मनिर्भर महिला (लाभ) योजना घोषित की, जिसे CM-KAMAL या कमल योजना कहा जा रहा है। रिपोर्टों (आज तक, यूपी तक, IBC24, अमर उजाला) के अनुसार पात्र महिलाओं को पहले ₹10,000 और काम चुनकर कौशल प्रशिक्षण पूरा करने पर दूसरे ₹10,000 मिलेंगे। 14 दिसंबर तक हमें कोई शासनादेश, आधिकारिक पोर्टल, हेल्पलाइन या दस्तावेज़ों की सरकारी सूची नहीं मिली, इसलिए नीचे के नियम रिपोर्टों पर आधारित हैं।",
+  "On 11 December 2026 the Uttar Pradesh Government announced the Mukhyamantri Karmsheel Atmanirbhar Mahila (Labh) Yojana, called CM-KAMAL or Kamal Yojana. Reports (Aaj Tak, UP Tak, IBC24, Amar Ujala) say eligible women get a first ₹10,000, and a second ₹10,000 after choosing a business and completing skill training. Up to 14 December we found no government order, official portal, helpline or official document list, so the rules below rest on news reports."),
+ [("पहली किस्त ₹10,000; रिपोर्टों में इसे 25 दिसंबर 2026 से पहले देने का लक्ष्य बताया गया है (कुछ रिपोर्टें 1 जनवरी 2027 कहती हैं)", "First ₹10,000; reports give a target of before 25 December 2026 (some say 1 January 2027)"),
+  ("काम चुनने और कौशल प्रशिक्षण के बाद दूसरी किस्त ₹10,000; इसकी तारीख़ घोषित नहीं", "Second ₹10,000 after choosing a business and skill training; no date announced"),
+  ("आगे बिना ब्याज और बिना गारंटी का बैंक कर्ज़, पहले ₹5 लाख तक और फिर ₹10 लाख तक (रिपोर्ट)। कर्ज़ लौटाना होता है", "Later an interest-free, guarantee-free bank loan, up to ₹5 lakh and then up to ₹10 lakh (reported). The loan has to be repaid"),
+  ("पैसा महिला के बैंक खाते में (DBT)", "Money goes to the woman's bank account (DBT)")],
+ [("उत्तर प्रदेश की स्थायी निवासी महिला", "A woman who is a permanent resident of Uttar Pradesh"),
+  ("1 जनवरी 2027 को उम्र 18 से 60 वर्ष", "Aged 18 to 60 on 1 January 2027"),
+  ("उत्तर प्रदेश की विधानसभा मतदाता सूची में नाम", "Name on the Uttar Pradesh assembly voter list"),
+  ("एक परिवार से केवल एक महिला", "Only one woman per family"),
+  ("रिपोर्टों में स्वयं सहायता समूह की सदस्य, निराश्रित/दिव्यांग पेंशन पाने वाली, BC/समूह सखी, संविदा/आउटसोर्स कर्मी और राशन कार्ड धारक महिलाओं का नाम आया है; यह साफ़ नहीं कि आयु सीमा की हर महिला मतदाता आवेदन कर सकती है या नहीं", "Reports name self-help group members, destitute or disability pensioners, BC/Samooh Sakhis, contract or outsourced workers and ration card holders; it is not clear whether every woman voter in the age range can apply")],
+ [("जिस महिला या उसके पति पर आयकर लगता हो", "If the woman or her husband pays income tax"),
+  ("महिला या पति स्थायी/नियमित सरकारी कर्मचारी हो (कुछ रिपोर्टें सिर्फ़ महिला की सरकारी नौकरी का ज़िक्र करती हैं)", "If the woman or her husband is a permanent government employee (some reports mention only the woman's job)"),
+  ("प्रधान से विधायक स्तर तक के निर्वाचित जनप्रतिनिधि और उनकी पत्नियाँ (रिपोर्ट)", "Elected representatives from pradhan to MLA, and their wives (reported)")],
+ [("आधार कार्ड (बैंक से जुड़ा)", "Aadhaar card (linked to the bank account)"), ("निवास प्रमाण पत्र", "Residence certificate"),
+  ("महिला के नाम की बैंक पासबुक", "Bank passbook in the woman's own name"), ("पासपोर्ट साइज़ फ़ोटो और आधार से जुड़ा मोबाइल", "Passport-size photos and the Aadhaar-linked mobile"),
+  ("कई रिपोर्टों में वोटर ID, आय और जाति प्रमाण पत्र, राशन कार्ड भी बताए गए हैं; आधिकारिक सूची नहीं मिली", "Several reports also list voter ID, income and caste certificates and ration card; no official list found")],
+ [("ग्राम सचिवालय/ग्राम पंचायत, CSC, नगर निकाय केंद्र या ब्लॉक कार्यालय पर फ़ॉर्म और कैंप की तारीख़ पूछें", "Ask for the form and camp date at the Gram Sachivalaya/panchayat, CSC, urban body centre or block office"),
+  ("फ़ॉर्म में नाम, पिता/पति का नाम, जन्म तिथि, आधार, मोबाइल, पता और बैंक का खाता व IFSC ध्यान से भरें", "Carefully fill name, father's or husband's name, date of birth, Aadhaar, mobile, address and bank account with IFSC"),
+  ("दस्तावेज़ों की कॉपी और फ़ोटो लगाकर जमा करें और रसीद माँगें", "Attach document copies and photo, submit and ask for a receipt"),
+  ("रिपोर्टों के अनुसार समूह सखी, BC सखी या पंचायत सहायक फ़ॉर्म जाँचकर अपलोड करेंगी; फिर BDO/SDM स्तर पर सत्यापन और ज़िलाधिकारी से मंज़ूरी", "Reports say a Samooh Sakhi, BC Sakhi or Panchayat Sahayak checks and uploads the form, followed by BDO/SDM verification and District Magistrate approval")],
+ ("up.gov.in – उत्तर प्रदेश सरकार (योजना का अलग पोर्टल हमें नहीं मिला)", "up.gov.in – Government of Uttar Pradesh (no separate scheme portal found)"), NOHELP,
+ [(("कमल योजना का फ़ॉर्म कब भरेगा?", "When can the Kamal Yojana form be filled?"), ("रिपोर्टों के अनुसार 14 से 22 दिसंबर 2026 के बीच; कुछ जगह 14-15 और 21-22 दिसंबर के कैंप बताए गए हैं। अपने गाँव/वार्ड का दिन पक्का करें।", "Reports say between 14 and 22 December 2026; some mention camps on 14-15 and 21-22 December. Confirm the day for your village or ward.")),
+  (("क्या कमल योजना का ऑनलाइन आवेदन है?", "Is there an online application?"), ("14 दिसंबर तक हमें कोई आधिकारिक वेबसाइट या ऐप नहीं मिला। योजना के नाम वाली निजी वेबसाइटों पर आधार या बैंक विवरण न दें।", "Up to 14 December we found no official website or app. Do not enter Aadhaar or bank details on private sites using the scheme's name.")),
+  (("क्या फ़ॉर्म के पैसे लगते हैं?", "Is there a fee for the form?"), ("हमें किसी रिपोर्ट में फ़ीस नहीं मिली। पैसे या OTP माँगने वाले से बचें।", "We found no fee in any report. Avoid anyone asking for money or an OTP.")),
+  (("क्या ₹20,000 लौटाने होंगे?", "Is the ₹20,000 a loan?"), ("रिपोर्टों में ₹20,000 को अनुदान और उसके बाद के ₹5-10 लाख को लौटाने वाला कर्ज़ बताया गया है; शासनादेश आने पर पक्का करें।", "Reports describe the ₹20,000 as a grant and the later ₹5-10 lakh as a repayable loan; confirm once the government order is out."))],
+ note=("स्रोत जाँचे (14 दिसंबर 2026): आज तक, यूपी तक, न्यूज़तक, IBC24 और अमर उजाला (12-13 दिसंबर 2026)। शासनादेश, आधिकारिक पोर्टल, हेल्पलाइन और दस्तावेज़ों की सरकारी सूची हमें नहीं मिली।",
+       "Sources checked (14 Dec 2026): Aaj Tak, UP Tak, NewsTak, IBC24 and Amar Ujala (12-13 December 2026). We found no government order, official portal, helpline or official document list."))
+tags.TAGS["up-cm-kamal-yojana"] = "w"
+VERIFIED["up-cm-kamal-yojana"] = _D14
+
+# ---- Part A 2: PM-USP Central Sector Scholarship (scholarships.gov.in list, guidelines, FAQ) ----
+B("central-pm-usp-csss-scholarship", None, "shiksha", "🎓", "https://scholarships.gov.in",
+ ("PM-USP सेंट्रल सेक्टर स्कॉलरशिप (कॉलेज छात्र): ₹12,000 से ₹20,000 सालाना", "PM-USP Central Sector Scholarship (CSSS) for college students: ₹12,000 to ₹20,000 a year"),
+ ("12वीं में अपने बोर्ड के ऊपरी 20 पर्सेंटाइल में आने वाले, ₹4.5 लाख तक पारिवारिक आय वाले कॉलेज छात्रों के लिए छात्रवृत्ति। 2026-27 के आवेदन NSP पर 31 दिसंबर 2026 तक।",
+  "A scholarship for college students above the 80th percentile in Class 12 with family income up to ₹4.5 lakh. 2026-27 applications on NSP are open till 31 December 2026."),
+ ("केंद्र · छात्रवृत्ति", "Central · Scholarship"), ("उच्च शिक्षा विभाग, शिक्षा मंत्रालय", "Department of Higher Education, Ministry of Education"),
+ [(("स्नातक (पहले 3 साल)", "Graduation (years 1-3)"), ("₹12,000 सालाना", "₹12,000 a year")),
+  (("PG और 4था-5वाँ साल", "PG and years 4-5"), ("₹20,000 सालाना", "₹20,000 a year")),
+  (("आय सीमा", "Income limit"), ("₹4.5 लाख सालाना तक", "Up to ₹4.5 lakh a year")),
+  (("2026-27 आख़िरी तारीख़", "2026-27 last date"), ("31 दिसंबर 2026", "31 December 2026"))],
+ ("PM-USP (प्रधानमंत्री उच्चतर शिक्षा प्रोत्साहन) की सेंट्रल सेक्टर स्कॉलरशिप कॉलेज और विश्वविद्यालय के मेधावी छात्रों को रोज़ के ख़र्च में मदद के लिए है। नेशनल स्कॉलरशिप पोर्टल की सूची के अनुसार 2026-27 के लिए आवेदन 2 जून 2026 से खुले हैं और छात्र 31 दिसंबर 2026 तक आवेदन कर सकते हैं।",
+  "The PM-USP (Pradhan Mantri Uchchatar Shiksha Protsahan) Central Sector Scheme of Scholarship helps meritorious college and university students with day-to-day expenses. The National Scholarship Portal's list shows applications for 2026-27 open from 2 June 2026, with students able to apply till 31 December 2026."),
+ [("स्नातक के पहले तीन साल ₹12,000 सालाना, पोस्ट-ग्रेजुएशन में ₹20,000 सालाना", "₹12,000 a year for the first three years of graduation and ₹20,000 a year at postgraduate level"),
+  ("पाँच साल के प्रोफ़ेशनल/इंटीग्रेटेड कोर्स के 4थे और 5वें साल ₹20,000; B.Tech/BE में पहले 3 साल ₹12,000 और 4थे साल ₹20,000", "₹20,000 in years 4 and 5 of five-year professional or integrated courses; B.Tech/BE gets ₹12,000 in years 1-3 and ₹20,000 in year 4"),
+  ("हर साल अधिकतम 82,000 नई छात्रवृत्तियाँ, जिनमें 50% लड़कियों के लिए (गाइडलाइन)", "Up to 82,000 fresh scholarships a year, 50% earmarked for girls (guidelines)"),
+  ("पैसा सीधे छात्र के आधार से जुड़े बैंक खाते में", "Paid directly to the student's Aadhaar-seeded bank account")],
+ [("12वीं में अपनी स्ट्रीम और बोर्ड के सफल छात्रों में 80वें पर्सेंटाइल से ऊपर (यह '80% अंक' नहीं है)", "Above the 80th percentile of successful candidates in your stream and board in Class 12 (this is not the same as 80% marks)"),
+  ("AICTE या संबंधित नियामक से मान्य संस्थान में रेगुलर डिग्री कोर्स", "A regular degree course at an institution recognised by AICTE or the relevant regulator"),
+  ("सकल पारिवारिक आय ₹4.5 लाख सालाना तक", "Gross family income up to ₹4.5 lakh a year"),
+  ("नया आवेदन: पिछले शैक्षणिक साल में 12वीं पास और अभी स्नातक के पहले साल में", "Fresh applicants: passed Class 12 in the last academic year and now in the first year of graduation"),
+  ("रिन्यूअल: सालाना परीक्षा में कम से कम 50% अंक और कम से कम 75% हाज़िरी", "Renewal: at least 50% marks in the annual exam and at least 75% attendance")],
+ [("डिस्टेंस/पत्राचार या डिप्लोमा कोर्स", "Distance, correspondence or diploma courses"),
+  ("जो कोई दूसरी छात्रवृत्ति या फ़ीस प्रतिपूर्ति ले रहे हैं", "Students already getting another scholarship or fee reimbursement"),
+  ("12वीं के बाद पढ़ाई छोड़ चुके छात्र या ₹4.5 लाख से अधिक आय वाले परिवार", "Those who dropped out after Class 12, or with family income above ₹4.5 lakh")],
+ [("12वीं की मार्कशीट", "Class 12 marksheet"), ("पारिवारिक आय प्रमाण पत्र (नए आवेदन के लिए)", "Family income certificate (fresh applicants)"),
+  ("श्रेणी और दिव्यांगता प्रमाण पत्र, यदि लागू हो", "Category and disability certificates, if applicable"), ("रिन्यूअल में पिछले साल की मार्कशीट", "Previous year's marksheet for renewal"),
+  ("अपने नाम का आधार से जुड़ा बैंक खाता", "An Aadhaar-seeded bank account in your own name")],
+ [("scholarships.gov.in पर One Time Registration (OTR) करें: मोबाइल OTP और आधार e-KYC", "Do One Time Registration (OTR) on scholarships.gov.in with mobile OTP and Aadhaar e-KYC"),
+  ("OTR और जन्म तिथि से लॉग-इन करें, 'Apply Fresh' चुनें और अपना मूल निवास राज्य सही भरें (बाद में नहीं बदलता)", "Log in with OTR and date of birth, choose 'Apply Fresh' and pick your domicile state carefully (it cannot be changed later)"),
+  ("सामान्य, पढ़ाई और योजना का विवरण भरकर दस्तावेज़ अपलोड करें; Final Submit के बाद बदलाव नहीं होता", "Fill general, academic and scheme details and upload documents; no edits after final submit"),
+  ("कॉलेज से सत्यापन कराएँ: संस्थान की आख़िरी तारीख़ 15 जनवरी 2027 है", "Get your college to verify: the institute deadline is 15 January 2027"),
+  ("भुगतान की स्थिति PFMS के 'Know Your Payment' पर देखें", "Track payment on PFMS 'Know Your Payment'")],
+ ("scholarships.gov.in – नेशनल स्कॉलरशिप पोर्टल", "scholarships.gov.in – National Scholarship Portal"), ("NSP हेल्पडेस्क 0120-6619540", "NSP helpdesk 0120-6619540"),
+ [(("PM-USP स्कॉलरशिप 2026-27 की आख़िरी तारीख़ क्या है?", "What is the last date for PM-USP CSSS 2026-27?"), ("NSP की सूची के अनुसार छात्र आवेदन 31 दिसंबर 2026 तक, कॉलेज सत्यापन 15 जनवरी 2027 तक।", "As per the NSP list, student applications close on 31 December 2026 and institute verification on 15 January 2027.")),
+  (("क्या 12वीं में 80% अंक चाहिए?", "Do I need 80% marks in Class 12?"), ("नहीं। शर्त पर्सेंटाइल की है: अपने बोर्ड और स्ट्रीम के सफल छात्रों में ऊपरी 20 प्रतिशत में होना।", "No. The condition is a percentile: you must be in the top 20 per cent of successful candidates of your board and stream.")),
+  (("क्या इसके साथ दूसरी स्कॉलरशिप ले सकते हैं?", "Can I hold another scholarship with it?"), ("नहीं। दूसरी योजना लेनी हो तो अंतिम सत्यापन से पहले यह आवेदन वापस लेना होता है (NSP FAQ 2025-26)।", "No. To take another scheme, withdraw this application before final verification (NSP FAQ 2025-26).")),
+  (("आवेदन defective हो जाए तो?", "What if the application is marked defective?"), ("सुधार कर दोबारा जमा कर सकते हैं। rejected आवेदन अंतिम होता है।", "You can correct and resubmit it. A rejected application is final."))],
+ note=("स्रोत जाँचे (14 दिसंबर 2026): scholarships.gov.in की All Scholarships सूची, CSSS गाइडलाइन (2022-23 से लागू) और विभाग का 2025-26 FAQ। 2026-27 का अलग FAQ हमें नहीं मिला; अपनी पात्रता पोर्टल पर पक्की करें।",
+       "Sources checked (14 Dec 2026): the scholarships.gov.in All Scholarships list, the CSSS guidelines (applicable from 2022-23) and the department's 2025-26 FAQ. We found no separate 2026-27 FAQ; confirm eligibility on the portal."))
+tags.TAGS["central-pm-usp-csss-scholarship"] = "s"
+VERIFIED["central-pm-usp-csss-scholarship"] = _D14
+
+# ---- Part B 1: Nanda Gaura (official nandagaura.uk.gov.in page gives income ceiling; last day 15 Dec) ----
+_full("uttarakhand-nanda-gaura",
+ elig=[("उत्तराखंड की मूल/स्थायी निवासी बेटी; परिवार की अधिकतम दो बेटियाँ", "A girl who is a native or permanent resident of Uttarakhand; at most two daughters per family"),
+       ("माता-पिता/अभिभावक की आय ₹6,000 महीना या ₹72,000 सालाना से अधिक न हो; तहसीलदार का आय प्रमाण पत्र आवेदन के समय 6 महीने से पुराना न हो", "Parent or guardian income up to ₹6,000 a month or ₹72,000 a year, with a tehsildar income certificate not older than 6 months when applying"),
+       ("चरण 1 (₹11,000): जन्म के 6 महीने के भीतर आवेदन; जन्म अस्पताल/संस्था में हुआ हो", "Stage 1 (₹11,000): apply within 6 months of birth; the birth should be institutional"),
+       ("चरण 2 (₹51,000): 12वीं पास, स्नातक या कम से कम 1 साल के डिप्लोमा में दाख़िला, और अविवाहित", "Stage 2 (₹51,000): passed Class 12, enrolled in graduation or a diploma of at least one year, and unmarried"),
+       ("बैंक खाता चालू और आधार से जुड़ा हो; पोर्टल के अनुसार जन-धन खाता नहीं चलेगा", "An active Aadhaar-linked bank account; the portal says a Jan Dhan account will not do"),
+       ("लाभ पहले आओ-पहले पाओ और बजट के अधीन", "Benefit is first come, first served and subject to budget")],
+ steps=[("nandagaurauk.in खोलें और नए आवेदक के रूप में पंजीकरण करें", "Open nandagaurauk.in and register as a new applicant"),
+        ("आवेदन पोर्टल पर अपने चरण की पूरी दस्तावेज़ सूची देखें; सरकारी जानकारी पेज और आवेदन पोर्टल की सूचियों में गिनती अलग है, इसलिए आवेदन पोर्टल वाली सूची मानें", "Check the full document list for your stage on the application portal; the government information page and the portal list different numbers, so follow the portal"),
+        ("हर फ़ाइल साफ़ और 200 KB से छोटी अपलोड करें", "Upload each file legibly and under 200 KB"),
+        ("12वीं वाले चरण का आवेदन 15 दिसंबर 2026 तक अंतिम रूप से जमा करें (सामान्य आख़िरी तारीख़ 30 नवंबर होती है)", "Finally submit the Class 12 stage application by 15 December 2026 (the usual last date is 30 November)"),
+        ("चंपावत से अमर उजाला की रिपोर्ट के अनुसार 15 तक जमा आवेदनों में सुधार 18 दिसंबर तक हो सकता है; अपने ब्लॉक कार्यालय से पक्का करें", "An Amar Ujala report from Champawat says applications filed by the 15th can be corrected till 18 December; confirm with your block office"),
+        ("किसी को पैसे देने की ज़रूरत नहीं; OTP और पासवर्ड किसी को न बताएँ", "You need not pay anyone; never share your OTP or password")],
+ faq=[(("गौरा देवी कन्या धन योजना की अंतिम तारीख़ 2026 क्या है?", "What is the 2026 last date for Gaura Devi Kanya Dhan Yojana?"), ("12वीं वाले चरण के लिए रिपोर्टों के अनुसार 15 दिसंबर 2026। जन्म वाले चरण में जन्म के 6 महीने के भीतर आवेदन करें।", "For the Class 12 stage, reports say 15 December 2026. For the birth stage, apply within 6 months of birth.")),
+      (("नंदा गौरा योजना की आय सीमा कितनी है?", "What is the income limit for Nanda Gaura?"), ("विभाग के nandagaura.uk.gov.in पेज के अनुसार ₹6,000 महीना या ₹72,000 सालाना से अधिक नहीं।", "The department's nandagaura.uk.gov.in page says not more than ₹6,000 a month or ₹72,000 a year.")),
+      (("15 दिसंबर निकल गया तो?", "What if I miss 15 December?"), ("इसके बाद किसी और बढ़ोतरी की ख़बर हमें 14 दिसंबर तक नहीं मिली। बाल विकास परियोजना कार्यालय से पूछें।", "Up to 14 December we found no report of a further extension. Ask the child development project office.")),
+      (("कितनी राशि मिलती है?", "How much money is paid?"), ("जन्म पर ₹11,000 और 12वीं पास करने पर ₹51,000, कुल ₹62,000।", "₹11,000 at birth and ₹51,000 after Class 12, ₹62,000 in all.")),
+      (("क्या गौरा देवी और नंदा गौरा एक ही योजना है?", "Are Gaura Devi and Nanda Gaura the same scheme?"), ("हाँ, रिपोर्टों में इसे गौरा देवी कन्याधन और नंदा गौरा दोनों कहा गया है; पोर्टल का नाम नंदा गौरा योजना है।", "Yes, reports use both names; the portal calls it Nanda Gaura Yojana."))],
+ note=("स्रोत जाँचे (14 दिसंबर 2026): nandagaura.uk.gov.in (बिना तारीख़ वाला विभागीय पेज), nandagaurauk.in, अमर उजाला (30 नवंबर और 8 दिसंबर), Education For All। विभाग का तारीख़ बढ़ाने वाला मूल आदेश हमने नहीं देखा।",
+       "Sources checked (14 Dec 2026): nandagaura.uk.gov.in (an undated department page), nandagaurauk.in, Amar Ujala (30 November and 8 December) and Education For All. We have not seen the department's original extension order."))
+VERIFIED["uttarakhand-nanda-gaura"] = _D14
+
+# ---- Part B 2: Delhi Laxmi (Republic Bharat 1 Aug, Vajiram 2 Sep, Tribune 8 Dec, NewsTak 8 Dec 2026) ----
+_full("delhi-laxmi-yojana",
+ short=("21 से 60 साल की पात्र महिलाओं को ₹2,500 महीना, पर पूरा नकद नहीं: रकम FD/RD और डिजिटल रुपया वॉलेट में। आवेदन dly.delhi.gov.in पर।",
+        "₹2,500 a month for eligible women aged 21 to 60, but not all as cash: it goes to FD/RD and a digital rupee wallet. Apply at dly.delhi.gov.in."),
+ facts=[(("मासिक राशि", "Monthly amount"), ("₹2,500", "₹2,500")), (("भुगतान", "Payment"), ("₹1,000 वॉलेट + ₹1,500 RD/FD, या पूरा RD/FD", "₹1,000 wallet + ₹1,500 RD/FD, or all in RD/FD")),
+        (("उम्र और निवास", "Age and residence"), ("21-60 वर्ष, दिल्ली में कम से कम 10 साल", "21-60 years, at least 10 years in Delhi")), (("पारिवारिक आय", "Family income"), ("₹2.5 लाख सालाना तक", "Up to ₹2.5 lakh a year"))],
+ about=("दिल्ली लक्ष्मी योजना (पहले महिला समृद्धि योजना) का पंजीकरण पोर्टल dly.delhi.gov.in 1 अगस्त 2026 को शुरू किया गया (रिपब्लिक भारत)। रिपोर्टों के अनुसार ₹2,500 सीधे नकद हाथ में नहीं आते: या तो ₹1,000 डिजिटल रुपया (CBDC) वॉलेट में और ₹1,500 RD/FD में, या पूरे ₹2,500 RD/FD में। RD की रकम तीन साल के लिए लॉक रहती है और फिर ब्याज सहित बैंक खाते में आती है (वाजिराम)।",
+        "The registration portal for Delhi Laxmi Yojana (earlier Mahila Samriddhi Yojana), dly.delhi.gov.in, was launched on 1 August 2026 (Republic Bharat). Reports say the ₹2,500 does not come as cash in hand: either ₹1,000 goes to a digital rupee (CBDC) wallet and ₹1,500 to an RD/FD, or all ₹2,500 goes to RD/FD. The RD money is locked for three years and then credited to the bank account with interest (Vajiram)."),
+ benefits=[("विकल्प 1: ₹1,000 डिजिटल रुपया वॉलेट में और ₹1,500 RD/FD में", "Option 1: ₹1,000 to a digital rupee wallet and ₹1,500 to RD/FD"),
+           ("विकल्प 2: पूरे ₹2,500 RD/FD में", "Option 2: the full ₹2,500 to RD/FD"),
+           ("परिवार में केवल एक महिला; सबसे बड़ी पात्र महिला को लाभ", "One woman per family; the eldest eligible woman gets it")],
+ elig=[("उम्र 21 से 60 वर्ष", "Aged 21 to 60"), ("दिल्ली में कम से कम 10 साल का निवास", "At least 10 years of residence in Delhi"), ("सालाना पारिवारिक आय ₹2.5 लाख तक", "Annual family income up to ₹2.5 lakh"), ("तीन से अधिक बच्चे न हों", "Not more than three children")],
+ notelig=[("सरकारी कर्मचारी/पेंशनर, या जिस परिवार में सरकारी/PSU नौकरी वाला सदस्य हो", "Government employees or pensioners, or families with a member in a government or PSU job"),
+          ("आयकर देने या GST भरने वाले परिवार", "Families that pay income tax or file GST"), ("जिस परिवार के पास चार पहिया वाहन हो", "Families that own a four-wheeler"),
+          ("जिस घर की बिजली खपत साल में 2,400 यूनिट से अधिक हो (हटाने का प्रस्ताव है, मंज़ूरी की ख़बर 14 दिसंबर तक नहीं मिली)", "Households using more than 2,400 units of power a year (removal is proposed; up to 14 December we found no report of approval)")],
+ docs=[("आधार कार्ड और दिल्ली का वोटर ID", "Aadhaar card and Delhi voter ID"), ("पासपोर्ट साइज़ फ़ोटो", "Passport-size photo"), ("आय प्रमाण पत्र और निवास का प्रमाण/घोषणा", "Income certificate and residence proof or declaration"),
+       ("स्थानीय विधायक या सांसद का सिफ़ारिश पत्र (इसे वैकल्पिक करने का प्रस्ताव है)", "A recommendation letter from the local MLA or MP (a proposal would make it optional)"), ("आधार से जुड़ा बैंक खाता", "Aadhaar-linked bank account")],
+ steps=[("dly.delhi.gov.in खोलकर पंजीकरण करें", "Open dly.delhi.gov.in and register"), ("भुगतान का विकल्प (वॉलेट + RD/FD या पूरा RD/FD) सोचकर चुनें", "Choose the payment option carefully (wallet + RD/FD or all RD/FD)"),
+        ("दस्तावेज़ अपलोड करें और आवेदन नंबर संभालकर रखें", "Upload documents and keep the application number"), ("सत्यापन के बाद ही राशि शुरू होती है; फ़ीस या OTP माँगने वालों से बचें", "Payment starts only after verification; avoid anyone asking for a fee or OTP")],
+ link=("https://dly.delhi.gov.in", ("dly.delhi.gov.in – दिल्ली लक्ष्मी पोर्टल", "dly.delhi.gov.in – Delhi Laxmi portal")),
+ faq=[(("दिल्ली लक्ष्मी का पैसा नकद मिलता है?", "Is Delhi Laxmi paid as cash?"), ("पूरा नहीं। रिपोर्टों के अनुसार रकम RD/FD में या RD/FD और डिजिटल रुपया वॉलेट में बँटकर जाती है।", "Not fully. Reports say it goes to RD/FD, or is split between RD/FD and a digital rupee wallet.")),
+      (("क्या बिजली यूनिट और विधायक पत्र की शर्त हट गई?", "Have the power-unit cap and MLA letter been dropped?"), ("ट्रिब्यून (8 दिसंबर 2026) के अनुसार यह प्रस्ताव था; 14 दिसंबर तक मंज़ूरी की ख़बर हमें नहीं मिली।", "Tribune (8 December 2026) reported it as a proposal; up to 14 December we found no report of approval.")),
+      (("क्या यह महिला समृद्धि योजना ही है?", "Is this the Mahila Samriddhi Yojana?"), ("हाँ, रिपोर्टों के अनुसार वही योजना अब दिल्ली लक्ष्मी योजना नाम से चल रही है।", "Yes, reports say the same scheme now runs as Delhi Laxmi Yojana."))],
+ note=("स्रोत जाँचे (14 दिसंबर 2026): रिपब्लिक भारत (1 अगस्त), वाजिराम एंड रवि (2 सितंबर), ट्रिब्यून और न्यूज़तक (8 दिसंबर)। आधिकारिक पोर्टल हम नहीं पढ़ सके, इसलिए शर्तें वहाँ पक्की करें।",
+       "Sources checked (14 Dec 2026): Republic Bharat (1 August), Vajiram and Ravi (2 September), Tribune and NewsTak (8 December). We could not read the official portal, so confirm the conditions there."))
+VERIFIED["delhi-laxmi-yojana"] = _D14
+
+# ---- Part B 3: UP CM YUVA (msme1connect FAQ, Canara Bank, Bank of Baroda) ----
+_full("up-cm-yuva-yojana",
+ short=("21 से 40 साल के युवाओं को ₹5 लाख तक का बिना गारंटी, ब्याज-मुक्त कर्ज़ और 10% मार्जिन मनी। 8वीं पास के साथ कौशल प्रमाण भी चाहिए।",
+        "Interest-free, collateral-free loan up to ₹5 lakh and 10% margin money for youth aged 21-40. Class 8 pass plus a skill certificate is needed."),
+ facts=[(("आयु", "Age"), ("21 से 40 वर्ष", "21 to 40 years")), (("कर्ज़", "Loan"), ("₹5 लाख तक ब्याज-मुक्त (पहला चरण)", "Up to ₹5 lakh interest-free (Phase 1)")),
+        (("अपना हिस्सा", "Own share"), ("सामान्य 15%, OBC 12.5%, SC/ST/दिव्यांग 10%", "General 15%, OBC 12.5%, SC/ST/PwD 10%")), (("योग्यता", "Qualification"), ("8वीं पास और कौशल प्रशिक्षण/डिप्लोमा/डिग्री", "Class 8 pass and skill training, diploma or degree"))],
+ benefits=[("पहले चरण में ₹5 लाख तक का ब्याज-मुक्त कर्ज़ (UP MSME 1-Connect)", "Phase 1: interest-free loan up to ₹5 lakh (UP MSME 1-Connect)"),
+           ("बिना गारंटी और परियोजना लागत पर 10% मार्जिन मनी सब्सिडी", "No collateral, plus 10% margin money subsidy on project cost"),
+           ("बैंक के अनुसार टर्म लोन 4 साल का, जिसमें अधिकतम 6 महीने की मोहलत", "Per the bank, a 4-year term loan including up to 6 months' moratorium"),
+           ("पहला कर्ज़ चुकाने पर दूसरे चरण में बड़ा कर्ज़, 3 साल तक 50% ब्याज सब्सिडी के साथ", "After repaying Phase 1, a larger Phase 2 loan with 50% interest subsidy for 3 years")],
+ elig=[("उत्तर प्रदेश के निवासी", "Resident of Uttar Pradesh"), ("उम्र 21 से 40 वर्ष", "Aged 21 to 40"),
+       ("कम से कम 8वीं पास, और साथ में सरकारी योजना का कौशल प्रशिक्षण या मान्यता प्राप्त कौशल सर्टिफ़िकेट/डिप्लोमा/डिग्री", "At least Class 8 pass, and also skill training under a government scheme or a recognised skill certificate, diploma or degree"),
+       ("अपनी ओर से हिस्सा लगा सकें: सामान्य 15%, OBC 12.5%, SC/ST/दिव्यांग 10% (कुछ पिछड़े/आकांक्षी ज़िलों में नियम अलग, बैंक से पूछें)", "Able to put in own share: General 15%, OBC 12.5%, SC/ST/PwD 10% (rules differ for some backward or aspirational districts; ask the bank)")],
+ steps=[("msme1connect.up.gov.in पर CM YUVA की जानकारी पढ़ें और आवेदन का रास्ता देखें", "Read the CM YUVA information on msme1connect.up.gov.in and follow the application route"),
+        ("कौशल/डिग्री प्रमाण और प्रोजेक्ट रिपोर्ट तैयार रखें", "Keep your skill or degree certificate and project report ready"),
+        ("ऑनलाइन आवेदन के बाद विभाग और बैंक जाँच करते हैं", "After the online application the department and bank check it"),
+        ("कारोबार के लिए Udyam पंजीकरण ज़रूरी है (बैंक के अनुसार)", "Udyam registration is required for the business (per the bank)"),
+        ("तंबाकू, शराब, पटाखे और पतली प्लास्टिक थैली जैसे काम इस कर्ज़ से नहीं हो सकते", "Businesses such as tobacco, alcohol, fire crackers and thin plastic bags cannot be financed")],
+ link=("https://msme1connect.up.gov.in", ("msme1connect.up.gov.in – UP MSME 1-Connect", "msme1connect.up.gov.in – UP MSME 1-Connect")),
+ helpline=("155343 (सोम-शनि, 10 से 6; UP MSME 1-Connect)", "155343 (Mon-Sat, 10am-6pm; UP MSME 1-Connect)"),
+ faq=[(("क्या 8वीं पास होना काफ़ी है?", "Is a Class 8 pass enough?"), ("नहीं। बैंक के अनुसार साथ में कौशल प्रशिक्षण या मान्यता प्राप्त सर्टिफ़िकेट/डिप्लोमा/डिग्री भी चाहिए।", "No. Per the bank you also need skill training or a recognised certificate, diploma or degree.")),
+      (("अपना पैसा कितना लगाना होगा?", "How much own money is needed?"), ("सामान्य 15%, OBC 12.5%, SC/ST/दिव्यांग 10%।", "General 15%, OBC 12.5%, SC/ST/PwD 10%.")),
+      (("क्या सच में ब्याज नहीं लगता?", "Is it really interest-free?"), ("सरकारी पोर्टल पहले चरण के ₹5 लाख तक के कर्ज़ को ब्याज-मुक्त बताता है; बैंक के पेज पर बैंक की ब्याज दर भी लिखी है, इसलिए ब्याज अनुदान कैसे मिलेगा यह शाखा से लिखित में समझें।", "The government portal calls the Phase 1 loan up to ₹5 lakh interest-free; the bank page also lists its own interest rate, so ask the branch how the interest subsidy reaches you."))],
+ note=("स्रोत जाँचे (14 दिसंबर 2026): msme1connect.up.gov.in FAQ, केनरा बैंक और बैंक ऑफ़ बड़ौदा के योजना पेज। दूसरे चरण की अधिकतम राशि पर स्रोत अलग हैं, इसलिए पोर्टल/बैंक से पक्का करें।",
+       "Sources checked (14 Dec 2026): the msme1connect.up.gov.in FAQ and the Canara Bank and Bank of Baroda scheme pages. Sources differ on the Phase 2 ceiling, so confirm on the portal or with the bank."))
+VERIFIED["up-cm-yuva-yojana"] = _D14
+
+# ---- Part B 4: Chhattisgarh Krishak Unnati (per-acre from Kharif 2026) ----
+_full("chhattisgarh-krishak-unnati",
+ short=("खरीफ 2026 से धान पर ₹13,839 प्रति एकड़ आदान सहायता; धान की जगह दलहन-तिलहन जैसी फसल लेने पर ₹15,000 प्रति एकड़।",
+        "From Kharif 2026, input aid of ₹13,839 per acre for paddy, and ₹15,000 per acre for switching from paddy to crops such as pulses or oilseeds."),
+ facts=[(("धान", "Paddy"), ("₹13,839 प्रति एकड़ (रिपोर्ट)", "₹13,839 per acre (reported)")), (("धान से दूसरी फसल", "Switching from paddy"), ("₹15,000 प्रति एकड़", "₹15,000 per acre")),
+        (("धान खरीदी 2026-27", "Paddy procurement 2026-27"), ("15 नवंबर 2026 से; ₹3,100 प्रति क्विंटल, 21 क्विंटल/एकड़ तक", "From 15 November 2026; ₹3,100 a quintal, up to 21 quintals an acre")), (("भुगतान", "Payment"), ("DBT", "DBT"))],
+ about=("छत्तीसगढ़ की कृषक उन्नति योजना में पंजीकृत किसानों को आदान (इनपुट) सहायता मिलती है। खरीफ 2026 से धान की सहायता प्रति क्विंटल के बजाय प्रति एकड़ तय की गई है, और दलहन, तिलहन, मक्का, कोदो, कुटकी, रागी या कपास जैसी वैकल्पिक फसलों को भी जोड़ा गया है (IANS, 9 जून 2026; ETV भारत, 27 अक्टूबर 2026)।",
+        "Chhattisgarh's Krishak Unnati Yojana gives registered farmers input assistance. From Kharif 2026 the paddy aid is fixed per acre instead of per quintal, and alternative crops such as pulses, oilseeds, maize, kodo, kutki, ragi and cotton have been added (IANS, 9 June 2026; ETV Bharat, 27 October 2026)."),
+ benefits=[("धान पर ₹13,839 प्रति एकड़; 21 क्विंटल से कम बेचने वाले पात्र किसानों को भी पूरी प्रति एकड़ राशि (CMO का बयान, नेशन प्रेस, 7 दिसंबर 2026)", "₹13,839 per acre for paddy; eligible farmers selling less than 21 quintals also get the full per-acre amount (CMO statement, Nation Press, 7 December 2026)"),
+           ("धान छोड़कर वैकल्पिक खरीफ फसल लेने पर ₹15,000 प्रति एकड़; पहले से ये फसलें लगाने वालों के लिए ₹10,000 प्रति एकड़ की रिपोर्ट है", "₹15,000 per acre for switching from paddy to an alternative kharif crop; ₹10,000 per acre is reported for farmers already growing them"),
+           ("पिछली बार 28 फ़रवरी 2026 को लगभग ₹10,324 करोड़ जारी किए गए थे", "About ₹10,324 crore was released last time, on 28 February 2026")],
+ elig=[("छत्तीसगढ़ के किसान जिनका एकीकृत किसान पोर्टल/AgriStack पर पंजीकरण हो", "Chhattisgarh farmers registered on the integrated farmer portal / AgriStack"), ("डिजिटल फसल सर्वे से सत्यापित रकबा", "Area verified by the digital crop survey"), ("आधार से जुड़ा बैंक खाता", "Aadhaar-linked bank account")],
+ notelig=[("बिना पंजीकरण वाले किसान", "Unregistered farmers"), ("गर्मी (ज़ायद) का धान", "Summer paddy")],
+ steps=[("पंजीकरण और AgriStack ID पक्का करें; जिनकी AgriStack ID पर पंजीकरण पहले से है, उन्हें नया पंजीकरण नहीं चाहिए", "Make sure you have registration and an AgriStack ID; those already registered with an AgriStack ID need no fresh registration"),
+        ("धान बेचने के लिए 'तुंहर टोकन' ऐप या समिति से टोकन लें (रिपोर्टों के अनुसार टोकन 15 जनवरी 2027 तक)", "Take a token through the 'Tunhar Token' app or your society (reports say tokens till 15 January 2027)"),
+        ("धान खरीदी रिपोर्टों के अनुसार 31 जनवरी 2027 तक चलेगी", "Reports say procurement runs till 31 January 2027"),
+        ("आदान सहायता DBT से आती है; 2026-27 की भुगतान तारीख़ अभी घोषित नहीं मिली", "Input aid comes by DBT; we found no payment date for 2026-27 yet")],
+ faq=[(("21 क्विंटल से कम धान बेचा तो कम पैसा मिलेगा?", "Do I get less if I sell under 21 quintals?"), ("दिसंबर 2026 के सरकारी बयान के अनुसार पात्र किसानों को पूरे ₹13,839 प्रति एकड़ मिलते हैं।", "A December 2026 government statement says eligible farmers get the full ₹13,839 per acre.")),
+      (("धान की जगह दूसरी फसल ली तो?", "What if I grew another crop instead of paddy?"), ("वैकल्पिक फसल पर ₹15,000 प्रति एकड़ घोषित है; शर्तें समिति या कृषि कार्यालय से पक्की करें।", "₹15,000 per acre is announced for alternative crops; confirm the conditions with your society or agriculture office.")),
+      (("क्या अलग आवेदन करना है?", "Is a separate application needed?"), ("यह पंजीकरण और धान बिक्री से जुड़ा है; अपनी सहकारी समिति से पूछें।", "It is tied to registration and paddy sale; ask your cooperative society."))],
+ note=("स्रोत जाँचे (14 दिसंबर 2026): IANS/The Hawk (9 जून), ETV भारत (27 अक्टूबर), नेशन प्रेस (7 दिसंबर 2026) और स्थानीय रिपोर्टें। विभाग का आदेश हमने नहीं पढ़ा।",
+       "Sources checked (14 Dec 2026): IANS/The Hawk (9 June), ETV Bharat (27 October), Nation Press (7 December 2026) and local reports. We have not read the department's order."))
+VERIFIED["chhattisgarh-krishak-unnati"] = _D14
+
+# ---- Part B 5: Kerala Sthree Suraksha (under review by new government) ----
+_full("kerala-sthree-suraksha-pension",
+ short=("केरल की ₹1,000 महीने वाली स्त्री सुरक्षा पेंशन अभी रुकी है: सरकार इसकी समीक्षा कर रही है और आगे के भुगतान पर फ़ैसला बाकी है।",
+        "Kerala's ₹1,000-a-month Sthree Suraksha pension is on hold: the government is reviewing it and has not decided on further payments."),
+ facts=[(("मौजूदा स्थिति", "Current status"), ("समीक्षा में; भुगतान रुका (13 अक्टूबर 2026 तक की रिपोर्ट)", "Under review; payments halted (reports up to 13 October 2026)")),
+        (("तय राशि", "Announced amount"), ("₹1,000 प्रति माह", "₹1,000 a month")), (("उम्र", "Age"), ("35 से 60 वर्ष", "35 to 60 years")), (("राशन कार्ड", "Ration card"), ("AAY (पीला) या PHH (गुलाबी)", "AAY (yellow) or PHH (pink)"))],
+ about=("स्त्री सुरक्षा पेंशन पिछली सरकार ने फ़रवरी 2026 में शुरू की थी और फ़रवरी-मार्च की राशि दी गई। आउटलुक मनी (13 अक्टूबर 2026) के अनुसार नई सरकार लाभार्थी चयन की शिकायतों की जाँच कर रही है और समीक्षा पूरी होने पर अंतिम फ़ैसला घोषित करेगी। हमें इसके बाद का कोई फ़ैसला नहीं मिला। योजना को आधिकारिक रूप से बंद घोषित नहीं किया गया है।",
+        "The previous government launched Sthree Suraksha pension in February 2026 and February-March money was paid. Outlook Money (13 October 2026) says the new government is examining complaints about beneficiary selection and will announce a final decision after the review. We found no later decision. The scheme has not been officially declared closed."),
+ benefits=[("योजना में तय लाभ ₹1,000 प्रति माह DBT से है, पर अभी नियमित भुगतान नहीं हो रहा", "The scheme's benefit is ₹1,000 a month by DBT, but regular payment is not happening now"),
+           ("ट्रांसजेंडर महिलाएँ भी योजना के दायरे में रखी गई थीं", "Transgender women were also covered")],
+ steps=[("नया आवेदन करने से पहले अपनी पंचायत/नगरपालिका से पूछें कि आवेदन लिए जा रहे हैं या नहीं", "Before applying, ask your panchayat or municipality whether applications are being taken"),
+        ("पहले से आवेदन किया हो तो आवेदन नंबर और बैंक पासबुक संभालकर रखें", "If you already applied, keep your application number and bank passbook"),
+        ("भुगतान दोबारा शुरू कराने के नाम पर पैसे या OTP माँगने वालों से बचें", "Avoid anyone asking for money or an OTP to 'restart' payment")],
+ faq=[(("क्या स्त्री सुरक्षा पेंशन बंद हो गई?", "Has the Sthree Suraksha pension been stopped?"), ("आधिकारिक रूप से बंद घोषित नहीं हुई, पर समीक्षा में है और भुगतान रुका हुआ बताया गया है।", "It has not been officially closed, but it is under review and payments are reported halted.")),
+      (("अगली किस्त कब आएगी?", "When is the next instalment?"), ("कोई तारीख़ घोषित नहीं हुई।", "No date has been announced."))],
+ note=("स्रोत जाँचे (14 दिसंबर 2026): आउटलुक मनी और एशियानेट (12-13 अक्टूबर 2026), ऑनमनोरमा (29 जून 2026) और पहले की रिपोर्टें। नवंबर-दिसंबर का कोई फ़ैसला हमें नहीं मिला।",
+       "Sources checked (14 Dec 2026): Outlook Money and Asianet (12-13 October 2026), Onmanorama (29 June 2026) and earlier reports. We found no decision from November or December."))
+VERIFIED["kerala-sthree-suraksha-pension"] = _D14
+
+# ---- WB Annapurna: official page age band + 14 Dec credit announcement (khabar) ----
+_s = "westbengal-annapurna-bhandar-yojana"; y = _y(_s); e = _EN[_s]
+y["about"] += " राज्य की आधिकारिक वेबसाइट wb.gov.in के अनुसार 25 से 60 साल की महिला निवासी पात्र हैं (स्थायी सरकारी नौकरी और आयकरदाता को छोड़कर)। PTI (13 दिसंबर 2026) के अनुसार मुख्यमंत्री ने कहा कि 14 दिसंबर से राशि खातों में पहुँचनी शुरू होगी; एक परिवार में अधिकतम दो लाभार्थी।"
+e["about"] += " The state's official wb.gov.in page says female residents aged 25 to 60 are eligible (excluding permanent government employees and income tax payers). PTI (13 December 2026) reports the Chief Minister said money would start reaching accounts from 14 December, with at most two beneficiaries per family."
+
+# MP Ladli Behna: 43rd release reported (Dainik Jagran MPCG + Amar Ujala, 13 Dec 2026)
+_s = "mp-ladli-behna-yojana"; y = _y(_s); e = _EN[_s]
+_swap(y["faq"], "ताज़ा किस्त", ("ताज़ा किस्त कौन-सी है?", "दैनिक जागरण MPCG और अमर उजाला के अनुसार 43वीं किस्त 13 दिसंबर 2026 को सिंगरौली से जारी हुई (₹1,500 प्रति महिला)। अपना खाता जाँच लें।"))
+_swap(e["faq"], "Which is the latest", ("Which is the latest instalment?", "As per Dainik Jagran MPCG and Amar Ujala, the 43rd instalment was released from Singrauli on 13 December 2026 (₹1,500 per woman). Check your account."))
+VERIFIED[_s] = _D14
+
+# Nanda Gaura facts row: income ceiling now read on the department page
+for _d, _lab, _val in ((_y("uttarakhand-nanda-gaura"), "पारिवारिक आय सीमा", "₹72,000 सालाना तक (nandagaura.uk.gov.in)"), (_EN["uttarakhand-nanda-gaura"], "income", "Up to ₹72,000 a year (nandagaura.uk.gov.in)")):
+    _d["facts"] = [((a, _val) if _lab in a.lower() else (a, b)) for a, b in _d["facts"]]

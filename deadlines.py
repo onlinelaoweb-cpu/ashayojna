@@ -2,6 +2,9 @@
 # Upcoming deadlines page (/deadlines.html). Only dates already reported in a verified khabar post. Past dates drop off automatically at build time.
 # Fields: date (ISO), news (khabar slug it comes from), related (yojana slug), hi/en = (title, one-line note). Add new rows from the daily routine.
 DEADLINES = [
+ dict(date="2026-12-31", news="nsp-scholarships-last-date-extended-31-december-2026", related="central-pm-usp-csss-scholarship",
+      hi=("PM-USP कॉलेज स्कॉलरशिप (CSSS)", "NSP की सूची के अनुसार छात्र आवेदन 31 दिसंबर 2026 तक; कॉलेज सत्यापन 15 जनवरी 2027 तक।"),
+      en=("PM-USP college scholarship (CSSS)", "The NSP list shows student applications till 31 December 2026 and institute verification till 15 January 2027.")),
  dict(date="2026-11-30", news="jeevan-pramaan-life-certificate-30-november-2026", related="central-ignoaps-old-age-pension",
       hi=("पेंशनधारकों का जीवन प्रमाण पत्र (Jeevan Pramaan)", "रिपोर्टों के अनुसार केंद्र/राज्य सरकार के पेंशनधारकों को 30 नवंबर 2026 तक जमा करना है, वरना दिसंबर से पेंशन रुक सकती है।"),
       en=("Life certificate (Jeevan Pramaan) for pensioners", "Reports say central and state government pensioners must submit it by 30 November 2026, or pension may pause from December.")),
@@ -53,6 +56,6 @@ DEADLINES += [
 ]
 
 DEADLINES += [
- {'date': '2026-12-22', 'news': 'up-cm-kamal-yojana-forms-14-22-december-2026', 'related': '', 'hi': ('उत्तर प्रदेश: CM कमल योजना के फ़ॉर्म', 'रिपोर्टों के अनुसार महिलाओं के फ़ॉर्म 14 से 22 दिसंबर 2026 के बीच ग्राम सचिवालय, CSC या नगर निकाय केंद्र पर। दिन पहले पक्का करें।'), 'en': ('Uttar Pradesh: CM Kamal Yojana forms', 'Reports say women can submit forms between 14 and 22 December 2026 at the Gram Sachivalaya, CSC or urban body centre. Confirm the days first.')},
+ {'date': '2026-12-22', 'news': 'up-cm-kamal-yojana-forms-14-22-december-2026', 'related': 'up-cm-kamal-yojana', 'hi': ('उत्तर प्रदेश: CM कमल योजना के फ़ॉर्म', 'रिपोर्टों के अनुसार महिलाओं के फ़ॉर्म 14 से 22 दिसंबर 2026 के बीच ग्राम सचिवालय, CSC या नगर निकाय केंद्र पर। दिन पहले पक्का करें।'), 'en': ('Uttar Pradesh: CM Kamal Yojana forms', 'Reports say women can submit forms between 14 and 22 December 2026 at the Gram Sachivalaya, CSC or urban body centre. Confirm the days first.')},
  {'date': '2026-12-31', 'news': 'chhattisgarh-rte-admission-2027-28-apply-31-december-2026', 'related': '', 'hi': ('छत्तीसगढ़: RTE दाख़िला 2027-28', 'निजी स्कूल की RTE सीटों के लिए ऑनलाइन आवेदन की आख़िरी तारीख़ 31 दिसंबर 2026 बताई गई है।'), 'en': ('Chhattisgarh: RTE admission 2027-28', 'The last date to apply online for RTE seats in private schools is reported as 31 December 2026.')},
 ]

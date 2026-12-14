@@ -228,3 +228,17 @@ _b["en"].append(("When is the 43rd Ladli Behna instalment?", "Reports say the 43
 _b = BOOST.setdefault("maharashtra-ladki-bahin-yojana", {"hi": [], "en": []})
 _b["hi"].append(("SC महिलाओं की अक्टूबर की लाडकी बहीण किस्त आई क्या?", "दिसंबर 2026 की रिपोर्टों के अनुसार इसके लिए ₹319.26 करोड़ जारी हुए हैं और ₹1,500 चरणों में भेजे जा रहे हैं। अपने बैंक खाते में जाँचें।"))
 _b["en"].append(("Has the October Ladki Bahin instalment for SC women been paid?", "December 2026 reports say ₹319.26 crore was released for it and ₹1,500 is going out in phases. Check your bank account."))
+
+
+# ---- 14 Dec 2026 ----
+_b = BOOST.setdefault("central-pm-usp-csss-scholarship", {"hi": [], "en": []})
+_b["hi"].append(("CSSS स्कॉलरशिप की रिन्यूअल के लिए क्या चाहिए?", "सालाना परीक्षा में कम से कम 50% अंक और कम से कम 75% हाज़िरी, और हर साल NSP पर दोबारा आवेदन।"))
+_b["en"].append(("What is needed to renew the CSSS scholarship?", "At least 50% marks in the annual exam, at least 75% attendance and a fresh renewal application on NSP each year."))
+_b = BOOST.setdefault("delhi-laxmi-yojana", {"hi": [], "en": []})
+_b["hi"].append(("दिल्ली लक्ष्मी का आवेदन किस वेबसाइट पर होता है?", "पंजीकरण पोर्टल dly.delhi.gov.in बताया गया है, जो 1 अगस्त 2026 को शुरू हुआ।"))
+_b["en"].append(("Which website takes Delhi Laxmi applications?", "The registration portal is reported as dly.delhi.gov.in, launched on 1 August 2026."))
+_b = BOOST["mp-ladli-behna-yojana"]
+_b["hi"] = [x for x in _b["hi"] if "43वीं" not in x[0]]
+_b["en"] = [x for x in _b["en"] if "43rd" not in x[0]]
+_b["hi"].append(("लाड़ली बहना की 43वीं किस्त कब आई?", "रिपोर्टों के अनुसार 13 दिसंबर 2026 को सिंगरौली से जारी हुई। खाते में न दिखे तो पासबुक, आधार-DBT और भुगतान स्थिति जाँचें।"))
+_b["en"].append(("When did the 43rd Ladli Behna instalment come?", "Reports say it was released from Singrauli on 13 December 2026. If it does not show, check your passbook, Aadhaar-DBT status and payment status."))
