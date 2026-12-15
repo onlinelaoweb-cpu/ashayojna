@@ -1695,5 +1695,19 @@
   "id": "YFgxYErvrx4",
   "query": "owner-supplied",
   "out": "img/guide-"
+ },
+ "sim-binding-whatsapp-messaging-apps-1-january-2027": {
+  "name": "Brett Jordan",
+  "link": "https://unsplash.com/photos/o0kPG3RirHs",
+  "id": "o0kPG3RirHs",
+  "query": "owner-supplied",
+  "out": "img/news-"
+ },
+ "west-bengal-annapurna-money-from-14-december-2026": {
+  "name": "Wietse Jongsma",
+  "link": "https://unsplash.com/photos/xe6eBpNDyAE",
+  "id": "xe6eBpNDyAE",
+  "query": "owner-supplied",
+  "out": "img/news-"
  }
 }

@@ -3,6 +3,8 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "sim-binding-whatsapp-messaging-apps-1-january-2027": (0, .30, 1.0),
+ "west-bengal-annapurna-money-from-14-december-2026": (0, .15, 1.0),
  "up-cm-kamal-yojana": (0, .232, 1.0),
  "gujarat-namo-lakshmi-yojana": (0, .14, 1.0),
  "apaar-id-student-guide": (.045, .21, .91),
@@ -49,7 +51,7 @@ CROPS = {
  "pm-surya-ghar-50-lakh-installations": (0, .20, 1.0),
  "pm-surya-ghar-archiving-inactive-applications-30-november-2026": (0, .12, 1.0),
 }
-BLUR = {"up-cm-kamal-yojana": [(.195, .562, .278, .602)], "pm-jay-public-hospital-packages-proposal": [(.30, .735, .40, .775), (.67, .755, .77, .79)]}
+BLUR = {"sim-binding-whatsapp-messaging-apps-1-january-2027": [(.432,.414,.585,.604)], "west-bengal-annapurna-money-from-14-december-2026": [(.135,.52,.185,.585),(.245,.665,.30,.73),(.435,.575,.49,.67)], "up-cm-kamal-yojana": [(.195, .562, .278, .602)], "pm-jay-public-hospital-packages-proposal": [(.30, .735, .40, .775), (.67, .755, .77, .79)]}
 BRIGHT = {"pm-jay-public-hospital-packages-proposal": 1.25}
 # FIT: tall subjects a wide crop would cut off. slug -> (y0, y1) fractions kept; shown whole over a blurred copy.
 FIT = {"central-pm-usp-csss-scholarship": (.17, .68), "rajasthan-kalibai-bheel-scooty-yojana": (.09, .93), "apprenticeship-registration-naps-nats-guide": (.352, .815), "epf-balance-passbook-check-guide": (.24, .73), "rajasthan-scholarship-scooty-last-date-31-december-2026": (.215, .87)}
