@@ -1688,5 +1688,12 @@
   "id": "XcsFNBAeb9k",
   "query": "owner supplied",
   "out": "img/"
+ },
+ "lpg-aadhaar-ekyc-guide": {
+  "name": "Kiryl",
+  "link": "https://unsplash.com/photos/YFgxYErvrx4",
+  "id": "YFgxYErvrx4",
+  "query": "owner-supplied",
+  "out": "img/guide-"
  }
 }
