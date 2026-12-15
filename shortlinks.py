@@ -7,5 +7,6 @@ LINKS = {
     "gaura": "yojana/uttarakhand-nanda-gaura.html",
     "kamal": "yojana/up-cm-kamal-yojana.html",
     "pmusp": "yojana/central-pm-usp-csss-scholarship.html",
+    "lpgekyc": "guides/lpg-aadhaar-ekyc-guide.html",
 }
 CHANNELS = {"w": ("whatsapp", "channel"), "f": ("facebook", "page")}
