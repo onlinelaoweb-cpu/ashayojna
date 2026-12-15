@@ -569,3 +569,9 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Owner: UTM links visible in share posts. Added short share links (shortlinks.py: /w/<code>/ WhatsApp, /f/<code>/ Facebook; noindex redirect adds UTM); today's SHARE_TODAY.md uses them.
 - Owner approved short share links for all future runs; rule added to AGENT.md.
 - 14 Dec owner photos (Unsplash): up-cm-kamal-yojana (Raj Adhikari) and central-pm-usp-csss-scholarship (Dollar Gill) added; faces and machine brand name blurred.
+
+## 2026-12-15 (routine, PARTIAL: API weekly limit)
+- Three of four research subagents (khabar+updates, AICTE Pragati/Saksham pages, 5 Part B refreshes) died with "weekly limit reached, resets 3:30pm IST" before writing anything. Nothing from them was published. NOT done today: Part A, Part B, Part C khabar, Part F updates, Part E FAQ/deadlines, 17 Dec /updates.html trial report.
+- GUIDE (cluster 2 / LPG): lpg-aadhaar-ekyc-guide (PIB 19 Sep 2026, IndianOil Citizen Charter PDF, PMUY e-KYC page, Akashvani Mar 2026, TaxGuru). Not found: back-payment of subsidy, app menu paths; Ujjwala yearly e-KYC hedged. Helplines on page (1800 2333 555, 14438, 1906) came from the subagent's reading; re-confirm.
+- Dupcheck 294 items, 0 duplicates. PROBLEMS 0. LASTMOD 2026-12-15. Mobile 390px no overflow. Short link /w/lpgekyc, /f/lpgekyc. Published main 795d9c4 (hash confirmed).
+- Next run: AICTE Pragati/Saksham (31 Dec), Part B list (telangana-indiramma-indlu, kerala-karunya, central-pm-viksit-bharat-rozgar, central-pre-matric-scholarship-disabilities, sikkim-aama), khabar, updates trial report.
