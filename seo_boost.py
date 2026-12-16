@@ -249,3 +249,8 @@ for _sl, _hi, _en in (
  ("telangana-indiramma-indlu", ("इंदिरम्मा इल्लू के दूसरे चरण में पहली प्राथमिकता किसे है?", "रिपोर्टों के अनुसार झोपड़ी में रहने वालों को, उनमें वे भी जो पहले चरण में आवेदन नहीं कर पाए।"), ("Who gets first priority in the second phase of Indiramma Illu?", "As per reports, hut dwellers, including those who did not apply in the first phase."))):
     _b = BOOST.setdefault(_sl, {"hi": [], "en": []})
     _b["hi"] = list(_b.get("hi", [])) + [_hi]; _b["en"] = list(_b.get("en", [])) + [_en]
+
+# ---- 16 Dec 2026: PM-KISAN 25th instalment question (AajTak 1 Dec 2026; no official date seen) ----
+BOOST["pm-kisan-samman-nidhi"] = BOOST.get("pm-kisan-samman-nidhi", {"hi": [], "en": []})
+BOOST["pm-kisan-samman-nidhi"]["hi"].append(("PM किसान की 25वीं किस्त कब आएगी?", "आजतक (1 दिसंबर 2026) के अनुसार सरकार ने 25वीं किस्त की तारीख़ अभी घोषित नहीं की है। भुगतान-चक्र के आधार पर फ़रवरी 2027 के आसपास की उम्मीद बताई गई है, यह आधिकारिक तारीख़ नहीं है। पीएम-किसान पोर्टल पर हमें कोई आधिकारिक सूचना नहीं मिली। किस्त अटकने से बचने के लिए e-KYC पूरा रखें (पोर्टल पर अनिवार्य बताया गया है) और pmkisan.gov.in पर 'Know Your Status' से स्थिति देखें।"))
+BOOST["pm-kisan-samman-nidhi"]["en"].append(("When will the PM-KISAN 25th instalment come?", "As per AajTak (1 Dec 2026) the government has not announced a date for the 25th instalment. Around February 2027 is expected from the payment cycle; this is not an official date, and we found no official notice on the PM-KISAN portal. To avoid a stuck payment keep e-KYC complete (the portal calls it mandatory) and check 'Know Your Status' on pmkisan.gov.in."))

@@ -587,3 +587,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Carried over: central-pre-matric-scholarship-disabilities, sikkim-aama refresh; telangana insurance (18 Dec) and TN cow-goat (17 Dec) deadlines.
 - 17 Dec run: report /updates.html traffic and ask owner about continuing the trial.
 - 2026-12-16: Ladli Behna scheme page: leftover 'due/scheduled' lines for the 43rd instalment changed to 'released 13 Dec' (Amar Ujala); Maiyan Samman 28th instalment still unconfirmed (News Aroma 5 Dec), no post made.
+- 2026-12-16: PM-KISAN page: FAQ on 25th instalment (no official date; Feb 2027 only an expectation per AajTak 1 Dec).
