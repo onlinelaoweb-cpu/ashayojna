@@ -1730,5 +1730,40 @@
   "id": "wGt35AAXlI8",
   "query": "owner supplied",
   "out": "img/news-"
+ },
+ "name-change-gazette-notification-guide": {
+  "name": "Dimitri Karastelev",
+  "link": "https://unsplash.com/photos/ZH4FUYiaczY",
+  "id": "ZH4FUYiaczY",
+  "query": "owner supplied",
+  "out": "img/guide-"
+ },
+ "ews-certificate-income-asset-guide": {
+  "name": "Dr Gourab Debnath",
+  "link": "https://unsplash.com/photos/HBYRS5S8edg",
+  "id": "HBYRS5S8edg",
+  "query": "owner supplied",
+  "out": "img/guide-"
+ },
+ "fastag-buy-close-wrong-deduction-guide": {
+  "name": "Abhi Gupta",
+  "link": "https://unsplash.com/photos/S4fTszPHiFM",
+  "id": "S4fTszPHiFM",
+  "query": "owner supplied",
+  "out": "img/guide-"
+ },
+ "central-aicte-pragati-scholarship": {
+  "name": "Chidera Faustina Okeke",
+  "link": "https://unsplash.com/photos/mO1eipp0ah8",
+  "id": "mO1eipp0ah8",
+  "query": "owner supplied",
+  "out": "img/"
+ },
+ "central-aicte-saksham-scholarship": {
+  "name": "Gaurav Yadav",
+  "link": "https://unsplash.com/photos/qjil-SYcqlY",
+  "id": "qjil-SYcqlY",
+  "query": "owner supplied",
+  "out": "img/"
  }
 }

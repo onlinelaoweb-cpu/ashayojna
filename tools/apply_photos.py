@@ -3,6 +3,11 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "name-change-gazette-notification-guide": (0.03, 0.17, 0.94),
+ "ews-certificate-income-asset-guide": (0, 0.04, 1.0),
+ "fastag-buy-close-wrong-deduction-guide": (0, 0.3, 1.0),
+ "central-aicte-pragati-scholarship": (0, 0.31, 1.0),
+ "central-aicte-saksham-scholarship": (0, 0.19, 1.0),
  "karnataka-ration-card-ekyc-extended-31-december-2026": (0, .18, 1.0),
  "up-cm-kamal-yojana-portal-online-apply-fake-websites-15-december-2026": (0, .0, 1.0),
  "uttarakhand-baini-bhuli-cabinet-approves-rs-20000-shg-women-15-december-2026": (0, .22, 1.0),
@@ -61,7 +66,7 @@ FIT = {"central-pm-usp-csss-scholarship": (.17, .68), "rajasthan-kalibai-bheel-s
 # POLY: soft blur inside a polygon (fractional points), e.g. a tilted phone screen with app text.
 POLY = {"epf-balance-passbook-check-guide": [(.455, .280), (.756, .312), (.583, .693), (.266, .641)]}
 # OVAL: soft-edged oval blur for faces, fractional boxes (x0,y0,x1,y1).
-OVAL = {"up-cm-kamal-yojana": [(.575, .305, .735, .445)], "central-pm-usp-csss-scholarship": [(.50, .272, .655, .382)], "gujarat-namo-lakshmi-yojana": [(.630, .358, .690, .548)], "rajasthan-kalibai-bheel-scooty-yojana": [(0.35, 0.37, 0.412, 0.42), (0.39, 0.505, 0.43, 0.532)], "apaar-id-student-guide": [(0.16, 0.535, 0.2, 0.612), (0.085, 0.432, 0.12, 0.495), (0.122, 0.37, 0.148, 0.415), (0.306, 0.352, 0.329, 0.39), (0.342, 0.371, 0.364, 0.413), (0.394, 0.413, 0.422, 0.472), (0.499, 0.468, 0.534, 0.537), (0.513, 0.336, 0.535, 0.372), (0.608, 0.346, 0.63, 0.38), (0.725, 0.378, 0.75, 0.425), (0.903, 0.386, 0.939, 0.444)], "apprenticeship-registration-naps-nats-guide": [(0.3, 0.432, 0.408, 0.5), (0.672, 0.416, 0.762, 0.482), (0.528, 0.598, 0.612, 0.664)], "ayushman-bharat-pmjay": [(.465, .515, .568, .640)], "maharashtra-lek-ladki-yojana": [(.345, .368, .405, .488), (.606, .345, .670, .452)], "mudra-loan-apply-steps-guide": [(.325, .366, .380, .450), (.390, .408, .432, .478), (.624, .408, .672, .490)], "udid-card-disability-certificate-online-guide": [(.482, .567, .526, .649)], "rajasthan-scholarship-scooty-last-date-31-december-2026": [(.545, .262, .775, .456)]}
+OVAL = {"central-aicte-pragati-scholarship": [(.485,.335,.665,.515)], "central-aicte-saksham-scholarship": [(.295,.215,.37,.34), (.39,.31,.465,.44)], "up-cm-kamal-yojana": [(.575, .305, .735, .445)], "central-pm-usp-csss-scholarship": [(.50, .272, .655, .382)], "gujarat-namo-lakshmi-yojana": [(.630, .358, .690, .548)], "rajasthan-kalibai-bheel-scooty-yojana": [(0.35, 0.37, 0.412, 0.42), (0.39, 0.505, 0.43, 0.532)], "apaar-id-student-guide": [(0.16, 0.535, 0.2, 0.612), (0.085, 0.432, 0.12, 0.495), (0.122, 0.37, 0.148, 0.415), (0.306, 0.352, 0.329, 0.39), (0.342, 0.371, 0.364, 0.413), (0.394, 0.413, 0.422, 0.472), (0.499, 0.468, 0.534, 0.537), (0.513, 0.336, 0.535, 0.372), (0.608, 0.346, 0.63, 0.38), (0.725, 0.378, 0.75, 0.425), (0.903, 0.386, 0.939, 0.444)], "apprenticeship-registration-naps-nats-guide": [(0.3, 0.432, 0.408, 0.5), (0.672, 0.416, 0.762, 0.482), (0.528, 0.598, 0.612, 0.664)], "ayushman-bharat-pmjay": [(.465, .515, .568, .640)], "maharashtra-lek-ladki-yojana": [(.345, .368, .405, .488), (.606, .345, .670, .452)], "mudra-loan-apply-steps-guide": [(.325, .366, .380, .450), (.390, .408, .432, .478), (.624, .408, .672, .490)], "udid-card-disability-certificate-online-guide": [(.482, .567, .526, .649)], "rajasthan-scholarship-scooty-last-date-31-december-2026": [(.545, .262, .775, .456)]}
 def run():
     import glob
     slugs = [os.path.basename(f)[:-4] for f in sorted(glob.glob("photos/*.jpg"))]
