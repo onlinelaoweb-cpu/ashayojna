@@ -3,6 +3,9 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "karnataka-ration-card-ekyc-extended-31-december-2026": (0, .18, 1.0),
+ "up-cm-kamal-yojana-portal-online-apply-fake-websites-15-december-2026": (0, .0, 1.0),
+ "uttarakhand-baini-bhuli-cabinet-approves-rs-20000-shg-women-15-december-2026": (0, .22, 1.0),
  "sim-binding-whatsapp-messaging-apps-1-january-2027": (0, .30, 1.0),
  "west-bengal-annapurna-money-from-14-december-2026": (0, .15, 1.0),
  "up-cm-kamal-yojana": (0, .232, 1.0),
