@@ -129,3 +129,26 @@ ITEMS += [
   hi=("वायुसेना AFCAT 01/2027: आवेदन 18 दिसंबर तक", "रिपोर्टों के अनुसार 284 पदों के लिए आवेदन की तारीख़ 18 दिसंबर (रात 11:30) तक बढ़ाई गई है; परीक्षा 31 जनवरी 2027 को।", "पात्र स्नातक और अंतिम वर्ष के छात्र आधिकारिक नोटिस पढ़कर ही आवेदन करें। बताई गई फ़ीस ₹550 + GST है; NCC विशेष प्रवेश में फ़ीस नहीं।"),
   en=("Air Force AFCAT 01/2027: apply by 18 December", "Reports say the last date for 284 vacancies has been extended to 18 December (11:30 pm); the exam is on 31 January 2027.", "Eligible graduates and final-year students should read the official notice before applying. The fee is reported as ₹550 plus GST; NCC special entry pays none.")),
 ]
+
+# ---- 16 Dec 2026 ----
+ITEMS += [{'date': '2026-12-15',
+  'cat': 'paisa',
+  'src': [('Business Standard (15 Dec 2026)', 'https://www.business-standard.com/amp/industry/news/delhi-property-circle-rates-to-rise-by-up-to-20-says-cm-rekha-gupta-126121501043_1.html'),
+          ('Oneindia (15 Dec 2026)', 'https://www.oneindia.com/new-delhi/delhi-circle-rates-hiked-agricultural-land-rates-jump-from-rs-53-lakh-to-rs-2-crore-per-acre-8289967.html')],
+  'hi': ('दिल्ली: प्रॉपर्टी का सर्किल रेट बढ़ाने को कैबिनेट की मंज़ूरी',
+         'रिपोर्टों के अनुसार A से G श्रेणी की कॉलोनियों में सर्किल रेट 20% बढ़ेगा, H श्रेणी में 10% बढ़ने की बात है; खेती की ज़मीन का रेट ₹53 लाख से ₹2 करोड़ प्रति एकड़ होगा। लागू होने की तारीख़ '
+         'रिपोर्टों में नहीं है।',
+         'सर्किल रेट पर स्टांप ड्यूटी का न्यूनतम मूल्य तय होता है, इसलिए रजिस्ट्री महँगी हो सकती है। सौदा चल रहा हो तो अधिसूचना और लागू होने की तारीख़ रजिस्ट्रार कार्यालय से पक्की करें।'),
+  'en': ('Delhi: cabinet approves higher property circle rates',
+         'Reports say circle rates rise 20% in category A to G colonies, with 10% reported for category H, and agricultural land goes from ₹53 lakh to ₹2 crore per acre. No effective date is given.',
+         'Circle rates set the minimum value for stamp duty, so registration may cost more. If a deal is under way, confirm the notification and effective date with the sub-registrar office.')},
+ {'date': '2026-12-12',
+  'cat': 'paisa',
+  'src': [('Angel One – PM-VBRY 777-day lock-in (Dec 2026)', 'https://www.angelone.in/news/personal-finance/epfo-implements-777-day-lock-in-on-2nd-employment-incentive-of-pm-vbry'),
+          ('CalcGuru – PM-VBRY second instalment (Dec 2026)', 'https://calcguru.in/tax-updates/pm-vbry-second-instalment-777-day-lock-in-epf/')],
+  'hi': ('पहली नौकरी वाली PM-VBRY: दूसरी किस्त 777 दिन EPF खाते में रहेगी',
+         'रिपोर्टों के अनुसार प्रधानमंत्री विकसित भारत रोज़गार योजना में पहली बार नौकरी करने वाले कर्मचारी की दूसरी प्रोत्साहन किस्त 777 दिन तक EPF खाते में ब्याज के साथ लॉक रहेगी।',
+         'दूसरी किस्त तुरंत हाथ में मिलने की योजना न बनाएँ। अपना UAN और बैंक ब्योरा सही रखें; मूल EPFO सर्कुलर हमने नहीं पढ़ा।'),
+  'en': ('PM-VBRY first job incentive: second instalment locked for 777 days',
+         'Reports say the second incentive instalment for first-time employees under PM Viksit Bharat Rozgar Yojana stays locked in the EPF account, earning interest, for 777 days.',
+         'Do not count on getting the second instalment in hand at once. Keep your UAN and bank details correct; we have not read the EPFO circular itself.')}]

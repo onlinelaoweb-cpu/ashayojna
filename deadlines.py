@@ -59,3 +59,14 @@ DEADLINES += [
  {'date': '2026-12-22', 'news': 'up-cm-kamal-yojana-forms-14-22-december-2026', 'related': 'up-cm-kamal-yojana', 'hi': ('उत्तर प्रदेश: CM कमल योजना के फ़ॉर्म', 'रिपोर्टों के अनुसार महिलाओं के फ़ॉर्म 14 से 22 दिसंबर 2026 के बीच ग्राम सचिवालय, CSC या नगर निकाय केंद्र पर। दिन पहले पक्का करें।'), 'en': ('Uttar Pradesh: CM Kamal Yojana forms', 'Reports say women can submit forms between 14 and 22 December 2026 at the Gram Sachivalaya, CSC or urban body centre. Confirm the days first.')},
  {'date': '2026-12-31', 'news': 'chhattisgarh-rte-admission-2027-28-apply-31-december-2026', 'related': '', 'hi': ('छत्तीसगढ़: RTE दाख़िला 2027-28', 'निजी स्कूल की RTE सीटों के लिए ऑनलाइन आवेदन की आख़िरी तारीख़ 31 दिसंबर 2026 बताई गई है।'), 'en': ('Chhattisgarh: RTE admission 2027-28', 'The last date to apply online for RTE seats in private schools is reported as 31 December 2026.')},
 ]
+
+DEADLINES += [{'date': '2026-12-31',
+  'news': 'karnataka-ration-card-ekyc-extended-31-december-2026',
+  'related': '',
+  'hi': ('कर्नाटक: राशन कार्ड e-KYC', 'रिपोर्टों के अनुसार आख़िरी विस्तार; राशन दुकान या Anna Seva ऐप से कराएँ।'),
+  'en': ('Karnataka: ration card e-KYC', 'Reported as the final extension; do it at the ration shop or on the Anna Seva app.')},
+ {'date': '2026-12-31',
+  'news': 'nsp-scholarships-last-date-extended-31-december-2026',
+  'related': 'central-aicte-pragati-scholarship',
+  'hi': ('AICTE प्रगति और सक्षम स्कॉलरशिप', 'NSP पर छात्र आवेदन 31 दिसंबर 2026 तक; कॉलेज सत्यापन 15 जनवरी 2027 तक।'),
+  'en': ('AICTE Pragati and Saksham scholarships', 'Student applications on NSP till 31 December 2026; institute verification till 15 January 2027.')}]

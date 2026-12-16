@@ -778,8 +778,8 @@ _g['hi'].update(title='राशन कार्ड e-KYC मोबाइल स
  tips=['महाराष्ट्र के पेज के अनुसार वहाँ के ऐप वाले तरीके से सिर्फ़ महाराष्ट्र के लाभार्थी e-KYC करते हैं; राज्य से बाहर रहने वालों के लिए IMPDS KYC विकल्प बताया गया है। अपने राज्य का नियम पूछें।',
        'संसद में दिए जवाब (अगस्त 2026) के अनुसार राज्यों को सलाह है कि आधार/बायोमेट्रिक फेल होने से किसी पात्र परिवार का राशन न रोका जाए। यह e-KYC से छूट नहीं है।',
        'हमें पूरे देश के लिए e-KYC की कोई एक आख़िरी तारीख़ नहीं मिली; तारीख़ें राज्य तय करते हैं।',
-       'कर्नाटक: 5 दिसंबर 2026 की रिपोर्टों के अनुसार राशन कार्ड e-KYC की तारीख़ 15 दिसंबर 2026 तक बढ़ाई गई है।',
-       'e-KYC के लिए किसी को OTP न बताएँ और पैसे न दें। स्रोत जाँचे: 10 दिसंबर 2026।'])
+       'कर्नाटक: 14-15 दिसंबर 2026 की रिपोर्टों के अनुसार राशन कार्ड e-KYC की तारीख़ 15 से बढ़ाकर 31 दिसंबर 2026 की गई है, और खाद्य विभाग ने कहा है कि इसके बाद और विस्तार नहीं होगा।',
+       'e-KYC के लिए किसी को OTP न बताएँ और पैसे न दें। स्रोत जाँचे: 16 दिसंबर 2026।'])
 _g['en'].update(title='Ration card e-KYC on mobile: steps, status check and adding a name',
  desc='Face-based ration card e-KYC with the Mera eKYC app, how to check status, and papers to add a child or daughter-in-law.',
  intro="Ration card e-KYC can be done by fingerprint on the ration shop's ePoS machine, or in many places by face scan on a phone. Ration cards are run by the state food department, so options and add-name papers differ by state.",
@@ -794,8 +794,8 @@ _g['en'].update(title='Ration card e-KYC on mobile: steps, status check and addi
  tips=['The Maharashtra page says its app route is only for Maharashtra beneficiaries, and points those living outside the state to an IMPDS KYC option. Ask what your state does.',
        "A reply in Parliament (August 2026) says states were advised that no genuine household be denied ration because Aadhaar or biometric authentication fails. That is not an exemption from e-KYC.",
        'We found no single national last date for e-KYC; states set their own dates.',
-       'Karnataka: reports of 5 December 2026 say the ration card e-KYC date has been extended to 15 December 2026.',
-       'Never share an OTP or pay anyone for e-KYC. Sources checked: 10 December 2026.'])
+       'Karnataka: reports of 14-15 December 2026 say the ration card e-KYC date has moved from 15 to 31 December 2026, and the food department has said there will be no further extension.',
+       'Never share an OTP or pay anyone for e-KYC. Sources checked: 16 December 2026.'])
 
 GUIDES += [dict(slug="epf-balance-passbook-check-guide", icon="📒", rel=["central-pm-viksit-bharat-rozgar-yojana","ppf-public-provident-fund","atal-pension-yojana"],
  src=[("PIB – EPFO services on WhatsApp (1 Nov 2026)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2331157&reg=48&lang=2"), ("PIB – Passbook Lite (18 Sep 2025)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168059&reg=48&lang=2"), ("PIB – missed call and SMS service (12 Mar 2018)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1523909&reg=48&lang=2"), ("EPFO – FAQ", "https://www.epfindia.gov.in/site_en/FAQ.php"), ("EPFO – Help", "https://www.epfindia.gov.in/site_en/Help.php"), ("EPFiGMS – grievance portal", "https://epfigms.gov.in/")],
@@ -982,3 +982,74 @@ GUIDES += [{'en': {'desc': 'Who needs biometric Aadhaar authentication for a gas
           ('PMUY – Self (face-based) Aadhaar e-KYC', 'https://www.pmuy.gov.in/e-kyc.html'),
           ('Akashvani News – MoPNG clarification (March 2026)', 'https://www.newsonair.gov.in/govt-clarifies-lpg-biometric-aadhaar-authentication-required-only-for-unauthenticated-customers'),
           ('TaxGuru – BAA for subsidised LPG refills', 'https://taxguru.in/corporate-law/biometric-aadhaar-authentication-mandatory-subsidised-lpg-refills-1-october-2026.html')]}]
+
+# ---- 16 Dec 2026 re-check (ration / Nanda Gaura): Karnataka date, add-name detail ----
+_g = next(g for g in GUIDES if g['slug'] == 'ration-card-ekyc-name-add')
+_g['src'] = [x for x in _g['src'] if 'vishwavani' not in x[1]] + [
+    ('ETV Bharat Kannada – Karnataka e-KYC till 31 December (14 Dec 2026)', 'https://www.etvbharat.com/kn/state/extension-of-deadline-for-ration-card-e-kyc-kas26121405562'),
+    ('Oneindia Kannada – deadline and Anna Seve app steps (15 Dec 2026)', 'https://kannada.oneindia.com/news/karnataka/ration-card-e-kyc-deadline-extended-to-december-31-in-karnataka-state-complete-it-using-your-mobile-477713.html'),
+    ('Uttarakhand food department – modification in ration card', 'https://fcs.uk.gov.in/modification-in-ration-card/')]
+_g['hi']['steps'] += [
+    "कर्नाटक में: 'Anna Seve' (अन्ना सेवा) और AadhaarFaceRD ऐप डालें, राशन कार्ड व आधार की जानकारी भरें, आधार से जुड़े मोबाइल का OTP डालें और चेहरा स्कैन करें; या राशन दुकान पर कराएँ। परिवार के हर सदस्य की e-KYC अलग से होती है (रिपोर्टों के अनुसार हर पाँच साल में)।",
+    "नाम जोड़ने का एक सरकारी उदाहरण (उत्तराखंड): शहर में ज़िला पूर्ति कार्यालय (DSO) के क्लर्क को और गाँव में GPO को फ़ॉर्म व जन्म प्रमाण पत्र दें, ₹5 शुल्क है, पावती लें; जाँच (ज़रूरत पर घर आकर) और मंज़ूरी के बाद पावती दिखाकर कार्ड लें। दूसरे राज्यों में अधिकारी, शुल्क और तरीका अलग हो सकता है।"]
+_g['en']['steps'] += [
+    "In Karnataka: install the 'Anna Seve' and AadhaarFaceRD apps, enter the ration card and Aadhaar details, enter the OTP sent to the Aadhaar-linked mobile and scan the face; or do it at the ration shop. Every family member needs their own e-KYC (every five years, as per reports).",
+    "An official example for adding a name (Uttarakhand): give the form and birth certificate to the clerk at the District Supply Office (DSO) in towns or to the GPO in villages, pay the ₹5 fee and take a receipt; after checking (with a home visit if needed) and approval, show the receipt to collect the card. The officer, fee and method can differ in other states."]
+
+# ---- 16 Dec 2026 ----
+GUIDES += [{'slug': 'fastag-buy-close-wrong-deduction-guide',
+  'icon': '🚗',
+  'rel': [],
+  'src': [('NPCI – NETC FASTag FAQs', 'https://www.npci.org.in/what-we-do/netc-fastag/faqs'),
+          ('NHAI – FASTag FAQ (PDF)', 'https://nhai.gov.in/nhai/sites/default/files/mix_file/FAQ-FASTag.pdf'),
+          ('PIB – FASTag Annual Pass fee for 2026-27 (15 Mar 2026)', 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240305&lang=1&reg=3'),
+          ('PIB – KYV ended for new car FASTags (1 Jan 2026)', 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210506&reg=3&lang=1'),
+          ('PIB – Digital-only toll collection (11 Apr 2026)', 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2251161&reg=3&lang=2'),
+          ('PIB – Cash and UPI toll rates for vehicles without FASTag', 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2174761&reg=48&lang=2'),
+          ('PIB – Unpaid toll and e-notice rules', 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242020&reg=48&lang=2')],
+  'hi': {'title': 'FASTag कैसे लें, बंद करें और गलत कटौती की शिकायत करें',
+         'desc': 'FASTag खरीदने, ब्लैकलिस्ट होने, गलत टोल कटने, गाड़ी बेचने पर बंद कराने और ₹3,075 के वार्षिक पास की आसान जानकारी।',
+         'intro': 'FASTag गाड़ी के आगे के शीशे पर लगने वाला टैग है जिससे टोल अपने-आप कटता है। इसे बैंक जारी करते हैं, इसलिए रिचार्ज, बंद करने और पैसे की शिकायत के लिए पहले आपका जारीकर्ता बैंक '
+                  'ज़िम्मेदार है। 10 अप्रैल 2026 से राष्ट्रीय राजमार्ग के टोल पर भुगतान FASTag या UPI से लिया जाता है (उस समय चुनाव आचार संहिता के कारण तमिलनाडु, केरल, असम, पश्चिम बंगाल और पुडुचेरी '
+                  'को अलग रखा गया था)।',
+         'steps': ['लेने के लिए जारीकर्ता बैंक, टोल प्लाज़ा के बिक्री काउंटर या बैंक/NHAI की वेबसाइट से आवेदन करें। RC और KYC दस्तावेज़ दें। फ़ीस और डिपॉज़िट बैंक के हिसाब से अलग हो सकते हैं, पहले '
+                   'पूछ लें।',
+                   'टैग को अंदर से आगे के शीशे पर चिपकाएँ और उसी गाड़ी में इस्तेमाल करें। एक गाड़ी पर एक ही चालू FASTag रहता है; दूसरा लेने पर पुराना बंद हो जाता है।',
+                   'बैलेंस कम होने का SMS आए तो तुरंत रिचार्ज करें। टैग ब्लैकलिस्ट दिखे तो बैंक से कारण पूछें; आम वजहें हैं कम बैलेंस, गाड़ी की श्रेणी का न मिलना या टैग शीशे पर न लगा होना।',
+                   'गलत या दो बार टोल कटे तो वाहन नंबर, प्लाज़ा का नाम, तारीख़ और SMS लेकर जारीकर्ता बैंक में शिकायत करें। NHAI FAQ के अनुसार बैंक की चार्जबैक प्रक्रिया में लगभग 20-30 कार्यदिवस लग '
+                   'सकते हैं।',
+                   'प्लाज़ा पर टैग न पढ़े या ज़बरदस्ती दूसरा भुगतान माँगा जाए तो राष्ट्रीय राजमार्ग हेल्पलाइन 1033 पर शिकायत दर्ज करें।',
+                   'गाड़ी बेचें तो बैंक से FASTag खाता/वॉलेट बंद कराएँ और बचा पैसा वापस लें; नया मालिक अपना टैग लेगा। टैग खो जाए या टूटे तो बैंक को बताकर ब्लॉक कराएँ और नया टैग लें।',
+                   'वार्षिक पास चाहिए तो राजमार्गयात्रा ऐप या NHAI वेबसाइट से लें। 2026-27 के लिए शुल्क ₹3,075 है; यह एक साल या 200 बार प्लाज़ा पार करने तक (जो पहले हो) चलता है और सिर्फ़ निजी '
+                   'कार/जीप/वैन के लिए है।'],
+         'docs': ['वाहन का RC', 'पहचान और पते का KYC दस्तावेज़ (बैंक के अनुसार)', 'पासपोर्ट फ़ोटो (जहाँ बैंक माँगे)', 'OTP के लिए मोबाइल नंबर'],
+         'tips': ['वार्षिक पास NHAI के राजमार्ग और एक्सप्रेसवे के तय प्लाज़ा पर चलता है; राज्य के राजमार्ग और पार्किंग पर सामान्य शुल्क लगता है। यह लेना ज़रूरी नहीं है।',
+                  'बिना चालू FASTag के नकद देने पर दोगुना और UPI से देने पर सवा गुना (1.25 गुना) शुल्क का नियम 15 नवंबर 2025 से घोषित हुआ था।',
+                  'PIB के अनुसार 1 फ़रवरी 2026 के बाद जारी कार/जीप/वैन FASTag पर KYV ज़रूरी नहीं; पुराने टैग पर यह शिकायत होने पर ही माँगा जाता है। KYV के नाम पर आए लिंक या कॉल से सावधान रहें।',
+                  'PIB के अनुसार गाड़ी का गुज़रना इलेक्ट्रॉनिक सिस्टम में दर्ज हो पर टोल न कटे तो ई-नोटिस आ सकता है: 72 घंटे में भरने पर मूल शुल्क, बाद में दोगुना। आपत्ति भी 72 घंटे के भीतर पोर्टल '
+                  'पर दें।',
+                  'OTP, UPI PIN या कार्ड विवरण किसी को न बताएँ।']},
+  'en': {'title': 'FASTag: how to get it, close it and dispute a wrong toll',
+         'desc': 'Buying a FASTag, blacklisting, wrong toll deductions, closing it when you sell the vehicle, and the ₹3,075 Annual Pass.',
+         'intro': 'FASTag is a tag on the front windscreen that pays tolls automatically. Banks issue it, so your issuer bank is the first stop for recharge, closure and money complaints. Since 10 '
+                  'April 2026 National Highway toll plazas collect payment by FASTag or UPI (at that time Tamil Nadu, Kerala, Assam, West Bengal and Puducherry were left out because of the election '
+                  'code of conduct).',
+         'steps': ['To get one, apply through an issuer bank, a sales counter at a toll plaza, or the bank or NHAI website, with your RC and KYC papers. Fees and deposit can differ by bank, so ask '
+                   'first.',
+                   'Fix the tag inside the front windscreen and use it only on that vehicle. A vehicle has one active FASTag; if you take another, the old one is closed.',
+                   'Recharge as soon as you get a low-balance SMS. If the tag shows as blacklisted, ask the bank why; common reasons are low balance, a vehicle class mismatch or the tag not being '
+                   'fixed on the windscreen.',
+                   "For a wrong or double deduction, complain to the issuer bank with the vehicle number, plaza name, date and SMS. The NHAI FAQ says the bank's chargeback process can take about "
+                   '20-30 working days.',
+                   'If a plaza cannot read the tag or forces another payment, register a complaint on the National Highway helpline 1033.',
+                   'When you sell the vehicle, have the bank close the FASTag account or wallet and return the balance; the new owner takes a new tag. If the tag is lost or damaged, get the bank to '
+                   'block it and issue a new one.',
+                   'For the Annual Pass, use the Rajmargyatra app or NHAI website. The 2026-27 fee is ₹3,075; it lasts one year or 200 plaza crossings, whichever comes first, and is only for private '
+                   'cars, jeeps and vans.'],
+         'docs': ['Vehicle registration certificate (RC)', 'Identity and address KYC papers (as the bank asks)', 'Passport photo (where the bank asks)', 'Mobile number for OTP'],
+         'tips': ['The Annual Pass works at specified National Highway and Expressway plazas; state highways and parking charge the normal fee. It is optional.',
+                  'A rule announced from 15 November 2025 charges vehicles without a working FASTag twice the toll in cash and 1.25 times by UPI.',
+                  'Per PIB, car, jeep and van FASTags issued from 1 February 2026 need no KYV; older tags are asked for it only after a complaint. Beware of links or calls in the name of KYV.',
+                  'Per PIB, a toll recorded electronically but not paid can bring an e-notice: the normal fee if paid within 72 hours, double after that. File any objection on the portal within 72 '
+                  'hours too.',
+                  'Never share an OTP, UPI PIN or card details.']}}]

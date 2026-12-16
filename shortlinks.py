@@ -10,3 +10,5 @@ LINKS = {
     "lpgekyc": "guides/lpg-aadhaar-ekyc-guide.html",
 }
 CHANNELS = {"w": ("whatsapp", "channel"), "f": ("facebook", "page")}
+
+LINKS.update({"kamalportal": "khabar/up-cm-kamal-yojana-portal-online-apply-fake-websites-15-december-2026.html", "pragati": "yojana/central-aicte-pragati-scholarship.html", "fastag": "guides/fastag-buy-close-wrong-deduction-guide.html"})

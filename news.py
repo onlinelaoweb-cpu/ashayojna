@@ -412,8 +412,8 @@ dict(slug="rajasthan-rabi-crop-insurance-31-december-2026", date="2026-12-08", i
    "Not confirmed: we have not read the department's own release, and the two December reports appear to rest on the same information. They do not give crop lists for every district or an online enrolment portal. Do not assume that the 15 December dates of some other states apply to Rajasthan."])),
 ]
 _k = next(n for n in NEWS if n["slug"] == "karnataka-ration-card-ekyc-deadline-30-november")
-_k["hi"]["body"].insert(0, "ताज़ा अपडेट (8 दिसंबर 2026): रिपोर्टों के अनुसार e-KYC की तारीख़ अब 15 दिसंबर 2026 तक बढ़ा दी गई है। पूरी जानकारी हमारी नई ख़बर में है; नीचे का हिस्सा पुरानी 30 नवंबर वाली स्थिति है।")
-_k["en"]["body"].insert(0, "Latest update (8 December 2026): reports say the e-KYC date has now been extended to 15 December 2026. See our new post for details; the text below describes the earlier 30 November position.")
+_k["hi"]["body"].insert(0, "ताज़ा अपडेट (16 दिसंबर 2026): 14-15 दिसंबर की रिपोर्टों के अनुसार e-KYC की तारीख़ अब 31 दिसंबर 2026 है। पूरी जानकारी हमारी अगली ख़बर में है; नीचे का हिस्सा पुरानी 30 नवंबर वाली स्थिति है।")
+_k["en"]["body"].insert(0, "Latest update (16 December 2026): reports of 14-15 December say the e-KYC date is now 31 December 2026. See our later post for details; the text below describes the earlier 30 November position.")
 
 # 8 Dec: extra verified paragraphs
 _k8 = next(n for n in NEWS if n["slug"] == "karnataka-ration-card-ekyc-extended-15-december-2026")
@@ -690,3 +690,164 @@ _w["en"]["body"][-1:-1] = [
  "Background: according to the reports recorded on our scheme page, Annapurna Yojana began on 1 June 2026, the first instalment was paid on 3 June and it replaced the earlier Lakshmir Bhandar scheme. Most earlier beneficiaries were reported to have been moved across automatically.",
  "Before chasing a missing payment, make sure of three things: the bank account is in your own name and active, it is linked to Aadhaar and enabled for DBT, and the spelling of your name matches in Aadhaar and bank records. If the account has been unused for long, complete KYC at the bank.",
  "If you have not applied yet and you meet the age and other conditions, ask at the BDO or SDO office whether forms are still being taken in your area. Take a receipt or reference number when you submit; you will need it to ask about your status."]
+
+# ---- 16 Dec 2026 re-check (ration / Nanda Gaura) ----
+_k = next(n for n in NEWS if n["slug"] == "karnataka-ration-card-ekyc-extended-15-december-2026")
+_k["hi"]["body"].insert(0, "16 दिसंबर अपडेट: तारीख़ अब 31 दिसंबर 2026 कर दी गई है, पूरी जानकारी हमारी नई ख़बर में है। नीचे का हिस्सा पुरानी 15 दिसंबर वाली स्थिति है।")
+_k["en"]["body"].insert(0, "Update, 16 December: the date is now 31 December 2026; see our new post. The text below describes the earlier 15 December position.")
+
+_n = next(n for n in NEWS if n["slug"] == "uttarakhand-nanda-gaura-applications-extended-15-december-2026")
+_n["hi"]["title"] = "उत्तराखंड नंदा गौरा योजना: 15 दिसंबर की आवेदन तारीख़ निकल चुकी"
+_n["en"]["title"] = "Uttarakhand Nanda Gaura Yojana: the 15 December application date has passed"
+_n["hi"]["summary"] = "2026-27 की बढ़ाई गई तारीख़ 15 दिसंबर 2026 निकल चुकी है; 16 दिसंबर तक नई बढ़ोतरी की ख़बर नहीं मिली।"
+_n["en"]["summary"] = "The extended 2026-27 date of 15 December 2026 has passed; up to 16 December we found no report of a new extension."
+_n["hi"]["body"].insert(0, "16 दिसंबर अपडेट: 15 दिसंबर 2026 की तारीख़ निकल चुकी है और हमें नई बढ़ोतरी की ख़बर नहीं मिली। नीचे का हिस्सा तारीख़ निकलने से पहले लिखा गया था।")
+_n["en"]["body"].insert(0, "Update, 16 December: the 15 December 2026 date has passed and we found no report of a new extension. The text below was written before the date passed.")
+
+# ---- 16 Dec 2026 ----
+NEWS += [{'slug': 'karnataka-ration-card-ekyc-extended-31-december-2026',
+  'date': '2026-12-16',
+  'icon': '🍚',
+  'related': '',
+  'relguide': 'ration-card-ekyc-name-add',
+  'src': [('ETV Bharat Kannada – e-KYC deadline extended (14 Dec 2026)', 'https://www.etvbharat.com/kn/state/extension-of-deadline-for-ration-card-e-kyc-kas26121405562'),
+          ('Samyukta Karnataka – e-KYC extended again (15 Dec 2026)', 'https://samyuktakarnataka.in/news/good-news-for-ration-card-holders-state-government-extends-e-kyc-deadline-again/'),
+          ('Oneindia Kannada – deadline now 31 December (15 Dec 2026)',
+           'https://kannada.oneindia.com/news/karnataka/ration-card-e-kyc-deadline-extended-to-december-31-in-karnataka-state-complete-it-using-your-mobile-477713.html')],
+  'hi': {'title': 'कर्नाटक राशन कार्ड e-KYC अब 31 दिसंबर 2026 तक, इसे आख़िरी मौक़ा बताया गया',
+         'summary': '15 दिसंबर की तारीख़ निकलने से पहले कर्नाटक के खाद्य विभाग ने e-KYC की आख़िरी तारीख़ 31 दिसंबर 2026 कर दी है। रिपोर्टों के अनुसार आगे और समय नहीं मिलेगा।',
+         'body': ['कर्नाटक के राशन कार्ड धारकों के लिए e-KYC की तारीख़ एक बार फिर बढ़ी है। ETV भारत कन्नड़ (14 दिसंबर), संयुक्त कर्नाटक और वनइंडिया कन्नड़ (15 दिसंबर) की रिपोर्टों के अनुसार खाद्य '
+                  'एवं नागरिक आपूर्ति विभाग ने 15 दिसंबर की आख़िरी तारीख़ को बढ़ाकर 31 दिसंबर 2026 कर दिया है।',
+                  'इस बार विभाग की चेतावनी साफ़ है: रिपोर्टों के अनुसार यह आख़िरी विस्तार है और इसके बाद तारीख़ नहीं बढ़ाई जाएगी। ETV भारत के मुताबिक़ खाद्य मंत्री रिज़वान अरशद ने बाक़ी लाभार्थियों '
+                  'से इस आख़िरी मौक़े का इस्तेमाल करने को कहा है।',
+                  'कितने लोग बाक़ी हैं: रिपोर्टों के अनुसार क़रीब 2.33 करोड़ लाभार्थियों की e-KYC हो चुकी है और लगभग 33.67 लाख की बाक़ी है। यानी अगर आपके घर में किसी एक सदस्य का भी सत्यापन अटका है, '
+                  'तो आप अकेले नहीं हैं, पर आख़िरी दिनों में भीड़ बढ़ सकती है।',
+                  'दुकान पर कैसे कराएँ: अपना आधार लेकर नज़दीकी उचित मूल्य (राशन) दुकान पर जाएँ और मशीन पर बायोमेट्रिक सत्यापन कराएँ। संयुक्त कर्नाटक ने ग्राम वन (Grama One) केंद्र का विकल्प भी बताया '
+                  'है।',
+                  'घर से कैसे कराएँ: वनइंडिया के अनुसार Google Play Store से "Anna Seva" और "AadhaarFaceRD" दोनों ऐप डालें, राशन कार्ड व आधार नंबर भरें, आधार से जुड़े मोबाइल पर आया OTP दर्ज करें और '
+                  'कैमरे से चेहरा सत्यापन पूरा करें। ऐप का नाम और प्रकाशक देखकर ही इंस्टॉल करें।',
+                  'शुल्क और शिकायत: वनइंडिया के अनुसार e-KYC मुफ़्त है। कोई पैसे माँगे तो 1967 या 1800 425 9339 पर शिकायत की जा सकती है। किसी फ़ोन कॉल, SMS लिंक या अनजान व्यक्ति को OTP न बताएँ।',
+                  'समय पर न कराने पर: संयुक्त कर्नाटक के अनुसार कार्ड रद्द होने का जोखिम है और अन्न भाग्य के राशन व लाभ के लिए परिवार के सभी सदस्यों की e-KYC ज़रूरी है। ETV भारत के अनुसार विभाग '
+                  'नियमों के तहत आगे की कार्रवाई करेगा, पर उसने कार्रवाई का ब्योरा नहीं दिया।',
+                  'आपके लिए इसका क्या मतलब है: अगर आपका कार्ड कर्नाटक का है, तो आज ही घर के हर सदस्य की स्थिति राशन दुकान पर पूछें। जिनकी बाक़ी है, उनका आधार और आधार से जुड़ा मोबाइल साथ रखें। 31 '
+                  'दिसंबर का इंतज़ार न करें, क्योंकि सर्वर या उँगलियों के निशान की दिक्कत होने पर दोबारा जाना पड़ सकता है। जिनकी e-KYC पहले ही पूरी हो चुकी है, उनसे दोबारा कुछ करने की बात रिपोर्टों '
+                  'में नहीं है।',
+                  'जो हमें पक्का नहीं मिला: विभाग का लिखित आदेश या सर्कुलर हमने नहीं पढ़ा। 31 दिसंबर के बाद कार्ड पर ठीक किस तारीख़ से क्या असर होगा, यह भी तय रूप में सामने नहीं आया। यह तारीख़ '
+                  'सिर्फ़ कर्नाटक के लिए है; दूसरे राज्यों के नियम अलग हैं।']},
+  'en': {'title': 'Karnataka ration card e-KYC extended to 31 December 2026, called the last chance',
+         'summary': "Karnataka's Food Department has moved the e-KYC last date from 15 December to 31 December 2026. Reports say there will be no further extension.",
+         'body': ['Ration card holders in Karnataka have been given more time for e-KYC once again. According to ETV Bharat Kannada (14 December) and Samyukta Karnataka and Oneindia Kannada (both 15 '
+                  'December), the Food and Civil Supplies Department has moved the last date from 15 December to 31 December 2026.',
+                  'This time the warning is plain. The reports say this is the final extension and the date will not be pushed again. ETV Bharat reports that Food Minister Rizwan Arshad has urged '
+                  'everyone still pending to use this last chance.',
+                  'How many are pending: the reports say about 2.33 crore beneficiaries have completed e-KYC and roughly 33.67 lakh have not. If even one member of your family is still unverified, '
+                  'you are far from alone, but queues could grow in the final days.',
+                  'At the ration shop: take your Aadhaar to the nearest fair price shop and complete biometric verification on the machine there. Samyukta Karnataka also mentions Grama One centres '
+                  'as an option.',
+                  'From home: Oneindia says to install both "Anna Seva" and "AadhaarFaceRD" from the Google Play Store, enter your ration card and Aadhaar numbers, type the OTP sent to the '
+                  'Aadhaar-linked mobile and finish face authentication with the camera. Check the app name and publisher before installing.',
+                  'Fee and complaints: Oneindia reports that e-KYC is free. If someone asks for money, you can complain on 1967 or 1800 425 9339. Never read out an OTP to a phone caller, a stranger '
+                  'or anyone sending links by SMS.',
+                  'If you miss the date: Samyukta Karnataka says there is a risk of the card being cancelled, and that e-KYC of all family members is required for continued ration and benefits under '
+                  'Anna Bhagya. ETV Bharat says the department will act as per the rules, without spelling out the action.',
+                  'What it means for you: if your card is from Karnataka, ask at the ration shop today about the status of every member. For those pending, carry their Aadhaar and the Aadhaar-linked '
+                  'mobile. Do not wait for 31 December, because a slow server or a fingerprint that does not read may mean a second visit. The reports do not ask those who have already completed '
+                  'e-KYC to do anything again.',
+                  "What we did not confirm: we have not read the department's written order or circular. It is also not settled what exactly happens to a card, and from which date, after 31 "
+                  'December. This deadline applies only to Karnataka; other states have their own rules.']}},
+ {'slug': 'up-cm-kamal-yojana-portal-online-apply-fake-websites-15-december-2026',
+  'date': '2026-12-16',
+  'icon': '👩',
+  'related': 'up-cm-kamal-yojana',
+  'relguide': 'aadhaar-bank-dbt-seeding',
+  'src': [('अमर उजाला – पोर्टल लॉन्च और आवेदन (14 Dec 2026)',
+           'https://www.amarujala.com/photo-gallery/utility/cm-kamal-yojana-portal-launched-application-date-and-first-installment-know-in-hindi-2026-12-14'),
+          ('आज तक – असली और फ़र्ज़ी वेबसाइट (14 Dec 2026)', 'https://www.aajtak.in/information/story/cm-kamal-yojana-fake-websites-real-official-website-registration-tedu-dskc-2721733-2026-12-14'),
+          ('News Dive – fake website reported to cyber police (14 Dec 2026)',
+           'https://newsdive.net/2026/12/14/up-cm-unveils-portal-for-20-000-women-s-scheme-as-fraudulent-website-emerges-within-hours/'),
+          ('NewsTak – online registration from 15 December (14 Dec 2026)',
+           'https://www.newstak.in/uttar-pradesh/story/cm-kamal-yojana-2026-online-registration-10000-rupees-women-up-3567940-2026-12-14')],
+  'hi': {'title': 'CM कमल योजना का पोर्टल शुरू: cmkamal.up.gov.in पर आवेदन, नक़ली वेबसाइटों से बचें',
+         'summary': 'UP में महिलाओं की ₹20,000 वाली योजना का पोर्टल 14 दिसंबर को शुरू हुआ और 15 दिसंबर से ऑनलाइन आवेदन खुले। मिलते-जुलते नामों वाली नक़ली साइटों पर जानकारी न दें।',
+         'body': ['मुख्यमंत्री कर्मशील आत्मनिर्भर महिला (लाभ) योजना, यानी CM कमल योजना, का आधिकारिक पोर्टल आ गया है। अमर उजाला और News Dive के अनुसार मुख्यमंत्री योगी आदित्यनाथ ने 14 दिसंबर 2026 को '
+                  'लखनऊ में cmkamal.up.gov.in शुरू किया, और 15 दिसंबर से आवेदन लिए जाने लगे।',
+                  'नई चेतावनी: योजना के नाम से कई मिलती-जुलती वेबसाइटें सामने आई हैं। News Dive के अनुसार महिला कल्याण निदेशक ने cmkamalyojna.com की शिकायत पुलिस की साइबर इकाई से की है। आज तक ने '
+                  'cmkamalyojana.com, kamalyojana.com, cmkamal.com और upcmkamalyojana.com जैसे पतों को भी आधिकारिक न मानने को कहा है। सरकारी पता .up.gov.in पर ख़त्म होता है।',
+                  'कौन आवेदन कर सकती है: रिपोर्टों के अनुसार उत्तर प्रदेश की महिला, उम्र 1 जनवरी 2027 को 18 से 60 साल, नाम UP की मतदाता सूची में, और एक परिवार से एक महिला। महिला या पति आयकर देते '
+                  'हों, या महिला सरकारी, आउटसोर्स अथवा मानदेय वाले काम में हो, तो आज तक के अनुसार वह पात्र नहीं है।',
+                  'आवेदन कैसे: पोर्टल पर ख़ुद भरें, या ग्राम सचिवालय, जन सेवा केंद्र (CSC) अथवा नगर निकाय केंद्र पर भरवाएँ। अमर उजाला ने आधार, आधार से जुड़ी बैंक पासबुक और मोबाइल नंबर बताए हैं। वोटर '
+                  'पहचान भी रखें; जिनका नाम अभी जुड़ना बाक़ी है, वे Form-6 की रसीद लगा सकती हैं। जमा करने के बाद रसीद या संदर्भ संख्या सँभालकर रखें। रिपोर्टों के अनुसार आवेदन का कोई शुल्क नहीं है।',
+                  'पैसा कब: पहली किस्त ₹10,000 सत्यापन के बाद सीधे खाते में; सरकार का लक्ष्य इसे 25 दिसंबर 2026 से पहले देने का है। दूसरी ₹10,000 की किस्त के लिए रिपोर्टें प्रशिक्षण पूरा करने की '
+                  'शर्त बताती हैं; अमर उजाला ने काम-धंधा या नौकरी शुरू करने का विकल्प भी लिखा है।',
+                  'आपके लिए इसका क्या मतलब है: अगर आप पात्र हैं तो वेबसाइट का पता ख़ुद टाइप करें और किसी फ़ॉरवर्ड किए गए लिंक से न खोलें। फ़ॉर्म या "जल्दी पैसा" के नाम पर किसी को रक़म या OTP न दें। '
+                  'बैंक खाता चालू, आधार से जुड़ा और DBT लेने लायक़ है, यह पहले जाँच लें, क्योंकि पैसा उसी खाते में आना है। ऑनलाइन दिक्कत हो तो पास के CSC या ग्राम सचिवालय से मदद लें। अगर किसी नक़ली '
+                  'साइट पर जानकारी दे चुकी हैं, तो अपने बैंक को तुरंत बताएँ और 1930 पर शिकायत करें।',
+                  'जो हमें पक्का नहीं मिला: आवेदन की कोई अंतिम तारीख़ इन रिपोर्टों में नहीं है। पहले 14 से 22 दिसंबर के अभियान की ख़बर आई थी, इसलिए देर न करें और स्थानीय दिन पक्का करें। हम आधिकारिक '
+                  'पोर्टल को ख़ुद खोलकर पढ़ नहीं सके और शासनादेश भी नहीं पढ़ा।']},
+  'en': {'title': 'UP CM Kamal Yojana portal is live at cmkamal.up.gov.in: beware of look-alike sites',
+         'summary': "The portal for UP's ₹20,000 women's scheme opened on 14 December, with online applications from 15 December. Do not give details to look-alike websites.",
+         'body': ['The official portal of the Mukhyamantri Karmasheel Atmanirbhar Mahila (Labh) Yojana, or CM Kamal Yojana, is now open. According to Amar Ujala and News Dive, Chief Minister Yogi '
+                  'Adityanath launched cmkamal.up.gov.in in Lucknow on 14 December 2026, and applications were to be taken from 15 December.',
+                  'The new warning: several similar-looking websites have appeared. News Dive reports that the Women Welfare Director has referred cmkamalyojna.com to the police cyber unit. Aaj Tak '
+                  'also says addresses such as cmkamalyojana.com, kamalyojana.com, cmkamal.com and upcmkamalyojana.com should not be treated as official. The government address ends in .up.gov.in.',
+                  'Who can apply: reports say a woman of Uttar Pradesh aged 18 to 60 as on 1 January 2027, listed on the UP voter roll, with one woman per family. Aaj Tak says she is not eligible if '
+                  'she or her husband pays income tax, or if she works in government service, through outsourcing or on an honorarium.',
+                  'How to apply: fill the form yourself on the portal, or get it filled at a Gram Sachivalaya, Common Service Centre (CSC) or urban local body centre. Amar Ujala lists Aadhaar, an '
+                  'Aadhaar-linked bank passbook and a mobile number. Keep your voter ID too; women whose name is still to be added can use the Form-6 receipt. Keep the acknowledgment or reference '
+                  'number after submitting. Reports say there is no application fee.',
+                  'When the money comes: the first ₹10,000 goes straight to the bank account after verification, and the government aims to pay it before 25 December 2026. For the second ₹10,000, '
+                  'reports mention completing training; Amar Ujala also mentions starting a job or business as an alternative.',
+                  'What it means for you: if you qualify, type the website address yourself instead of opening a forwarded link. Give no money or OTP to anyone offering a form or "quick payment". '
+                  'Check first that your bank account is active, linked to Aadhaar and able to receive DBT, since that is where the money lands. If the online form is difficult, ask at a nearby CSC '
+                  'or Gram Sachivalaya. If you have already entered details on a fake site, tell your bank at once and complain on 1930.',
+                  'What we did not confirm: these reports give no last date for applications. An enrolment campaign of 14 to 22 December was reported earlier, so do not delay and check the local '
+                  'days. We could not open the official portal ourselves and have not read the government order.']}},
+ {'slug': 'uttarakhand-baini-bhuli-cabinet-approves-rs-20000-shg-women-15-december-2026',
+  'date': '2026-12-16',
+  'icon': '🏔️',
+  'related': '',
+  'relguide': 'aadhaar-bank-dbt-seeding',
+  'src': [('ETV Bharat – उत्तराखंड कैबिनेट के फ़ैसले (15 Dec 2026)', 'https://www.etvbharat.com/hi/state/more-than-25-proposals-approved-in-uttarakhand-cabinet-meeting-on-december-15-uts26121506488'),
+          ('MP Breaking News – बैणी-भुली योजना में बदलाव (15 Dec 2026)',
+           'https://www.mpbreakingnews.in/uttarakhand/uttarakhand-baini-bhuli-yojana-women-20000-financial-assistance-dhami-cabinet-947324'),
+          ('The India Daily – कैबिनेट के 26 फ़ैसले (Dec 2026)', 'https://www.theindiadaily.com/state/uttarakhand/uttarakhand-cabinet-26-decisions-baini-bhuli-yojana-women-allowance-news-138319')],
+  'hi': {'title': 'उत्तराखंड बैणी-भुली योजना: कैबिनेट की मंज़ूरी, समूह की महिलाओं को ₹20,000 दो किस्तों में',
+         'summary': '15 दिसंबर को उत्तराखंड कैबिनेट ने स्वयं सहायता समूह की महिलाओं के लिए ₹20,000 की प्रोत्साहन राशि मंज़ूर की। भोजन माता और ग्राम प्रहरी का मानदेय भी बढ़ाया गया।',
+         'body': ['नवंबर में घोषित "बैणी-भुली" सहायता को अब कैबिनेट की मंज़ूरी मिल गई है। ETV भारत, MP Breaking News और The India Daily के अनुसार 15 दिसंबर 2026 को मुख्यमंत्री पुष्कर सिंह धामी की '
+                  'अध्यक्षता में कैबिनेट ने मुख्यमंत्री स्वयं सहायता समूह सशक्तिकरण योजना में संशोधन मंज़ूर किया।',
+                  'कितना पैसा: पात्र महिला सदस्य को कुल ₹20,000, ₹10,000 की दो किस्तों में। MP Breaking News के अनुसार पहली किस्त 25 दिसंबर को जारी करने की तैयारी है। दूसरी किस्त की तारीख़ किसी '
+                  'रिपोर्ट में नहीं है।',
+                  'किसे: लाभ स्वयं सहायता समूह (SHG) से जुड़ी महिलाओं के लिए है। कैबिनेट का संशोधन समूह सदस्यों की बात करता है। अब शहरी इलाक़ों के समूह और नए समूह भी जोड़े गए हैं; रिपोर्टों में शहरी '
+                  'समूहों की 33,534 महिलाओं का आँकड़ा है।',
+                  'उम्र और अपात्रता: MP Breaking News के अनुसार उम्र 18 से 70 साल होनी चाहिए और जिनके पति सरकारी नौकरी में हैं वे पात्र नहीं होंगी। फेरी लगाकर सामान बेचने वाली महिलाओं के लिए ₹10,000 '
+                  'का अलग लाभ भी बताया गया है।',
+                  'मानदेय भी बढ़ा: इसी बैठक में भोजन माता का मासिक मानदेय ₹3,000 से ₹4,000, ग्राम प्रहरी का ₹2,000 से ₹3,000, सफ़ाई कर्मियों का दैनिक मानदेय ₹500 से ₹600 और सैनिक कल्याण के ब्लॉक '
+                  'प्रतिनिधियों का ₹8,000 से ₹10,000 करने को मंज़ूरी बताई गई है। ये नई दरें किस महीने से लागू होंगी, यह रिपोर्टों में नहीं है।',
+                  'आवेदन: अलग से आवेदन का तरीक़ा अभी घोषित नहीं है। रिपोर्ट के अनुसार लाभार्थी चुनने और पैसा भेजने की गाइडलाइन संबंधित विभाग जारी करेगा।',
+                  'आपके लिए इसका क्या मतलब है: अगर आप किसी SHG की सदस्य हैं, तो अपने समूह की अध्यक्ष या ब्लॉक के ग्रामीण अथवा शहरी आजीविका मिशन कार्यालय से पूछें कि सूची में आपका नाम और बैंक ब्योरा '
+                  'सही है या नहीं। बैंक खाता आधार से जुड़ा और चालू रखें। पैसा दिलाने के नाम पर कोई शुल्क, OTP या पासबुक माँगे तो न दें। अगर आप अभी किसी समूह में नहीं हैं, तो यह न मानें कि आज जुड़ने '
+                  'से किस्त मिल जाएगी; इसकी शर्तें गाइडलाइन से ही साफ़ होंगी।',
+                  'जो हमें पक्का नहीं मिला: हमने सरकार का आदेश या गाइडलाइन नहीं पढ़ी। समूह की सदस्यता की कट-ऑफ़ तारीख़, आय सीमा, आवेदन का फ़ॉर्म और दूसरी किस्त का समय अभी सामने नहीं है। 25 दिसंबर और '
+                  'उम्र की शर्त एक रिपोर्ट पर आधारित हैं।']},
+  'en': {'title': 'Uttarakhand Baini-Bhuli scheme: cabinet clears ₹20,000 in two instalments for self-help group women',
+         'summary': 'On 15 December the Uttarakhand cabinet approved a ₹20,000 incentive for self-help group women. It also raised honorariums for Bhojan Matas and Gram Praharis.',
+         'body': ['The "Baini-Bhuli" help announced in November now has cabinet approval. According to ETV Bharat, MP Breaking News and The India Daily, the cabinet chaired by Chief Minister Pushkar '
+                  'Singh Dhami on 15 December 2026 cleared an amendment to the Mukhyamantri self-help group empowerment scheme.',
+                  'How much: an eligible woman member gets ₹20,000 in all, in two instalments of ₹10,000. MP Breaking News says the first instalment is being prepared for release on 25 December. No '
+                  'report gives a date for the second.',
+                  'For whom: the benefit is for women in self-help groups (SHGs). The cabinet amendment speaks of group members. Urban groups and new groups are now included; the reports put the '
+                  'number of women in urban groups at 33,534.',
+                  'Age and exclusions: MP Breaking News says the age must be 18 to 70, and women whose husbands hold government jobs are not eligible. It also mentions a separate ₹10,000 benefit for '
+                  'women who sell goods door to door.',
+                  'Honorariums raised too: the same meeting is reported to have approved raising the monthly pay of Bhojan Matas from ₹3,000 to ₹4,000 and of Gram Praharis from ₹2,000 to ₹3,000, the '
+                  'daily rate of sanitation workers from ₹500 to ₹600, and the pay of Sainik Welfare block representatives from ₹8,000 to ₹10,000. The reports do not say from which month the new '
+                  'rates apply.',
+                  'Applying: no separate application method has been announced. A report says the department concerned will issue guidelines on choosing beneficiaries and transferring the money.',
+                  'What it means for you: if you belong to an SHG, ask your group president or the block rural or urban livelihood mission office whether your name and bank details are correct in '
+                  'the records. Keep your bank account active and linked to Aadhaar. Give no fee, OTP or passbook to anyone who promises to get you the money. If you are not in a group yet, do not '
+                  'assume that joining today will bring you the instalment; only the guidelines will settle that.',
+                  'What we did not confirm: we have not read the government order or the guidelines. The cut-off date for group membership, any income limit, an application form and the timing of '
+                  'the second instalment are not known. The 25 December date and the age condition rest on one report.']}}]
+_c = next(n for n in NEWS if n["slug"] == "up-cm-kamal-yojana-forms-14-22-december-2026")
+_c["hi"]["body"].insert(0, "16 दिसंबर अपडेट: रिपोर्टों के अनुसार योजना का पोर्टल cmkamal.up.gov.in 14 दिसंबर को शुरू हो गया है; पूरी जानकारी हमारी नई ख़बर में है।")
+_c["en"]["body"].insert(0, "Update, 16 December: reports say the scheme portal cmkamal.up.gov.in was launched on 14 December; see our new post.")

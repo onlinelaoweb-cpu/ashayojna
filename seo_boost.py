@@ -242,3 +242,10 @@ _b["hi"] = [x for x in _b["hi"] if "43वीं" not in x[0]]
 _b["en"] = [x for x in _b["en"] if "43rd" not in x[0]]
 _b["hi"].append(("लाड़ली बहना की 43वीं किस्त कब आई?", "रिपोर्टों के अनुसार 13 दिसंबर 2026 को सिंगरौली से जारी हुई। खाते में न दिखे तो पासबुक, आधार-DBT और भुगतान स्थिति जाँचें।"))
 _b["en"].append(("When did the 43rd Ladli Behna instalment come?", "Reports say it was released from Singrauli on 13 December 2026. If it does not show, check your passbook, Aadhaar-DBT status and payment status."))
+
+# ---- 16 Dec 2026 ----
+for _sl, _hi, _en in (
+ ("central-pm-viksit-bharat-rozgar-yojana", ("PM-VBRY की दूसरी किस्त का पैसा कब निकाल सकते हैं?", "रिपोर्टों के अनुसार दूसरी किस्त EPF खाते में 777 दिन ब्याज के साथ रहती है, उसके बाद बैंक खाते में आती है।"), ("When can I withdraw the PM-VBRY second instalment?", "As per reports it stays in the EPF account for 777 days earning interest, and then moves to the bank account.")),
+ ("telangana-indiramma-indlu", ("इंदिरम्मा इल्लू के दूसरे चरण में पहली प्राथमिकता किसे है?", "रिपोर्टों के अनुसार झोपड़ी में रहने वालों को, उनमें वे भी जो पहले चरण में आवेदन नहीं कर पाए।"), ("Who gets first priority in the second phase of Indiramma Illu?", "As per reports, hut dwellers, including those who did not apply in the first phase."))):
+    _b = BOOST.setdefault(_sl, {"hi": [], "en": []})
+    _b["hi"] = list(_b.get("hi", [])) + [_hi]; _b["en"] = list(_b.get("en", [])) + [_en]

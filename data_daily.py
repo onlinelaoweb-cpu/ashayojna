@@ -4880,3 +4880,287 @@ VERIFIED[_s] = _D14
 # Nanda Gaura facts row: income ceiling now read on the department page
 for _d, _lab, _val in ((_y("uttarakhand-nanda-gaura"), "पारिवारिक आय सीमा", "₹72,000 सालाना तक (nandagaura.uk.gov.in)"), (_EN["uttarakhand-nanda-gaura"], "income", "Up to ₹72,000 a year (nandagaura.uk.gov.in)")):
     _d["facts"] = [((a, _val) if _lab in a.lower() else (a, b)) for a, b in _d["facts"]]
+
+
+# ================= 16 Dec 2026 re-verification (part B) =================
+_D16 = {"hi": "16 दिसंबर 2026", "en": "16 December 2026", "iso": "2026-12-16"}
+
+def _now(slug, k):
+    """Current (hi, en) pairs of a list field, so unchanged items are kept as they are."""
+    return list(zip(_y(slug)[k], _EN[slug][k]))
+
+# ---- Uttarakhand Nanda Gaura: 15 Dec date has passed ----
+_s = "uttarakhand-nanda-gaura"
+_st = _now(_s, "steps")
+_full(_s,
+ short=("नंदा गौरा देवी कन्या धन (गौरा/गौरी देवी) योजना: जन्म पर ₹11,000, 12वीं के बाद ₹51,000। 2026-27 में 12वीं वाले चरण की तारीख़ (15 दिसंबर 2026) निकल चुकी है।",
+        "Nanda Gaura Devi Kanya Dhan (also written Gaura or Gauri Devi): ₹11,000 at birth, ₹51,000 after Class 12. The 2026-27 date for the Class 12 stage (15 December 2026) has passed."),
+ about=("2026-27 में नंदा गौरा (गौरा देवी कन्या धन) योजना के 12वीं वाले चरण की बढ़ाई गई आख़िरी तारीख़ 15 दिसंबर 2026 थी, जो अब निकल चुकी है; 16 दिसंबर तक हमें इसे फिर बढ़ाने की कोई ख़बर नहीं मिली। यह उत्तराखंड के महिला सशक्तिकरण एवं बाल विकास विभाग की योजना है। इसमें बेटी के जन्म पर ₹11,000 और 12वीं पास करने पर ₹51,000 मिलते हैं। लोग इसे गौरी देवी कन्याधन या नंदा गौरा देवी योजना नाम से भी खोजते हैं। ध्यान दें: इंटरनेट पर '20 दिसंबर तक' वाली ख़बरें पिछले साल (दिसंबर 2025) की हैं, इस साल की नहीं।",
+        "For 2026-27 the extended last date for the Class 12 stage of Nanda Gaura (Gaura Devi Kanya Dhan) was 15 December 2026, and it has now passed; up to 16 December we found no report of another extension. This is a scheme of the Uttarakhand Women Empowerment and Child Development Department. It pays ₹11,000 on a girl's birth and ₹51,000 on passing Class 12. People also search for it as Gauri Devi Kanyadhan or Nanda Gaura Devi scheme. Note: the 'till 20 December' stories online are from last year (December 2025), not this year."),
+ facts=[
+   (("किसके लिए", "For"), ("उत्तराखंड की मूल/स्थायी निवासी बेटियाँ, परिवार में अधिकतम दो", "Original/permanent resident girls of Uttarakhand, at most two per family")),
+   (("जन्म पर", "At birth"), ("₹11,000", "₹11,000")),
+   (("12वीं पास करने पर", "After Class 12"), ("₹51,000", "₹51,000")),
+   (("12वीं चरण 2026-27", "Class 12 stage 2026-27"), ("तारीख़ 15 दिसंबर 2026 को निकल चुकी", "Date passed on 15 December 2026")),
+   (("आवेदन", "Application"), ("सिर्फ़ ऑनलाइन: nandagaurauk.in", "Online only: nandagaurauk.in")),
+   (("पारिवारिक आय सीमा", "Family income limit"), ("₹72,000 सालाना तक (nandagaura.uk.gov.in)", "Up to ₹72,000 a year (nandagaura.uk.gov.in)"))],
+ steps=[
+   ("पहले अपना चरण देखें: 2026-27 के 12वीं वाले चरण की तारीख़ (15 दिसंबर 2026) निकल चुकी है। विभाग कोई नई तारीख़ घोषित करे तभी नया आवेदन हो सकेगा; जन्म वाले चरण के लिए जन्म के 6 महीने के भीतर आवेदन करें",
+    "First check your stage: the date for the 2026-27 Class 12 stage (15 December 2026) has passed, so a new application is possible only if the department announces a new date; for the birth stage apply within 6 months of birth"),
+   _st[0], _st[1], _st[2],
+   ("चंपावत से अमर उजाला की रिपोर्ट के अनुसार जिन्होंने 15 दिसंबर तक आवेदन जमा कर दिया था, वे 18 दिसंबर तक सुधार कर सकते हैं; अपने ब्लॉक कार्यालय से पक्का करें",
+    "An Amar Ujala report from Champawat says those who had applied by 15 December can make corrections till 18 December; confirm with your block office"),
+   ("अगर 12वीं वाला आवेदन छूट गया है तो बाल विकास परियोजना कार्यालय से पूछें और पोर्टल पर नई सूचना देखते रहें",
+    "If you missed the Class 12 application, ask the Child Development Project Office and watch the portal for any new notice"),
+   _st[5]],
+ faq=[
+   (("गौरा देवी कन्या धन योजना की अंतिम तारीख़ 2026 क्या है?", "What is the 2026 last date for Gaura Devi Kanya Dhan Yojana?"),
+    ("12वीं वाले चरण की बढ़ाई गई तारीख़ 15 दिसंबर 2026 थी और वह निकल चुकी है। जन्म वाले चरण में जन्म के 6 महीने के भीतर आवेदन होता है।", "The extended date for the Class 12 stage was 15 December 2026 and it has passed. For the birth stage, apply within 6 months of birth.")),
+   (("15 दिसंबर निकल गया तो अब क्या करें?", "What can I do now that 15 December has passed?"),
+    ("16 दिसंबर तक हमें नई बढ़ोतरी की ख़बर नहीं मिली। बाल विकास परियोजना कार्यालय से पूछें। आवेदन के नाम पर किसी को पैसे न दें।", "Up to 16 December we found no report of a new extension. Ask the Child Development Project Office. Do not pay anyone who offers to get your form in.")),
+   (("क्या तारीख़ 20 दिसंबर तक बढ़ी है?", "Has the date been extended to 20 December?"),
+    ("20 दिसंबर वाली रिपोर्टें 2 दिसंबर 2025 की हैं, यानी पिछले साल की। 2026 के लिए ऐसी कोई रिपोर्ट हमें नहीं मिली।", "The 20 December reports are dated 2 December 2025, that is, last year. We found no such report for 2026.")),
+   (("नंदा गौरा योजना की आय सीमा कितनी है?", "What is the income limit for Nanda Gaura?"),
+    ("विभाग के nandagaura.uk.gov.in पेज के अनुसार ₹6,000 महीना या ₹72,000 सालाना से अधिक नहीं।", "The department's nandagaura.uk.gov.in page says not more than ₹6,000 a month or ₹72,000 a year.")),
+   (("कितनी राशि मिलती है?", "How much money is paid?"),
+    ("जन्म पर ₹11,000 और 12वीं पास करने पर ₹51,000, कुल ₹62,000।", "₹11,000 at birth and ₹51,000 after Class 12, ₹62,000 in all.")),
+   (("क्या गौरा देवी और नंदा गौरा एक ही योजना है?", "Are Gaura Devi and Nanda Gaura the same scheme?"),
+    ("हाँ, रिपोर्टों में इसे गौरा देवी कन्याधन और नंदा गौरा दोनों कहा गया है; पोर्टल का नाम नंदा गौरा योजना है।", "Yes, reports use both names; the portal calls it Nanda Gaura Yojana.")),
+  ] + [p for p in zip(zip([q for q, a in _y(_s)["faq"]], [q for q, a in _EN[_s]["faq"]]), zip([a for q, a in _y(_s)["faq"]], [a for q, a in _EN[_s]["faq"]])) if "फॉर्म कहाँ" in p[0][0] or "गोरी" in p[0][0]],
+ note=("स्रोत जाँचे (16 दिसंबर 2026): nandagaurauk.in, nandagaura.uk.gov.in (बिना तारीख़ वाला विभागीय पेज), अमर उजाला (30 नवंबर और 8 दिसंबर 2026), उत्तराखंड मॉर्निंग पोस्ट (2 दिसंबर 2025; 20 दिसंबर वाली पिछले साल की बढ़ोतरी)। विभाग का मूल आदेश हमने नहीं देखा।",
+       "Sources checked (16 Dec 2026): nandagaurauk.in, nandagaura.uk.gov.in (an undated department page), Amar Ujala (30 November and 8 December 2026) and Uttarakhand Morning Post (2 December 2025; last year's extension to 20 December). We have not seen the department's original order."))
+VERIFIED[_s] = _D16
+
+# ---- Telangana Indiramma Indlu ----
+_s = "telangana-indiramma-indlu"
+_full(_s,
+ short=("पात्र ग़रीब परिवारों को अपना घर बनाने के लिए ₹5 लाख की सहायता, निर्माण के हिसाब से चार किस्तों में।",
+        "₹5 lakh for eligible poor families to build their own house, paid in four instalments as construction progresses."),
+ about=("इंदिरम्मा इंदलू (इंदिरम्मा इल्लू) तेलंगाना सरकार की आवास योजना है, जिसमें रिपोर्टों के अनुसार पात्र ग़रीब परिवार को घर बनाने के लिए ₹5 लाख चार किस्तों में मिलते हैं: बेसमेंट पर ₹1 लाख, दीवारों पर ₹1.25 लाख, स्लैब पर ₹1.75 लाख और घर पूरा होने पर ₹1 लाख। योजना चालू है। आंध्र ज्योति (4 दिसंबर 2026) के अनुसार पहले चरण में 4.50 लाख और दूसरे में 2.50 लाख घर मंज़ूर हुए हैं, 2.21 लाख घर पूरे हो चुके हैं और 2.60 लाख लाभार्थियों के खातों में ₹8,500 करोड़ डाले गए हैं। हैदराबाद के कोर शहरी क्षेत्र में अलग मॉडल है: वहाँ लगभग 528 वर्ग फ़ुट के फ़्लैट (अनुमानित ₹11 लाख) पर सरकार ₹5 लाख देती है और ₹6 लाख लाभार्थी को देने होते हैं।",
+        "Indiramma Indlu (Indiramma Illu) is the Telangana Government's housing scheme. As per reports an eligible poor family gets ₹5 lakh to build a house in four instalments: ₹1 lakh at basement, ₹1.25 lakh at walls, ₹1.75 lakh at slab and ₹1 lakh on completion. The scheme is running. Andhra Jyothy (4 December 2026) reports 4.50 lakh houses sanctioned in the first phase and 2.50 lakh in the second, 2.21 lakh houses completed and ₹8,500 crore credited to 2.60 lakh beneficiaries. Hyderabad's core urban area has a different model: flats of about 528 sq ft (estimated at ₹11 lakh), where the government gives ₹5 lakh and the beneficiary pays ₹6 lakh."),
+ facts=[
+   (("सहायता", "Help"), ("₹5 लाख (रिपोर्टों के अनुसार)", "₹5 lakh (as per reports)")),
+   (("किस्तें", "Instalments"), ("₹1 लाख, ₹1.25 लाख, ₹1.75 लाख, ₹1 लाख", "₹1 lakh, ₹1.25 lakh, ₹1.75 lakh, ₹1 lakh")),
+   (("शुरुआत", "Launched"), ("11 मार्च 2024", "11 March 2024")),
+   (("दूसरा चरण", "Second phase"), ("2.50 लाख घर मंज़ूर (आंध्र ज्योति, 4 दिसंबर 2026)", "2.50 lakh houses sanctioned (Andhra Jyothy, 4 December 2026)")),
+   (("पोर्टल", "Portal"), ("indirammaindlu.telangana.gov.in", "indirammaindlu.telangana.gov.in"))],
+ benefits=[
+   ("घर बनाने के लिए ₹5 लाख की सहायता, जो रिपोर्टों के अनुसार लौटानी नहीं होती", "₹5 lakh to build a house, which as per reports does not have to be repaid"),
+   ("बेसमेंट ₹1 लाख, दीवार ₹1.25 लाख, स्लैब ₹1.75 लाख, पूरा होने पर ₹1 लाख (सियासत, मई 2025; हंस इंडिया, नवंबर 2024 में भी इसी क्रम की रक़म)", "Basement ₹1 lakh, walls ₹1.25 lakh, slab ₹1.75 lakh, completion ₹1 lakh (Siasat, May 2025; Hans India, November 2024 gives matching amounts)"),
+   ("किस्त सीधे लाभार्थी के बैंक खाते में, निर्माण आगे बढ़ने पर", "Each instalment goes directly to the beneficiary's bank account as construction progresses"),
+   ("शहरी इलाकों में छोटे प्लॉट पर G+1 (नीचे और एक मंज़िल) घर की अनुमति (तेलंगाना टुडे, अक्टूबर 2025)", "In urban areas a G+1 (ground plus one floor) house is allowed on a small plot (Telangana Today, October 2025)")],
+ elig=_now(_s, "elig") + [
+   ("रिपोर्टों के अनुसार दूसरे चरण में झोपड़ी में रहने वालों को पहली प्राथमिकता; पहले चरण में आवेदन न कर पाने वालों को भी मौका (आंध्र ज्योति, जून 2026)", "As per reports, hut dwellers get first priority in the second phase, including those who did not apply in the first (Andhra Jyothy, June 2026)")],
+ notelig=_now(_s, "notelig") + [
+   ("घर तय आकार में बनाएँ: रिपोर्टों में कम से कम क़रीब 400 वर्ग फ़ुट बताया गया है, और सितंबर 2026 में विधानसभा में बहुत बड़े (750 वर्ग फ़ुट से ऊपर) घरों के बिल रुकने की बात उठी। शुरू करने से पहले अधिकारी से पूछें", "Build within the permitted size: reports give a minimum of about 400 sq ft, and in September 2026 it was raised in the Assembly that bills for large houses (above 750 sq ft) were not being released. Ask an official before you start")],
+ steps=[
+   ("अपने ग्राम पंचायत, वार्ड या नगरपालिका कार्यालय में पूछें कि आपके इलाके में आवेदन या सर्वे चल रहा है या नहीं; पोर्टल indirammaindlu.telangana.gov.in भी देखें", "Ask at your gram panchayat, ward or municipal office whether applications or a survey are open in your area; also see indirammaindlu.telangana.gov.in"),
+   ("आधार, राशन कार्ड, आय-निवास और बैंक की जानकारी के साथ आवेदन दें और पावती रखें", "Apply with Aadhaar, ration card, income and residence proof and bank details, and keep the acknowledgement"),
+   ("जाँच के बाद सूची में नाम और मंज़ूरी पत्र मिलने पर ही निर्माण शुरू करें", "Start building only after verification, once your name is listed and you have the sanction letter"),
+   ("हर चरण (बेसमेंट, दीवार, स्लैब, पूरा घर) होने पर अधिकारी से दर्ज कराएँ; जाँच के बाद किस्त आती है", "As each stage (basement, walls, slab, completion) is done, get it recorded by the official; the instalment follows verification"),
+   ("किस्त अटके तो आवास अधिकारी से बिल की स्थिति पूछें। किसी बिचौलिये को पैसे न दें", "If an instalment is stuck, ask the housing official for the bill status. Do not pay a middleman")],
+ faq=[
+   (("इंदिरम्मा इल्लू में कितना पैसा मिलता है?", "How much money does Indiramma Illu give?"),
+    ("रिपोर्टों के अनुसार ₹5 लाख: ₹1 लाख, ₹1.25 लाख, ₹1.75 लाख और ₹1 लाख की चार किस्तों में।", "As per reports ₹5 lakh, in four instalments of ₹1 lakh, ₹1.25 lakh, ₹1.75 lakh and ₹1 lakh.")),
+   (("क्या पैसा एक साथ मिलता है?", "Is the money paid at once?"),
+    ("नहीं, निर्माण के चरणों के हिसाब से चार किस्तों में।", "No, in four instalments linked to construction stages.")),
+   (("क्या दूसरा चरण शुरू हो गया है?", "Has the second phase started?"),
+    ("हाँ, आंध्र ज्योति (4 दिसंबर 2026) के अनुसार दूसरे चरण में 2.50 लाख घर मंज़ूर हुए हैं। अपने गाँव या वार्ड की सूची और आवेदन की तारीख़ स्थानीय कार्यालय से पूछें।", "Yes, Andhra Jyothy (4 December 2026) reports 2.50 lakh houses sanctioned in the second phase. Ask your local office about your village or ward list and application dates.")),
+   (("हैदराबाद में फ़्लैट के लिए कितना पैसा देना होता है?", "How much must a beneficiary pay for a Hyderabad flat?"),
+    ("जुलाई 2026 की रिपोर्ट के अनुसार क़रीब ₹11 लाख के फ़्लैट पर सरकार ₹5 लाख देती है और लाभार्थी ₹6 लाख तीन हिस्सों में (₹1 लाख, ₹2 लाख, ₹3 लाख) देता है।", "A July 2026 report says that for a flat of about ₹11 lakh the government gives ₹5 lakh and the beneficiary pays ₹6 lakh in three parts (₹1 lakh, ₹2 lakh, ₹3 lakh).")),
+   (("बिल अटकने की ख़बरें क्यों थीं?", "Why were there reports of bills stuck?"),
+    ("मई 2026 की एक रिपोर्ट में आवास मंत्री ने कहा था कि केंद्र के हिस्से के इंतज़ार में आख़िरी बिल रोके गए हैं। अपने बिल की स्थिति स्थानीय आवास अधिकारी से पूछें।", "In a May 2026 report the housing minister said final bills were held back while waiting for the Centre's share. Ask your local housing official about your bill."))],
+ note=("स्रोत जाँचे (16 दिसंबर 2026): आंध्र ज्योति (4 दिसंबर और 17 जून 2026), सियासत (19-20 मई 2025; 17 मई 2026), हंस इंडिया (5 नवंबर 2024), तेलंगाना टुडे (22 अक्टूबर 2025; 20 जुलाई और 10 सितंबर 2026), कोटक (16 जून 2026)। सरकारी आदेश और पोर्टल हमने नहीं पढ़े; नियम बदल सकते हैं, इसलिए आवास कार्यालय से पक्का करें।",
+       "Sources checked (16 Dec 2026): Andhra Jyothy (4 December and 17 June 2026), Siasat (May 2025; 17 May 2026), Hans India (5 November 2024), Telangana Today (22 October 2025; 20 July and 10 September 2026) and Kotak (16 June 2026). We did not read the government orders or the portal; rules can change, so confirm with the housing office."))
+VERIFIED[_s] = _D16
+
+# ---- Kerala KASP ----
+_s = "kerala-karunya-arogya-suraksha-padhathi"
+_el = _now(_s, "elig")
+_fq = list(zip([q for q, a in _y(_s)["faq"]], [q for q, a in _EN[_s]["faq"]]))
+_fa = list(zip([a for q, a in _y(_s)["faq"]], [a for q, a in _EN[_s]["faq"]]))
+_old = [p for p in zip(_fq, _fa) if "ऑनलाइन आवेदन होता है" not in p[0][0]]  # the seo_boost FAQ is added again later
+_full(_s,
+ about=("KASP (कारुण्य आरोग्य सुरक्षा पद्धति) केरल की सरकारी स्वास्थ्य बीमा योजना है: पात्र परिवार को सूचीबद्ध अस्पतालों में साल में ₹5 लाख तक का कैशलेस इलाज मिलता है और परिवार को प्रीमियम नहीं देना पड़ता। यह आयुष्मान भारत (PM-JAY) से जुड़ी है। केरल की नई सरकार ने ₹25 लाख तक के कवर वाली 'ओमन चांडी स्वास्थ्य बीमा योजना' की घोषणा की है और रिपोर्टों के अनुसार KASP व करुण्य बेनिवोलेंट फ़ंड को उसमें मिलाने की योजना है। पर दिसंबर 2026 तक वह शुरू नहीं हुई है और उसमें नामांकन नहीं खुला है, इसलिए अभी इलाज के लिए KASP कार्ड ही काम का है। OPD, बिना भर्ती का इलाज और सूची से बाहर के अस्पताल कवर नहीं हैं।",
+        "KASP (Karunya Arogya Suraksha Padhathi) is Kerala's government health insurance scheme: an eligible family gets cashless treatment up to ₹5 lakh a year at empanelled hospitals and pays no premium. It is linked to Ayushman Bharat (PM-JAY). Kerala's new government has announced an 'Oommen Chandy health insurance scheme' with cover up to ₹25 lakh, and reports say KASP and the Karunya Benevolent Fund are to be merged into it. As of December 2026 it has not started and enrolment is not open, so for treatment today the KASP card is what counts. OPD, treatment without admission and non-empanelled hospitals are not covered."),
+ facts=[(k, v) for k, v in zip(
+   zip([k for k, v in _y(_s)["facts"]], [k for k, v in _EN[_s]["facts"]]),
+   zip([v for k, v in _y(_s)["facts"]], [v for k, v in _EN[_s]["facts"]]))] + [
+   (("नई योजना", "New scheme"), ("₹25 लाख वाली ओमन चांडी योजना घोषित, अभी शुरू नहीं", "₹25 lakh Oommen Chandy scheme announced, not yet started"))],
+ elig=[_el[0],
+   ("SECC 2011 आधारित सूची में शामिल परिवार, पहले RSBY/CHIS में जुड़े परिवार भी (डिट्टो और पॉलिसीबाज़ार के अनुसार)", "Families on the SECC 2011 based list, including those earlier under RSBY/CHIS (as per Ditto and Policybazaar)"),
+   ("रिपोर्टों के अनुसार ₹3 लाख सालाना आय की सीमा करुण्य बेनिवोलेंट फ़ंड (KBF) वाली सहायता पर लागू है, सूची वाले KASP परिवारों पर नहीं", "As per reports the ₹3 lakh annual income limit applies to Karunya Benevolent Fund (KBF) help, not to KASP families on the list"),
+   _el[3]],
+ faq=_old + [
+   (("क्या KASP बंद हो गई है या नाम बदल गया है?", "Has KASP closed or been renamed?"),
+    ("नहीं, हमें ऐसी कोई रिपोर्ट नहीं मिली। इसे नई ओमन चांडी स्वास्थ्य बीमा योजना में मिलाने की योजना बताई गई है, पर दिसंबर 2026 तक नई योजना शुरू नहीं हुई।", "No, we found no such report. There is a plan to merge it into the new Oommen Chandy health insurance scheme, but as of December 2026 the new scheme has not started.")),
+   (("₹25 लाख वाले बीमा के लिए आवेदन कैसे करें?", "How do I apply for the ₹25 lakh insurance?"),
+    ("अभी आवेदन नहीं खुला है। 24 सितंबर 2026 की रिपोर्ट के अनुसार विशेषज्ञ समिति को चार महीने में विस्तृत रिपोर्ट देनी है। इसके नाम पर पैसे या OTP माँगने वालों से बचें।", "Applications are not open. A 24 September 2026 report says an expert committee has four months to submit its detailed report. Avoid anyone asking for money or an OTP for it."))],
+ note=("स्रोत जाँचे (16 दिसंबर 2026): डिट्टो (KASP और ओमन चांडी योजना, अपडेट 3 दिसंबर 2026), पॉलिसीबाज़ार, ऑनमनोरमा (13 जुलाई 2026), केरल कौमुदी (19 जून 2026), एशिया इंश्योरेंस पोस्ट (24 सितंबर 2026)। राज्य स्वास्थ्य एजेंसी का पेज हमने नहीं पढ़ा; पात्रता और अस्पताल अपने मामले में पक्के करें।",
+       "Sources checked (16 Dec 2026): Ditto (KASP and the Oommen Chandy scheme, updated 3 December 2026), Policybazaar, Onmanorama (13 July 2026), Kerala Kaumudi (19 June 2026) and Asia Insurance Post (24 September 2026). We did not read the State Health Agency's page; confirm eligibility and the hospital for your case."))
+VERIFIED[_s] = _D16
+
+# ---- PM Viksit Bharat Rozgar Yojana ----
+_s = "central-pm-viksit-bharat-rozgar-yojana"
+_docs = _now(_s, "docs")
+_full(_s,
+ about=("पीएम विकसित भारत रोज़गार योजना (PM-VBRY) में पहली बार EPF वाली नौकरी पाने वाले कर्मचारी को एक महीने के EPF वेतन के बराबर, अधिकतम ₹15,000, दो किस्तों में मिलता है, और इसके लिए कर्मचारी को अलग आवेदन नहीं करना पड़ता। नियोक्ता को हर अतिरिक्त कर्मचारी पर महीने के ₹3,000 तक मिलते हैं। 1 अगस्त 2025 से 31 जुलाई 2027 के बीच की नौकरियाँ इसमें आती हैं; परिव्यय ₹99,446 करोड़ है। पीआईबी (1 अगस्त 2026) के अनुसार तब तक 72 लाख से ज़्यादा लोग पहली बार औपचारिक नौकरी में आए और 15 लाख से ज़्यादा को प्रोत्साहन मिल चुका था। नया बदलाव: 11 दिसंबर 2026 की EPFO घोषणा की रिपोर्टों के अनुसार दूसरी किस्त EPF खाते में 777 दिन तक लॉक रहेगी।",
+        "Under the PM Viksit Bharat Rozgar Yojana (PM-VBRY) a first-time employee in an EPF-covered job gets one month's EPF wage, up to ₹15,000, in two instalments, and does not have to apply separately. Employers get up to ₹3,000 a month for each additional employee. It covers jobs from 1 August 2025 to 31 July 2027, with an outlay of ₹99,446 crore. PIB (1 August 2026) said that by then over 72 lakh people had joined formal work for the first time and over 15 lakh had received incentives. New change: reports of an EPFO announcement of 11 December 2026 say the second instalment stays locked in the EPF account for 777 days."),
+ facts=[
+   (("कर्मचारी को", "To the employee"), ("एक महीने का EPF वेतन, अधिकतम ₹15,000", "One month's EPF wage, maximum ₹15,000")),
+   (("किस्तें", "Instalments"), ("दो: 6 महीने और 12 महीने की नौकरी के बाद", "Two: after 6 and after 12 months of service")),
+   (("दूसरी किस्त", "Second instalment"), ("EPF खाते में 777 दिन लॉक (रिपोर्टों के अनुसार)", "Locked in the EPF account for 777 days (as per reports)")),
+   (("नियोक्ता को", "To the employer"), ("हर अतिरिक्त कर्मचारी पर महीने के ₹3,000 तक", "Up to ₹3,000 a month per additional employee")),
+   (("योजना की अवधि", "Scheme period"), ("1 अगस्त 2025 से 31 जुलाई 2027 के बीच की नौकरियाँ", "Jobs between 1 Aug 2025 and 31 Jul 2027")),
+   (("पोर्टल", "Portal"), ("pmvbry.epfindia.gov.in", "pmvbry.epfindia.gov.in"))],
+ benefits=[
+   ("पहली बार नौकरी पाने वाले को एक महीने के EPF वेतन के बराबर प्रोत्साहन, अधिकतम ₹15,000", "A first-time employee gets an incentive equal to one month's EPF wage, maximum ₹15,000"),
+   ("पहली किस्त (अधिकतम ₹7,500) उसी कंपनी में 6 महीने की नौकरी के बाद", "First instalment (up to ₹7,500) after 6 months in the same establishment"),
+   ("दूसरी किस्त 12 महीने की नौकरी और वित्तीय साक्षरता कोर्स के बाद; रिपोर्टों के अनुसार यह EPF खाते में 777 दिन ब्याज के साथ रहेगी, फिर बैंक खाते में आएगी", "Second instalment after 12 months and a financial literacy course; as per reports it stays in the EPF account for 777 days earning interest, then moves to the bank account"),
+   ("नियोक्ता को हर अतिरिक्त कर्मचारी पर महीने के ₹3,000 तक, अगर कर्मचारी कम से कम 6 महीने टिके; विनिर्माण (manufacturing) में चार साल, बाकी क्षेत्रों में दो साल", "Employers get up to ₹3,000 a month per additional employee kept at least 6 months; for four years in manufacturing and two years in other sectors"),
+   ("भुगतान आधार से जुड़े (Aadhaar-seeded) बैंक खाते में", "Payment goes to an Aadhaar-seeded bank account")],
+ elig=[
+   ("1 अगस्त 2025 से 31 जुलाई 2027 के बीच किसी EPF वाली कंपनी में नौकरी शुरू की हो", "Joined an EPF-covered establishment between 1 Aug 2025 and 31 Jul 2027"),
+   ("1 अगस्त 2025 से पहले EPF या छूट-प्राप्त ट्रस्ट के अंशदाता सदस्य न रहे हों", "Was not a contributing member of EPF or an exempted trust before 1 Aug 2025"),
+   ("मासिक वेतन ₹1 लाख तक", "Monthly wage up to ₹1 lakh"),
+   ("दूसरी किस्त के लिए 12 महीने की नौकरी, कंपनी का 12 महीने का ECR और वित्तीय साक्षरता कोर्स", "For the second instalment: 12 months of service, the employer's ECRs for all 12 months and the financial literacy course")],
+ notelig=[
+   ("जो 1 अगस्त 2025 से पहले EPF के अंशदाता सदस्य थे, वे पहली बार वाले (First Timer) लाभ में नहीं आते", "Those who were contributing EPF members before 1 Aug 2025 are not First Timers for this benefit"),
+   ("₹1 लाख से ज़्यादा मासिक वेतन वाले", "Those drawing more than ₹1 lakh a month"),
+   ("6 महीने से पहले नौकरी छोड़ने पर पहली किस्त नहीं; 6 के बाद पर 12 महीने से पहले छोड़ने पर दूसरी किस्त नहीं", "Leaving before 6 months loses the first instalment; leaving after 6 but before 12 months loses the second"),
+   ("जिन कंपनियों का EPFO पंजीकरण नहीं है, उनके कर्मचारी", "Employees of establishments that are not registered with EPFO")],
+ docs=_docs,
+ steps=[
+   ("नौकरी लगने पर उमंग (UMANG) ऐप में आधार फ़ेस ऑथेंटिकेशन से अपना UAN बनाएँ और कंपनी को दें", "When you join, generate your UAN through Aadhaar face authentication in the UMANG app and give it to your employer"),
+   ("आधार को बैंक खाते से जुड़वाएँ (Aadhaar seeding), नहीं तो भुगतान रुका रहेगा", "Get your bank account Aadhaar-seeded, otherwise payment is held"),
+   ("अलग आवेदन न भरें: आधिकारिक FAQ के अनुसार प्रोत्साहन कंपनी की मासिक EPF फ़ाइलिंग (ECR) के आधार पर मिलता है", "Do not fill a separate application: the official FAQ says the incentive is based on the employer's monthly EPF filing (ECR)"),
+   ("12 महीने पूरे होने तक वित्तीय साक्षरता कोर्स पूरा करें", "Complete the financial literacy course for the 12-month instalment"),
+   ("EPF पासबुक देखते रहें; शिकायत epfigms.gov.in पर करें। किसी एजेंट को पैसे न दें", "Keep checking your EPF passbook; raise complaints on epfigms.gov.in. Do not pay any agent")],
+ faq=[
+   (("PM विकसित भारत रोज़गार योजना में कितना पैसा मिलता है और कब?", "How much does PM Viksit Bharat Rozgar Yojana pay, and when?"),
+    ("एक महीने का EPF वेतन, अधिकतम ₹15,000। पहली किस्त (अधिकतम ₹7,500) 6 महीने बाद, दूसरी 12 महीने और वित्तीय साक्षरता कोर्स के बाद।", "One month's EPF wage, maximum ₹15,000. The first instalment (up to ₹7,500) after 6 months, the second after 12 months and the financial literacy course.")),
+   (("क्या कर्मचारी को ऑनलाइन आवेदन करना होता है?", "Does the employee have to apply online?"),
+    ("नहीं। आधिकारिक FAQ के अनुसार कर्मचारी को पंजीकरण नहीं करना पड़ता; UAN बनाना और आधार से जुड़ा बैंक खाता ज़रूरी है।", "No. The official FAQ says employees do not register; you need a UAN and an Aadhaar-seeded bank account.")),
+   (("दूसरी किस्त बैंक में क्यों नहीं आई?", "Why has the second instalment not reached my bank?"),
+    ("11 दिसंबर 2026 की घोषणा की रिपोर्टों के अनुसार दूसरी किस्त पहले EPF खाते में 777 दिन रहती है और ब्याज के साथ बाद में बैंक खाते में आती है। पासबुक में देखें।", "Reports of the 11 December 2026 announcement say the second instalment first stays in the EPF account for 777 days and later moves to the bank with interest. Check your passbook.")),
+   (("क्या यह योजना अभी चल रही है?", "Is the scheme running now?"),
+    ("हाँ, 31 जुलाई 2027 तक की नौकरियाँ इसमें आती हैं।", "Yes, it covers jobs up to 31 July 2027.")),
+   (("क्या सरकारी नौकरी वालों को मिलेगा?", "Do government employees get it?"),
+    ("योजना EPF वाली नौकरियों के लिए है। सरकारी नौकरी के बारे में हमें अलग नियम नहीं मिला।", "The scheme is for EPF-covered jobs. We found no separate rule on government jobs.")),
+   (("क्या नियोक्ता के लिए भी कुछ है?", "Is there anything for employers?"),
+    ("हाँ, अतिरिक्त कर्मचारी पर महीने के ₹3,000 तक। क्लियरटैक के अनुसार वेतन के हिसाब से ₹1,000, ₹2,000 या ₹3,000 और कम से कम 2 (50 से कम कर्मचारी) या 5 (50 या अधिक) नए कर्मचारी जोड़ने की शर्त है।", "Yes, up to ₹3,000 a month per additional employee. As per ClearTax it is ₹1,000, ₹2,000 or ₹3,000 by wage, with at least 2 (under 50 staff) or 5 (50 or more) additional hires required.")),
+   (("पैसा न आए तो क्या करें?", "What if the money does not come?"),
+    ("जाँचें कि UAN बना है, बैंक खाता आधार से जुड़ा है और कंपनी ने ECR भरा है। फिर कंपनी से पूछें या epfigms.gov.in पर शिकायत करें।", "Check that your UAN is generated, the bank account is Aadhaar-seeded and the employer has filed ECR. Then ask the employer or complain on epfigms.gov.in."))],
+ link=("https://pmvbry.epfindia.gov.in", ("pmvbry.epfindia.gov.in – PM-VBRY आधिकारिक पोर्टल", "pmvbry.epfindia.gov.in – official PM-VBRY portal")),
+ note=("स्रोत जाँचे (16 दिसंबर 2026): PM-VBRY पोर्टल का FAQ (pmvbry.epfindia.gov.in), पीआईबी (1 अगस्त 2026 और योजना की विज्ञप्तियाँ), एंजेल वन और कैल्कगुरु (12 दिसंबर 2026; 777 दिन का लॉक), क्लियरटैक (नियोक्ता स्लैब; एक स्रोत)। EPFO का लॉक वाला मूल परिपत्र हमने नहीं पढ़ा। नियम बदल सकते हैं।",
+       "Sources checked (16 Dec 2026): the FAQ on the PM-VBRY portal (pmvbry.epfindia.gov.in), PIB (1 August 2026 and scheme releases), Angel One and CalcGuru (12 December 2026; 777-day lock-in) and ClearTax (employer slabs; single source). We have not read EPFO's original circular on the lock-in. Rules can change."))
+VERIFIED[_s] = _D16
+
+
+# ---------------- AICTE Pragati (NSP list + guidelines + FAQ, 16 Dec 2026) ----------------
+B("central-aicte-pragati-scholarship", None, "shiksha", "👩‍🎓", "https://scholarships.gov.in",
+ ("AICTE प्रगति स्कॉलरशिप 2026-27 (तकनीकी पढ़ाई करने वाली छात्राएँ)", "AICTE Pragati Scholarship 2026-27 (girls in technical courses)"),
+ ("AICTE से मान्य डिग्री या डिप्लोमा कोर्स की पात्र छात्राओं को ₹50,000 सालाना; NSP पर आवेदन की अंतिम तारीख़ 31 दिसंबर 2026।",
+  "₹50,000 a year for eligible girls in AICTE-approved degree or diploma courses; apply on NSP by 31 December 2026."),
+ ("केंद्र · छात्रा स्कॉलरशिप", "Central · Scholarship for girls"), ("अखिल भारतीय तकनीकी शिक्षा परिषद (AICTE)", "All India Council for Technical Education (AICTE)"),
+ [(("राशि", "Amount"), ("₹50,000 प्रति वर्ष", "₹50,000 a year")),
+  (("अंतिम तारीख़", "Last date"), ("31 दिसंबर 2026", "31 December 2026")),
+  (("पारिवारिक आय", "Family income"), ("₹8 लाख सालाना से ज़्यादा नहीं", "Not above ₹8 lakh a year")),
+  (("नई स्कॉलरशिप", "New awards"), ("डिग्री 5,000 और डिप्लोमा 5,000 हर साल (कुछ क्षेत्रों में अलग नियम)", "5,000 degree and 5,000 diploma a year (different rule for some regions)"))],
+ ("प्रगति AICTE की मेरिट आधारित स्कॉलरशिप है, जो तकनीकी डिग्री या डिप्लोमा पढ़ रही छात्राओं के लिए है। डिग्री और डिप्लोमा की दो अलग योजनाएँ नेशनल स्कॉलरशिप पोर्टल (NSP) पर दिखती हैं। 16 दिसंबर 2026 को पोर्टल पर दोनों के छात्र आवेदन की तारीख़ 31 दिसंबर 2026 थी।",
+  "Pragati is a merit scholarship from AICTE for girls studying for a technical degree or diploma. The National Scholarship Portal (NSP) lists separate schemes for degree and diploma. On 16 December 2026 it showed 31 December 2026 as the student application date for both."),
+ [("₹50,000 सालाना एकमुश्त, DBT से छात्रा के खाते में; फ़ीस, कंप्यूटर, किताब, स्टेशनरी, उपकरण और सॉफ़्टवेयर जैसे ख़र्च के लिए", "A lump sum of ₹50,000 a year by DBT to the student, meant for costs such as fees, computer, books, stationery, equipment and software"),
+  ("डिग्री: पहले साल में दाख़िला हो तो अधिकतम 4 साल, लेटरल एंट्री से दूसरे साल में हो तो 3 साल", "Degree: up to 4 years if admitted in the first year, 3 years through lateral entry into the second year"),
+  ("डिप्लोमा: पहले साल वालों को अधिकतम 3 साल, लेटरल एंट्री वालों को 2 साल", "Diploma: up to 3 years for first-year entrants, 2 years for lateral entrants"),
+  ("हॉस्टल या इलाज के लिए अलग से कोई रकम नहीं मिलती", "No separate hostel or medical allowance is paid")],
+ [("छात्रा ने AICTE से मान्य संस्थान में डिग्री/डिप्लोमा के पहले साल में, या लेटरल एंट्री से दूसरे साल में, दाख़िला लिया हो", "A girl admitted to the first year of a degree or diploma, or to the second year by lateral entry, at an AICTE-approved institution"),
+  ("एक परिवार से ज़्यादा से ज़्यादा दो बेटियाँ", "At most two girls from one family"),
+  ("सभी स्रोतों से पारिवारिक आय ₹8 लाख सालाना से ज़्यादा न हो", "Family income from all sources not above ₹8 lakh a year"),
+  ("डिग्री की गाइडलाइन के अनुसार पिछली परीक्षा पास करने और दाख़िले के बीच दो साल से ज़्यादा का अंतर न हो", "Under the degree guideline, no more than two years between the qualifying exam and admission")],
+ [("जो कोई दूसरी केंद्रीय, राज्य या AICTE स्कॉलरशिप (PMSSS समेत) ले रही हैं", "Girls already getting another central, state or AICTE scholarship, including PMSSS"),
+  ("तीसरे साल या उससे आगे पहुँचकर पहली बार आवेदन करने वाली", "Those applying for the first time from the third year or later"),
+  ("गैर-तकनीकी, पोस्टग्रेजुएट या AICTE से अमान्य कोर्स वाली", "Students of non-technical, postgraduate or non-AICTE-approved courses"),
+  ("बाद के साल में फ़ेल होने या पढ़ाई छोड़ने पर आगे की किस्त नहीं", "Anyone who later fails or drops out gets no further payment")],
+ [("10वीं और 12वीं का प्रमाणपत्र व मार्कशीट (लेटरल एंट्री में ITI/डिप्लोमा के)", "Class 10 and 12 certificates and mark sheets (ITI or diploma papers for lateral entry)"),
+  ("संस्थान प्रमुख से बोनाफ़ाइड/अध्ययन प्रमाणपत्र (परिशिष्ट-I)", "Bonafide or study certificate from the head of the institution (Appendix I)"),
+  ("चालू वित्त वर्ष का पारिवारिक आय प्रमाणपत्र, सक्षम अधिकारी से (परिशिष्ट-II)", "Current financial year family income certificate from a competent authority (Appendix II)"),
+  ("माता-पिता का घोषणापत्र (परिशिष्ट-III)", "Parent's declaration (Appendix III)"),
+  ("श्रेणी प्रमाणपत्र, यदि लागू हो", "Category certificate, if applicable"),
+  ("आधार और अपने नाम का आधार से जुड़ा सामान्य बचत खाता", "Aadhaar and an Aadhaar-seeded general savings account in your own name")],
+ [("scholarships.gov.in पर OTR (14 अंकों का वन टाइम रजिस्ट्रेशन) बनाएँ; पहले से बना है तो उसी से लॉगिन करें", "Create your OTR (14-digit One Time Registration) on scholarships.gov.in, or log in if you already have one"),
+  ("AICTE की सूची से अपने कोर्स वाली प्रगति योजना चुनें: डिग्री या डिप्लोमा", "Under AICTE, pick the Pragati scheme that matches your course: degree or diploma"),
+  ("फ़ॉर्म भरें और साफ़, मुहर-हस्ताक्षर वाले दस्तावेज़ अपलोड करें", "Fill the form and upload clear documents with the required signatures and stamps"),
+  ("31 दिसंबर 2026 तक फ़ाइनल सबमिट करें", "Make the final submission by 31 December 2026"),
+  ("संस्थान से सत्यापन कराएँ; पोर्टल पर संस्थान की तारीख़ 15 जनवरी 2027 और आगे DNO/SNO/MNO की 31 जनवरी 2027 दिखी", "Get your institute to verify it; the portal shows 15 January 2027 for institute verification and 31 January 2027 for DNO/SNO/MNO"),
+  ("अगले साल नवीनीकरण के लिए प्रमोशन प्रमाणपत्र या मार्कशीट और संस्थान प्रमुख का पत्र NSP पर जमा करें", "To renew next year, submit on NSP the promotion certificate or mark sheet and the institution head's letter")],
+ ("scholarships.gov.in – नेशनल स्कॉलरशिप पोर्टल", "scholarships.gov.in – National Scholarship Portal"),
+ ("AICTE प्रगति: 011-29581118, pragati@aicte-india.org; पोर्टल की दिक्कत: helpdesk@nsp.gov.in", "AICTE Pragati: 011-29581118, pragati@aicte-india.org; portal problems: helpdesk@nsp.gov.in"),
+ [(("चयन किस आधार पर होता है?", "How are students selected?"), ("मेरिट से। डिग्री में 12वीं (या बराबर) के अंक और डिप्लोमा में 10वीं (या बराबर) के अंक देखे जाते हैं। मेरिट राज्य/केंद्र शासित प्रदेश के हिसाब से बनती है।", "On merit. Degree applicants are ranked on Class 12 (or equivalent) marks and diploma applicants on Class 10 (or equivalent) marks, with lists made state or UT wise.")),
+  (("क्या आवेदन करते ही स्कॉलरशिप पक्की है?", "Does applying guarantee the money?"), ("नहीं, सीटें सीमित हैं। गाइडलाइन के अनुसार कुछ पूर्वोत्तर राज्यों और केंद्र शासित प्रदेशों की पात्र ऑनलाइन आवेदकों को इस सीमा के अलावा भी दी जाती है।", "No, numbers are limited. The guidelines say eligible online applicants from certain north-eastern states and UTs are covered beyond that limit.")),
+  (("कौन-सी गलतियों से आवेदन रद्द होता है?", "Which mistakes get applications rejected?"), ("चालू साल का आय प्रमाणपत्र न होना, उस पर हस्ताक्षर/मुहर न होना, धुंधली या गलत मार्कशीट, प्रमोशन प्रमाणपत्र पर प्राचार्य के हस्ताक्षर न होना और अधूरी जानकारी।", "No current-year income certificate, an unsigned or unstamped one, blurred or wrong mark sheets, a promotion certificate without the principal's signature, and incomplete details.")),
+  (("क्या इसके साथ दूसरी स्कॉलरशिप ले सकती हूँ?", "Can I hold another scholarship with it?"), ("नहीं। डिग्री गाइडलाइन के अनुसार कोर्स के दौरान दूसरी स्कॉलरशिप, वेतन या स्टाइपेंड लेने पर यह बंद हो सकती है और मिली रकम AICTE को लौटानी पड़ सकती है।", "No. The degree guideline says another scholarship, salary or stipend during the course ends it, and the money must be refunded to AICTE."))],
+ note=("स्रोत जाँचे (16 दिसंबर 2026): scholarships.gov.in की All Scholarships सूची, AICTE प्रगति की डिग्री व डिप्लोमा गाइडलाइन और FAQ (PDF पर तारीख़ नहीं दिखी)। तारीख़ या नियम बदल सकते हैं, आवेदन से पहले पोर्टल देखें।",
+       "Sources checked (16 Dec 2026): the scholarships.gov.in All Scholarships list and the AICTE Pragati degree and diploma guidelines and FAQs (we saw no date on the PDFs). Dates and rules can change, so check the portal before applying."))
+tags.TAGS["central-aicte-pragati-scholarship"] = "s w"
+VERIFIED["central-aicte-pragati-scholarship"] = {"hi": "16 दिसंबर 2026", "en": "16 December 2026", "iso": "2026-12-16"}
+
+# ---------------- AICTE Saksham (NSP list + guidelines + FAQ, 16 Dec 2026) ----------------
+B("central-aicte-saksham-scholarship", None, "shiksha", "♿", "https://scholarships.gov.in",
+ ("AICTE सक्षम स्कॉलरशिप 2026-27 (दिव्यांग तकनीकी विद्यार्थी)", "AICTE Saksham Scholarship 2026-27 (students with disabilities)"),
+ ("40% या अधिक दिव्यांगता वाले पात्र डिग्री/डिप्लोमा विद्यार्थियों को ₹50,000 सालाना, बिना संख्या सीमा के; आख़िरी तारीख़ 31 दिसंबर 2026।",
+  "₹50,000 a year for eligible degree and diploma students with 40% or more disability, with no cap on numbers; last date 31 December 2026."),
+ ("केंद्र · दिव्यांग छात्रवृत्ति", "Central · Disability scholarship"), ("अखिल भारतीय तकनीकी शिक्षा परिषद (AICTE)", "All India Council for Technical Education (AICTE)"),
+ [(("किसके लिए", "For"), ("लड़के और लड़कियाँ, कम से कम 40% दिव्यांगता", "Boys and girls with at least 40% disability")),
+  (("सहायता", "Support"), ("हर साल ₹50,000 (DBT)", "₹50,000 each year (DBT)")),
+  (("संख्या", "Number"), ("हर पात्र विद्यार्थी", "Every eligible student")),
+  (("NSP पर तारीख़", "Date on NSP"), ("31 दिसंबर 2026 तक", "Up to 31 December 2026"))],
+ ("सक्षम का मक़सद दिव्यांग विद्यार्थियों को तकनीकी पढ़ाई में आर्थिक सहारा देना है। प्रगति के उलट इसमें लड़के भी आवेदन कर सकते हैं और गाइडलाइन के अनुसार सीटों का कोटा नहीं है: शर्तें पूरी करने वाले हर नए दाख़िल विद्यार्थी को यह मिलती है। डिग्री और डिप्लोमा के लिए NSP पर अलग-अलग योजना है।",
+  "Saksham supports students with disabilities in technical education. Unlike Pragati, boys can apply too, and the guidelines set no quota: every newly admitted student who meets the conditions gets it. NSP has one scheme for degree and another for diploma."),
+ [("सालाना ₹50,000 की एकमुश्त मदद, जो कॉलेज फ़ीस, कंप्यूटर, पढ़ाई की सामग्री, उपकरण या सॉफ़्टवेयर पर ख़र्च के लिए है", "A yearly lump sum of ₹50,000 towards college fees, a computer, study material, equipment or software"),
+  ("पहले साल से आने वाले डिग्री विद्यार्थी को 4 साल तक और डिप्लोमा विद्यार्थी को 3 साल तक", "First-year entrants: up to 4 years for a degree, 3 years for a diploma"),
+  ("लेटरल एंट्री वालों को एक साल कम: डिग्री 3, डिप्लोमा 2", "Lateral entrants get one year less: 3 for a degree, 2 for a diploma")],
+ [("दिव्यांगता 40% से कम न हो और सक्षम प्राधिकारी का प्रमाणपत्र हो", "Disability of 40% or more, certified by a competent authority"),
+  ("परिवार की कुल सालाना आय ₹8 लाख के भीतर", "Total annual family income within ₹8 lakh"),
+  ("AICTE से मान्य संस्थान के डिग्री/डिप्लोमा कोर्स में पहले साल, या लेटरल एंट्री से दूसरे साल में नया दाख़िला", "Fresh admission to the first year, or second year by lateral entry, in an AICTE-approved degree or diploma course")],
+ [("जो पहले से कोई अन्य केंद्रीय, राज्य या AICTE स्कॉलरशिप पा रहे हैं", "Those already receiving a different central, state or AICTE scholarship"),
+  ("पोस्टग्रेजुएट या ड्यूल डिग्री वाले, और बिना AICTE मान्यता वाले कोर्स", "Postgraduate or dual-degree students, and courses without AICTE approval"),
+  ("पहली बार आवेदन करने वाले तीसरे साल के विद्यार्थी", "Third-year students applying for the first time"),
+  ("आगे किसी साल में फ़ेल होने या पढ़ाई छोड़ने पर भुगतान रुक जाता है", "Payment ends if you fail or drop out in a later year")],
+ [("दिव्यांगता प्रमाणपत्र (UDID बना हो तो उसका विवरण भी पास रखें)", "Disability certificate (keep your UDID details handy too)"),
+  ("परिवार की सालाना आय का प्रमाणपत्र, चालू वित्त वर्ष का, निर्धारित प्रारूप (परिशिष्ट-II) में", "Family annual income certificate for the current financial year in the set format (Appendix II)"),
+  ("अध्ययन/बोनाफ़ाइड प्रमाणपत्र (परिशिष्ट-I)", "Study or bonafide certificate (Appendix I)"),
+  ("10वीं; डिग्री के लिए 12वीं; लेटरल एंट्री के लिए ITI या डिप्लोमा की मार्कशीट", "Class 10; Class 12 for degree; ITI or diploma mark sheet for lateral entry"),
+  ("श्रेणी प्रमाणपत्र (लागू होने पर)", "Category certificate (where relevant)"),
+  ("आधार और आधार-सीडेड बैंक खाता", "Aadhaar and an Aadhaar-seeded bank account")],
+ [("पहले UDID पोर्टल पर लॉगिन करके अपनी UDID जानकारी साझा करने की सहमति दें; NSP के अनुसार इसके बिना दिव्यांग विद्यार्थी आवेदन जमा नहीं कर पाते", "First log in to the UDID portal and consent to share your UDID details; NSP says students with disabilities cannot submit an application without this"),
+  ("NSP पर वन टाइम रजिस्ट्रेशन (OTR) करें; चेहरा-प्रमाणीकरण अटके तो आधार बायोमेट्रिक लॉक खुला है या नहीं देखें", "Complete One Time Registration (OTR) on NSP; if face authentication fails, check that your Aadhaar biometric lock is unlocked"),
+  ("सक्षम की डिग्री या डिप्लोमा योजना में से सही वाली खोलें और प्रमाणपत्र अपलोड करें", "Open the correct Saksham scheme, degree or diploma, and upload the certificates"),
+  ("31 दिसंबर 2026 से पहले जमा करें और कॉलेज के नोडल अधिकारी को बता दें", "Submit before the 31 December 2026 deadline and tell your college nodal officer"),
+  ("कॉलेज की जाँच (15 जनवरी 2027 तक) के बाद राज्य के तकनीकी शिक्षा विभाग स्तर पर दूसरी जाँच होती है", "After the college check (till 15 January 2027) the state technical education department checks it again"),
+  ("अगले वर्षों में प्राचार्य/निदेशक के हस्ताक्षर-मुहर वाला प्रमोशन प्रमाणपत्र (परिशिष्ट-III) NSP पर देकर नवीनीकरण करें", "In later years renew on NSP with a promotion certificate (Appendix III) signed and stamped by the principal or director")],
+ ("scholarships.gov.in पर आवेदन करें", "Apply on scholarships.gov.in"),
+ ("सक्षम के सवाल: saksham@aicte-india.org, 011-29581118; NSP लॉगिन समस्या: helpdesk@nsp.gov.in", "Saksham queries: saksham@aicte-india.org, 011-29581118; NSP login trouble: helpdesk@nsp.gov.in"),
+ [(("क्या SC/ST/OBC के लिए अलग आरक्षण है?", "Is there SC/ST/OBC reservation?"), ("FAQ के अनुसार इसकी ज़रूरत नहीं, क्योंकि हर पात्र विद्यार्थी को स्कॉलरशिप मिलती है।", "The FAQ says none is needed, because every eligible student receives the scholarship.")),
+  (("दिव्यांगता प्रमाणपत्र में क्या गड़बड़ भारी पड़ती है?", "What can go wrong with the disability certificate?"), ("प्रमाणपत्र न लगाना या ऐसे व्यक्ति से बनवाया हुआ लगाना जो इसके लिए अधिकृत नहीं है, आवेदन रद्द होने का कारण है।", "Leaving it out, or attaching one not issued by a competent authority, is a ground for rejection.")),
+  (("आय प्रमाणपत्र क्यों खारिज होता है?", "Why are income certificates rejected?"), ("पुराने साल का होना, आवेदक या परिवार के सदस्य के नाम पर न होना, अनधिकृत अधिकारी से जारी होना या हस्ताक्षर/मुहर न होना।", "Being from an old year, not in the name of the applicant or a family member, issued by an unauthorised official, or lacking signature or stamp.")),
+  (("मेरिट सूची में नाम न दिखे तो?", "What if my name is missing from the list?"), ("AICTE की अस्थायी सूची देखें; गाइडलाइन के अनुसार सूची पर आपत्ति एक महीने के भीतर उठानी होती है।", "Check AICTE's provisional list; the guidelines say queries about it must be raised within one month."))],
+ note=("स्रोत जाँचे (16 दिसंबर 2026): scholarships.gov.in (होम और All Scholarships सूची), AICTE सक्षम की डिग्री व डिप्लोमा गाइडलाइन और FAQ। गाइडलाइन PDF पर हमें जारी होने की तारीख़ नहीं दिखी; पोर्टल पर ताज़ा नियम मिलाएँ।",
+       "Sources checked (16 Dec 2026): scholarships.gov.in (home page and All Scholarships list) and the AICTE Saksham degree and diploma guidelines and FAQs. We saw no issue date on the guideline PDFs, so compare with the latest on the portal."))
+tags.TAGS["central-aicte-saksham-scholarship"] = "s dis"
+VERIFIED["central-aicte-saksham-scholarship"] = {"hi": "16 दिसंबर 2026", "en": "16 December 2026", "iso": "2026-12-16"}
+
+# ---- 16 Dec 2026: CM Kamal portal launched (Amar Ujala, News Dive, Aaj Tak, NewsTak, 14 Dec) ----
+_D16K = {"hi": "16 दिसंबर 2026", "en": "16 December 2026", "iso": "2026-12-16"}
+_s = "up-cm-kamal-yojana"; y = _y(_s); e = _EN[_s]
+_ab = y["about"].split(" 14 दिसंबर तक")[0]; _abe = e["about"].split(" Up to 14 December")[0]
+_full(_s,
+ short=("18 से 60 साल की पात्र महिलाओं को ₹10,000 की दो किस्तें। रिपोर्टों के अनुसार 15 दिसंबर 2026 से cmkamal.up.gov.in पर आवेदन शुरू हैं।", "Two instalments of ₹10,000 for eligible women aged 18 to 60. Reports say applications opened on cmkamal.up.gov.in from 15 December 2026."),
+ about=(_ab + " रिपोर्टों के अनुसार 14 दिसंबर 2026 को आधिकारिक पोर्टल cmkamal.up.gov.in शुरू हुआ और 15 दिसंबर से आवेदन लिए जा रहे हैं। शासनादेश हमने नहीं पढ़ा, इसलिए नीचे के नियम रिपोर्टों पर आधारित हैं।", _abe + " Reports say the official portal cmkamal.up.gov.in was launched on 14 December 2026, with applications from 15 December. We have not read the government order, so the rules below rest on news reports."),
+ link=("https://cmkamal.up.gov.in", ("cmkamal.up.gov.in – योजना का पोर्टल (रिपोर्टों के अनुसार)", "cmkamal.up.gov.in – scheme portal (as reported)")),
+ note=("स्रोत जाँचे (16 दिसंबर 2026): अमर उजाला, आज तक, न्यूज़तक और News Dive (14 दिसंबर) तथा पहले की रिपोर्टें। पोर्टल खुद खोलकर और शासनादेश हमने नहीं पढ़ा।", "Sources checked (16 Dec 2026): Amar Ujala, Aaj Tak, NewsTak and News Dive (14 December) and earlier reports. We did not open the portal ourselves or read the government order."))
+_i = [n for n, f in enumerate(y["faq"]) if "ऑनलाइन आवेदन" in f[0]][0]
+y["faq"][_i] = ("क्या कमल योजना का ऑनलाइन आवेदन है?", "रिपोर्टों के अनुसार हाँ: cmkamal.up.gov.in पर, या ग्राम सचिवालय, CSC अथवा नगर निकाय केंद्र से। मिलते-जुलते नाम वाली निजी वेबसाइटों (.up.gov.in पर ख़त्म न होने वाली) पर आधार या बैंक विवरण न दें।")
+e["faq"][_i] = ("Is there an online application?", "Reports say yes: on cmkamal.up.gov.in, or through the Gram Sachivalaya, a CSC or an urban body centre. Do not enter Aadhaar or bank details on look-alike sites whose address does not end in .up.gov.in.")
+y["steps"][0] = "cmkamal.up.gov.in का पता खुद टाइप करके आवेदन करें, या ग्राम सचिवालय, CSC, नगर निकाय केंद्र या ब्लॉक कार्यालय पर फ़ॉर्म भरवाएँ"
+e["steps"][0] = "Type cmkamal.up.gov.in yourself to apply, or get the form filled at the Gram Sachivalaya, a CSC, the urban body centre or block office"
+VERIFIED[_s] = _D16K
