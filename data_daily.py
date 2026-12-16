@@ -960,8 +960,8 @@ _set("westbengal-ayushman-bharat-swasthya-sathi", dict(
 VERIFIED["westbengal-ayushman-bharat-swasthya-sathi"] = _D24
 
 # ---- Part B 3: MP Ladli Behna (ThePrint/PTI 13 Nov 2026 + 10 Nov 2025, Business Standard 6 Oct 2026, Navbharat Live 14 Sep 2026, Goodreturns 14 Oct 2026)
-_y("mp-ladli-behna-yojana")["benefits"][1] = "42वीं किस्त 13 नवंबर 2026 को जारी हुई: ₹1,831.77 करोड़ लगभग 1.25 करोड़ (1,24,81,580) महिलाओं को (द प्रिंट/PTI); लेख में प्रति महिला राशि नहीं बताई गई"
-_EN["mp-ladli-behna-yojana"]["benefits"][1] = "The 42nd instalment was released on 13 Nov 2026: ₹1,831.77 crore to about 1.25 crore (1,24,81,580) women (ThePrint/PTI); the article does not state a per-woman amount"
+_y("mp-ladli-behna-yojana")["benefits"][1] = "43वीं किस्त 13 दिसंबर 2026 को जारी हुई (अमर उजाला): ₹1,500 प्रति महिला, 1.24 करोड़ से अधिक महिलाएँ। 42वीं किस्त 13 नवंबर 2026 को जारी हुई थी: ₹1,831.77 करोड़ (द प्रिंट/PTI)"
+_EN["mp-ladli-behna-yojana"]["benefits"][1] = "The 43rd instalment was released on 13 Dec 2026 (Amar Ujala): ₹1,500 per woman, to over 1.24 crore women. The 42nd was released on 13 Nov 2026: ₹1,831.77 crore (ThePrint/PTI)"
 _y("mp-ladli-behna-yojana")["facts"][1] = ("लाभार्थी", "लगभग 1.25 करोड़ महिलाएँ (1 सितंबर 2026 को 1,25,10,150)")
 _EN["mp-ladli-behna-yojana"]["facts"][1] = ("Beneficiaries", "About 1.25 crore women (1,25,10,150 on 1 Sep 2026)")
 _y("mp-ladli-behna-yojana")["benefits"] += ["बिज़नेस स्टैंडर्ड (6 अक्टूबर 2026) के अनुसार योजना चालू है; मुख्यमंत्री ने इसे 'भारी बोझ' कहा, सालाना खर्च लगभग ₹22,680 करोड़ बताया गया"]
@@ -4656,8 +4656,8 @@ VERIFIED[_s] = _D13
 
 # Ladli Behna: 43rd instalment scheduled 13 Dec (Amar Ujala 13 Dec 2026; see khabar)
 _s = "mp-ladli-behna-yojana"; y = _y(_s); e = _EN[_s]
-_swap(y["faq"], "ताज़ा किस्त", ("ताज़ा किस्त कौन-सी है?", "द प्रिंट/PTI के अनुसार 42वीं किस्त 13 नवंबर 2026 को जारी हुई। अमर उजाला (13 दिसंबर 2026) के अनुसार 43वीं किस्त 13 दिसंबर को सिंगरौली से जारी होनी तय थी; पैसा पहुँचा या नहीं, अपने खाते में जाँचें।"))
-_swap(e["faq"], "Which instalment came last", ("Which is the latest instalment?", "As per ThePrint/PTI the 42nd instalment was released on 13 Nov 2026. As per Amar Ujala (13 Dec 2026), the 43rd was scheduled for release from Singrauli on 13 December; check your account to confirm it has arrived."))
+_swap(y["faq"], "ताज़ा किस्त", ("ताज़ा किस्त कौन-सी है?", "द प्रिंट/PTI के अनुसार 42वीं किस्त 13 नवंबर 2026 को जारी हुई। अमर उजाला (13 दिसंबर 2026) के अनुसार 43वीं किस्त 13 दिसंबर को सिंगरौली से जारी हुई; पैसा पहुँचा या नहीं, अपने खाते में जाँचें।"))
+_swap(e["faq"], "Which instalment came last", ("Which is the latest instalment?", "As per ThePrint/PTI the 42nd instalment was released on 13 Nov 2026. As per Amar Ujala (13 Dec 2026), the 43rd was released from Singrauli on 13 December; check your account to confirm it has arrived."))
 
 
 # ===== 14 Dec 2026 =====

@@ -586,3 +586,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 302 items, 0 duplicates, 0 warnings. PROBLEMS 0. LASTMOD 2026-12-16. Mobile 390px no overflow. Short links kamalportal, pragati, fastag. Published main 96fbe9f (hash confirmed).
 - Carried over: central-pre-matric-scholarship-disabilities, sikkim-aama refresh; telangana insurance (18 Dec) and TN cow-goat (17 Dec) deadlines.
 - 17 Dec run: report /updates.html traffic and ask owner about continuing the trial.
+- 2026-12-16: Ladli Behna scheme page: leftover 'due/scheduled' lines for the 43rd instalment changed to 'released 13 Dec' (Amar Ujala); Maiyan Samman 28th instalment still unconfirmed (News Aroma 5 Dec), no post made.
