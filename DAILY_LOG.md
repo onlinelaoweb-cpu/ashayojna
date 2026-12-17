@@ -599,3 +599,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs updated for the 5 refreshed pages; deadlines e-pik and Swanath 31 Dec. Small-savings rates due 1 Jan.
 - /updates.html TRIAL REPORT (3-16 Dec): GA4 /updates.html 5 views / 4 users, /en/updates.html 3 / 3; Search Console 18 impressions, 0 clicks. Recommendation: stop or shrink; OWNER TO DECIDE (asked 17 Dec). Keep Part F until he answers.
 - Dupcheck 310 items, 0 duplicates, 0 warnings. PROBLEMS 0. LASTMOD 2026-12-17. Mobile 390px no overflow. Short links indiramma, tngoat, epik, swanath.
+- 2026-12-17 owner photos (Unsplash, by hand) added to both today's khabar (faces blurred on the family photo).

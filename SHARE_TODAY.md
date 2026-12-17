@@ -38,7 +38,3 @@ FB-3
 https://ashayojana.com/f/epik/
 और योजनाएँ: https://ashayojana.com/f/
 
-## Photo list
-आज की खबर के लिए फ़ोटो (optional, Unsplash/Pexels से, landscape, बिना साफ़ चेहरे/लोगो):
-1. photos/telangana-indiramma-family-insurance-last-day-18-december-2026.jpg | ₹5 लाख परिवार बीमा, 18 दिसंबर आख़िरी | search: Indian village family, family hands India, rural home India
-2. photos/maharashtra-e-pik-pahani-offline-registration-31-december-2026.jpg | फ़सल पाहणी 31 दिसंबर तक | search: Indian farmer field phone, sugarcane field Maharashtra, crop field India
