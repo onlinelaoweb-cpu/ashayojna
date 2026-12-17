@@ -70,3 +70,15 @@ DEADLINES += [{'date': '2026-12-31',
   'related': 'central-aicte-pragati-scholarship',
   'hi': ('AICTE प्रगति और सक्षम स्कॉलरशिप', 'NSP पर छात्र आवेदन 31 दिसंबर 2026 तक; कॉलेज सत्यापन 15 जनवरी 2027 तक।'),
   'en': ('AICTE Pragati and Saksham scholarships', 'Student applications on NSP till 31 December 2026; institute verification till 15 January 2027.')}]
+
+# ---------- 17 Dec 2026 ----------
+DEADLINES += [{'date': '2026-12-31',
+  'news': 'maharashtra-e-pik-pahani-offline-registration-31-december-2026',
+  'related': 'pm-fasal-bima-yojana',
+  'hi': ('महाराष्ट्र ई-पीक पाहणी की ऑफ़लाइन नोंद', 'रिपोर्टों के अनुसार तकनीकी दिक्कत वाले मामलों में तलाठी 31 दिसंबर 2026 तक फ़सल ऑफ़लाइन दर्ज कर सकते हैं।'),
+  'en': ('Maharashtra e-crop survey: offline entry', 'Reports say that where technical problems blocked the online survey, talathis can record crops offline till 31 December 2026.')},
+ {'date': '2026-12-31',
+  'news': 'nsp-scholarships-last-date-extended-31-december-2026',
+  'related': 'central-aicte-swanath-scholarship',
+  'hi': ('AICTE स्वनाथ स्कॉलरशिप', 'रिपोर्टों के अनुसार NSP पर आवेदन 31 दिसंबर 2026 तक; पोर्टल पर तारीख़ देख लें।'),
+  'en': ('AICTE Swanath scholarship', 'Reports say NSP applications run till 31 December 2026; check the date on the portal.')}]

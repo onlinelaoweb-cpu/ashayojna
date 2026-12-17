@@ -1053,3 +1053,46 @@ GUIDES += [{'slug': 'fastag-buy-close-wrong-deduction-guide',
                   'Per PIB, a toll recorded electronically but not paid can bring an e-notice: the normal fee if paid within 72 hours, double after that. File any objection on the portal within 72 '
                   'hours too.',
                   'Never share an OTP, UPI PIN or card details.']}}]
+
+# ---------- 17 Dec 2026 ----------
+GUIDES += [{'slug': 'aadhaar-pvc-card-order-guide',
+  'icon': '💳',
+  'rel': [],
+  'src': [('UIDAI – Aadhaar online services (PVC card)', 'https://uidai.gov.in/en/aadhaar-online-services'),
+          ('myAadhaar portal', 'https://myaadhaar.uidai.gov.in'),
+          ('PIB – UIDAI on privately printed plastic Aadhaar cards (6 Feb 2018)', 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=1519253&reg=3&lang=2'),
+          ('SCC Times – PVC card fee revised to ₹75 from 1 January 2026', 'https://www.scconline.com/blog/post/2026/01/07/aadhaar-pvc-card-fee-revised-2026/')],
+  'hi': {'title': 'आधार PVC कार्ड ऑनलाइन कैसे मँगाएँ: ₹75 शुल्क, तरीका और ट्रैकिंग',
+         'desc': 'UIDAI से वॉलेट साइज़ आधार PVC कार्ड मँगाने का तरीका, ₹75 शुल्क, SRN और स्पीड पोस्ट ट्रैकिंग, और किन बातों से बचें।',
+         'intro': 'आधार PVC कार्ड वॉलेट में रखने लायक टिकाऊ आधार कार्ड है, जिसे UIDAI छपवाकर स्पीड पोस्ट से घर भेजता है। यह लेना ज़रूरी नहीं है। UIDAI की साइट के अनुसार शुल्क ₹75 है (GST और स्पीड '
+                  'पोस्ट शामिल), और रिपोर्ट के अनुसार यह दर 1 जनवरी 2026 से लागू है।',
+         'steps': ['myaadhaar.uidai.gov.in खोलें; पता टाइप करके जाएँ, विज्ञापन वाले लिंक से नहीं।',
+                   'अपने 12 अंकों के आधार नंबर और आधार से जुड़े मोबाइल पर आए OTP से लॉगिन करें।',
+                   'Aadhaar PVC Card ऑर्डर करने का विकल्प चुनें और दिख रही जानकारी ध्यान से जाँचें। गलती हो तो पहले आधार अपडेट कराएँ।',
+                   '₹75 ऑनलाइन भरें: क्रेडिट/डेबिट कार्ड, नेट बैंकिंग, UPI या वॉलेट से।',
+                   'भुगतान के बाद SMS में आया SRN (सर्विस रिक्वेस्ट नंबर) और रसीद सँभालकर रखें।',
+                   'UIDAI के अनुसार कार्ड 10 कार्यदिवस के भीतर स्पीड पोस्ट से पहुँचने की बात है; SMS में आए AWB नंबर से indiapost.gov.in पर ट्रैक करें।'],
+         'docs': ['आधार नंबर', 'आधार से जुड़ा चालू मोबाइल नंबर (OTP के लिए)', 'ऑनलाइन भुगतान का कोई साधन'],
+         'tips': ['कार्ड आधार में दर्ज पते पर जाता है। पता पुराना हो तो ऑर्डर से पहले अपडेट कराएँ।',
+                  'मोबाइल आधार से जुड़ा न हो तो पहले आधार सेवा केंद्र पर नंबर जुड़वाना सुरक्षित रास्ता है। UIDAI के FAQ में गैर-रजिस्टर्ड नंबर का भी ज़िक्र है, पर हम उसका जवाब नहीं खोल पाए; साइट पर '
+                  'विकल्प दिखे तभी इस्तेमाल करें।',
+                  "बाज़ार की दुकान से प्लास्टिक 'स्मार्ट आधार' न छपवाएँ। 2018 की PIB सूचना में UIDAI ने कहा था कि ऐसे कार्ड का QR कोड अक्सर काम नहीं करता और आपकी जानकारी का गलत इस्तेमाल हो सकता है।",
+                  'उसी सूचना के अनुसार आधार पत्र और मुफ़्त ई-आधार का प्रिंट भी पूरी तरह मान्य हैं, इसलिए सिर्फ़ पहचान के लिए पैसे ख़र्च करना ज़रूरी नहीं।',
+                  'UIDAI के अनुसार PVC कार्ड दोबारा भी मँगाया जा सकता है; OTP किसी एजेंट या कॉलर को न बताएँ।']},
+  'en': {'title': 'How to Order an Aadhaar PVC Card Online: ₹75 Fee, Steps and Tracking',
+         'desc': 'Ordering the wallet-size Aadhaar PVC card from UIDAI: the ₹75 fee, SRN and Speed Post tracking, and what to avoid.',
+         'intro': "The Aadhaar PVC card is a durable wallet-size Aadhaar that UIDAI prints and sends to your home by Speed Post. It is optional. UIDAI's site puts the charge at ₹75 (GST and Speed "
+                  'Post included), and a report says this rate applies from 1 January 2026.',
+         'steps': ['Open myaadhaar.uidai.gov.in; type the address yourself instead of following ad links.',
+                   'Log in with your 12-digit Aadhaar number and the OTP sent to the mobile linked to Aadhaar.',
+                   'Choose the option to order an Aadhaar PVC Card and check the details shown. If something is wrong, update your Aadhaar first.',
+                   'Pay ₹75 online by credit or debit card, net banking, UPI or wallet.',
+                   'Keep the SRN (Service Request Number) sent by SMS and the receipt.',
+                   'UIDAI says the card arrives by Speed Post within 10 working days; track it on indiapost.gov.in with the AWB number sent by SMS.'],
+         'docs': ['Aadhaar number', 'Working mobile number linked to Aadhaar (for OTP)', 'A way to pay online'],
+         'tips': ['The card goes to the address recorded in Aadhaar. Update an old address before ordering.',
+                  "If your mobile is not linked, the safe route is to link it at an Aadhaar centre first. UIDAI's FAQ list also mentions a non-registered number route, but we could not open the "
+                  'answer; use it only if the site offers it.',
+                  "Do not get a plastic 'smart Aadhaar' printed at a shop. In a 2018 PIB release UIDAI warned that the QR code on such cards often fails and your details can be misused.",
+                  'The same release says the Aadhaar letter and a printout of the free e-Aadhaar are fully valid, so you need not pay just to have proof of identity.',
+                  'UIDAI says a PVC card can be ordered again; never share the OTP with an agent or caller.']}}]

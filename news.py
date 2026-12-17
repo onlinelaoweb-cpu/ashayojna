@@ -851,3 +851,103 @@ NEWS += [{'slug': 'karnataka-ration-card-ekyc-extended-31-december-2026',
 _c = next(n for n in NEWS if n["slug"] == "up-cm-kamal-yojana-forms-14-22-december-2026")
 _c["hi"]["body"].insert(0, "16 दिसंबर अपडेट: रिपोर्टों के अनुसार योजना का पोर्टल cmkamal.up.gov.in 14 दिसंबर को शुरू हो गया है; पूरी जानकारी हमारी नई ख़बर में है।")
 _c["en"]["body"].insert(0, "Update, 16 December: reports say the scheme portal cmkamal.up.gov.in was launched on 14 December; see our new post.")
+
+# ---------- 17 Dec 2026 ----------
+NEWS += [{'slug': 'telangana-indiramma-family-insurance-last-day-18-december-2026',
+  'date': '2026-12-17',
+  'icon': '🛡️',
+  'related': 'telangana-rythu-bharosa',
+  'src': [('The Hans India – no eligible family should be left out of Indiramma Bima (14 Dec 2026)',
+           'https://www.thehansindia.com/news/cities/hyderabad/no-eligible-family-should-be-left-out-of-indiramma-bima-scheme-cm-revanth-1151298'),
+          ('TV9 Telugu – Indiramma family insurance: eligibility and registration (12 Dec 2026)',
+           'https://tv9telugu.com/telangana/telangana-indiramma-family-insurance-scheme-eligibility-benefits-and-registration-1979044.html'),
+          ('Siasat – nominee must be on the ration card (7 Dec 2026)', 'https://www.siasat.com/telangana-indiramma-insurance-scheme-widows-at-risk-of-exclusion-3595138/'),
+          ('TMV – Rythu Bima beneficiaries also eligible, as per a District Collector (21 Nov 2026)',
+           'https://tmv.in/article/indiramma-insurance-existing-government-scheme-beneficiaries-also-eligible-for-5-lakh-cover')],
+  'hi': {'title': 'तेलंगाना: ₹5 लाख के मुफ़्त परिवार बीमा का नामांकन 18 दिसंबर को बंद, आज ही जाँच लें',
+         'summary': 'इंदिरम्मा कुटुम्ब जीविता बीमा में नामांकन की अंतिम तारीख़ 18 दिसंबर 2026 बताई गई है। 14 दिसंबर की रिपोर्ट के अनुसार तब लगभग 18 लाख परिवारों का पंजीकरण बाकी था।',
+         'body': ['तेलंगाना की इंदिरम्मा कुटुम्ब जीविता बीमा योजना में नामांकन के लिए अब बहुत कम समय बचा है। द हंस इंडिया की 14 दिसंबर की रिपोर्ट के अनुसार अंतिम तारीख़ 18 दिसंबर 2026 है और '
+                  'अधिकारियों ने बताया कि राज्य में लगभग 18 लाख परिवार तब तक पंजीकरण नहीं करा पाए थे। मुख्यमंत्री ए. रेवंत रेड्डी ने ज़िला कलेक्टरों और हैदराबाद के नगर आयुक्तों को पंजीकरण तेज़ करने '
+                  'को कहा है, ख़ासकर शहरी और पिछड़े इलाक़ों में।',
+                  'योजना में परिवार के एक सदस्य का ₹5 लाख का जीवन बीमा होता है। बीमित व्यक्ति की मृत्यु होने पर यह रकम नामांकित व्यक्ति को मिलती है और प्रीमियम राज्य सरकार देती है। TV9 तेलुगु (12 '
+                  'दिसंबर) के अनुसार उम्र आधार कार्ड की जन्मतिथि के हिसाब से 18 से 59 साल होनी चाहिए। कमाने वाले कई लोग हों तो परिवार तय करता है कि बीमा किसका होगा। इसी रिपोर्ट के अनुसार आयकर देने '
+                  'वाले, सरकारी कर्मचारी और जिन्हें पहले से सरकार के ज़रिए बीमा मिल रहा है, वे इसमें नहीं आते।',
+                  'राशन कार्ड नहीं है तो भी रास्ता बताया गया है। TV9 तेलुगु के अनुसार ऐसे परिवार आधार कार्ड के साथ विशेष शिविर में अलग फ़ॉर्म से आवेदन कर सकते हैं और कर्मचारी घर जाकर भी जानकारी ले '
+                  'सकते हैं। जिनके पास राशन कार्ड है, उनके लिए सियासत (7 दिसंबर) ने एक ज़रूरी बात लिखी है: नामांकित व्यक्ति का नाम राशन कार्ड में होना चाहिए। अकेली महिला, विधवा या अकेले रहने वाले '
+                  'बुज़ुर्ग, जिनके कार्ड पर एक ही नाम है, इस वजह से अटक सकते हैं। ऐसे लोग शिविर में ही पूछें कि उन्हें क्या करना है।',
+                  'किसान परिवार ध्यान दें: रायथु बीमा के साथ यह बीमा मिलेगा या नहीं, इस पर रिपोर्टें एक जैसी नहीं हैं। TMV (21 नवंबर) ने एक ज़िला कलेक्टर के हवाले से लिखा था कि रायथु बीमा के '
+                  'लाभार्थी भी पात्र हैं और उनका पुराना लाभ जारी रहेगा। दूसरी ओर कुछ रिपोर्टें कहती हैं कि पहले से सरकारी बीमा वाले परिवार बाहर हैं। इसलिए अपने मन से आवेदन मत छोड़िए, गाँव के शिविर '
+                  'या पंचायत कार्यालय में साफ़ पूछिए।',
+                  'क्या मतलब है आपके लिए: अगर आपका परिवार पात्र हो सकता है और पंजीकरण नहीं हुआ है तो 18 दिसंबर से पहले अपनी ग्राम पंचायत या वार्ड के शिविर में जाएँ। साथ में आधार, राशन कार्ड (हो तो), '
+                  'आधार से जुड़ा मोबाइल और नामांकित व्यक्ति की जानकारी रखें। नामांकित व्यक्ति बच्चा हो तो उसकी तरफ़ से पैसा लेने वाले एक वयस्क का नाम भी देना होता है। GHMC क्षेत्र में 295 केंद्र '
+                  'बनाए गए हैं, जो रविवार सहित सुबह 8 से शाम 5 बजे तक खुलते हैं (वनइंडिया तेलुगु, 12 दिसंबर)। पंजीकरण मुफ़्त है, किसी बिचौलिए को पैसा या OTP बिना वजह न दें।',
+                  'जो पक्का नहीं है: हमने सरकारी आदेश (GO) नहीं पढ़ा है। 18 दिसंबर के बाद तारीख़ बढ़ेगी या नहीं, इसकी कोई घोषणा हमें नहीं मिली, इसलिए बढ़ने का इंतज़ार न करें। बीमा कब से शुरू होगा और '
+                  'दावा कैसे होगा, यह भी अपने कार्यालय से पूछें।']},
+  'en': {'title': 'Telangana: enrolment for the free ₹5 lakh family insurance closes on 18 December',
+         'summary': 'The last date for Indiramma Kutumba Jeevitha Bima is reported as 18 December 2026. About 18 lakh families had not registered as of a 14 December report.',
+         'body': ["Very little time is left to enrol in Telangana's Indiramma family life insurance scheme. The Hans India reported on 14 December that the last date is 18 December 2026 and that, as "
+                  "per officials, about 18 lakh families in the state had still not registered. Chief Minister A. Revanth Reddy has asked District Collectors and Hyderabad's municipal commissioners "
+                  'to speed up registration, especially in urban and lagging areas.',
+                  'The scheme gives ₹5 lakh of life insurance to one member of a family. If the insured person dies, the nominee receives the money, and the state government pays the premium. As per '
+                  'TV9 Telugu (12 December), the person must be 18 to 59 years old going by the date of birth on the Aadhaar card. Where several people earn, the family decides who is covered. The '
+                  'same report says income tax payers, government employees and people already insured through the government are not covered.',
+                  'A route is also reported for families without a ration card. As per TV9 Telugu, they can apply with their Aadhaar card on a separate form at the special camps, and staff may also '
+                  'collect details at home. For families that do have a card, Siasat (7 December) points to an important condition: the nominee must be named on the ration card. A single woman, a '
+                  'widow or an elderly person living alone, with only one name on the card, can get stuck here. Such people should ask at the camp what they need to do.',
+                  'Farmer families, please note: reports do not agree on whether this cover comes on top of Rythu Bima. TMV (21 November) quoted a District Collector as saying Rythu Bima '
+                  'beneficiaries are also eligible and keep their existing benefit. Other reports say families already insured by the government are left out. So do not drop your application on your '
+                  'own guess; ask clearly at the village camp or panchayat office.',
+                  'What it means for you: if your family may be eligible and is not yet registered, go to your gram panchayat or ward camp before 18 December. Carry Aadhaar, the ration card if you '
+                  'have one, the Aadhaar-linked mobile phone and the nominee details. If the nominee is a child, you also have to name an adult who will receive the money for the child. In the GHMC '
+                  'area there are 295 centres, open from 8 am to 5 pm including Sundays (OneIndia Telugu, 12 December). Enrolment is free, so do not pay a middleman or share an OTP without reason.',
+                  'What is not confirmed: we have not read the Government Order. We found no announcement of an extension beyond 18 December, so do not wait for one. Also ask the office when the '
+                  'cover starts and how a claim is made.']}},
+ {'slug': 'maharashtra-e-pik-pahani-offline-registration-31-december-2026',
+  'date': '2026-12-17',
+  'icon': '🌾',
+  'related': 'pm-fasal-bima-yojana',
+  'src': [('ThePrint / PTI – no farmer will lose benefits due to pending e-crop inspection (15 Dec 2026)',
+           'https://theprint.in/india/no-farmer-will-lose-benefits-due-to-pending-e-crop-inspection-maharashtra-agri-minister/3127461/'),
+          ('Prahaar – offline registration through talathis till 31 December (15 Dec 2026)',
+           'https://www.prahaar.in/2026/12/15/no-farmer-will-be-deprived-of-government-benefits-due-to-lack-of-e-crop-inspection-minister-dattatray-bharne-assures-in-the-legislative-council/'),
+          ('Agrowon – e-crop survey pending on over 23 lakh plots (16 Dec 2026)',
+           'https://agrowon.esakal.com/agro-special/maharashtra-e-crop-survey-pending-23-lakh-plots-offline-registration-abhi47')],
+  'hi': {'title': 'महाराष्ट्र ई-पीक पाहणी: ऑनलाइन दर्ज नहीं हुई फ़सल तो 31 दिसंबर तक तलाठी से ऑफ़लाइन मौक़ा',
+         'summary': 'कृषि मंत्री ने विधान परिषद में कहा कि ई-पीक पाहणी बाकी रहने से किसी किसान का लाभ नहीं रुकेगा; तकनीकी दिक्कत वाले मामलों में तलाठी 31 दिसंबर 2026 तक ऑफ़लाइन दर्ज कर सकते हैं।',
+         'body': ['महाराष्ट्र के जिन किसानों की ई-पीक पाहणी (खेत की फ़सल का ऑनलाइन रिकॉर्ड) अभी पूरी नहीं हुई है, उनके लिए राहत की ख़बर है। PTI की 15 दिसंबर की रिपोर्ट के अनुसार कृषि मंत्री '
+                  'दत्तात्रय भरणे ने नागपुर में विधान परिषद में कहा कि पाहणी बाकी रहने के कारण किसी भी किसान को सरकारी लाभ से वंचित नहीं किया जाएगा। इसमें फ़सल बीमा, नुकसान का मुआवज़ा, सब्सिडी और '
+                  'दूसरी योजनाओं के लाभ शामिल बताए गए हैं।',
+                  'प्रहार के अनुसार जहाँ सर्वर, GPS, नक्शे की गड़बड़ी या ज़मीन की बनावट के कारण ऑनलाइन दर्ज करना संभव नहीं है, वहाँ तलाठी 31 दिसंबर 2026 तक ऑफ़लाइन नोंद कर सकते हैं। ऐसे मामलों में '
+                  'खेत का फ़ोटो न होने पर भी फ़सल दर्ज की जा सकती है। रिपोर्ट में MSP (हमीभाव) पर ख़रीद का लाभ भी इस आश्वासन में गिना गया है।',
+                  'मामला छोटा नहीं है। रिपोर्टों के अनुसार लगभग 23.35 लाख प्लॉट की पाहणी अभी बाकी थी, जबकि राज्य के क़रीब 3.93 करोड़ प्लॉट में से लगभग 87 प्रतिशत का काम पूरा हो चुका है। PTI के '
+                  'अनुसार खरीफ़ 2026 से राज्य में केंद्र के निर्देश पर नया राष्ट्रीय सिस्टम लागू है, और सितंबर 2026 से किसान अपने मोबाइल से भी पाहणी कर सकते हैं। बाकी काम तलाठियों को प्राथमिकता से '
+                  'पूरा करने को कहा गया है।',
+                  'क्या मतलब है आपके लिए: सबसे पहले जाँचें कि आपके सातबारा पर इस सीज़न की फ़सल दर्ज दिख रही है या नहीं। अगर नहीं दिख रही, तो 31 दिसंबर का इंतज़ार किए बिना अपने गाँव के तलाठी (ग्राम '
+                  'महसूल अधिकारी) से मिलें। साथ में सातबारा या गट नंबर की जानकारी, आधार और मोबाइल रखें, और बताएँ कि ऑनलाइन पाहणी क्यों नहीं हो पाई। एरर का स्क्रीनशॉट हो तो वह भी दिखाएँ। हो सके तो '
+                  'लिखकर अर्ज़ी दें और उसकी पावती लें, ताकि आगे बीमा या ख़रीद केंद्र पर दिक्कत आए तो आपके पास सबूत रहे। यह दस्तावेज़ों की सूची हमारी सावधानी वाली सलाह है, सरकार की जारी सूची नहीं।',
+                  'एक बात समझ लें: मंत्री का आश्वासन विधान परिषद में दिया गया बयान है। इसका मतलब यह नहीं कि हर बीमा दावा या अनुदान अपने आप मिल जाएगा। हर योजना की अपनी पात्रता और दूसरी शर्तें पहले '
+                  'जैसी लागू रहेंगी।',
+                  'जो पक्का नहीं है: इस पर कोई नया सरकारी आदेश (GR) हमने नहीं पढ़ा। रिपोर्टों में यह साफ़ नहीं है कि किसान को अलग से अर्ज़ी देनी ज़रूरी है या तलाठी ख़ुद दर्ज करेंगे, और रबी की फ़सल '
+                  'पर यही तारीख़ लागू है या नहीं। इसलिए तलाठी या तहसील कार्यालय से पुष्टि करें।']},
+  'en': {'title': 'Maharashtra e-crop survey: offline entry through the talathi till 31 December if online failed',
+         'summary': 'The Agriculture Minister told the Legislative Council that no farmer will lose benefits because the e-crop survey is pending; where technical problems block it, talathis can '
+                    'record crops offline till 31 December 2026.',
+         'body': ['There is relief for Maharashtra farmers whose e-Peek Pahani (the online record of the crop in the field) is still not done. As per a PTI report of 15 December, Agriculture '
+                  'Minister Dattatray Bharne told the Legislative Council in Nagpur that no farmer will be denied government benefits because the inspection is pending. The benefits named include '
+                  'crop insurance, compensation for losses, subsidies and other scheme benefits.',
+                  'As per Prahaar, where server faults, GPS or map errors or difficult terrain make online entry impossible, talathis can make the entry offline till 31 December 2026. In such cases '
+                  'the crop can be recorded even without a field photograph. The report also counts purchase at the minimum support price (MSP) among the benefits covered by the assurance.',
+                  "The problem is not small. Reports say about 23.35 lakh plots were still pending, while the work was complete on roughly 87 percent of the state's nearly 3.93 crore plots. As per "
+                  "PTI, a new national system has been used in the state from Kharif 2026 on the Centre's direction, and since September 2026 farmers can also do the survey from their own mobile "
+                  'phone. Talathis have been told to finish the remaining work on priority.',
+                  "What it means for you: first check whether this season's crop shows on your 7/12 (satbara) record. If it does not, meet your village talathi (Gram Mahsul Adhikari) without waiting "
+                  'for 31 December. Carry your 7/12 or gat number details, Aadhaar and mobile phone, and explain why the online survey failed. If you have a screenshot of the error, show it. If '
+                  'possible give a written request and take an acknowledgement, so that you have proof if there is trouble later with insurance or at a purchase centre. This list of papers is our '
+                  'cautious advice, not an official checklist.',
+                  'Keep one thing in mind: the assurance is a statement made in the Legislative Council. It does not mean every insurance claim or subsidy will be paid automatically. Each scheme '
+                  'keeps its own eligibility and other conditions.',
+                  'What is not confirmed: we have not read any new Government Resolution on this. The reports do not clearly say whether the farmer must apply separately or the talathi will record '
+                  'it on their own, or whether the same date covers the rabi crop. Please confirm with the talathi or tehsil office.']}}]
+_c = next(n for n in NEWS if n["slug"] == "telangana-indiramma-family-life-insurance-rs-5-lakh-enrolment-18-december-2026")
+_c["hi"]["body"].insert(0, "17 दिसंबर अपडेट: पहले से सरकारी बीमा वाले (जैसे रायथु बीमा) परिवार पात्र हैं या नहीं, इस पर रिपोर्टें अलग-अलग हैं। शिविर में पूछकर पक्का करें; ताज़ा जानकारी हमारी नई ख़बर में है।")
+_c["en"]["body"].insert(0, "Update, 17 December: reports differ on whether families already under government insurance (such as Rythu Bima) are eligible. Confirm at the camp; see our new post.")

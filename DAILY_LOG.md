@@ -588,3 +588,14 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 17 Dec run: report /updates.html traffic and ask owner about continuing the trial.
 - 2026-12-16: Ladli Behna scheme page: leftover 'due/scheduled' lines for the 43rd instalment changed to 'released 13 Dec' (Amar Ujala); Maiyan Samman 28th instalment still unconfirmed (News Aroma 5 Dec), no post made.
 - 2026-12-16: PM-KISAN page: FAQ on 25th instalment (no official date; Feb 2027 only an expectation per AajTak 1 Dec).
+
+## 2026-12-17 (routine)
+- NEW (2, shiksha): central-aicte-swanath-scholarship (AICTE guideline + FAQ PDFs, AICTE page, Buddy4Study, CareerIndia), central-pmss-capf-assam-rifles (MHA guideline PDFs on NSP from earlier years, CareerIndia, Shiksha, Buddy4Study, FormSarthi). WEAK: PMSS 31 Dec date is from secondary reports only (older ones say 31 Oct / 30 Nov); old WARB phone removed. scholarships.gov.in All-Scholarships fetch was not permitted today.
+- REFRESHED (5, never verified before or near top 10 in GSC; verified 17 Dec): manipur-we-women-empowerment-shg-scheme (launched 12 Dec; guideline copy on private site), kerala-priyadarshini-free-bus, maharashtra-mahila-shetkari-praman-patra (official apply page), pm-matru-vandana-yojana (helpline 1515, Newsonair/IANS), central-nikshay-poshan-yojana. Could not verify: Manipur apply link/last date; Kerala GO; Maharashtra fee/GR; PMMVY age/ANC count differ across official pages; Nikshay instalment schedule.
+- KHABAR (2): telangana-indiramma-family-insurance-last-day-18-december-2026 (Hans India, TV9 Telugu, Siasat, TMV; Rythu Bima eligibility: reports conflict; update line added to 29 Nov post), maharashtra-e-pik-pahani-offline-registration-31-december-2026 (ThePrint/PTI, Prahaar, Agrowon; no GR read).
+  Queries (subagent): Telangana insurance 18 Dec (en/te); scholarship extensions; rabi insurance/registration deadlines; women instalments (Maiyan, Delhi Lakshmi, Ladki Bahin); TN cow-goat extension; Chhattisgarh bijli bill; Maharashtra e-pik and 31 Dec; PIB cabinet; EPFO/UIDAI/RBI; 1 Jan 2027 rules; recruitment/exams.
+- UPDATES (3): TN cow-goat last day; Aadhaar encryption upgrade (no new card); Ladki Bahin November not yet paid.
+- GUIDE (cluster 1): aadhaar-pvc-card-order-guide (UIDAI online services, PIB 2018, SCC Times).
+- Part E: FAQs updated for the 5 refreshed pages; deadlines e-pik and Swanath 31 Dec. Small-savings rates due 1 Jan.
+- /updates.html TRIAL REPORT (3-16 Dec): GA4 /updates.html 5 views / 4 users, /en/updates.html 3 / 3; Search Console 18 impressions, 0 clicks. Recommendation: stop or shrink; OWNER TO DECIDE (asked 17 Dec). Keep Part F until he answers.
+- Dupcheck 310 items, 0 duplicates, 0 warnings. PROBLEMS 0. LASTMOD 2026-12-17. Mobile 390px no overflow. Short links indiramma, tngoat, epik, swanath.

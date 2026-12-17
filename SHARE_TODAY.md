@@ -1,45 +1,44 @@
 # WHATSAPP (channel)
 
 WA-1
-👩 CM कमल योजना: पोर्टल शुरू
-रिपोर्टों के अनुसार 15 दिसंबर से cmkamal.up.gov.in पर आवेदन शुरू हैं। पता खुद टाइप करें, नकली साइटों पर आधार या बैंक विवरण न दें।
-https://ashayojana.com/w/kamalportal/
+🛡️ तेलंगाना: ₹5 लाख का मुफ़्त परिवार बीमा
+रिपोर्टों के अनुसार नामांकन की अंतिम तारीख़ कल, 18 दिसंबर है। बाकी परिवार गाँव या वार्ड के शिविर में आधार लेकर जाएँ।
+https://ashayojana.com/w/indiramma/
 और योजनाएँ: https://ashayojana.com/w/
 
 WA-2
-🎓 AICTE प्रगति स्कॉलरशिप ₹50,000
-AICTE मान्य डिग्री/डिप्लोमा की पात्र छात्राएँ NSP पर 31 दिसंबर 2026 तक आवेदन करें। पारिवारिक आय ₹8 लाख तक; सीटें सीमित हैं।
-https://ashayojana.com/w/pragati/
+🐐 तमिलनाडु: मुफ़्त गाय-बकरी योजना
+रिपोर्टों के अनुसार ग्रामीण महिलाओं के आवेदन का आज, 17 दिसंबर को आख़िरी दिन है। पात्रता जाँचकर आज ही आवेदन करें।
+https://ashayojana.com/w/tngoat/
 और योजनाएँ: https://ashayojana.com/w/
 
 WA-3
-🚗 FASTag से गलत टोल कटा?
-वाहन नंबर, प्लाज़ा, तारीख़ और SMS के साथ FASTag जारी करने वाले बैंक में शिकायत करें। राष्ट्रीय राजमार्ग हेल्पलाइन 1033 है।
-https://ashayojana.com/w/fastag/
+🌾 महाराष्ट्र: ई-पीक पाहणी
+तकनीकी दिक्कत से फ़सल ऑनलाइन दर्ज नहीं हुई? रिपोर्टों के अनुसार तलाठी 31 दिसंबर तक ऑफ़लाइन दर्ज कर सकते हैं।
+https://ashayojana.com/w/epik/
 और योजनाएँ: https://ashayojana.com/w/
 
 # FACEBOOK (Asha Yojana Page)
 
 FB-1
-👩 CM कमल योजना: पोर्टल शुरू
-रिपोर्टों के अनुसार 15 दिसंबर से cmkamal.up.gov.in पर आवेदन शुरू हैं। पता खुद टाइप करें, नकली साइटों पर आधार या बैंक विवरण न दें।
-https://ashayojana.com/f/kamalportal/
+🛡️ तेलंगाना: ₹5 लाख का मुफ़्त परिवार बीमा
+रिपोर्टों के अनुसार नामांकन की अंतिम तारीख़ कल, 18 दिसंबर है। बाकी परिवार गाँव या वार्ड के शिविर में आधार लेकर जाएँ।
+https://ashayojana.com/f/indiramma/
 और योजनाएँ: https://ashayojana.com/f/
 
 FB-2
-🎓 AICTE प्रगति स्कॉलरशिप ₹50,000
-AICTE मान्य डिग्री/डिप्लोमा की पात्र छात्राएँ NSP पर 31 दिसंबर 2026 तक आवेदन करें। पारिवारिक आय ₹8 लाख तक; सीटें सीमित हैं।
-https://ashayojana.com/f/pragati/
+🐐 तमिलनाडु: मुफ़्त गाय-बकरी योजना
+रिपोर्टों के अनुसार ग्रामीण महिलाओं के आवेदन का आज, 17 दिसंबर को आख़िरी दिन है। पात्रता जाँचकर आज ही आवेदन करें।
+https://ashayojana.com/f/tngoat/
 और योजनाएँ: https://ashayojana.com/f/
 
 FB-3
-🚗 FASTag से गलत टोल कटा?
-वाहन नंबर, प्लाज़ा, तारीख़ और SMS के साथ FASTag जारी करने वाले बैंक में शिकायत करें। राष्ट्रीय राजमार्ग हेल्पलाइन 1033 है।
-https://ashayojana.com/f/fastag/
+🌾 महाराष्ट्र: ई-पीक पाहणी
+तकनीकी दिक्कत से फ़सल ऑनलाइन दर्ज नहीं हुई? रिपोर्टों के अनुसार तलाठी 31 दिसंबर तक ऑफ़लाइन दर्ज कर सकते हैं।
+https://ashayojana.com/f/epik/
 और योजनाएँ: https://ashayojana.com/f/
 
 ## Photo list
 आज की खबर के लिए फ़ोटो (optional, Unsplash/Pexels से, landscape, बिना साफ़ चेहरे/लोगो):
-1. photos/karnataka-ration-card-ekyc-extended-31-december-2026.jpg | कर्नाटक e-KYC 31 दिसंबर | search: ration shop India, rice sacks, fingerprint scanner
-2. photos/up-cm-kamal-yojana-portal-online-apply-fake-websites-15-december-2026.jpg | CM कमल पोर्टल | search: woman hands smartphone India, laptop online form
-3. photos/uttarakhand-baini-bhuli-cabinet-approves-rs-20000-shg-women-15-december-2026.jpg | बैणी-भुली ₹20,000 | search: Uttarakhand hill village, women hands India
+1. photos/telangana-indiramma-family-insurance-last-day-18-december-2026.jpg | ₹5 लाख परिवार बीमा, 18 दिसंबर आख़िरी | search: Indian village family, family hands India, rural home India
+2. photos/maharashtra-e-pik-pahani-offline-registration-31-december-2026.jpg | फ़सल पाहणी 31 दिसंबर तक | search: Indian farmer field phone, sugarcane field Maharashtra, crop field India
