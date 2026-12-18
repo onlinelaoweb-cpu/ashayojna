@@ -989,3 +989,10 @@ NEWS += [{'slug': 'telangana-indiramma-family-insurance-last-day-18-december-202
 _c = next(n for n in NEWS if n["slug"] == "telangana-indiramma-family-life-insurance-rs-5-lakh-enrolment-18-december-2026")
 _c["hi"]["body"].insert(0, "17 दिसंबर अपडेट: पहले से सरकारी बीमा वाले (जैसे रायथु बीमा) परिवार पात्र हैं या नहीं, इस पर रिपोर्टें अलग-अलग हैं। शिविर में पूछकर पक्का करें; ताज़ा जानकारी हमारी नई ख़बर में है।")
 _c["en"]["body"].insert(0, "Update, 17 December: reports differ on whether families already under government insurance (such as Rythu Bima) are eligible. Confirm at the camp; see our new post.")
+
+# 18 Dec 2026: Tamil Nadu cow/goat last date has passed; no extension found
+_t = next(n for n in NEWS if n["slug"] == "tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026")
+_t["hi"]["title"] = "तमिलनाडु: महिलाओं को मुफ़्त दुधारू गाय और बकरी योजना, आवेदन की तारीख़ 17 दिसंबर थी (बीत चुकी)"
+_t["en"]["title"] = "Tamil Nadu free milch cow and goat scheme for women: 17 December last date has passed"
+_t["hi"]["body"].append("18 दिसंबर अपडेट: TN8 (10 दिसंबर 2026) और SpiritOfChennai (29 नवंबर 2026) दोनों 17 दिसंबर को आख़िरी तारीख़ बताते हैं। 18 दिसंबर तक हमें तारीख़ बढ़ने की कोई सूचना नहीं मिली, इसलिए आवेदन संभवतः बंद हैं। पोर्टल tnahschemes.tn.gov.in की स्थिति हम नहीं देख पाए; पक्का करने के लिए पोर्टल या अपने ब्लॉक पशुचिकित्सा केंद्र से पूछें।")
+_t["en"]["body"].append("Update, 18 December: TN8 (10 Dec 2026) and SpiritOfChennai (29 Nov 2026) both give 17 December as the last date. Up to 18 December we found no notice of an extension, so applications are most likely closed. We could not see the status on the portal tnahschemes.tn.gov.in; to be sure, check the portal or your block veterinary centre.")
