@@ -628,7 +628,9 @@ _UPD9 = {
       ("PIB Fact Check portal", "https://factcheck.pib.gov.in/"),
       ("Sanchar Saathi (Chakshu)", "https://www.sancharsaathi.gov.in/"),
       ("PIB – National Cyber Crime Reporting Portal and 1930", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290366&reg=3&lang=1"),
-      ("India TV – how to use Check Suspect on the cyber crime portal", "https://www.indiatvnews.com/technology/news/tired-of-ever-evolving-scams-this-government-website-will-help-you-avoid-online-fraud-and-become-scam-proof-2025-05-20-991141")],
+      ("India TV – how to use Check Suspect on the cyber crime portal", "https://www.indiatvnews.com/technology/news/tired-of-ever-evolving-scams-this-government-website-will-help-you-avoid-online-fraud-and-become-scam-proof-2025-05-20-991141"),
+      ("Business Standard – PIB warning on Chhath Puja subsidy message", "https://www.business-standard.com/finance/personal-finance/beware-of-india-post-chhath-puja-subsidy-message-govt-warns-of-scam-125102700334_1.html"),
+      ("Outlook Money – PIB caution on ₹8,000 Diwali message", "https://www.outlookmoney.com/news/are-you-getting-a-whatsapp-message-offering-rs-8000-for-diwali-pib-cautions-users")],
  hi=dict(
   title="सरकारी योजना का लिंक या मैसेज असली है या फर्जी? ऐसे जाँचें",
   desc="योजना के नाम पर आए लिंक की जाँच, PIB Fact Check को भेजने का तरीका और पैसा कटने या न कटने पर शिकायत कहाँ करें।",
@@ -644,6 +646,8 @@ _UPD9 = {
   tips=[
    "शिकायत के लिए सबूत बचाएँ: मैसेज और वेबसाइट के स्क्रीनशॉट, लिंक, कॉल करने वाले का नंबर, लेनदेन ID, रकम और समय।",
    "'सभी को ₹10,000 मिल रहे हैं' जैसे संदेश अक्सर झूठे होते हैं; आधिकारिक घोषणा देखें और जाँच के बिना आगे न भेजें।",
+   "PIB Fact Check ने पहले ऐसे दावों को फर्जी बताया है: 'इंडिया पोस्ट छठ पूजा सब्सिडी ₹20,000' (अक्टूबर 2025) और 'दिवाली पर ₹8,000' का WhatsApp संदेश (नवंबर 2026)। रिपोर्टों के अनुसार दोनों में नकली वेबसाइट का लिंक था, जो निजी जानकारी या OTP माँगती है। अनजान SMS/WhatsApp के लिंक पर क्लिक न करें।",
+   "Chakshu में रिपोर्ट करने का तरीका (Sanchar Saathi के अनुसार): sancharsaathi.gov.in पर 'Citizen Centric Services' में 'Chakshu – Report Suspected Fraud Communication' चुनें, माध्यम (कॉल/SMS/WhatsApp) और श्रेणी चुनें, ब्योरा भरें (स्क्रीनशॉट वैकल्पिक), मोबाइल नंबर OTP से सत्यापित करें और सबमिट करें। भेजने वाले का नंबर दिखना चाहिए। यह वित्तीय ठगी की शिकायत का ज़रिया नहीं है; पैसा गया हो तो 1930 या cybercrime.gov.in पर जाएँ।",
    "ठगी के बाद 'पैसा वापस दिलाने' के नाम पर फीस माँगने वाले से भी बचें।",
    "Asha Yojana सरकारी वेबसाइट नहीं है – हम जानकारी देते हैं और आधिकारिक लिंक बताते हैं।",
    "स्रोत जाँचे गए: 9 दिसंबर 2026।"]),
@@ -662,6 +666,8 @@ _UPD9 = {
   tips=[
    "Save evidence for the complaint: screenshots of the message and website, the link, the caller's number, transaction ID, amount and time.",
    "Messages like 'everyone is getting ₹10,000' are often false; look for the official announcement and do not forward unchecked.",
+   "PIB Fact Check has earlier called such claims fake: an 'India Post Chhath Puja subsidy of ₹20,000' (October 2025) and a '₹8,000 Diwali' WhatsApp message (November 2026). As per reports, both pointed to fake websites that ask for personal details or OTPs. Do not click links in SMS or WhatsApp messages from unknown senders.",
+   "How to report in Chakshu (as per Sanchar Saathi): on sancharsaathi.gov.in open 'Citizen Centric Services' and choose 'Chakshu – Report Suspected Fraud Communication', select the medium (call/SMS/WhatsApp) and category, fill in the details (screenshot optional), verify your mobile number with an OTP and submit. The sender's number must be visible. It is not a channel for financial-fraud complaints; if money is lost, use 1930 or cybercrime.gov.in.",
    "After a fraud, also beware of anyone charging a fee to 'recover your money'.",
    "Asha Yojana is not a government website – we give information and point to official links.",
    "Sources checked: 9 December 2026."])),

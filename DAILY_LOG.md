@@ -612,3 +612,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - 2026-12-18: TN free cow-goat khabar: title/update say 17 Dec has passed, no extension found (TN8, SpiritOfChennai). Search Console to 16 Dec: plateau ~11-21 clicks/day.
 - 2026-12-18: NSP OTR guide (en) title/desc reworded to lead with find/check/create (5,246 impressions, 7 clicks).
 - 2026-12-18: New hub pages kist.html (instalment tracker, 7 schemes), portals.html (official portals, auto from scheme data), glossary.html (25 abbreviations) + en versions; linked in footer and home. KIST rows in hubs.py need manual update on new instalments.
+- 2026-12-18: fake-scheme-website-check guide: added PIB-debunked examples (Chhath Rs20,000, Diwali Rs8,000) + Chakshu steps (Sanchar Saathi FAQ). Scheduled task 'Kist tracker update' Mon/Thu 10:17 IST.
