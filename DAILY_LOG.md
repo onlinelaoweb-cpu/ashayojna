@@ -610,3 +610,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs for scss, pre-matric disabilities, himachal kanyadan. Small-savings rates due 1 Jan 2027.
 - Dupcheck 315 items, 0 duplicates, 0 warnings. PROBLEMS 0. LASTMOD 2026-12-18. Mobile 390px no overflow. Short links mmcpy, dda, hpkanyadan, epfclaim.
 - 2026-12-18: TN free cow-goat khabar: title/update say 17 Dec has passed, no extension found (TN8, SpiritOfChennai). Search Console to 16 Dec: plateau ~11-21 clicks/day.
+- 2026-12-18: NSP OTR guide (en) title/desc reworded to lead with find/check/create (5,246 impressions, 7 clicks).
