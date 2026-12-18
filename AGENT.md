@@ -291,3 +291,6 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - The workflow has MAX_EXTRA "0": it only photographs khabar posts that have none (never guides/schemes). Its push/schedule triggers stay commented out, so the API is "off" except for this one daily dispatch. Do NOT re-enable the triggers or raise MAX_EXTRA. Skip the dispatch if no khabar post was added that day.
 - Photos are a nice-to-have: if the run fails or finds no photo, say so in the report; the emoji scene stays. If the owner sent a photo by hand for a slug, the workflow skips it.
 - Because the workflow pushes to source and main, always `git pull --rebase origin source` before pushing source afterwards.
+
+## Share post rule (owner screenshot 2026-12-18)
+- Facebook/WhatsApp build the link preview from the FIRST URL in the post text. Never write a portal domain (e.g. scholarship.odisha.gov.in) in the post body; say "official portal" in words. The only URLs in a share post are our short link (line 4) and the final 'और योजनाएँ' link, so the preview shows our own photo card.
