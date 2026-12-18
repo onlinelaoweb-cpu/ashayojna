@@ -156,6 +156,8 @@ REFRESH.update({
 })  # 5 Dec full-site mismatch audit (owner request)
 REFRESH.update({"up-voter-enrolment-special-drive-ssr-2027": "ballot box election", "new-voter-registration-form-6-guide": "inked finger election", "passport-renewal-reissue-online-guide": "india passport", "unclaimed-bank-deposit-udgam-guide": "indian rupee banknotes"})  # second try
 REFRESH.update({"gujarat-namo-lakshmi-yojana": "indian school girls classroom", "rajasthan-rajshri-yojana": "indian mother daughter smiling", "bihar-125-unit-free-bijli-yojana": "power lines india", "sikkim-aama-sashaktikaran-yojana": "indian mother child portrait", "rajasthan-maa-yojana": "doctor patient consultation", "uttarakhand-nanda-gaura-applications-extended-15-december-2026": "indian girl studying books"})  # second try
+OVERRIDE["epf-withdrawal-claim-online-guide"] = "indian rupee banknotes hand"  # 18 Dec owner request
+REFRESH["epf-withdrawal-claim-online-guide"] = "indian rupee banknotes hand"
 PRIORITY = set(list(REFRESH)[-60:])
 OVERRIDE.update(REFRESH)
 def query_for(n):
