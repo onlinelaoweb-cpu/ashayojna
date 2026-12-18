@@ -285,3 +285,9 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Share posts (SHARE_TODAY.md and the final report) must NOT show UTM tags. Use short links: WhatsApp `https://ashayojana.com/w/<code>/`, Facebook `https://ashayojana.com/f/<code>/`; last line `और योजनाएँ: https://ashayojana.com/w/` (Facebook: `/f/`).
 - For every page shared today add `"<code>": "<site path>"` to `shortlinks.py` LINKS (short lowercase English code, not used before). build.py creates the redirect pages, which add the same UTM tags as before. So pick the share posts and add the codes BEFORE the build and publish.
 - Never remove or reuse an old code: links already posted must keep working.
+
+## Part H2 - Daily auto-photo run (owner decision 2026-12-18; replaces "auto-photos paused" for khabar only)
+- After the daily publish (khabar posts live on main), trigger the Unsplash photo workflow ONCE by hand: `gh api -X POST repos/onlinelaoweb-cpu/ashayojna/actions/workflows/426300131/dispatches -f ref=source`, poll `gh api "repos/onlinelaoweb-cpu/ashayojna/actions/runs?per_page=1&event=workflow_dispatch"` until completed, then `git pull --rebase origin source` and `git -C ../pub pull origin main` and confirm photos/<slug>.jpg exist for today's khabar slugs.
+- The workflow has MAX_EXTRA "0": it only photographs khabar posts that have none (never guides/schemes). Its push/schedule triggers stay commented out, so the API is "off" except for this one daily dispatch. Do NOT re-enable the triggers or raise MAX_EXTRA. Skip the dispatch if no khabar post was added that day.
+- Photos are a nice-to-have: if the run fails or finds no photo, say so in the report; the emoji scene stays. If the owner sent a photo by hand for a slug, the workflow skips it.
+- Because the workflow pushes to source and main, always `git pull --rebase origin source` before pushing source afterwards.
