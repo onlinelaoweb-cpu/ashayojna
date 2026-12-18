@@ -343,7 +343,7 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
 <footer class="ft"><div class="w"><div class="fcta"><div><b>{"रोज़ नई योजनाओं की खबर चाहिए?" if lang=="hi" else "Want daily scheme updates?"}</b><span>{"हमारे WhatsApp चैनल या Facebook पेज से जुड़ें, मुफ़्त" if lang=="hi" else "Join our WhatsApp channel or Facebook page, free"}</span></div><div class="wbtns"><a class="btn wabtn" href="{WA_URL}" target="_blank" rel="noopener"><img src="/img/logo-whatsapp-white.png" width="22" height="22" alt="" > WhatsApp</a>{fbbtn(lang, True)}</div></div>
 <div class="fgrid"><div><b class="fb"><img src="/img/logo-icon.png" width="30" height="30" alt="" style="vertical-align:-8px;margin-right:8px">{sn}</b><p>{t['tagline']}</p><p class="fd"><i>{t['ded']}</i></p><p class="fsoc"><a href="{base}khabar/index.html">📰 {"खबर" if lang=="hi" else "Updates"}</a><a href="{FB_URL}" target="_blank" rel="noopener">👍 Facebook</a><a href="{SITE_URL}/{pfx}feed.xml">📡 RSS</a><a href="#" id="pushbtn">🔔 {"नई खबर की सूचना" if lang=="hi" else "Get alerts"}</a></p></div>
 <div><b>{t['info']}</b><a href="{base}about.html">{t['aboutl']}</a><a href="{base}contact.html">{t['contactl']}</a><a href="{base}privacy-policy.html">{t['privl']}</a><a href="{base}disclaimer.html">{t['disl']}</a></div>
-<div><b>{"उपयोगी टूल" if lang=="hi" else "Tools"}</b><a href="{base}find.html">🔎 {t["findl"]}</a><a href="{base}calculators.html">🧮 {"कैलकुलेटर" if lang=="hi" else "Calculators"}</a><a href="{base}guides/index.html">📘 {"गाइड" if lang=="hi" else "Guides"}</a><a href="{base}status.html">📋 {"स्टेटस जाँचें" if lang=="hi" else "Check status"}</a><a href="{base}checklist.html">📝 {"दस्तावेज़ चेकलिस्ट" if lang=="hi" else "Document checklist"}</a><a href="{base}how-we-verify.html">🔍 {"हम कैसे जाँचते हैं" if lang=="hi" else "How we verify"}</a></div>
+<div><b>{"उपयोगी टूल" if lang=="hi" else "Tools"}</b><a href="{base}find.html">🔎 {t["findl"]}</a><a href="{base}calculators.html">🧮 {"कैलकुलेटर" if lang=="hi" else "Calculators"}</a><a href="{base}guides/index.html">📘 {"गाइड" if lang=="hi" else "Guides"}</a><a href="{base}status.html">📋 {"स्टेटस जाँचें" if lang=="hi" else "Check status"}</a><a href="{base}checklist.html">📝 {"दस्तावेज़ चेकलिस्ट" if lang=="hi" else "Document checklist"}</a><a href="{base}kist.html">💰 {"किस्त ट्रैकर" if lang=="hi" else "Instalment tracker"}</a><a href="{base}portals.html">🌐 {"आधिकारिक पोर्टल" if lang=="hi" else "Official portals"}</a><a href="{base}glossary.html">🔤 {"Full Form / मतलब" if lang=="hi" else "Full forms"}</a><a href="{base}how-we-verify.html">🔍 {"हम कैसे जाँचते हैं" if lang=="hi" else "How we verify"}</a></div>
 <div><b>{t['catl']}</b>{catlinks}</div></div>
 <div class="fstates"><b>{t['statel']}</b><div>{statelinks}</div></div>
 <p class="fnote">ℹ️ {"यह एक स्वतंत्र जानकारी वेबसाइट है, सरकारी वेबसाइट नहीं। आवेदन हमेशा आधिकारिक पोर्टल पर ही करें।" if lang=="hi" else "This is an independent information website, not a government site. Always apply on the official portal."}</p>
@@ -518,7 +518,7 @@ def build(lang):
                + 's.textContent=n>0?(n+(document.documentElement.lang=="hi"?" दिन बचे":" days left")):(document.documentElement.lang=="hi"?"आज आख़िरी दिन":"Last day today")})</script>')
     body = f"""<section class="hero"><p style="margin:0 0 4px;font-size:15px;opacity:.9">{t["dedtop"]}</p><h1>{t["h1"]}</h1>
 <p>{t["hp"]}</p>
-<p style="margin:0 0 10px"><a class="btn" href="find.html">{t["findgo"]}</a> <a class="btn btn2" href="calculators.html">{t["calcall"]}</a> <a class="btn btn2" href="deadlines.html">⏰ {"अंतिम तारीख़ें" if lang=="hi" else "Deadlines"}</a></p><input id="q" class="search" type="search" placeholder="{t["ph"]}" autocomplete="off"><div id="res" class="grid"></div></section>
+<p style="margin:0 0 10px"><a class="btn" href="find.html">{t["findgo"]}</a> <a class="btn btn2" href="calculators.html">{t["calcall"]}</a> <a class="btn btn2" href="deadlines.html">⏰ {"अंतिम तारीख़ें" if lang=="hi" else "Deadlines"}</a> <a class="btn btn2" href="kist.html">💰 {"किस्त ट्रैकर" if lang=="hi" else "Instalment tracker"}</a></p><input id="q" class="search" type="search" placeholder="{t["ph"]}" autocomplete="off"><div id="res" class="grid"></div></section>
 <div id="all">
 {topnews}
 <p><a class="btn" href="updates.html">📣 {"आज के सरकारी अपडेट" if lang=="hi" else "Government updates today"} →</a></p>
@@ -787,6 +787,17 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
       'cs.addEventListener("change",show)</script>')
     p = "checklist.html"; reg(p)
     page(lang, p, f"{ck_t} | {SN}", ck_d, ckb, "")
+
+    # ---------- Hubs: kist tracker, official portals, glossary (hubs.py) ----------
+    import hubs
+    H = lang=="hi"
+    for _p, _hi, _en, _ic, _fn in (
+        ("kist.html", "किस्त ट्रैकर: ताज़ा और अगली किस्त", "Instalment Tracker: Latest and Next Instalment", "💰", lambda: hubs.kist_body(lang, t, e, Y, view)),
+        ("portals.html", "सरकारी योजनाओं के आधिकारिक पोर्टल", "Official Portals of Government Schemes", "🌐", lambda: hubs.portals_body(lang, t, e, Y, view, sname, STATES)),
+        ("glossary.html", "योजनाओं के छोटे नामों का मतलब (Full Form)", "Scheme Abbreviations: Full Forms and Meanings", "🔤", lambda: hubs.glossary_body(lang, t, e, Y, view))):
+        _ti = _hi if H else _en; _lead, _bd = _fn()
+        reg(_p)
+        page(lang, _p, f"{_ti} | {SN}", _lead, f'<nav class="bc"><a href="index.html">{t["home"]}</a> › {e(_ti)}</nav><h1>{_ic} {e(_ti)}</h1><p class="lead">{e(_lead)}</p>{_bd}{adslot(t)}{wabox(lang)}', "")
 
     # ---------- Static pages ----------
     mod = static_hi if lang=="hi" else static_en
