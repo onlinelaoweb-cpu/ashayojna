@@ -30,7 +30,7 @@ jobs:
         if: steps.g.outputs.go == 'yes'
       - name: Fetch photos for posts that have none
         if: steps.g.outputs.go == 'yes'
-        env: {UNSPLASH_KEY: "${{ secrets.UNSPLASH_KEY }}", MAX_EXTRA: "0"}
+        env: {UNSPLASH_KEY: "${{ secrets.UNSPLASH_KEY }}", MAX_EXTRA: "20"}
         run: python3 tools/auto_photos.py
       - name: Crop, build, check
         if: steps.g.outputs.go == 'yes'
