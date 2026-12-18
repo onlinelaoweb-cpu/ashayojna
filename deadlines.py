@@ -2,6 +2,13 @@
 # Upcoming deadlines page (/deadlines.html). Only dates already reported in a verified khabar post. Past dates drop off automatically at build time.
 # Fields: date (ISO), news (khabar slug it comes from), related (yojana slug), hi/en = (title, one-line note). Add new rows from the daily routine.
 DEADLINES = [
+ dict(date="2026-12-28", news="odisha-mmcpy-e-medhabruti-fresh-applications-last-date-28-december-2026", related="",
+      hi=("ओडिशा: मेधावी छात्र प्रोत्साहन योजना (ई-मेधावृत्ति आदि), नए छात्र", "रिपोर्टों के अनुसार scholarship.odisha.gov.in पर नए छात्रों के आवेदन की अंतिम तारीख़ 28 दिसंबर 2026; संस्थान सत्यापन 11 जनवरी 2027 तक।"),
+      en=("Odisha: Medhabi Chhatra Protsahan Yojana (e-Medhabruti etc.), fresh students", "Reports say fresh students must apply on scholarship.odisha.gov.in by 28 December 2026; institute validation by 11 January 2027.")),
+ dict(date="2026-12-31", news="dda-housing-schemes-booking-extended-31-december-2026", related="",
+      hi=("DDA आवास योजनाएँ: फ्लैट बुकिंग (कर्मयोगी, कर्मजीवी, नागरिक)", "रिपोर्टों के अनुसार पहले आओ, पहले पाओ बुकिंग की तारीख़ 31 दिसंबर 2026 तक बढ़ी; DDA के पोर्टल पर पुष्टि करें।"),
+      en=("DDA housing schemes: flat booking (Karmayogi, Karmajeevi, Nagrik)", "Reports say first-come, first-served booking is extended till 31 December 2026; confirm on DDA's portal.")),
+
  dict(date="2026-12-31", news="nsp-scholarships-last-date-extended-31-december-2026", related="central-pm-usp-csss-scholarship",
       hi=("PM-USP कॉलेज स्कॉलरशिप (CSSS)", "NSP की सूची के अनुसार छात्र आवेदन 31 दिसंबर 2026 तक; कॉलेज सत्यापन 15 जनवरी 2027 तक।"),
       en=("PM-USP college scholarship (CSSS)", "The NSP list shows student applications till 31 December 2026 and institute verification till 15 January 2027.")),

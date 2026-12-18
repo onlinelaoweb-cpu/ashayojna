@@ -14,3 +14,5 @@ CHANNELS = {"w": ("whatsapp", "channel"), "f": ("facebook", "page")}
 LINKS.update({"kamalportal": "khabar/up-cm-kamal-yojana-portal-online-apply-fake-websites-15-december-2026.html", "pragati": "yojana/central-aicte-pragati-scholarship.html", "fastag": "guides/fastag-buy-close-wrong-deduction-guide.html"})
 
 LINKS.update({"indiramma": "khabar/telangana-indiramma-family-insurance-last-day-18-december-2026.html", "tngoat": "khabar/tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026.html", "epik": "khabar/maharashtra-e-pik-pahani-offline-registration-31-december-2026.html", "swanath": "yojana/central-aicte-swanath-scholarship.html"})
+
+LINKS.update({"mmcpy": "khabar/odisha-mmcpy-e-medhabruti-fresh-applications-last-date-28-december-2026.html", "dda": "khabar/dda-housing-schemes-booking-extended-31-december-2026.html", "hpkanyadan": "yojana/himachal-mukhyamantri-kanyadan-yojana.html", "epfclaim": "guides/epf-withdrawal-claim-online-guide.html"})
