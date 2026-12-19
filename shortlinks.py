@@ -16,3 +16,5 @@ LINKS.update({"kamalportal": "khabar/up-cm-kamal-yojana-portal-online-apply-fake
 LINKS.update({"indiramma": "khabar/telangana-indiramma-family-insurance-last-day-18-december-2026.html", "tngoat": "khabar/tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026.html", "epik": "khabar/maharashtra-e-pik-pahani-offline-registration-31-december-2026.html", "swanath": "yojana/central-aicte-swanath-scholarship.html"})
 
 LINKS.update({"mmcpy": "khabar/odisha-mmcpy-e-medhabruti-fresh-applications-last-date-28-december-2026.html", "dda": "khabar/dda-housing-schemes-booking-extended-31-december-2026.html", "hpkanyadan": "yojana/himachal-mukhyamantri-kanyadan-yojana.html", "epfclaim": "guides/epf-withdrawal-claim-online-guide.html"})
+
+LINKS.update({"cgfasal": "khabar/chhattisgarh-krishak-unnati-total-paddy-loss-input-assistance-10-december-2026.html", "ecomrule": "khabar/e-commerce-rules-prior-price-sponsored-ads-dark-patterns-from-1-january-2027.html", "lostphone": "guides/lost-mobile-block-ceir-sanchar-saathi-guide.html"})
