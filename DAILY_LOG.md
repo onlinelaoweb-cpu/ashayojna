@@ -622,3 +622,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - GUIDE (cluster 1/2): lost-mobile-block-ceir-sanchar-saathi-guide (CEIR manual PDF, CEIR home, india.gov.in, PIB Dec 2025, Digit). Could not verify: sancharsaathi.gov.in, form fields, dual-SIM rule, processing time.
 - Part E: FAQs added in Part B pages (PM-KISAN, Aarogyasri, PMAY-G, Surya Ghar, Lado Lakshmi); stale Lado Lakshmi seo_boost answer fixed. Small-savings rates due 1 Jan 2027.
 - Dupcheck 319 items, 0 duplicates, 0 warnings. PROBLEMS 0. LASTMOD 2026-12-19. Mobile 390px no overflow. Short links cgfasal, ecomrule, lostphone.
+- H2 photos: workflow run success; e-commerce khabar got Unsplash photo (Zoshua Colah); chhattisgarh khabar got none (photo request sent). Main af7aff2 + auto-photo commit.
