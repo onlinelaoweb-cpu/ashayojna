@@ -273,7 +273,7 @@ def _echeck(items, lang):
               'b.forEach(function(x){x.addEventListener("change",u)})})()</script>').replace('@H@', '1' if hi else '0')
 
 NOADS = {"404.html","saved.html","checklist.html","contact.html"}  # no AdSense loader on thin utility pages (policy: no ads on screens without publisher content)
-def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=True, img=None):
+def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=True, img=None, imgw=1200, imgh=630):
     if len(title) > 70 and " | " in title:
         title = title.rsplit(" | ", 1)[0]
     if len(title) > 70:
@@ -331,7 +331,7 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
     h = f"""<!doctype html><html lang="{t['lang']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 {canon}{hre}{robots}<link rel="alternate" type="application/rss+xml" title="{sn}" href="{SITE_URL}/{pfx}feed.xml">
-<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="article"><meta property="og:locale" content="{t['loc']}"><meta property="og:site_name" content="{sn}"><meta property="og:image" content="{imgurl}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{imgurl}">
+<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="article"><meta property="og:locale" content="{t['loc']}"><meta property="og:site_name" content="{sn}"><meta property="og:image" content="{imgurl}"><meta property="og:image:width" content="{imgw}"><meta property="og:image:height" content="{imgh}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{imgurl}">
 <meta name="theme-color" content="#0f5a4a">
 <meta name="msvalidate.01" content="E396DD12CB7E02BFB4486E78FD592C97" />
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans:wght@400;600;700;800&display=swap"></noscript><link rel="icon" href="/img/favicon-48.png" type="image/png" sizes="48x48"><link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -511,12 +511,16 @@ def build(lang):
         _lb = (f"{_lf} दिन बचे" if lang=="hi" else f"{_lf} days left") if _lf > 0 else ("आज आख़िरी दिन" if lang=="hi" else "Last day today")
         _dr += f'<a href="khabar/{_x["news"]}.html"><b>{_dd.day}<small>{_mo[_dd.month-1]}</small></b><span>{e(_x[lang][0])}</span><em class="dlleft" data-d="{_x["date"]}">{_lb}</em></a>'
     _used = {_hn["slug"]} | {x["news"] for x in [x for x in sorted(_dl2.DEADLINES, key=lambda x: x["date"]) if _d2.date.fromisoformat(x["date"]) >= _t0][:3]}
-    topnews = (f'<section class="topnews"><a class="tn-hero" href="khabar/{_hn["slug"]}.html"><img src="/img/news-{_hn["slug"]}-{lang}.jpg" alt="" width="1200" height="630" fetchpriority="high">'
+    _tnfp = "" if lang=="hi" else ' fetchpriority="high"'  # Hindi home: the banner is the priority image
+    topnews = (f'<section class="topnews"><a class="tn-hero" href="khabar/{_hn["slug"]}.html"><img src="/img/news-{_hn["slug"]}-{lang}.jpg" alt="" width="1200" height="630"{_tnfp}>'
                f'<div class="tn-t"><span class="tn-tag">{_tag}</span><h2>{e(_hd["title"])}</h2></div></a>'
                + (f'<aside class="tn-dl"><h3>⏰ {"अगली अंतिम तारीख़ें" if lang=="hi" else "Next deadlines"}</h3>{_dr}<a class="tn-all" href="deadlines.html">{"सभी तारीख़ें देखें →" if lang=="hi" else "See all deadlines →"}</a></aside>' if _dr else "")
                + '</section><script>document.querySelectorAll(".tn-dl .dlleft").forEach(function(s){var n=Math.round((Date.parse(s.dataset.d+"T00:00:00Z")-Date.parse(new Date(Date.now()+19800000).toISOString().slice(0,10)+"T00:00:00Z"))/864e5);if(n<0){s.closest("a").style.display="none";return}'
                + 's.textContent=n>0?(n+(document.documentElement.lang=="hi"?" दिन बचे":" days left")):(document.documentElement.lang=="hi"?"आज आख़िरी दिन":"Last day today")})</script>')
-    body = f"""<section class="hero"><p style="margin:0 0 4px;font-size:15px;opacity:.9">{t["dedtop"]}</p><h1>{t["h1"]}</h1>
+    # Home banner (Hindi home only; the banner text is Hindi). Also the share preview image of the Hindi home page.
+    hbanner = ('<picture class="hbanner"><source type="image/webp" srcset="/img/home-banner-800.webp 800w, /img/home-banner.webp 1600w" sizes="(max-width:1040px) 100vw, 1008px">'
+               '<img src="/img/home-banner.jpg" width="1600" height="900" alt="आशा योजना – हर सरकारी योजना की सही जानकारी" loading="eager" fetchpriority="high" decoding="async"></picture>') if lang=="hi" else ""
+    body = hbanner + f"""<section class="hero"><p style="margin:0 0 4px;font-size:15px;opacity:.9">{t["dedtop"]}</p><h1>{t["h1"]}</h1>
 <p>{t["hp"]}</p>
 <p style="margin:0 0 10px"><a class="btn" href="find.html">{t["findgo"]}</a> <a class="btn btn2" href="calculators.html">{t["calcall"]}</a> <a class="btn btn2" href="deadlines.html">⏰ {"अंतिम तारीख़ें" if lang=="hi" else "Deadlines"}</a> <a class="btn btn2" href="kist.html">💰 {"किस्त ट्रैकर" if lang=="hi" else "Instalment tracker"}</a></p><input id="q" class="search" type="search" placeholder="{t["ph"]}" autocomplete="off"><div id="res" class="grid"></div></section>
 <div id="all">
@@ -537,7 +541,7 @@ const m=D.filter(d=>(d.t+' '+d.s+' '+d.k).toLowerCase().includes(v));a.style.dis
 r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p>'+d.s+'</p><span class="more">{t["more"]}</span></a>').join(''):'<p>{t["nores"]}</p>'}});</script>"""
     ld = {"@context":"https://schema.org","@type":"WebSite","name":SN,"url":SITE_URL+"/"+pfx,"inLanguage":t["lang"]}
     reg("index.html")
-    page(lang, "index.html", f"{SN}{t['homettl']}", t["homedesc"], body, "", ld)
+    page(lang, "index.html", f"{SN}{t['homettl']}", t["homedesc"], body, "", ld, **({"img": SITE_URL+"/img/home-banner.jpg", "imgw": 1600, "imgh": 900} if lang=="hi" else {}))
 
     # ---------- Scheme finder ----------
     fidx = 0 if lang=="hi" else 1

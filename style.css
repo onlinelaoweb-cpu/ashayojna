@@ -319,3 +319,7 @@ li{overflow-wrap:anywhere}
 .sgrid .statecard .ch{flex:none;font-size:24px;line-height:1;color:#0f5a4a;font-weight:700}
 @media(max-width:380px){.sgrid .statecard{gap:8px;padding:10px}.sgrid .statecard .sbd{width:38px;height:38px;font-size:13px}.sgrid .statecard .ch{display:none}}
 @media(prefers-color-scheme:dark){.sgrid .statecard{background:#172126;border-color:#2a3a40}.sgrid .statecard .sc0{background:#17382f;color:#9fe0c8}.sgrid .statecard .sc1{background:#3a2c14;color:#ffd08a}.sgrid .statecard .sc2{background:#18304f;color:#a9c8f5}.sgrid .statecard .sc3{background:#3d1c33;color:#f2b6dc}.sgrid .statecard .sc4{background:#33321a;color:#dfd88e}.sgrid .statecard .ch{color:#35b79a}}
+/* Home banner (Hindi home page) */
+.hbanner{display:block;margin:0 0 14px;border-radius:18px;overflow:hidden;background:#f3ead8;aspect-ratio:16/9}
+.hbanner img{display:block;width:100%;height:auto}
+@media(max-width:640px){.hbanner{border-radius:12px;margin-bottom:10px}}
