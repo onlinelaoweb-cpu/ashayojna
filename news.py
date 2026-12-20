@@ -1032,3 +1032,154 @@ _t["hi"]["title"] = "तमिलनाडु: महिलाओं को म�
 _t["en"]["title"] = "Tamil Nadu free milch cow and goat scheme for women: 17 December last date has passed"
 _t["hi"]["body"].append("18 दिसंबर अपडेट: TN8 (10 दिसंबर 2026) और SpiritOfChennai (29 नवंबर 2026) दोनों 17 दिसंबर को आख़िरी तारीख़ बताते हैं। 18 दिसंबर तक हमें तारीख़ बढ़ने की कोई सूचना नहीं मिली, इसलिए आवेदन संभवतः बंद हैं। पोर्टल tnahschemes.tn.gov.in की स्थिति हम नहीं देख पाए; पक्का करने के लिए पोर्टल या अपने ब्लॉक पशुचिकित्सा केंद्र से पूछें।")
 _t["en"]["body"].append("Update, 18 December: TN8 (10 Dec 2026) and SpiritOfChennai (29 Nov 2026) both give 17 December as the last date. Up to 18 December we found no notice of an extension, so applications are most likely closed. We could not see the status on the portal tnahschemes.tn.gov.in; to be sure, check the portal or your block veterinary centre.")
+
+# 2026-12-20
+NEWS += [{'date': '2026-12-20',
+  'en': {'body': ["Here is an important update for domestic electricity consumers in Delhi. According to a PTI report of 7 December (carried by The Week), officials said the new 'opt-in' system for "
+                  'the power subsidy will now begin in April 2027. It was earlier meant to start with a portal launch in January 2027, and November reports had even expected the portal in the first '
+                  "week of December. So the November reports saying consumers would get 'one month to register' are now out of date. A Construction World report of 9 December gives the same new "
+                  'timing.',
+                  'The reported reason is to give consumers time to understand the new way the subsidy is given. The portal is described as still being prepared and not yet live. Once it is live, '
+                  'consumers must register with their electricity consumer number, and the registration has to be renewed every year. According to the reports, anyone who does not renew will not get '
+                  'the subsidy for that period.',
+                  'The subsidy in force today is the one running since 2022, and it goes only to domestic consumers who applied for it. As reported, up to 200 units a month are free, and 201 to 400 '
+                  'units get a 50% subsidy capped at Rs 800. In October, India TV had reported that Aadhaar was made mandatory for the subsidy, with a 14-digit Aadhaar enrolment ID allowed for those '
+                  'who do not yet have Aadhaar.',
+                  'What it means for you: if you receive the subsidy now, the reports do not say you must do anything today, so there is no need to panic or pay anyone. Keep your electricity bill, '
+                  "consumer number and Aadhaar handy, and check that your bill shows the subsidy. Because the portal is not live yet, any website, link or WhatsApp message offering 'Delhi power "
+                  "subsidy registration' should not be trusted. Never share an OTP or Aadhaar details; the real portal will be announced by the government or your electricity company.",
+                  "What is not confirmed: the exact April 2027 date, the registration window or last date, the portal's name and address, and the full document list. The reports quote unnamed "
+                  'officials, and we have not read any official order. It is also unclear how the subsidy will be paid under the new system.',
+                  'What to watch for: a formal portal announcement, notices from your electricity company (BSES, TPDDL and others) and Delhi government notices. We will update this post once an '
+                  'exact date and portal are confirmed. Until then, please read our guide on spotting fake scheme websites.'],
+         'summary': "PTI reports Delhi's new power-subsidy registration portal will start in April 2027, not January. The current subsidy continues for now.",
+         'title': 'Delhi: annual online registration for power subsidy now from April 2027, portal postponed'},
+  'hi': {'body': ["दिल्ली के घरेलू बिजली उपभोक्ताओं के लिए एक ज़रूरी अपडेट है। PTI की 7 दिसंबर की रिपोर्ट (The Week पर) के अनुसार अधिकारियों ने बताया कि सब्सिडी के लिए नया 'ऑप्ट-इन' सिस्टम अब अप्रैल "
+                  '2027 से शुरू होगा। पहले इसे जनवरी 2027 में पोर्टल लॉन्च के साथ शुरू करने की बात थी, और उससे भी पहले नवंबर की ख़बरों में पोर्टल दिसंबर के पहले हफ़्ते में चालू होने की उम्मीद बताई '
+                  "गई थी। यानी नवंबर वाली 'एक महीने में रजिस्ट्रेशन' की ख़बर अब पुरानी पड़ चुकी है। 9 दिसंबर की Construction World की रिपोर्ट भी यही नई तारीख़ बताती है।",
+                  'रिपोर्टों के अनुसार देरी की वजह यह बताई गई है कि उपभोक्ताओं को सब्सिडी देने के नए तरीके को समझने के लिए समय मिल सके। पोर्टल अभी तैयार हो रहा बताया गया है और चालू नहीं है। पोर्टल '
+                  'चालू होने पर उपभोक्ता को अपने बिजली कनेक्शन (कंज़्यूमर) नंबर से रजिस्टर करना होगा, और यह रजिस्ट्रेशन हर साल दोबारा कराना होगा। जो रिन्यू नहीं करेगा, उसे उस अवधि की सब्सिडी नहीं '
+                  'मिलेगी, ऐसा रिपोर्टों में कहा गया है।',
+                  'अभी की सब्सिडी वही है जो 2022 से चल रही है, और वह केवल उन घरेलू उपभोक्ताओं को मिलती है जिन्होंने उसके लिए आवेदन किया है। रिपोर्टों के अनुसार महीने में 200 यूनिट तक बिजली मुफ़्त है '
+                  'और 201 से 400 यूनिट पर 50% सब्सिडी मिलती है, जो ₹800 तक सीमित है। इसी साल अक्टूबर में आधार को भी सब्सिडी के लिए ज़रूरी किए जाने की ख़बर आई थी (India TV); जिनके पास आधार नहीं है, '
+                  'उनके लिए 14 अंकों की आधार एनरोलमेंट आईडी का प्रावधान बताया गया था।',
+                  'इसका आपके लिए क्या मतलब है: अगर आपको अभी सब्सिडी मिल रही है, तो रिपोर्टों में ऐसा कुछ नहीं कहा गया कि आपको आज कुछ करना है, इसलिए घबराने या किसी को पैसे देने की ज़रूरत नहीं। अपना '
+                  "बिजली बिल, कंज़्यूमर नंबर और आधार तैयार रखें और यह जाँच लें कि बिल पर सब्सिडी दिख रही है या नहीं। चूँकि पोर्टल अभी चालू नहीं है, इस समय 'दिल्ली बिजली सब्सिडी रजिस्ट्रेशन' के नाम "
+                  'पर चल रही कोई भी वेबसाइट, लिंक या व्हाट्सऐप संदेश भरोसे लायक नहीं माना जाना चाहिए। किसी को OTP या आधार की जानकारी न दें; असली पोर्टल की घोषणा सरकार या आपकी बिजली कंपनी करेगी।',
+                  "जो बात पुष्ट नहीं हो पाई: अप्रैल 2027 की कोई सटीक तारीख़, रजिस्ट्रेशन की अंतिम तारीख़ या खिड़की, पोर्टल का नाम व पता, और ज़रूरी दस्तावेज़ों की पूरी सूची। ये बातें 'अधिकारियों' के "
+                  'हवाले से आई हैं, कोई आधिकारिक आदेश हमने नहीं पढ़ा। सरकार ने कोई नाम लेकर बयान दिया हो, यह भी रिपोर्टों में नहीं मिला। यह भी साफ़ नहीं है कि नए सिस्टम में सब्सिडी का भुगतान किस तरह '
+                  'होगा।',
+                  'आगे क्या देखें: पोर्टल की औपचारिक घोषणा, आपकी बिजली कंपनी (BSES, TPDDL आदि) के नोटिस और दिल्ली सरकार की सूचना। जैसे ही सटीक तारीख़ और पोर्टल की पुष्टि होती है, हम यह पोस्ट अपडेट '
+                  'करेंगे। तब तक नकली वेबसाइटों से बचने के हमारे गाइड को ज़रूर देखें।'],
+         'summary': 'PTI के अनुसार दिल्ली में बिजली सब्सिडी के लिए नया रजिस्ट्रेशन पोर्टल जनवरी की जगह अप्रैल 2027 से शुरू होगा। अभी मौजूदा सब्सिडी जारी है।',
+         'title': 'दिल्ली: बिजली सब्सिडी के लिए सालाना ऑनलाइन रजिस्ट्रेशन अब अप्रैल 2027 से, पोर्टल टला'},
+  'icon': '💡',
+  'related': '',
+  'relguide': 'fake-scheme-website-check',
+  'slug': 'delhi-power-subsidy-opt-in-portal-postponed-april-2027-register-annually',
+  'src': [('The Week / PTI – Delhi power consumers to opt for subsidy benefit from April 2027 (7 Dec 2026)',
+           'https://www.theweek.in/wire-updates/national/2026/12/07/delhi-power-consumers-to-opt-for-subsidy-benefit-from-april-2027.html'),
+          ('Construction World – Delhi power consumers to opt for subsidy from April 2027 (9 Dec 2026)',
+           'https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/delhi-power-consumers-to-opt-for-subsidy-from-april-2027/101758'),
+          ('Oneindia – Delhi free electricity scheme: consumers must register online (24 Nov 2026, earlier plan)',
+           'https://www.oneindia.com/new-delhi/delhi-free-electricity-scheme-consumers-must-register-online-from-december-to-get-subsidy-8268291.html'),
+          ('India TV – Delhi govt makes Aadhaar mandatory for power subsidy (Oct 2026)',
+           'https://www.indiatvnews.com/delhi/delhi-govt-makes-aadhaar-mandatory-for-consumers-to-avail-benefits-of-power-subsidy-scheme-2026-10-13-1056848')]},
+ {'date': '2026-12-20',
+  'en': {'body': ['Taking a loan or opening an account and being handed an insurance or investment product along with it is an old complaint. To curb this, the Reserve Bank of India (RBI) issued '
+                  'directions on 15 June 2026 which come into force on 1 January 2027, less than two weeks from now. The RBI notification is titled the Commercial Banks (Responsible Business '
+                  'Conduct) Second Amendment Directions, 2026.',
+                  "As per the RBI notification, any product can be sold only with the customer's explicit consent, and that consent must be recorded. In an online interface the default choice must "
+                  "be 'No', so a pre-ticked insurance box will not be acceptable. Each product needs its own application form, or a separate section with separate consent in a digital form.",
+                  'The most important point is the bar on compulsory bundling. A bank cannot make a third-party product mandatory with its own product. If a loan genuinely needs a risk-cover '
+                  "product, the customer may buy it from any provider of their choice. As per reports, 'dark patterns' such as false urgency, hidden charges and pre-selected add-ons are also barred, "
+                  'and sale documents must be available in the regional language or one the customer understands.',
+                  'If mis-selling is established, the notification says the bank must refund the full amount paid and compensate for losses as per its policy. In our reading, where no other '
+                  'regulator has set a time limit, the customer has 30 days from receiving the signed terms to complain. The bank must also have a feedback mechanism within 30 days of a sale.',
+                  'What it means for you: after 1 January, if an insurance policy, investment or membership is added when you take a loan, credit card or account, ask whether it is compulsory. You '
+                  'should get a separate form and separate consent. Read the amount, lock-in and charges before signing and keep your copy. The rule does not mean you must stop buying insurance; buy '
+                  'it if you need it, but by your own choice.',
+                  "If you feel something was sold without your consent: first give a written complaint through the bank's grievance system and keep the acknowledgement. If the reply is not "
+                  'satisfactory, our guide explains the route to the RBI banking ombudsman. What is not confirmed: the RBI notification we read covers commercial banks; how the directions apply to '
+                  'small finance banks, payments banks, regional rural banks or NBFCs is not confirmed in this reading. We also have not read how the rule treats policies already sold. Please check '
+                  'with your bank or the full RBI text.'],
+         'summary': "As per RBI's directions, from 1 January 2027 banks must sell any product only with your clear consent, cannot force insurance on a loan or account, and must refund the full "
+                    'amount if mis-selling is established.',
+         'title': 'From 1 January 2027 banks cannot sell insurance or other products without your consent: RBI rules'},
+  'hi': {'body': ['बैंक में लोन या खाता खुलवाने जाओ और साथ में बीमा या कोई निवेश योजना भी थमा दी जाए, ऐसी शिकायतें बहुत पुरानी हैं। इसी पर रोक के लिए भारतीय रिज़र्व बैंक (RBI) ने 15 जून 2026 को '
+                  'निर्देश जारी किए, जो 1 जनवरी 2027 से लागू होंगे। यानी अब दो हफ़्ते से भी कम बचे हैं। RBI की अधिसूचना का नाम है कमर्शियल बैंक (रिस्पॉन्सिबल बिज़नेस कंडक्ट) दूसरा संशोधन निर्देश, '
+                  '2026।',
+                  'RBI की अधिसूचना के अनुसार किसी भी प्रोडक्ट की बिक्री ग्राहक की साफ़ सहमति (explicit consent) से ही होगी और यह सहमति दर्ज की जाएगी। ऑनलाइन फ़ॉर्म में हाँ/नहीं का डिफ़ॉल्ट विकल्प '
+                  "'नहीं' रहेगा, यानी पहले से टिक किया हुआ बीमा बॉक्स नहीं चलेगा। हर प्रोडक्ट के लिए अलग आवेदन फ़ॉर्म, या डिजिटल फ़ॉर्म में अलग हिस्सा और अलग सहमति चाहिए होगी।",
+                  'सबसे अहम बात ज़बरदस्ती जोड़ने (compulsory bundling) पर रोक है। बैंक अपने किसी प्रोडक्ट के साथ तीसरे पक्ष का प्रोडक्ट अनिवार्य नहीं कर सकेगा। अगर किसी लोन के लिए जोखिम-कवर वाला '
+                  "प्रोडक्ट सचमुच ज़रूरी है, तो ग्राहक उसे अपनी पसंद के किसी भी प्रदाता से ले सकता है। रिपोर्टों के अनुसार झूठी जल्दबाज़ी दिखाना, छिपे शुल्क और पहले से चुने हुए ऐड-ऑन जैसी 'डार्क "
+                  "पैटर्न' चालें भी मना हैं, और बिक्री के दस्तावेज़ क्षेत्रीय भाषा या ग्राहक की समझ की भाषा में मिलने चाहिए।",
+                  'अगर गलत बिक्री (mis-selling) साबित हो जाए, तो अधिसूचना के अनुसार बैंक को ग्राहक का चुकाया पूरा पैसा लौटाना होगा और नुकसान की भरपाई अपनी नीति के हिसाब से करनी होगी। हमारी पढ़त में, '
+                  'जहाँ किसी और नियामक ने समय-सीमा तय नहीं की है, वहाँ शिकायत के लिए हस्ताक्षर की हुई शर्तें मिलने के बाद 30 दिन का समय है। बिक्री के 30 दिन के भीतर बैंक को ग्राहक की राय लेने की '
+                  'व्यवस्था भी रखनी है।',
+                  'इसका आपके लिए क्या मतलब है: 1 जनवरी के बाद लोन, क्रेडिट कार्ड या खाते के समय कोई बीमा, निवेश या सदस्यता जोड़ी जाए, तो पूछिए कि क्या यह अनिवार्य है। अलग फ़ॉर्म और अलग सहमति मिलनी '
+                  'चाहिए। साइन करने से पहले पूरा पैसा, लॉक-इन और शुल्क पढ़ें, और अपनी कॉपी रखें। नियम का मतलब यह नहीं कि बीमा लेना बंद करना पड़ेगा; ज़रूरत हो तो लीजिए, पर अपनी मर्ज़ी से।',
+                  'अगर आपको लगे कि बिना मर्ज़ी के कुछ बेचा गया है: पहले बैंक की शिकायत व्यवस्था में लिखित शिकायत दें और पावती रखें। बैंक से संतोषजनक जवाब न मिले तो RBI के बैंकिंग लोकपाल के पास जाने '
+                  'का रास्ता हमारी गाइड में दिया है। जो पक्का नहीं है: RBI की अधिसूचना में हमने कमर्शियल बैंकों को कवर पाया, जबकि अन्य निर्देश छोटे फ़ाइनेंस बैंक, पेमेंट बैंक, ग्रामीण बैंक या NBFC '
+                  'पर कैसे लागू होंगे, यह इस पढ़त में पुष्ट नहीं है। पहले से बिक चुकी पॉलिसियों पर नियम कैसे लगेगा, यह भी हमने नहीं पढ़ा। अपने बैंक या RBI के पूरे निर्देश से जाँच कर लें।'],
+         'summary': 'RBI के निर्देशों के अनुसार 1 जनवरी 2027 से बैंकों को कोई भी प्रोडक्ट आपकी साफ़ सहमति से ही बेचना होगा, लोन या खाते के साथ ज़बरदस्ती बीमा जोड़ना मना होगा, और गलत बिक्री साबित '
+                    'होने पर पूरा पैसा लौटाना होगा।',
+         'title': '1 जनवरी 2027 से बैंक आपकी मर्ज़ी के बिना बीमा या दूसरा प्रोडक्ट नहीं बेच सकेंगे: RBI के नए नियम'},
+  'icon': '🏦',
+  'related': '',
+  'relguide': 'rbi-ombudsman-bank-complaint-guide',
+  'slug': 'rbi-mis-selling-rules-banks-consent-no-forced-bundling-from-1-january-2027',
+  'src': [('RBI – Commercial Banks (Responsible Business Conduct) Second Amendment Directions, 2026, issued 15 Jun 2026 (official notification)',
+           'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485&Mode=0'),
+          ('Moneylife – RBI cracks down on mis-selling: forced bundling, dark patterns barred (16 Jun 2026)',
+           'https://www.moneylife.in/article/rbi-cracks-down-on-misselling-banks-barred-from-forced-bundling-dark-patterns-and-aggressive-sales-tactics/80785/129290.html'),
+          ("Outlook Business – RBI's new mis-selling rules explained (16 Jun 2026)",
+           'https://www.outlookbusiness.com/economy-and-policy/rbis-new-mis-selling-rules-explained-what-changes-for-bank-customers-from-2027'),
+          ('Deccan Chronicle – RBI tightens norms to curb mis-selling of financial products (15 Jun 2026)',
+           'https://www.deccanchronicle.com/amp/business/rbi-tightens-norms-to-curb-mis-selling-of-financial-products-1963800')]},
+ {'date': '2026-12-20',
+  'en': {'body': ["There is relief for parents whose children's Aadhaar biometric update is still pending. As per reports, UIDAI has kept the Mandatory Biometric Update (MBU) free for children aged "
+                  '5 to 17 till 30 September 2027. This means the one-year fee waiver that began in October 2025, and was understood to run till September 2026, has been extended.',
+                  'A UIDAI statement of 4 October 2025 (PIB, Delhi) said MBU charges were waived from 1 October 2025 for one year. The extension was reported by Elets eGov on 23 November 2026, which '
+                  'described it as a UIDAI advisory of 20 November. Times Bull had reported the same date on 15 October 2026, citing a UIDAI post. So the two reports differ on when it was announced, '
+                  'but both give the same last date of 30 September 2027.',
+                  "What is MBU? As a child grows, fingerprints, iris and face change, so a child's biometrics are updated at about age 5 and again at 15. Children under five get an Aadhaar with "
+                  'photo and details only, without fingerprint or iris scan. As per Times Bull, the 12-digit Aadhaar number does not change after the update.',
+                  'As per the Elets report, outdated biometrics can cause authentication trouble in school processes, competitive exams, scholarships and other government services. The report says '
+                  'UIDAI is also holding camps in schools, so parents can ask the school principal.',
+                  "What it means for you: check your child's age. If the child is between 5 and 17 and the biometric update at 5 or 15 was not done, get it done before 30 September 2027 so that no "
+                  "fee is charged. The child must go in person. Visit the nearest Aadhaar Seva Kendra or authorised enrolment centre and carry the Aadhaar and papers for the child's identity. Please "
+                  'ask the centre which papers are accepted; we have not confirmed a list. It is better not to wait for the last months because of crowds.',
+                  "What is not confirmed: we have not read a 2026 official UIDAI circular or portal notice; this report rests on two news reports and UIDAI's older 2025 statement. It is also not "
+                  'clear whether any other condition is attached to the free service. This does not cover adult updates, which have their own fee rules. Do not trust any call or message asking you '
+                  "to pay online for a child's update; ask at the centre."],
+         'summary': "As per reports, UIDAI has kept the Mandatory Biometric Update (MBU) free for children aged 5 to 17 till 30 September 2027. The child's Aadhaar number does not change.",
+         'title': 'Free Aadhaar biometric update for children aged 5-17 till 30 September 2027: reports'},
+  'hi': {'body': ['जिन माता-पिता के बच्चों का आधार बायोमेट्रिक अपडेट बाकी है, उनके लिए राहत की ख़बर है। रिपोर्टों के अनुसार UIDAI ने 5 से 17 साल के बच्चों का अनिवार्य बायोमेट्रिक अपडेट (Mandatory '
+                  'Biometric Update, MBU) 30 सितंबर 2027 तक मुफ़्त रखा है। इसका मतलब है कि अक्टूबर 2025 में शुरू हुई एक साल की फ़ीस-माफ़ी, जिसकी अवधि सितंबर 2026 तक मानी जा रही थी, आगे बढ़ा दी गई '
+                  'है।',
+                  'UIDAI के 4 अक्टूबर 2025 के बयान (PIB, दिल्ली) में कहा गया था कि 1 अक्टूबर 2025 से MBU की फ़ीस माफ़ है और यह एक साल के लिए लागू रहेगी। नई बढ़ोतरी की ख़बर Elets eGov ने 23 नवंबर '
+                  '2026 को दी, जिसमें इसे UIDAI की 20 नवंबर की एडवाइज़री बताया गया। Times Bull ने 15 अक्टूबर 2026 को UIDAI के एक पोस्ट का हवाला देकर यही तारीख़ छापी थी। यानी दोनों रिपोर्टों में '
+                  'घोषणा की तारीख़ अलग है, पर 30 सितंबर 2027 की आख़िरी तारीख़ दोनों में एक जैसी है।',
+                  'MBU क्या है? बच्चे के बड़े होने पर उंगलियों के निशान, आँख की पुतली और चेहरे की तस्वीर बदलती है, इसलिए बच्चे का बायोमेट्रिक लगभग 5 साल की उम्र में और फिर 15 साल की उम्र में अपडेट '
+                  'करना होता है। 5 साल से छोटे बच्चों का आधार केवल फ़ोटो और जानकारी से बनता है, उंगली या आँख का स्कैन नहीं लिया जाता। Times Bull के अनुसार अपडेट के बाद बच्चे का 12 अंकों का आधार नंबर '
+                  'नहीं बदलता।',
+                  'Elets की रिपोर्ट के अनुसार पुराने बायोमेट्रिक के साथ बच्चे के आधार पर स्कूल की प्रक्रिया, प्रतियोगी परीक्षा, छात्रवृत्ति और दूसरी सरकारी सेवाओं में पहचान मिलान (authentication) की '
+                  'दिक्कत आ सकती है। रिपोर्ट के अनुसार UIDAI स्कूलों में भी कैंप लगा रहा है, इसलिए स्कूल प्रधानाचार्य से पूछा जा सकता है।',
+                  'इसका आपके लिए क्या मतलब है: अपने बच्चे की उम्र देखें। अगर बच्चा 5 से 17 साल के बीच है और 5 या 15 की उम्र के आसपास आपने बायोमेट्रिक अपडेट नहीं कराया, तो 30 सितंबर 2027 से पहले करा '
+                  'लें, ताकि कोई शुल्क न लगे। बच्चे को ख़ुद केंद्र ले जाना होगा। नज़दीकी आधार सेवा केंद्र या अधिकृत नामांकन केंद्र पर जाएँ, आधार और बच्चे की पहचान से जुड़े कागज़ साथ रखें। कौन-से '
+                  'कागज़ चलेंगे यह केंद्र पर पूछ लें; हमने कोई सूची पक्की नहीं की है। अंतिम महीनों की भीड़ से बचने के लिए पहले कराना बेहतर है।',
+                  'जो पक्का नहीं है: हमने UIDAI का 2026 का आधिकारिक सर्कुलर या पोर्टल का नोटिस नहीं पढ़ा; यह ख़बर दो रिपोर्टों और UIDAI के पुराने 2025 के बयान पर टिकी है। यह भी साफ़ नहीं है कि '
+                  "मुफ़्त सुविधा में कोई और शर्त जुड़ी है या नहीं। इस सुविधा का बड़ों के अपडेट से कोई संबंध नहीं है; बड़ों के अपडेट पर अलग शुल्क के नियम हैं। कोई भी कॉल या मैसेज जो 'ऑनलाइन पैसे "
+                  "देकर' बच्चे का अपडेट कराने को कहे, उस पर भरोसा न करें और केंद्र पर ही पूछें।"],
+         'summary': 'रिपोर्टों के अनुसार UIDAI ने 5 से 17 साल के बच्चों का अनिवार्य बायोमेट्रिक अपडेट (MBU) 30 सितंबर 2027 तक मुफ़्त रखा है; बच्चे का आधार नंबर नहीं बदलता।',
+         'title': 'बच्चों का आधार बायोमेट्रिक अपडेट (5-17 साल) 30 सितंबर 2027 तक मुफ़्त: रिपोर्टें'},
+  'icon': '🪪',
+  'related': '',
+  'relguide': 'aadhaar-update-guide',
+  'slug': 'uidai-free-child-biometric-update-age-5-17-till-30-september-2027',
+  'src': [('Elets eGov – UIDAI extends free Aadhaar biometric update for children until 30 Sep 2027 (23 Nov 2026)',
+           'https://egov.eletsonline.com/2026/11/uidai-extends-free-aadhaar-biometric-update-for-children-until/'),
+          ('Times Bull – Free biometric update until 30 September 2027 (15 Oct 2026, cites UIDAI post)', 'https://www.timesbull.com/aadhaar-update-free-biometric-update-until-september-30-2027/'),
+          ("UIDAI / PIB – Charges waived for children's mandatory biometric update, one year from 1 Oct 2025 (4 Oct 2025)",
+           'https://uidai.gov.in/images/UIDAI_Waives_Charges_for_Aadhaar_Biometric_Updates_for_Children_Aged_715.pdf')]}]

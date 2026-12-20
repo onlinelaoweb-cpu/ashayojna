@@ -18,3 +18,5 @@ LINKS.update({"indiramma": "khabar/telangana-indiramma-family-insurance-last-day
 LINKS.update({"mmcpy": "khabar/odisha-mmcpy-e-medhabruti-fresh-applications-last-date-28-december-2026.html", "dda": "khabar/dda-housing-schemes-booking-extended-31-december-2026.html", "hpkanyadan": "yojana/himachal-mukhyamantri-kanyadan-yojana.html", "epfclaim": "guides/epf-withdrawal-claim-online-guide.html"})
 
 LINKS.update({"cgfasal": "khabar/chhattisgarh-krishak-unnati-total-paddy-loss-input-assistance-10-december-2026.html", "ecomrule": "khabar/e-commerce-rules-prior-price-sponsored-ads-dark-patterns-from-1-january-2027.html", "lostphone": "guides/lost-mobile-block-ceir-sanchar-saathi-guide.html"})
+
+LINKS.update({"delhibijli": "khabar/delhi-power-subsidy-opt-in-portal-postponed-april-2027-register-annually.html", "rbibank": "khabar/rbi-mis-selling-rules-banks-consent-no-forced-bundling-from-1-january-2027.html", "biolock": "guides/aadhaar-biometric-lock-unlock-guide.html"})

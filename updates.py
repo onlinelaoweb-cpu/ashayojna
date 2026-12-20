@@ -194,3 +194,19 @@ ITEMS += [{'date': '2026-12-17',
   'en': ('Ladki Bahin: November instalment not yet paid',
          'Reports say the November ₹1,500 has not reached accounts and the government has announced no date; talk of month-end is speculation.',
          'Do not worry if you do not see it yet. Avoid links in messages promising a date or ₹3,000 together; check your passbook and official announcements.')}]
+
+# 2026-12-20
+ITEMS += [{'cat': 'documents',
+  'date': '2026-12-20',
+  'en': ('From 1 January 2027 insurance policies must name the seller',
+         "As per IRDAI's Amendment Regulations notified on 30 July 2026, from 1 January 2027 the proposal form, policy and certificate must show the name and role of the person who sold it. Seller "
+         'contact details are mentioned in only one report.',
+         'When you get a new policy, check that the seller is named; it helps in a mis-selling complaint. We have not read how this applies to older policies.'),
+  'hi': ('1 जनवरी 2027 से बीमा पॉलिसी पर बेचने वाले का नाम दिखेगा',
+         'IRDAI के 30 जुलाई 2026 के संशोधन नियमों के अनुसार 1 जनवरी 2027 से प्रपोज़ल फ़ॉर्म, पॉलिसी और सर्टिफ़िकेट पर बेचने वाले व्यक्ति का नाम और भूमिका लिखी होगी। संपर्क नंबर/ईमेल की बात केवल एक '
+         'रिपोर्ट में है।',
+         'नई पॉलिसी मिलने पर देखें कि बेचने वाले का नाम दर्ज है या नहीं; गलत बिक्री की शिकायत में यह काम आएगा। पुरानी पॉलिसियों पर लागू होने की बात हमने नहीं पढ़ी।'),
+  'src': [('Outlook Money – IRDAI: policies to name the seller from Jan 2027 (2 Aug 2026)',
+           'https://www.outlookmoney.com/personal-finance/irdai-tightens-insurance-sales-rules-policies-to-name-authorised-seller-from-january-2027'),
+          ('Trilegal – IRDAI intermediary reforms (Amendment Regulations notified 30 Jul 2026)',
+           'https://trilegal.com/knowledge-repository/update/irdai-intermediary-reforms-from-periodic-renewals-to-continuous-supervision/')]}]

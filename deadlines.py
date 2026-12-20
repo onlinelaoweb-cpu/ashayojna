@@ -89,3 +89,10 @@ DEADLINES += [{'date': '2026-12-31',
   'related': 'central-aicte-swanath-scholarship',
   'hi': ('AICTE स्वनाथ स्कॉलरशिप', 'रिपोर्टों के अनुसार NSP पर आवेदन 31 दिसंबर 2026 तक; पोर्टल पर तारीख़ देख लें।'),
   'en': ('AICTE Swanath scholarship', 'Reports say NSP applications run till 31 December 2026; check the date on the portal.')}]
+
+# 2026-12-20
+DEADLINES += [{'date': '2027-09-30',
+  'en': ('Free child Aadhaar biometric update (age 5-17)', 'Reports say free till 30 September 2027; get it done early.'),
+  'hi': ('बच्चों का मुफ़्त आधार बायोमेट्रिक अपडेट (5-17 साल)', 'रिपोर्टों के अनुसार मुफ़्त सुविधा 30 सितंबर 2027 तक; पहले करा लें।'),
+  'news': 'uidai-free-child-biometric-update-age-5-17-till-30-september-2027',
+  'related': ''}]
