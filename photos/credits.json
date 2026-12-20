@@ -1849,5 +1849,12 @@
   "id": "qpAOxji4dAo",
   "query": "owner-supplied",
   "out": "img/news-"
+ },
+ "aadhaar-biometric-lock-unlock-guide": {
+  "name": "Vedant Chopra",
+  "link": "https://unsplash.com/photos/uKz4N0TRqRM",
+  "id": "uKz4N0TRqRM",
+  "query": "fingerprint scanner (edited: cropped, on-screen English text removed)",
+  "out": "img/guide-"
  }
 }

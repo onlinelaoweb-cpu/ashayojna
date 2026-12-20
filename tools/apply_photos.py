@@ -3,6 +3,7 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "aadhaar-biometric-lock-unlock-guide": (0, 0, 1.0),
  "lost-mobile-block-ceir-sanchar-saathi-guide": (0, .10, 1.0),
  "chhattisgarh-krishak-unnati-total-paddy-loss-input-assistance-10-december-2026": (0, .40, 1.0),
  "telangana-indiramma-family-insurance-last-day-18-december-2026": (0, .10, 1.0),
