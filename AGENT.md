@@ -296,4 +296,4 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Facebook/WhatsApp build the link preview from the FIRST URL in the post text. Never write a portal domain (e.g. scholarship.odisha.gov.in) in the post body; say "official portal" in words. The only URLs in a share post are our short link (line 4) and the final 'और योजनाएँ' link, so the preview shows our own photo card.
 
 ## Home banner (20 Dec 2026, owner request)
-- Hindi home page shows `img/home-banner*.{jpg,webp}` above the hero, and `img/home-banner.jpg` (1600x900) is the Hindi home share image (og:image, also used by the /w/ and /f/ share links). Keep these files and the `hbanner` block in build.py; English home keeps og-image.png.
+- Hindi home page shows `img/home-banner-v2*.{jpg,webp}` above the hero, and `img/home-banner-v2.jpg` (1600x738) is the Hindi home share image (og:image, also used by the /w/ and /f/ share links). Keep these files and the `hbanner` block in build.py; English home keeps og-image.png.

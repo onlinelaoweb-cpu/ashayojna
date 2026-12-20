@@ -518,8 +518,8 @@ def build(lang):
                + '</section><script>document.querySelectorAll(".tn-dl .dlleft").forEach(function(s){var n=Math.round((Date.parse(s.dataset.d+"T00:00:00Z")-Date.parse(new Date(Date.now()+19800000).toISOString().slice(0,10)+"T00:00:00Z"))/864e5);if(n<0){s.closest("a").style.display="none";return}'
                + 's.textContent=n>0?(n+(document.documentElement.lang=="hi"?" दिन बचे":" days left")):(document.documentElement.lang=="hi"?"आज आख़िरी दिन":"Last day today")})</script>')
     # Home banner (Hindi home only; the banner text is Hindi). Also the share preview image of the Hindi home page.
-    hbanner = ('<picture class="hbanner"><source type="image/webp" srcset="/img/home-banner-800.webp 800w, /img/home-banner.webp 1600w" sizes="(max-width:1040px) 100vw, 1008px">'
-               '<img src="/img/home-banner.jpg" width="1600" height="900" alt="आशा योजना – हर सरकारी योजना की सही जानकारी" loading="eager" fetchpriority="high" decoding="async"></picture>') if lang=="hi" else ""
+    hbanner = ('<picture class="hbanner"><source type="image/webp" srcset="/img/home-banner-v2-800.webp 800w, /img/home-banner-v2.webp 1600w" sizes="(max-width:1040px) 100vw, 1008px">'
+               '<img src="/img/home-banner-v2.jpg" width="1600" height="738" alt="आशा योजना – हर सरकारी योजना की सही जानकारी" loading="eager" fetchpriority="high" decoding="async"></picture>') if lang=="hi" else ""
     body = hbanner + f"""<section class="hero"><p style="margin:0 0 4px;font-size:15px;opacity:.9">{t["dedtop"]}</p><h1>{t["h1"]}</h1>
 <p>{t["hp"]}</p>
 <p style="margin:0 0 10px"><a class="btn" href="find.html">{t["findgo"]}</a> <a class="btn btn2" href="calculators.html">{t["calcall"]}</a> <a class="btn btn2" href="deadlines.html">⏰ {"अंतिम तारीख़ें" if lang=="hi" else "Deadlines"}</a> <a class="btn btn2" href="kist.html">💰 {"किस्त ट्रैकर" if lang=="hi" else "Instalment tracker"}</a></p><input id="q" class="search" type="search" placeholder="{t["ph"]}" autocomplete="off"><div id="res" class="grid"></div></section>
@@ -541,7 +541,7 @@ const m=D.filter(d=>(d.t+' '+d.s+' '+d.k).toLowerCase().includes(v));a.style.dis
 r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p>'+d.s+'</p><span class="more">{t["more"]}</span></a>').join(''):'<p>{t["nores"]}</p>'}});</script>"""
     ld = {"@context":"https://schema.org","@type":"WebSite","name":SN,"url":SITE_URL+"/"+pfx,"inLanguage":t["lang"]}
     reg("index.html")
-    page(lang, "index.html", f"{SN}{t['homettl']}", t["homedesc"], body, "", ld, **({"img": SITE_URL+"/img/home-banner.jpg", "imgw": 1600, "imgh": 900} if lang=="hi" else {}))
+    page(lang, "index.html", f"{SN}{t['homettl']}", t["homedesc"], body, "", ld, **({"img": SITE_URL+"/img/home-banner-v2.jpg", "imgw": 1600, "imgh": 738} if lang=="hi" else {}))
 
     # ---------- Scheme finder ----------
     fidx = 0 if lang=="hi" else 1
