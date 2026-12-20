@@ -39,4 +39,4 @@ https://ashayojana.com/f/biolock/
 और योजनाएँ: https://ashayojana.com/f/
 
 # Photo list
-खबर के लिए फोटो अगर H2 workflow न दे सके तो यहाँ जोड़ी जाएगी।
+photos/delhi-power-subsidy-opt-in-portal-postponed-april-2027-register-annually.jpg - Delhi bijli subsidy portal delayed (Unsplash/Pexels keywords: electricity meter, power lines, indian city; landscape, no faces/logos/text)
