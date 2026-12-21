@@ -161,6 +161,7 @@ REFRESH["epf-withdrawal-claim-online-guide"] = "indian rupee banknotes hand"
 OVERRIDE["himachal-mukhyamantri-kanyadan-yojana"] = "indian wedding bride hands mehndi"
 REFRESH["himachal-mukhyamantri-kanyadan-yojana"] = "indian wedding bride hands mehndi"
 PRIORITY = set(list(REFRESH)[-60:])
+OVERRIDE["haryana-rabi-crop-insurance-agristack-id-31-december-2026"] = "mustard field india"  # 21 Dec owner request: pick by API
 OVERRIDE.update(REFRESH)
 def query_for(n):
     if n.get("slug") in OVERRIDE: return OVERRIDE[n["slug"]]
