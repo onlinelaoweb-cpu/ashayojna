@@ -1856,5 +1856,12 @@
   "id": "uKz4N0TRqRM",
   "query": "fingerprint scanner (edited: cropped, on-screen English text removed)",
   "out": "img/guide-"
+ },
+ "sir-final-voter-list-22-december-2026-check-name-appeal": {
+  "name": "Zoshua Colah",
+  "link": "https://unsplash.com/@zoshuacolah",
+  "id": "PsNi4Ooaag0",
+  "query": "indian government office documents",
+  "out": "img/news-"
  }
 }
