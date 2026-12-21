@@ -298,6 +298,5 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 ## Home banner (20 Dec 2026, owner request)
 - Hindi home page shows `img/home-banner-v2*.{jpg,webp}` above the hero, and `img/home-banner-v2.jpg` (1600x738) is the Hindi home share image (og:image, also used by the /w/ and /f/ share links). Keep these files and the `hbanner` block in build.py; English home keeps og-image.png.
 
-## One-time: 22 Dec 2026 run (owner request 21 Dec)
-- This run is at 5 pm IST (only 22 Dec). Trigger the Part H2 photo workflow ONCE after publishing, EVEN IF no khabar post was added, so haryana-rabi-crop-insurance-agristack-id-31-december-2026 gets its photo (query override already in tools/auto_photos.py). Send no hand-photo request for it unless the workflow again finds none. Remove this section once done.
-- The daily task was set to a one-time run for 22 Dec, so it will NOT repeat by itself. In the 22 Dec final message and notification, ask Prabhash to reply "schedule wapas subah kar do" (normal time: 7:45 am IST, cron CRON_TZ=Asia/Kolkata 45 7 * * *). If already restored, say nothing.
+## One-time: 22 Dec 2026 run (owner request 21 Dec) - DONE 21 Dec
+- The owner supplied the photo for haryana-rabi-crop-insurance-agristack-id-31-december-2026 by hand on 21 Dec (photos/haryana-rabi-crop-insurance-agristack-id-31-december-2026.jpg), so the 22 Dec run does NOT need to trigger the photo workflow for it. Remove this section in the next run.

@@ -1873,5 +1873,10 @@
   "name": "Owner-supplied",
   "query": "owner-supplied hero image (appears AI-generated)",
   "out": "img/guide-"
+ },
+ "haryana-rabi-crop-insurance-agristack-id-31-december-2026": {
+  "name": "Owner-supplied",
+  "query": "owner-supplied hero image (appears AI-generated)",
+  "out": "img/news-"
  }
 }

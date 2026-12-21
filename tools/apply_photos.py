@@ -3,6 +3,7 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "haryana-rabi-crop-insurance-agristack-id-31-december-2026": (0, .02, 1.0),
  "bank-nominee-add-death-claim-guide": (0, .03, 1.0),
  "aadhaar-pvc-card-order-guide": (0, .04, 1.0),
  "aadhaar-biometric-lock-unlock-guide": (0, 0, 1.0),
