@@ -4,7 +4,7 @@
 # Update KIST_ASOF and the KIST rows whenever a khabar post reports a new instalment. Never add a date that is not in a source.
 from urllib.parse import urlparse
 
-KIST_ASOF = {"hi": "18 दिसंबर 2026", "en": "18 December 2026"}
+KIST_ASOF = {"hi": "21 दिसंबर 2026", "en": "21 December 2026"}
 
 # slug (yojana page), khabar slug or None, hi/en: (latest, next)
 KIST = [
@@ -21,8 +21,8 @@ KIST = [
   hi=("अक्टूबर की किस्त ₹1,500, चरणों में आ रही है। 2 दिसंबर के शासन निर्णय की रिपोर्टों के अनुसार SC और नवबौद्ध महिलाओं के लिए ₹319.26 करोड़ जारी हुए।", "नवंबर की किस्त की पुष्टि हमें नहीं मिली।"),
   en=("October instalment of ₹1,500 is being paid in phases. Reports on a 2 December Government Resolution say ₹319.26 crore was released for SC and neo-Buddhist women.", "We could not confirm the November instalment.")),
  dict(slug="westbengal-annapurna-bhandar-yojana", news="west-bengal-annapurna-money-from-14-december-2026",
-  hi=("PTI के अनुसार मुख्यमंत्री ने कहा कि राशि 14 दिसंबर 2026 से खातों में पहुँचनी शुरू होगी; एक परिवार में अधिकतम दो लाभार्थी।", "खाते में पैसा पहुँचने की अलग पुष्टि हमें नहीं मिली; अपनी पासबुक देखें।"),
-  en=("PTI reports the Chief Minister said the money will start reaching accounts from 14 December 2026; at most two beneficiaries per family.", "We could not separately confirm that money has reached accounts; check your passbook.")),
+  hi=("रिपोर्टों के अनुसार दिसंबर की ₹3,000 किस्त का भुगतान 14-15 दिसंबर 2026 से शुरू हुआ (Angel One, Asianet News बांग्ला)। सभी खातों में पैसा एक साथ नहीं आता; अपनी पासबुक देखें।", "अगली किस्त की तारीख़ हमें नहीं मिली।"),
+  en=("Reports say payment of the December ₹3,000 instalment began on 14-15 December 2026 (Angel One, Asianet News Bangla). Not every account is credited at once; check your passbook.", "We found no date for the next instalment.")),
  dict(slug="jharkhand-maiyan-samman", news=None,
   hi=("News Aroma (5 दिसंबर 2026) के अनुसार नवंबर की किस्त करीब 17 नवंबर से शुरू हुई; राशि ₹2,500 प्रति महिला बताई गई।", "28वीं (दिसंबर) किस्त की तारीख़ उस रिपोर्ट तक घोषित नहीं थी।"),
   en=("News Aroma (5 Dec 2026) says November payments began around 17 November; the amount is reported as ₹2,500 per woman.", "As of that report no date had been announced for the 28th (December) instalment.")),

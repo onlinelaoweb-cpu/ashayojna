@@ -648,3 +648,5 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
   6. MP NMMS application 2026-27 - https://www.collegedekho.com/hi/articles/madhya-pradesh-nmms-application-form/
   (Also: Delhi PM-JAY for transgender persons, Rs 10 lakh: https://theprint.in/india/delhi-extends-health-cover-of-up-to-rs-10-lakh-under-pm-jay-to-transgender-persons-families/310... - fold into delhi-ayushman page rather than new page.)
 - NEEDS OWNER: allow web fetch for ashayojana.com and portals in the scheduled task's network/permission settings, or live checks keep failing.
+
+- 2026-12-21 kist tracker: West Bengal Annapurna row updated (December Rs 3,000 payment reported begun 14-15 Dec; not all accounts at once) and KIST_ASOF -> 21 Dec. Sources: https://www.angelone.in/news/government-schemes/annapurna-bhandar-yojana-west-bengal-government-begins-3-000-payment-from-today-december-14-2026 , https://bangla.asianetnews.com/west-bengal/annapurna-yojana-3000-december-installment-released-check-your-payment-and-application-status-online-bpsb/photoshow-oxw93nm . Other 6 rows unchanged (no newer instalment or official date found). build + check: PROBLEMS: 0.
