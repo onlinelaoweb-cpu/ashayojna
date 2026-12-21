@@ -1863,5 +1863,15 @@
   "id": "PsNi4Ooaag0",
   "query": "indian government office documents",
   "out": "img/news-"
+ },
+ "bank-nominee-add-death-claim-guide": {
+  "name": "Owner-supplied",
+  "query": "owner-supplied hero image (appears AI-generated)",
+  "out": "img/guide-"
+ },
+ "aadhaar-pvc-card-order-guide": {
+  "name": "Owner-supplied",
+  "query": "owner-supplied hero image (appears AI-generated)",
+  "out": "img/guide-"
  }
 }

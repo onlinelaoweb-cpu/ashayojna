@@ -3,6 +3,8 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "bank-nominee-add-death-claim-guide": (0, .03, 1.0),
+ "aadhaar-pvc-card-order-guide": (0, .04, 1.0),
  "aadhaar-biometric-lock-unlock-guide": (0, 0, 1.0),
  "lost-mobile-block-ceir-sanchar-saathi-guide": (0, .10, 1.0),
  "chhattisgarh-krishak-unnati-total-paddy-loss-input-assistance-10-december-2026": (0, .40, 1.0),
