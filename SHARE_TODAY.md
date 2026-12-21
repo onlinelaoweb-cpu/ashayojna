@@ -37,3 +37,6 @@ FB-3
 नॉमिनी जोड़ना आसान है और इससे परिवार को बाद में कम कागज़ लगते हैं। जोड़ने का तरीका और मृत्यु के बाद क्लेम के कागज़ यहाँ देखें।
 https://ashayojana.com/f/nominee/
 और योजनाएँ: https://ashayojana.com/f/
+
+# Photo list
+photos/haryana-rabi-crop-insurance-agristack-id-31-december-2026.jpg - हरियाणा रबी फसल बीमा की आख़िरी तारीख़ (Unsplash/Pexels keywords: wheat field, mustard field, indian farmer field; landscape, no clear faces/logos/text)
