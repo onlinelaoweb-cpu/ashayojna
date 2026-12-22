@@ -22,3 +22,5 @@ LINKS.update({"cgfasal": "khabar/chhattisgarh-krishak-unnati-total-paddy-loss-in
 LINKS.update({"delhibijli": "khabar/delhi-power-subsidy-opt-in-portal-postponed-april-2027-register-annually.html", "rbibank": "khabar/rbi-mis-selling-rules-banks-consent-no-forced-bundling-from-1-january-2027.html", "biolock": "guides/aadhaar-biometric-lock-unlock-guide.html"})
 
 LINKS.update({"sirlist": "khabar/sir-final-voter-list-22-december-2026-check-name-appeal.html", "hrrabi": "khabar/haryana-rabi-crop-insurance-agristack-id-31-december-2026.html", "nominee": "guides/bank-nominee-add-death-claim-guide.html"})
+
+LINKS.update({"recoveryrule": "khabar/rbi-loan-recovery-agent-rules-calling-hours-phone-lock-from-1-january-2027.html", "upkisan": "khabar/up-mukhyamantri-kisan-kalyan-yojana-rs-12500-crore-supplementary-budget-17-december-2026.html", "aistis": "guides/ais-tis-form-26as-check-before-itr-guide.html"})

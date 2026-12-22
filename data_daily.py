@@ -5784,3 +5784,244 @@ tags.TAGS["central-top-class-education-sc"] = "s"
 
 VERIFIED["central-top-class-education-sc"] = {"hi": "21 दिसंबर 2026", "en": "21 December 2026", "iso": "2026-12-21"}
 
+
+
+# ===== Part B 22 Dec 2026 =====
+_D1222 = {"hi": "22 दिसंबर 2026", "en": "22 December 2026", "iso": "2026-12-22"}
+
+# ----- pm-mudra-yojana -----
+_s = "pm-mudra-yojana"; y = _y(_s); e = _EN[_s]
+y["short"] = "छोटे गैर-कृषि कारोबार के लिए ₹20 लाख तक का मुद्रा लोन (शिशु, किशोर, तरुण, तरुण प्लस); ब्याज दर बैंक तय करता है।"
+e["short"] = "Mudra loans up to ₹20 lakh for small non-farm businesses (Shishu, Kishore, Tarun, Tarun Plus); the lender sets the interest rate."
+y["about"] = y["about"] + " नवंबर 2026 की एक रिपोर्ट के अनुसार केंद्रीय मंत्रिमंडल ने मुद्रा लोन को गारंटी देने वाले क्रेडिट गारंटी फंड (CGFMU) को 31 मार्च 2031 तक पाँच साल के लिए बढ़ाया है और इस दौरान ₹12.6 लाख करोड़ के मुद्रा लोन का लक्ष्य रखा है; यानी योजना चालू है। यह जानकारी हमने एक ही समाचार स्रोत में देखी है।"
+e["about"] = e["about"] + " A November 2026 report says the Union Cabinet extended the Credit Guarantee Fund for Micro Units (CGFMU), which guarantees Mudra loans, for five years till 31 March 2031, with a target of ₹12.6 lakh crore of Mudra loans in this period; so the scheme is running. We saw this in only one news source."
+y["faq"] = y["faq"][:5] + [
+ ('क्या मुद्रा योजना अभी चालू है और 2026 में कुछ बदला?', 'हाँ, चालू है। पीआईबी (8 अप्रैल 2026) के अनुसार चारों श्रेणियाँ वही हैं और ₹20 लाख तक के लोन बिना ज़मानत बताए गए हैं। नवंबर 2026 की रिपोर्ट के अनुसार CGFMU को 2031 तक बढ़ाया गया और बैंकों की सालाना गारंटी फ़ीस 1% से घटाकर 0.75% बताई गई (एक ही स्रोत, इसलिए पक्का करने के लिए बैंक से पूछें)। लोन की सीमा बदलने की कोई ख़बर नहीं मिली।'),
+ ('अब तक कितने मुद्रा लोन बँटे हैं?', 'पीआईबी के अनुसार 27 मार्च 2026 तक 57 करोड़ से ज़्यादा खातों में लगभग ₹40.07 लाख करोड़ बँटे। नवंबर 2026 की एक रिपोर्ट सितंबर 2026 तक 60.36 करोड़ लोन और ₹43.34 लाख करोड़ बताती है (एक ही स्रोत)।'),
+ ('प्रोसेसिंग फ़ीस और हेल्पलाइन?', 'इन्हें हम पक्के स्रोत में नहीं देख पाए, इसलिए यहाँ नहीं दे रहे। फ़ीस बैंक की चार्ज-सूची में होती है।'),
+]
+e["faq"] = e["faq"][:5] + [
+ ('Is Mudra still running and did anything change in 2026?', 'Yes, it is running. As per PIB (8 Apr 2026) the four categories are unchanged and loans up to ₹20 lakh are described as collateral-free. A November 2026 report says the CGFMU was extended to 2031 and the lenders annual guarantee fee was cut from 1% to 0.75% (single source, so confirm with your bank). We found no news of a change in the loan limit.'),
+ ('How many Mudra loans have been given so far?', 'As per PIB, over 57 crore accounts received about ₹40.07 lakh crore by 27 March 2026. A November 2026 report gives 60.36 crore loans and ₹43.34 lakh crore till September 2026 (single source).'),
+ ('Processing fee and helpline?', "We could not see these in a reliable source, so none are given. The fee sits in the bank's charges list."),
+]
+y["note"] = "स्रोत जाँचे (22 दिसंबर 2026): पीआईबी दस्तावेज़ (8 अप्रैल 2026) फिर से खोला गया: चारों श्रेणियों की सीमाएँ, ₹20 लाख तक बिना ज़मानत, 27 मार्च 2026 के आँकड़े पक्के। स्वराज्य (11 नवंबर 2026) की रिपोर्ट से CGFMU का विस्तार और ₹12.6 लाख करोड़ का लक्ष्य लिया, जो हमें एक ही स्रोत में मिला। पिछली जाँच (19 नवंबर 2026) के बिज़नेस टुडे और इंडियन बैंक के स्रोत भी रखे गए हैं। पुष्टि नहीं हो सकी: mudra.org.in खुल नहीं सका; मुद्रा कार्ड, आधिकारिक हेल्पलाइन, प्रोसेसिंग फ़ीस, और गारंटी फ़ीस कौन देता है (इंडियन बैंक: उधारकर्ता; नवंबर 2026 रिपोर्ट: ऋणदाता की फ़ीस घटी)।"
+e["note"] = "Sources checked (22 Dec 2026): PIB document (8 Apr 2026) re-read: the four category limits, collateral-free up to ₹20 lakh and the 27 Mar 2026 figures are confirmed. Swarajya report (11 Nov 2026) used for the CGFMU extension and the ₹12.6 lakh crore target; seen in one source only. Earlier sources (Business Today, Indian Bank; checked 19 Nov 2026) are retained. Could not confirm: mudra.org.in could not be opened; Mudra card, an official helpline, the processing fee, and who bears the guarantee fee (Indian Bank says the borrower; the Nov 2026 report speaks of a cut in the lenders' fee)."
+VERIFIED[_s] = _D1222
+
+
+
+# ----- pmegp-yojana -----
+_s = "pmegp-yojana"; y = _y(_s); e = _EN[_s]
+y["short"] = "नया उद्योग या सेवा शुरू करने पर बैंक लोन के साथ 15% से 35% तक सब्सिडी; 2021-26 का चक्र पूरा हुआ, आगे की मंज़ूरी की पुष्टि नहीं।"
+e["short"] = "Subsidy of 15% to 35% with a bank loan to start a new enterprise or service; the 2021-26 cycle has ended and further approval is unconfirmed."
+y["about"] = "PMEGP केंद्र सरकार की योजना है जो नए उद्योग, सेवा या व्यापार की इकाइयाँ शुरू करने के लिए बैंक लोन के साथ मार्जिन मनी सब्सिडी देती है। इसमें सिर्फ़ नई परियोजनाएँ आती हैं। ध्यान दें: 15वें वित्त आयोग का चक्र (2021-22 से 2025-26) 31 मार्च 2026 को पूरा हुआ। राज्यसभा के जवाब (3 अगस्त 2026 की रिपोर्ट) के अनुसार अगले पाँच साल की निरंतरता पर व्यय वित्त समिति की बैठक हो चुकी थी और आगे की मार्जिन मनी निरंतरता की मंज़ूरी पर निर्भर थी। फिर भी MSME मंत्रालय की पीआईबी विज्ञप्ति (28 अक्तूबर 2026) के अनुसार मंत्री ने ₹1,000 करोड़ की मार्जिन मनी जारी की, जिससे 11,333 लाभार्थियों को मदद मिलेगी। इसी विज्ञप्ति में वित्त वर्ष 2026-27 में अक्तूबर 2026 तक 25,895 इकाइयों को ₹794.52 करोड़ की सब्सिडी बताई गई है। हमें 22 दिसंबर 2026 तक 2026-31 के लिए कैबिनेट की मंज़ूरी की ख़बर नहीं मिली, इसलिए नए आवेदन की स्थिति पोर्टल या अपने ज़िला उद्योग केंद्र/KVIC कार्यालय से पक्की करें।"
+e["about"] = "PMEGP is a Central Government scheme giving margin money subsidy along with a bank loan to start new manufacturing, service or trading units. Only new projects are covered. Please note: the 15th Finance Commission cycle (2021-22 to 2025-26) ended on 31 March 2026. As per a Rajya Sabha reply (reported 3 Aug 2026), an Expenditure Finance Committee meeting on continuing the scheme for the next five years had been held, and further margin money release depended on approval of the continuation. Even so, a PIB release of the MSME Ministry (28 Oct 2026) says the Minister released ₹1,000 crore of margin money, supporting 11,333 beneficiaries. The same release says 25,895 units got ₹794.52 crore of subsidy in FY 2026-27 till October 2026. As of 22 Dec 2026 we found no news of Cabinet approval for 2026-31, so confirm the status of new applications on the portal or with your District Industries Centre/KVIC office."
+y["faq"] = y["faq"][:3] + [
+ ('क्या PMEGP अभी चालू है?', '2021-26 का चक्र 31 मार्च 2026 को पूरा हुआ। 2026-31 के लिए कैबिनेट की मंज़ूरी की ख़बर हमें 22 दिसंबर 2026 तक नहीं मिली, पर पीआईबी (28 अक्तूबर 2026) के अनुसार ₹1,000 करोड़ की मार्जिन मनी जारी हुई और 2026-27 में अक्तूबर तक सब्सिडी बँटी है। नए आवेदन के लिए kviconline.gov.in या ज़िला उद्योग केंद्र से ताज़ा स्थिति पूछें।'),
+ ('अधिकतम परियोजना लागत कितनी है?', 'पीआईबी (5 दिसंबर 2025) के अनुसार उद्योग के लिए ₹50 लाख और सेवा के लिए ₹20 लाख, और सब्सिडी अधिकतम 35% तक।'),
+ ('अब तक कितना काम हुआ?', 'पीआईबी (28 अक्तूबर 2026) के अनुसार 2014-15 से अब तक 8.38 लाख से ज़्यादा सूक्ष्म उद्यम, ₹25,193 करोड़ से ज़्यादा मार्जिन मनी और लगभग 75 लाख रोज़गार बताए गए हैं; करीब 80% इकाइयाँ ग्रामीण और करीब 40% महिलाओं की हैं।'),
+ ('आवेदन कहाँ करें और हेल्पलाइन?', 'आवेदन kviconline.gov.in/pmegpeportal पर होता है। हम यह पोर्टल खोल नहीं सके और हेल्पलाइन की पुष्टि नहीं कर पाए, इसलिए नंबर नहीं दे रहे।'),
+]
+e["faq"] = e["faq"][:3] + [
+ ('Is PMEGP running now?', 'The 2021-26 cycle ended on 31 March 2026. As of 22 Dec 2026 we found no news of Cabinet approval for 2026-31, but PIB (28 Oct 2026) reports a ₹1,000 crore margin money release and subsidy given in 2026-27 till October. For new applications, ask for the latest status at kviconline.gov.in or your District Industries Centre.'),
+ ('What is the maximum project cost?', 'As per PIB (5 Dec 2025): ₹50 lakh for manufacturing and ₹20 lakh for services, with subsidy of up to 35%.'),
+ ('How much has been achieved so far?', 'As per PIB (28 Oct 2026), since 2014-15 over 8.38 lakh micro-enterprises, over ₹25,193 crore of margin money and about 75 lakh jobs are reported; about 80% of units are rural and about 40% are women-owned.'),
+ ('Where to apply and is there a helpline?', 'Applications are made at kviconline.gov.in/pmegpeportal. We could not open this portal and could not confirm a helpline, so no number is given.'),
+]
+y["note"] = "स्रोत जाँचे (22 दिसंबर 2026): पीआईबी विज्ञप्ति MSME मंत्रालय (28 अक्तूबर 2026, ₹1,000 करोड़ मार्जिन मनी); पीआईबी (5 दिसंबर 2025: ₹50 लाख/₹20 लाख, अधिकतम 35%); कश्मीर लाइफ़ में राज्यसभा के जवाब की रिपोर्ट (3 अगस्त 2026)। पिछली जाँच (21 नवंबर 2026) के पीआईबी 2024 और लोकसभा जवाब (दिसंबर 2025) वाले स्रोत रखे गए हैं। सुधार (CORRECTION): मार्जिन मनी जारी होने की तारीख़ पहले 29 अक्तूबर लिखी थी; पीआईबी के अनुसार यह 28 अक्तूबर 2026 है। पुष्टि नहीं हो सकी: 2026-31 के लिए कैबिनेट की मंज़ूरी (नहीं मिली); kviconline.gov.in और msme.gov.in का पन्ना खुल नहीं सके, इसलिए सब्सिडी प्रतिशत की नई पुष्टि पोर्टल से नहीं हुई, शिक्षा की शर्त (7वीं/8वीं), आवेदन के चरण और हेल्पलाइन।"
+e["note"] = "Sources checked (22 Dec 2026): PIB release of the MSME Ministry (28 Oct 2026, ₹1,000 crore margin money); PIB (5 Dec 2025: ₹50 lakh/₹20 lakh, up to 35%); Kashmir Life's report of a Rajya Sabha reply (3 Aug 2026). Earlier sources (PIB 2024 and Lok Sabha replies Dec 2025; checked 21 Nov 2026) are retained. CORRECTION: the margin money release date was earlier written as 29 October; per PIB it is 28 October 2026. Could not confirm: Cabinet approval for 2026-31 (none found); kviconline.gov.in and the msme.gov.in scheme page could not be opened, so the subsidy percentages were not re-checked on the portal, nor the education condition (Class 7/8), application steps and helpline."
+VERIFIED[_s] = _D1222
+
+
+
+# ----- pm-svanidhi-yojana -----
+_s = "pm-svanidhi-yojana"; y = _y(_s); e = _EN[_s]
+y["short"] = "रेहड़ी-पटरी वालों को तीन किस्तों में ₹15,000, ₹25,000 और ₹50,000 तक का बिना गारंटी लोन; योजना मार्च 2030 तक चालू।"
+e["short"] = "Street vendors get collateral-free loans of up to ₹15,000, ₹25,000 and ₹50,000 in three tranches; the scheme runs till March 2030."
+y["facts"] = [
+    ("लोन (तीन किस्तें)", "₹15,000 → ₹25,000 → ₹50,000; अवधि 12, 18 और 36 महीने (पीआईबी, मोहुआ FAQ)"),
+    ("अगली किस्त", "पिछली किस्त चुकाने पर"),
+    ("ब्याज सब्सिडी", "7% सालाना, उन लोन खातों पर जो 'स्टैंडर्ड' (NPA नहीं) हैं (मोहुआ FAQ)"),
+    ("योजना अवधि", "लोन देने की अवधि 31 मार्च 2030 तक बढ़ाई गई"),
+    ("क्रेडिट कार्ड", "दूसरी किस्त चुकाने पर UPI-लिंक्ड RuPay कार्ड, सीमा ₹30,000 तक"),
+    ("डिजिटल कैशबैक", "कुल ₹1,600 तक (पीआईबी); FAQ में ₹1 प्रति लेन-देन, ₹100 प्रति माह, हर किस्त पर 12 महीने"),
+    ("कुल परिव्यय", "₹7,332 करोड़ (2025-2030)"),
+    ("लक्ष्य", "1.15 करोड़ लाभार्थी, जिनमें 50 लाख नए"),
+]
+e["facts"] = [
+    ("Loan (three tranches)", "₹15,000 → ₹25,000 → ₹50,000; repayment 12, 18 and 36 months (PIB, MoHUA FAQ)"),
+    ("Next tranche", "On repaying the previous one"),
+    ("Interest subsidy", "7% a year on loan accounts that are 'Standard' (not NPA) (MoHUA FAQ)"),
+    ("Scheme period", "Lending period extended to 31 March 2030"),
+    ("Credit card", "UPI-linked RuPay card after repaying the second tranche, limit up to ₹30,000"),
+    ("Digital cashback", "Up to ₹1,600 in total (PIB); FAQ says ₹1 per transaction, ₹100 a month, for 12 months per tranche"),
+    ("Outlay", "₹7,332 crore (2025-2030)"),
+    ("Target", "1.15 crore beneficiaries, including 50 lakh new"),
+]
+y["about"] += " पीआईबी की मई 2026 की जानकारी के अनुसार 75.5 लाख से ज़्यादा विक्रेताओं को 1.12 करोड़ से ज़्यादा लोन मिल चुके हैं, कुल ₹17,800 करोड़ से ज़्यादा के। योजना आवास मंत्रालय और वित्तीय सेवाएँ विभाग मिलकर चलाते हैं। योजना अभी चालू है।"
+e["about"] += " As per PIB material of May 2026, over 75.5 lakh vendors have taken over 1.12 crore loans worth more than ₹17,800 crore. The scheme is run jointly by the Housing & Urban Affairs Ministry and the Department of Financial Services. It is still running."
+y["benefits"] = [
+    "तीन किस्तों में बिना गारंटी वर्किंग कैपिटल लोन: ₹15,000, ₹25,000 और ₹50,000 (चुकाने की अवधि क्रमशः 12, 18 और 36 महीने)",
+    "हर किस्त चुकाने पर अगली किस्त की पात्रता",
+    "स्टैंडर्ड (नियमित) लोन खातों पर 7% सालाना ब्याज सब्सिडी",
+    "दूसरी किस्त चुकाने पर UPI-लिंक्ड RuPay क्रेडिट कार्ड (सीमा ₹30,000 तक) के लिए आवेदन का मौका",
+    "डिजिटल लेन-देन पर कैशबैक: पीआईबी के अनुसार कुल ₹1,600 तक; मोहुआ FAQ में ₹1 प्रति लेन-देन, ₹100 प्रति माह, हर किस्त पर 12 महीने तक",
+]
+e["benefits"] = [
+    "Collateral-free working-capital loans in three tranches: ₹15,000, ₹25,000 and ₹50,000 (repayment 12, 18 and 36 months respectively)",
+    "Eligibility for the next tranche on repaying each one",
+    "7% a year interest subsidy on Standard (regular) loan accounts",
+    "After repaying the second tranche, a chance to apply for a UPI-linked RuPay credit card (limit up to ₹30,000)",
+    "Cashback on digital payments: up to ₹1,600 in total per PIB; the MoHUA FAQ says ₹1 per transaction, ₹100 a month, for up to 12 months per tranche",
+]
+y["elig"] = [
+    "उम्र 18 वर्ष या ज़्यादा; शहरी इलाके में रेहड़ी-पटरी/फेरी का काम करने वाले विक्रेता",
+    "स्थानीय निकाय से वेंडिंग सर्टिफिकेट या पहचान-पत्र ज़रूरी (मोहुआ FAQ)",
+    "पात्रता आधार के पते से नहीं, वेंडिंग की मौजूदा जगह से तय होती है; CIBIL स्कोर और गारंटी की ज़रूरत नहीं",
+    "योजना का दायरा अब जनगणना नगरों और शहरी इलाकों के आसपास तक भी बढ़ाया गया है (चरणबद्ध तरीके से)",
+]
+e["elig"] = [
+    "Aged 18 or more; vendors doing street/hawking work in urban areas",
+    "A vending certificate or ID card from the local body is needed (MoHUA FAQ)",
+    "Eligibility depends on the current place of vending, not the Aadhaar address; no CIBIL score or collateral is required",
+    "The scheme has also been widened to census towns and peri-urban areas (in a graded manner)",
+]
+y["docs"] = [
+    "आधार कार्ड",
+    "वेंडिंग सर्टिफिकेट / पहचान-पत्र (स्थानीय निकाय से)",
+    "बैंक पासबुक या खाता विवरण",
+    "बैंक खाते से जुड़ा UPI ID",
+    "मोबाइल नंबर",
+]
+e["docs"] = [
+    "Aadhaar card",
+    "Vending certificate / ID card (from local body)",
+    "Bank passbook or account statement",
+    "UPI ID linked to the bank account",
+    "Mobile number",
+]
+y["faq"] = [
+    ("स्वनिधि में कितना लोन मिलता है?", "तीन किस्तों में: ₹15,000, फिर ₹25,000 और फिर ₹50,000। हर किस्त चुकाने पर अगली मिलती है। चुकाने की अवधि 12, 18 और 36 महीने है (मोहुआ FAQ)।"),
+    ("ब्याज सब्सिडी कितनी है?", "मोहुआ FAQ के अनुसार 7% सालाना, उन लोन खातों पर जो स्टैंडर्ड (NPA नहीं) हैं। बैंक का अपना ब्याज दर अलग होता है, इसलिए बैंक से पूछें।"),
+    ("डिजिटल लेन-देन पर कैशबैक कितना है?", "पीआईबी के अनुसार कुल ₹1,600 तक। मोहुआ FAQ के अनुसार ₹1 प्रति लेन-देन, ₹100 प्रति माह तक, हर किस्त पर 12 महीने। सही शर्तें बैंक/पोर्टल पर देखें।"),
+    ("बिना वेंडिंग सर्टिफिकेट के मिल सकता है?", "मोहुआ FAQ में दस्तावेज़ के तौर पर वेंडिंग सर्टिफिकेट या स्थानीय निकाय का पहचान-पत्र लिखा है। अपने नगर निगम/पालिका से पता करें कि आपके लिए क्या विकल्प है।"),
+    ("क्रेडिट कार्ड कैसे मिलता है?", "जो विक्रेता दूसरी किस्त चुका देते हैं, वे UPI-लिंक्ड RuPay क्रेडिट कार्ड के लिए आवेदन कर सकते हैं। सीमा ₹30,000 तक है।"),
+    ("क्या योजना अभी चालू है?", "हाँ। कैबिनेट ने 27 अगस्त 2025 को पुनर्गठन मंज़ूर किया और लोन देने की अवधि 31 मार्च 2030 तक बढ़ाई। पीआईबी की मई 2026 की जानकारी में भी यही लिखा है।"),
+]
+e["faq"] = [
+    ("How much loan does SVANidhi give?", "Three tranches: ₹15,000, then ₹25,000, then ₹50,000. Repaying one unlocks the next. Repayment periods are 12, 18 and 36 months (MoHUA FAQ)."),
+    ("How much is the interest subsidy?", "As per the MoHUA FAQ, 7% a year on loan accounts that are Standard (not NPA). The bank's own interest rate is separate, so ask your bank."),
+    ("How much is the digital-payment cashback?", "Up to ₹1,600 in total per PIB. The MoHUA FAQ says ₹1 per transaction, up to ₹100 a month, for 12 months per tranche. Check exact terms with the bank/portal."),
+    ("Can I get it without a vending certificate?", "The MoHUA FAQ lists a vending certificate or the local body's ID card as a document. Ask your municipal corporation/council what option you have."),
+    ("How do I get the credit card?", "Vendors who repay the second tranche can apply for a UPI-linked RuPay credit card. The limit is up to ₹30,000."),
+    ("Is the scheme still running?", "Yes. The Cabinet approved the restructuring on 27 August 2025 and extended lending to 31 March 2030. PIB material of May 2026 says the same."),
+]
+y["note"] = "स्रोत जाँचे (22 दिसंबर 2026): पीएम इंडिया/कैबिनेट विज्ञप्ति (27 अगस्त 2025), पीआईबी दस्तावेज़ (20 दिसंबर 2025), पीआईबी FAQ और फैक्टशीट (30 मई 2026), आवास मंत्रालय (mohua.gov.in) की FAQ पीडीएफ (जुलाई 2026), एसबीआई की उत्पाद-पृष्ठ। किस्तें, मार्च 2030, ₹7,332 करोड़ और ₹30,000 की कार्ड सीमा आधिकारिक स्रोतों में मेल खाते हैं। सुधार (CORRECTION): पहले पन्ने पर कैशबैक और 7% सब्सिडी की पुष्टि नहीं थी, अब आधिकारिक स्रोतों से जोड़ी गई। पुष्टि नहीं हो सकी: pmsvanidhi.mohua.gov.in पोर्टल खुल नहीं सका (इसलिए ताज़ा आवेदन-प्रक्रिया और हेल्पलाइन नहीं जोड़ी); कैशबैक के दो आँकड़े (₹1,600 कुल बनाम ₹100 प्रति माह) का आपसी हिसाब साफ़ नहीं; पीआईबी 'समय पर चुकाने' और मोहुआ 'स्टैंडर्ड खाता' लिखते हैं। रजिस्ट्रेशन के नाम पर पैसे न दें."
+e["note"] = "Sources checked (22 Dec 2026): PM India / Cabinet release (27 Aug 2025), PIB document (20 Dec 2025), PIB FAQ and factsheet (30 May 2026), MoHUA (mohua.gov.in) FAQ PDF (Jul 2026), SBI product page. Tranches, March 2030, ₹7,332 crore and the ₹30,000 card limit agree across official sources. CORRECTION: the earlier page could not confirm cashback and the 7% subsidy; they are now added from official sources and the loan-tenure details are now from MoHUA instead of a single news site. Could not confirm: the portal pmsvanidhi.mohua.gov.in could not be opened (so no fresh application steps or helpline added); how the two cashback figures (₹1,600 total vs ₹100 a month) add up is not clear; PIB says 'timely repayment' while MoHUA says 'Standard account' for the subsidy. Do not pay anyone for registration."
+VERIFIED[_s] = _D1222
+
+
+# ----- pm-vishwakarma-yojana -----
+_s = "pm-vishwakarma-yojana"; y = _y(_s); e = _EN[_s]
+y["facts"] = [
+    ("टूलकिट सहायता", "₹15,000 (ई-वाउचर के रूप में)"),
+    ("ट्रेनिंग वजीफ़ा", "₹500 प्रतिदिन"),
+    ("लोन", "₹1 लाख (पहली किस्त) + ₹2 लाख (दूसरी किस्त)"),
+    ("ब्याज", "लाभार्थी को 5%; बाकी की भरपाई भारत सरकार करती है (8% तक की ब्याज सहायता, संसद के जवाब व पीआईबी के अनुसार)"),
+    ("योजना अवधि", "वित्त वर्ष 2023-24 से 2027-28 तक, कुल ₹13,000 करोड़ (पीआईबी)"),
+    ("ऋण अवधि", "पहली किस्त 18 महीने, दूसरी 30 महीने"),
+    ("काम (ट्रेड)", "18 पारंपरिक काम"),
+    ("अब तक", "लगभग 30 लाख पंजीकरण (31 अगस्त 2025 तक); 24.29 लाख को बुनियादी प्रशिक्षण (पीआईबी, 30 जुलाई 2026)"),
+]
+e["facts"] = [
+    ("Toolkit support", "₹15,000 (as an e-voucher)"),
+    ("Training stipend", "₹500 per day"),
+    ("Loan", "₹1 lakh (first tranche) + ₹2 lakh (second tranche)"),
+    ("Interest", "5% for the artisan; the Government of India pays the rest (subvention of up to 8%, per a Parliament reply and PIB)"),
+    ("Scheme period", "FY 2023-24 to 2027-28, outlay ₹13,000 crore (PIB)"),
+    ("Loan tenure", "18 months for the first tranche, 30 months for the second"),
+    ("Trades", "18 traditional trades"),
+    ("Progress", "About 30 lakh registrations (till 31 Aug 2025); 24.29 lakh given basic skill training (PIB, 30 Jul 2026)"),
+]
+y["about"] += " पीआईबी (30 जुलाई 2026) के अनुसार अब तक 24.29 लाख लाभार्थियों को बुनियादी कौशल प्रशिक्षण मिल चुका है, और पंजीकृत कारीगर तीन स्तर के सत्यापन के बाद ही लाभ पाते हैं। पंजीकरण अभी खुला है या नहीं, यह हम आधिकारिक पोर्टल से पक्का नहीं कर पाए; पास के CSC या ज़िला उद्योग केंद्र से पूछें।"
+e["about"] += " As per PIB (30 Jul 2026) 24.29 lakh beneficiaries have so far received basic skill training, and registered artisans get benefits only after three levels of verification. We could not confirm from the official portal whether registration is still open; ask your nearest CSC or District Industries Centre."
+y["faq"] = [
+    ("पीएम विश्वकर्मा में कितना लोन मिलता है?", "पहली किस्त में ₹1 लाख (18 महीने में चुकाना), फिर दूसरी किस्त में ₹2 लाख (30 महीने में चुकाना)। आपको 5% ब्याज देना होता है, बाकी ब्याज सरकार भरती है।"),
+    ("पहली किस्त के लिए क्या शर्त है?", "पीआईबी के अनुसार बुनियादी प्रशिक्षण पूरा होना ज़रूरी है।"),
+    ("दूसरी किस्त (₹2 लाख) की शर्त क्या है?", "पीआईबी के अनुसार पहली किस्त ली हो, उसका खाता स्टैंडर्ड (बिना बकाया) हो, और कारीगर ने अपने काम में डिजिटल लेन-देन अपनाया हो या उन्नत प्रशिक्षण लिया हो।"),
+    ("टूलकिट सहायता कितनी है?", "₹15,000, जो ई-वाउचर के रूप में दी जाती है और औज़ार खरीदने के लिए है। पीआईबी के अनुसार 31 अगस्त 2025 तक 23 लाख से ज़्यादा ई-वाउचर जारी हुए थे।"),
+    ("क्या महिलाएँ आवेदन कर सकती हैं?", "हाँ, योजना की सूचीबद्ध पारंपरिक कारीगरी में काम करने वाली महिलाएँ भी पात्र हैं। एक परिवार (पति, पत्नी और अविवाहित बच्चे) से एक ही सदस्य को लाभ मिलता है।"),
+    ("क्या योजना बंद हो गई है, पंजीकरण खुला है?", "पीआईबी के अनुसार योजना वित्त वर्ष 2027-28 तक है और हमें बंद होने की कोई आधिकारिक सूचना नहीं मिली। कुछ निजी साइटों में पोर्टल पर 30 लाख का लक्ष्य पूरा होने की बात है, जिसकी हम पुष्टि नहीं कर सके। पंजीकरण की स्थिति CSC या ज़िला उद्योग केंद्र से पूछें।"),
+    ("क्या 18 ट्रेड की सूची मिल सकती है?", "हमारे पढ़े स्रोतों की सूचियाँ आपस में मेल नहीं खातीं, इसलिए पूरी सूची पोर्टल pmvishwakarma.gov.in पर ही देखें।"),
+]
+e["faq"] = [
+    ("How much loan does PM Vishwakarma give?", "₹1 lakh in the first tranche (repay in 18 months), then ₹2 lakh in the second (repay in 30 months). You pay 5% interest; the government pays the rest."),
+    ("What is the condition for the first tranche?", "As per PIB, basic training must be completed."),
+    ("What is the condition for the second tranche (₹2 lakh)?", "As per PIB, you must have taken the first tranche, kept its account Standard (no overdue), and either adopted digital transactions in your work or completed advanced training."),
+    ("How much is the toolkit support?", "₹15,000, given as an e-voucher to buy tools. As per PIB, over 23 lakh e-vouchers had been issued by 31 August 2025."),
+    ("Can women apply?", "Yes, women working in the listed traditional crafts are also eligible. Only one member of a family (husband, wife and unmarried children) can benefit."),
+    ("Has the scheme closed, is registration open?", "As per PIB the scheme is planned till FY 2027-28 and we found no official notice of closure. Some private sites say the portal shows the 30-lakh target as achieved, which we could not confirm. Ask a CSC or District Industries Centre about registration status."),
+    ("Is there a full list of the 18 trades?", "The lists in the sources we read do not agree with each other, so see the full list on the portal pmvishwakarma.gov.in."),
+]
+y["note"] = "स्रोत जाँचे (22 दिसंबर 2026): पीआईबी दस्तावेज़ (16 सितंबर 2025), लोकसभा अतारांकित प्रश्न 1407 (13 फ़रवरी 2025), पीआईबी विज्ञप्ति (30 जुलाई 2026), फ्री प्रेस जर्नल/IANS (17 सितंबर 2025)। 18 ट्रेड, ₹15,000, ₹1 लाख + ₹2 लाख, 18/30 महीने, 5% ब्याज और 2027-28 तक अवधि आधिकारिक स्रोतों में मेल खाते हैं। सुधार (CORRECTION): दूसरी किस्त की शर्त अब पीआईबी से पक्की की गई (स्टैंडर्ड खाता, और डिजिटल लेन-देन या उन्नत प्रशिक्षण)। पुष्टि नहीं हो सकी: pmvishwakarma.gov.in पोर्टल खुल नहीं सका (पंजीकरण की ताज़ा स्थिति व हेल्पलाइन नहीं मिली); पीआईबी (सितंबर 2025) में मंज़ूर लोन की राशि ₹41,188 करोड़ लिखी है जो ₹13,000 करोड़ के परिव्यय से बड़ी है, इसलिए हमने उसे पन्ने पर नहीं लिया; 2026 के पंजीकरण/टूलकिट/लोन के ताज़ा आँकड़े (सिर्फ़ निजी साइट पर) अपुष्ट हैं। रजिस्ट्रेशन के नाम पर पैसे न दें."
+e["note"] = "Sources checked (22 Dec 2026): PIB document (16 Sep 2025), Lok Sabha Unstarred Question 1407 (13 Feb 2025), PIB release (30 Jul 2026), Free Press Journal/IANS (17 Sep 2025). 18 trades, ₹15,000, ₹1 lakh + ₹2 lakh, 18/30 months, 5% interest and the 2027-28 period agree across official sources. CORRECTION: the second-tranche condition is now confirmed from PIB (Standard account, and digital transactions or advanced training). Could not confirm: the portal pmvishwakarma.gov.in could not be opened (no current registration status or helpline found); the PIB document (Sep 2025) gives approved loans as ₹41,188 crore, which is larger than the ₹13,000 crore outlay, so we did not put it on the page; 2026 figures for registrations, toolkits and loans (seen only on a private site) are unconfirmed. Do not pay anyone for registration."
+VERIFIED[_s] = _D1222
+
+
+# ----- pm-awas-yojana-urban-2 -----
+_s = "pm-awas-yojana-urban-2"; y = _y(_s); e = _EN[_s]
+y["facts"] = [
+    ("अवधि", "1 सितंबर 2024 से पाँच साल (लोकसभा जवाब: 'अगले पाँच साल'); योजना चालू है, नई मंज़ूरियाँ नवंबर 2026 तक आ रही हैं"),
+    ("BLC / AHP सहायता", "₹2.50 लाख तक (पीआईबी, 9 अगस्त 2026)"),
+    ("ब्याज सब्सिडी (ISS)", "पहले ₹8 लाख के लोन पर 4%, 12 साल तक; अधिकतम सब्सिडी ₹1.80 लाख, 5 सालाना किस्तों में (pmaymis.gov.in, आवास मंत्रालय)"),
+    ("ISS की सीमा", "लोन ₹25 लाख तक, मकान की क़ीमत ₹35 लाख तक, कारपेट एरिया 120 वर्ग मीटर तक"),
+    ("आय सीमा", "EWS ₹3 लाख · LIG ₹3–6 लाख · MIG ₹6–9 लाख (वार्षिक)"),
+    ("अब तक मंज़ूर", "2.0 में 24 लाख से ज़्यादा घर (AIR, 20 नवंबर 2026; इसमें सैद्धांतिक मंज़ूरी शामिल हो सकती है); पीआईबी के अनुसार 11 सितंबर 2026 तक 18.77 लाख"),
+]
+e["facts"] = [
+    ("Period", "Five years from 1 Sept 2024 (Lok Sabha reply: 'next five years'); the scheme is running, with new sanctions reported up to November 2026"),
+    ("BLC / AHP assistance", "Up to ₹2.50 lakh (PIB, 9 Aug 2026)"),
+    ("Interest subsidy (ISS)", "4% on the first ₹8 lakh of the loan, up to 12 years; maximum subsidy ₹1.80 lakh, paid in 5 yearly instalments (pmaymis.gov.in, MoHUA)"),
+    ("ISS limits", "Loan up to ₹25 lakh, house value up to ₹35 lakh, carpet area up to 120 sq m"),
+    ("Income limit", "EWS ₹3 lakh · LIG ₹3–6 lakh · MIG ₹6–9 lakh (yearly)"),
+    ("Sanctioned so far", "Over 24 lakh houses under 2.0 (AIR, 20 Nov 2026; may include in-principle approvals); 18.77 lakh as per PIB on 11 Sep 2026"),
+]
+y["about"] = "PMAY-U 2.0 में शहरी इलाकों में 1 करोड़ परिवारों को घर उपलब्ध कराने का लक्ष्य है। योजना चार हिस्सों (वर्टिकल) में चलती है: अपनी ज़मीन पर घर बनाना (BLC), साझेदारी में किफ़ायती आवास (AHP), किफ़ायती किराये के घर (ARH) और होम लोन पर ब्याज सब्सिडी (ISS)। आवेदन के समय एक वर्टिकल चुना जाता है और बाद में बदला नहीं जा सकता। यह योजना 1 सितंबर 2024 से लागू है। पीआईबी (11 सितंबर 2026) के अनुसार केंद्रीय मंज़ूरी व निगरानी समिति की 9वीं बैठक (10 सितंबर 2026) तक कुल 18.77 लाख घर मंज़ूर हो चुके थे, जिनमें से 92% लाभार्थी महिलाएँ हैं। AIR (20 नवंबर 2026) के अनुसार 11वीं बैठक के बाद कुल मंज़ूरी 24 लाख पार कर गई। योजना जारी है।"
+e["about"] = "PMAY-U 2.0 aims to provide homes to 1 crore urban families. It runs in four verticals: Beneficiary-Led Construction on own land (BLC), Affordable Housing in Partnership (AHP), Affordable Rental Housing (ARH) and Interest Subsidy Scheme on home loans (ISS). One vertical is chosen at application and cannot be changed later. The scheme has been in force since 1 September 2024. As per PIB (11 Sep 2026), 18.77 lakh houses in all had been sanctioned up to the 9th meeting of the Central Sanctioning and Monitoring Committee (10 Sep 2026), and 92% of the beneficiaries are women. As per AIR (20 Nov 2026) total sanctions crossed 24 lakh after the 11th meeting. The scheme is continuing."
+y["benefits"] = [
+    "BLC (अपनी खाली ज़मीन पर घर बनाना, EWS): ₹2.50 लाख तक",
+    "AHP (किसी परियोजना में घर खरीदना, EWS): प्रति यूनिट ₹2.50 लाख तक",
+    "ARH: शहरी प्रवासियों और कम आय वाले श्रमिकों के लिए किराये के घर",
+    "ISS (EWS/LIG/MIG): ₹25 लाख तक के लोन और ₹35 लाख तक के मकान पर; पहले ₹8 लाख के लोन पर 4% ब्याज सब्सिडी, 12 साल तक; अधिकतम सब्सिडी ₹1.80 लाख, 5 सालाना किस्तों में; कारपेट एरिया 120 वर्ग मीटर तक; लोन 1 सितंबर 2024 या बाद में मंज़ूर व वितरित होना चाहिए",
+    "BLC/AHP में घर का कारपेट एरिया 30 से 45 वर्ग मीटर (ऑपरेशनल गाइडलाइन के अनुसार)",
+    "ARH में केंद्र की ओर से प्रति वर्ग मीटर ₹3,000 और राज्य की ओर से ₹2,000 की सहायता का प्रावधान (गाइडलाइन के अनुसार, यह परियोजना बनाने वालों के लिए है)",
+]
+e["benefits"] = [
+    "BLC (building on own vacant land, EWS): up to ₹2.50 lakh",
+    "AHP (buying a house in a project, EWS): up to ₹2.50 lakh per unit",
+    "ARH: rental homes for urban migrants and low-income workers",
+    "ISS (EWS/LIG/MIG): for loans up to ₹25 lakh and houses up to ₹35 lakh; 4% interest subsidy on the first ₹8 lakh of the loan, for up to 12 years; maximum subsidy ₹1.80 lakh, paid in 5 yearly instalments; carpet area up to 120 sq m; the loan must be sanctioned and disbursed on or after 1 September 2024",
+    "For BLC/AHP the house carpet area is 30 to 45 sq m (per the operational guidelines)",
+    "ARH provides ₹3,000 per sq m from the Centre plus ₹2,000 from the state (per the guidelines; this is for project developers)",
+]
+y["faq"] = [
+    ("क्या होम लोन पर सब्सिडी मिलती है?", "हाँ, ISS वर्टिकल में EWS/LIG/MIG परिवारों को पहले ₹8 लाख के लोन पर 4% ब्याज सब्सिडी मिलती है, 12 साल तक। अधिकतम सब्सिडी ₹1.80 लाख है। लोन ₹25 लाख तक और मकान ₹35 लाख तक का होना चाहिए।"),
+    ("ISS का दावा कैसे होता है?", "पहले pmaymis.gov.in पर माँग दर्ज करें; आवेदन आपके ऋणदाता को भेजा जाता है। लोन 1 सितंबर 2024 या उसके बाद मंज़ूर और वितरित होना चाहिए। सब्सिडी एक संपत्ति पर एक ही बार मिलती है।"),
+    ("एक से ज़्यादा वर्टिकल में आवेदन कर सकते हैं?", "नहीं, आवेदन के समय एक वर्टिकल चुनना पड़ता है और बाद में नहीं बदला जा सकता।"),
+    ("क्या योजना अभी चालू है, अंतिम तारीख़ क्या है?", "हाँ, चालू है। योजना 1 सितंबर 2024 से पाँच साल के लिए है, यानी लगभग 2029 तक (लोकसभा जवाब: 'अगले पाँच साल')। पीआईबी/AIR के अनुसार सितंबर से नवंबर 2026 तक नई मंज़ूरियाँ आती रहीं। एक पुरानी रिपोर्ट में 30 सितंबर 2026 तक विस्तार की बात थी, जिसकी हमें आधिकारिक पुष्टि नहीं मिली; आवेदन से पहले पोर्टल देखें।"),
+    ("PMAY-G और PMAY-U 2.0 दोनों मिल सकते हैं?", "नहीं, गाइडलाइन के अनुसार एक परिवार दोनों में से एक का ही लाभ ले सकता है।"),
+    ("अब तक कितने घर मंज़ूर हुए हैं?", "पीआईबी के अनुसार 10 सितंबर 2026 की बैठक तक 18.77 लाख। AIR (20 नवंबर 2026) के अनुसार कुल मंज़ूरी 24 लाख पार; इस आँकड़े में सैद्धांतिक मंज़ूरी शामिल हो सकती है।"),
+]
+e["faq"] = [
+    ("Is there a subsidy on home loans?", "Yes, under the ISS vertical EWS/LIG/MIG families get 4% interest subsidy on the first ₹8 lakh of the loan, for up to 12 years. The maximum subsidy is ₹1.80 lakh. The loan must be up to ₹25 lakh and the house up to ₹35 lakh."),
+    ("How is the ISS claimed?", "First register your demand on pmaymis.gov.in; the application goes to your lender. The loan must be sanctioned and disbursed on or after 1 September 2024. The subsidy is given only once per property."),
+    ("Can I apply in more than one vertical?", "No, you must choose one vertical at the time of application and it cannot be changed later."),
+    ("Is the scheme still running, what is the end date?", "Yes. It is for five years from 1 September 2024, i.e. about 2029 (Lok Sabha reply: 'next five years'). PIB/AIR report fresh sanctions from September to November 2026. An older report spoke of an extension to 30 September 2026, which we found no official confirmation of; check the portal before applying."),
+    ("Can I get both PMAY-G and PMAY-U 2.0?", "No, as per the guidelines a family can take the benefit of only one of them."),
+    ("How many houses have been sanctioned so far?", "As per PIB, 18.77 lakh up to the meeting of 10 September 2026. As per AIR (20 Nov 2026) total sanctions crossed 24 lakh; this figure may include in-principle approvals."),
+]
+y["note"] = "स्रोत जाँचे (22 दिसंबर 2026): pmaymis.gov.in का ISS पन्ना, आवास मंत्रालय की ISS सारांश पीडीएफ (मार्च 2026), पीआईबी (11 सितंबर 2026), AIR/न्यूज़ ऑन एयर (17 अक्टूबर और 20 नवंबर 2026), लोकसभा प्रश्न 3141 (18 दिसंबर 2025) और 2189 (12 फ़रवरी 2026), PMAY-U न्यूज़लेटर (अप्रैल 2026)। सुधार (CORRECTION): ISS की 4% दर, ₹8 लाख, 12 साल और ₹1.80 लाख अब आधिकारिक पोर्टल से पक्की (पहले सिर्फ़ एक रिपोर्ट); मंज़ूर घरों का आँकड़ा 18.38 लाख से बढ़कर 24 लाख से ज़्यादा; महिला हिस्सा पीआईबी के अनुसार 92% (पहले 97% लिखा था; आँकड़े तारीख़/आधार के अनुसार अलग हैं, पक्का कारण नहीं मिला)। पुष्टि नहीं हो सकी: pmay-urban.gov.in खुल नहीं सका (हेल्पलाइन पहले जैसी रखी); 24 लाख का आँकड़ा सिर्फ़ AIR से है और विक्रेता-वार ब्योरा नहीं मिला; अक्टूबर 2026 का 20.80 लाख का आँकड़ा सिर्फ़ एक समाचार साइट पर था और खुला नहीं; 30 सितंबर 2026 तक विस्तार की आधिकारिक पुष्टि नहीं मिली।"
+e["note"] = "Sources checked (22 Dec 2026): pmaymis.gov.in ISS page, MoHUA ISS summary PDF (Mar 2026), PIB (11 Sep 2026), AIR/News On Air (17 Oct and 20 Nov 2026), Lok Sabha Q.3141 (18 Dec 2025) and Q.2189 (12 Feb 2026), PMAY-U newsletter (Apr 2026). CORRECTION: the ISS 4% rate, ₹8 lakh, 12 years and ₹1.80 lakh are now confirmed from the official portal (earlier only one report); sanctioned houses updated from 18.38 lakh to over 24 lakh; the women share is 92% per PIB (the earlier page said 97%; the figures differ by date/base and we could not confirm why). Could not confirm: pmay-urban.gov.in could not be opened (helpline kept as before); the 24 lakh figure is from AIR alone with no vertical-wise split; the 20.80 lakh October 2026 figure appeared only on one news site that could not be opened; the extension to 30 Sept 2026 has no official confirmation."
+VERIFIED[_s] = _D1222
+

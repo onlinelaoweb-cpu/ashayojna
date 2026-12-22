@@ -1185,3 +1185,122 @@ NEWS += [{'date': '2026-12-20',
           ('Times Bull – Free biometric update until 30 September 2027 (15 Oct 2026, cites UIDAI post)', 'https://www.timesbull.com/aadhaar-update-free-biometric-update-until-september-30-2027/'),
           ("UIDAI / PIB – Charges waived for children's mandatory biometric update, one year from 1 Oct 2025 (4 Oct 2025)",
            'https://uidai.gov.in/images/UIDAI_Waives_Charges_for_Aadhaar_Biometric_Updates_for_Children_Aged_715.pdf')]}]
+
+
+# ---- 22 Dec 2026 ----
+NEWS += [{'date': '2026-12-22',
+  'en': {'body': ['If you have a loan from a bank or finance company, new rules on how dues are recovered start on 1 January 2027. On 6 August 2026 the Reserve Bank of India (RBI) issued amendment '
+                  "directions on how regulated lenders behave in loan recovery and how they use recovery agents; they take effect on 1 January 2027. RBI's press release says they cover commercial "
+                  'banks, small finance banks, local area banks, regional rural banks, urban and rural co-operative banks, all-India financial institutions, NBFCs and housing finance companies.',
+                  'Calling and visiting hours: the text of the directions for commercial banks allows contact or visits only between 8 am and 7 pm. Earlier or later is allowed only if the borrower '
+                  'expressly asks or agrees. If a borrower asks not to be contacted at a particular time, that should normally be respected.',
+                  "Visits: only authorised representatives may visit, carrying an identity card, an authorisation letter and a copy of the bank's notice. The bank must give the borrower the recovery "
+                  "agency's details at least one day before the first in-person visit. Agents are to meet at a place the borrower chooses; they may go to the home or workplace only if no place was "
+                  'chosen or the borrower misses two successive appointments. Visits are to be avoided around a death, medical emergency or marriage function.',
+                  'What is not allowed: abusive or threatening language, harassing relatives, friends or colleagues, posting your details or recordings on social media, anonymous or excessive calls, '
+                  "and false statements about the debt or its consequences. As per RBI's text the bank must log the time and number of calls and record conversations (telling the borrower), and keep "
+                  'the records for six months.',
+                  'Phone locking: a lender may restrict your phone, tablet or laptop remotely only if that very device was financed by the loan and the loan contract expressly allows it. '
+                  'Restrictions cannot begin until the loan is 30 days past due and notices are served; outgoing calls cannot be restricted before 60 days. Incoming calls, SMS and emergency SOS must '
+                  "stay on. The restriction must be lifted within one hour of full payment; for wrongful locking or delay that is the lender's fault, compensation is ₹250 per hour, capped at the "
+                  'loan amount disbursed. The lender may not access your contacts, SMS, photos or location.',
+                  "Grievances: each bank must run a separate mechanism for recovery complaints, and every recovery communication must carry the grievance officer's name, email, phone and address. "
+                  "Business Today adds that only certified recovery agents (for example through IIBF) will be allowed; we did not check this in RBI's text.",
+                  'What it means for you: if after a missed instalment an agent phones late at night, threatens you, calls your relatives or arrives without notice, from 1 January 2027 you will have '
+                  "a clear basis for a complaint. Note the agent's name, time and number, keep call recordings or messages, and write first to the bank's grievance officer. If the reply is missing "
+                  'or unsatisfactory, our guide explains the RBI Ombudsman route. This does not mean there is no consequence for not paying; the debt remains payable. If you are in difficulty, talk '
+                  'to the lender early about restructuring the instalments.',
+                  "What is not confirmed: we read the full direction for commercial banks and for rural co-operative banks only; for NBFCs and housing finance companies we saw only RBI's press "
+                  "release, so check your lender's own terms. It is also unclear how fine print will apply to loans already running. Small finance banks and others may have separate paragraphs. "
+                  "Beware of scam calls that use 'RBI rules' as a pretext to ask for fees, OTPs or links."],
+         'summary': "Under RBI directions, from 1 January 2027 recovery agents of banks and NBFCs can generally call or visit only between 8 am and 7 pm, with one day's notice before the first visit "
+                    "and the grievance officer's contact in every recovery message.",
+         'title': 'Loan recovery rules from 1 January 2027: calls and visits only 8 am to 7 pm, limits on phone locking'},
+  'hi': {'body': ["अगर आपने बैंक या फ़ाइनेंस कंपनी से लोन लिया है, तो 1 जनवरी 2027 से वसूली के तरीक़े पर नए नियम लागू होंगे। भारतीय रिज़र्व बैंक (RBI) ने 6 अगस्त 2026 को 'ऋण वसूली और रिकवरी एजेंट "
+                  "लगाने में नियामित संस्थाओं के आचरण' पर संशोधन निर्देश जारी किए थे, जो 1 जनवरी 2027 से प्रभावी होंगे। RBI की प्रेस विज्ञप्ति के अनुसार ये निर्देश वाणिज्यिक बैंक, स्मॉल फ़ाइनेंस "
+                  'बैंक, लोकल एरिया बैंक, क्षेत्रीय ग्रामीण बैंक, शहरी और ग्रामीण सहकारी बैंक, अखिल भारतीय वित्तीय संस्थान, NBFC और हाउसिंग फ़ाइनेंस कंपनियों पर लागू हैं।',
+                  'कॉल और विज़िट का समय: वाणिज्यिक बैंकों के निर्देश के पाठ के अनुसार संपर्क या विज़िट केवल सुबह 8 बजे से शाम 7 बजे के बीच हो सकती है। इससे पहले या बाद में तभी, जब कर्ज़दार ख़ुद साफ़ '
+                  'कहे या अनुमति दे। कर्ज़दार किसी समय पर संपर्क न करने को कहे, तो आम तौर पर इसका सम्मान करना होगा।',
+                  'घर या दफ़्तर पर विज़िट: सिर्फ़ अधिकृत प्रतिनिधि जा सकते हैं और उन्हें पहचान पत्र, अधिकार पत्र और बैंक के नोटिस की प्रति साथ रखनी होगी। बैंक को पहली विज़िट से कम से कम एक दिन पहले '
+                  'रिकवरी एजेंसी का ब्योरा कर्ज़दार को बताना होगा। एजेंट पहले कर्ज़दार की चुनी जगह पर मिलेंगे; घर या कार्यस्थल पर तभी जाएँगे जब कोई जगह न चुनी गई हो या कर्ज़दार लगातार दो बार तय '
+                  'मुलाक़ात से चूक जाए। शोक, गंभीर बीमारी या शादी जैसे मौक़ों पर विज़िट से बचने की बात भी है।',
+                  'क्या मना है: गाली-गलौज या धमकी, आपके रिश्तेदारों, दोस्तों या सहकर्मियों को परेशान करना, सोशल मीडिया पर आपकी जानकारी या रिकॉर्डिंग डालना, बेनाम या बार-बार कॉल, और कर्ज़ या नतीजों '
+                  'के बारे में झूठी बात कहना। RBI के पाठ के अनुसार बैंक को कॉल का समय और नंबर दर्ज करना होगा और बातचीत रिकॉर्ड करनी होगी (कर्ज़दार को बताकर); रिकॉर्ड छह महीने रखा जाएगा।',
+                  'फ़ोन लॉक: बैंक आपके फ़ोन, टैबलेट या लैपटॉप को दूर से तभी सीमित कर सकता है जब वही डिवाइस उसी लोन से ख़रीदा गया हो और लोन समझौते में यह साफ़ लिखा हो। पाबंदी लोन के 30 दिन बकाया होने '
+                  'और नोटिस के बाद ही शुरू हो सकती है; आउटगोइंग कॉल पर रोक 60 दिन से पहले नहीं। इनकमिंग कॉल, SMS और इमरजेंसी SOS कभी बंद नहीं होंगे। पूरा भुगतान होने के एक घंटे के भीतर पाबंदी हटानी '
+                  'होगी; बैंक की ग़लती से देरी या ग़लत लॉक पर ₹250 प्रति घंटा मुआवज़ा मिलेगा, जो दिए गए लोन की रक़म से ज़्यादा नहीं होगा। बैंक आपके कॉन्टैक्ट, SMS, फ़ोटो या लोकेशन तक नहीं पहुँच '
+                  'सकता।',
+                  'शिकायत: हर बैंक को वसूली की शिकायतों के लिए अलग व्यवस्था रखनी होगी, और हर रिकवरी संदेश में शिकायत अधिकारी का नाम, ईमेल, फ़ोन और पता होना चाहिए। Business Today के अनुसार केवल '
+                  'प्रमाणित (IIBF जैसे संस्थान से) एजेंट ही यह काम कर सकेंगे; यह बात हमने RBI के पाठ में नहीं जाँची।',
+                  'आपके लिए इसका मतलब: अगर किस्त चूकने पर कोई एजेंट रात में फ़ोन करे, धमकाए, रिश्तेदारों को फ़ोन करे या बिना सूचना घर आए, तो 1 जनवरी 2027 के बाद उसकी शिकायत का आधार साफ़ होगा। एजेंट '
+                  'का नाम, समय और नंबर लिख लें, कॉल की रिकॉर्डिंग या मैसेज संभालकर रखें और पहले बैंक के शिकायत अधिकारी को लिखें। जवाब न मिले या संतोषजनक न हो तो RBI लोकपाल का रास्ता हमारे गाइड में '
+                  'है। इसका मतलब यह नहीं कि किस्त न भरने पर कोई कार्रवाई नहीं होगी; क़र्ज़ चुकाने की ज़िम्मेदारी बनी रहती है। मुश्किल में हों तो बैंक से किस्त बदलवाने की बात पहले करें।',
+                  'जो पक्का नहीं है: हमने सभी संस्थाओं के अलग-अलग निर्देशों के पूरे पाठ नहीं पढ़े; वाणिज्यिक बैंकों और ग्रामीण सहकारी बैंकों का पाठ पढ़ा है, NBFC और हाउसिंग फ़ाइनेंस कंपनियों के बारे '
+                  'में हमने सिर्फ़ RBI की प्रेस विज्ञप्ति देखी है। यह भी पक्का नहीं कि पहले से चल रहे लोन पर बारीक शर्तें कैसे लगेंगी। स्मॉल फ़ाइनेंस बैंक जैसी संस्थाओं की अलग धाराएँ हो सकती हैं। '
+                  "ठगों से सावधान: 'RBI नियम के नाम पर' फ़ीस, OTP या लिंक माँगने वाले कॉल पर भरोसा न करें।"],
+         'summary': 'रिज़र्व बैंक के निर्देशों के अनुसार 1 जनवरी 2027 से बैंक/NBFC के रिकवरी एजेंट आम तौर पर सुबह 8 से शाम 7 बजे के बीच ही कॉल या विज़िट कर सकेंगे; पहली विज़िट से एक दिन पहले सूचना '
+                    'और शिकायत अधिकारी का संपर्क देना होगा।',
+         'title': 'लोन वसूली के नए नियम 1 जनवरी 2027 से: कॉल और विज़िट सुबह 8 से शाम 7 बजे तक, फ़ोन लॉक पर शर्तें'},
+  'icon': '📞',
+  'related': '',
+  'relguide': 'rbi-ombudsman-bank-complaint-guide',
+  'slug': 'rbi-loan-recovery-agent-rules-calling-hours-phone-lock-from-1-january-2027',
+  'src': [('RBI press release – Amendment Directions on conduct of regulated entities in recovery of loans and engagement of recovery agents (6 Aug 2026)',
+           'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63305'),
+          ('RBI – Commercial Banks (Responsible Business Conduct) Fourth Amendment Directions, 2026 (6 Aug 2026)', 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0'),
+          ('Business Today – RBI tightens loan recovery rules, bars harassment (6 Aug 2026)',
+           'https://www.businesstoday.in/amp/personal-finance/banking/story/rbi-tightens-loan-recovery-rules-bars-harassment-and-strengthens-borrower-protection-547762-2026-08-06')]},
+ {'date': '2026-12-22',
+  'en': {'body': ['The Uttar Pradesh government presented its second supplementary budget for 2026-27 in the Assembly on 17 December 2026. Outlook India and Free Press Journal report that it totals '
+                  '₹80,446.96 crore. Separately, ₹12,702.43 crore is sought for the Agriculture Department, of which ₹12,500 crore is for the Mukhyamantri Kisan Kalyan Yojana. A ₹200 crore revolving '
+                  'fund to encourage pulses and oilseeds is reported as a separate item.',
+                  'Outlook also reports ₹450 crore for the Mukhyamantri Krishak Durghatna Kalyan Yojana, described as help for farmers or their families after accidental death or disability. The '
+                  'reports give no payout amount or eligibility for this item.',
+                  'How much each farmer gets is not stated in the Outlook, Free Press Journal or Republic reports. A Nav Bharat Live report published on 20 December says each eligible farmer will '
+                  'receive ₹5,000 by direct benefit transfer (DBT) into the bank account. It says about 2.55 crore farmers could be covered, with some estimates going up to roughly 3 crore. As '
+                  'simple arithmetic, ₹12,500 crore divided among a little over 2.5 crore farmers comes to about ₹5,000 each, but that is our rough check, not an official calculation.',
+                  'The only eligibility condition mentioned is that the farmer has completed the farmer registry. These reports give no separate application process, portal or last date. The money '
+                  "is described as a state payment, separate from the Centre's PM Kisan Samman Nidhi of ₹6,000 a year, not a replacement for it.",
+                  'What it means for you: if you are a farmer in UP, none of these reports asks you to fill a form yet. The most useful step is to check whether your farmer registry is complete, by '
+                  'asking the village lekhpal, the agriculture department office or a Jan Suvidha Kendra. Also check that your bank account is active, linked to Aadhaar and able to receive DBT. The '
+                  'reports do not say what the rule will be for sharecroppers or tenant farmers, so do not assume anything there yet.',
+                  "A word of caution: whenever a new direct-payment story appears, messages asking for a 'registration fee' or asking you to enter details and an OTP on a link also start "
+                  'circulating. Do not pay anyone or share an OTP. Take information only from the agriculture department office or an official government announcement.',
+                  'What is not confirmed: we did not read the original budget document or any government order. The ₹5,000 per farmer figure appears only in the Nav Bharat Live report we read, which '
+                  'relies on media reports and calls the plan proposed. The other three reports give only the ₹12,500 crore provision, described as sought or proposed. The payment date, the number '
+                  'of instalments, the full eligibility conditions, the final number of farmers, and whether the figures change once the supplementary budget is passed are all unconfirmed. Wait for '
+                  "the Assembly's approval and the government's formal notification."],
+         'summary': "Uttar Pradesh's second supplementary budget, presented on 17 December 2026, provides ₹12,500 crore for the Mukhyamantri Kisan Kalyan Yojana. One report says each eligible farmer "
+                    'gets ₹5,000, but no payment date is fixed.',
+         'title': 'UP: ₹12,500 crore set aside for Mukhyamantri Kisan Kalyan Yojana; reports say ₹5,000 per farmer'},
+  'hi': {'body': ['उत्तर प्रदेश सरकार ने 17 दिसंबर 2026 को विधानसभा में 2026-27 का दूसरा अनुपूरक बजट पेश किया। आउटलुक इंडिया और फ्री प्रेस जर्नल की रिपोर्टों के अनुसार यह कुल ₹80,446.96 करोड़ का है। '
+                  'इसमें कृषि विभाग के लिए अलग से ₹12,702.43 करोड़ माँगे गए हैं, जिनमें से ₹12,500 करोड़ मुख्यमंत्री किसान कल्याण योजना के लिए हैं। ₹200 करोड़ दलहन और तिलहन की फ़सलों को बढ़ावा देने '
+                  'के लिए एक रिवॉल्विंग फ़ंड में रखे बताए गए हैं।',
+                  'आउटलुक के अनुसार ₹450 करोड़ मुख्यमंत्री कृषक दुर्घटना कल्याण योजना के लिए भी रखे गए हैं। यह योजना किसान या उसके परिवार को दुर्घटना में मृत्यु या विकलांगता के बाद आर्थिक मदद देने '
+                  'वाली बताई गई है। इस मद की राशि या पात्रता की जानकारी रिपोर्ट में नहीं है।',
+                  'प्रति किसान कितना पैसा मिलेगा, यह आउटलुक, फ्री प्रेस जर्नल और रिपब्लिक की रिपोर्टों में नहीं है। 20 दिसंबर को छपी नव भारत लाइव की रिपोर्ट के अनुसार योजना में हर पात्र किसान को '
+                  '₹5,000 डायरेक्ट बेनिफ़िट ट्रांसफ़र (DBT) से सीधे बैंक खाते में मिलेंगे। रिपोर्ट के मुताबिक़ लगभग 2.55 करोड़ किसान इसमें आ सकते हैं और कुछ अनुमान क़रीब 3 करोड़ तक के हैं। एक सरल '
+                  'हिसाब से ₹12,500 करोड़ और ढाई करोड़ से कुछ ज़्यादा किसान लगभग ₹5,000 प्रति किसान पर बैठते हैं, पर यह हमारा मोटा अंदाज़ा है, सरकारी हिसाब नहीं।',
+                  'रिपोर्ट में पात्रता की एक ही शर्त बताई गई है: किसान का फ़ार्मर रजिस्ट्री यानी किसान पंजीकरण पूरा होना। इस ख़बर में कोई अलग आवेदन का तरीक़ा, पोर्टल या अंतिम तारीख़ नहीं बताई गई। यह '
+                  'राशि केंद्र की पीएम किसान सम्मान निधि की ₹6,000 सालाना वाली मदद से अलग राज्य की मदद बताई जा रही है, उसका विकल्प नहीं।',
+                  'आपके लिए इसका मतलब: अगर आप यूपी के किसान हैं, तो अभी कोई फ़ॉर्म भरने की ज़रूरत इन रिपोर्टों में नहीं है। सबसे काम की तैयारी यह है कि अपना किसान पंजीकरण (फ़ार्मर रजिस्ट्री) पूरा है '
+                  'या नहीं, यह अपने गाँव के लेखपाल, कृषि विभाग के कार्यालय या जन सुविधा केंद्र पर पूछ लें। साथ ही देख लें कि आपका बैंक खाता चालू है, आधार से जुड़ा है और उसमें DBT आ सकता है। बँटाई या '
+                  'पट्टे पर खेती करने वाले किसानों के लिए क्या नियम होगा, यह रिपोर्टों में नहीं मिला, इसलिए इस पर अभी कुछ न मान लें।',
+                  "सावधानी भी ज़रूरी है। जब कोई नई सीधी राशि की ख़बर आती है, तब 'रजिस्ट्रेशन के पैसे' माँगने वाले या 'लिंक पर अपना ब्योरा और OTP डालिए' जैसे संदेश भी घूमने लगते हैं। किसी को पैसा या "
+                  'OTP न दें। जानकारी अपने कृषि विभाग के कार्यालय या सरकारी घोषणा से ही लें।',
+                  'जो पक्का नहीं है: हमने बजट का मूल दस्तावेज़ या कोई सरकारी आदेश नहीं पढ़ा। प्रति किसान ₹5,000 की बात हमें सिर्फ़ नव भारत लाइव की रिपोर्ट में मिली, जो इसे मीडिया रिपोर्टों पर आधारित '
+                  "और 'प्रस्तावित' बताती है। बाक़ी तीनों रिपोर्टों में सिर्फ़ ₹12,500 करोड़ का प्रावधान है और ये आँकड़े 'माँगे गए' बताए गए हैं। पैसा किस तारीख़ को और कितनी किस्तों में आएगा, पात्रता "
+                  'की पूरी शर्तें, किसानों की अंतिम गिनती और क्या अनुपूरक बजट पारित होने के बाद आँकड़े बदल सकते हैं, यह सब अभी पक्का नहीं है। विधानसभा से पारित होने और सरकार की औपचारिक अधिसूचना का '
+                  'इंतज़ार करें।'],
+         'summary': '17 दिसंबर 2026 को पेश दूसरे अनुपूरक बजट में उत्तर प्रदेश ने मुख्यमंत्री किसान कल्याण योजना के लिए ₹12,500 करोड़ रखे। नव भारत लाइव के अनुसार हर पात्र किसान को ₹5,000 मिलेंगे, पर '
+                    'तारीख़ तय नहीं।',
+         'title': 'यूपी: मुख्यमंत्री किसान कल्याण योजना के लिए ₹12,500 करोड़; रिपोर्टों में किसान को ₹5,000'},
+  'icon': '🌾',
+  'related': 'pm-kisan-samman-nidhi',
+  'slug': 'up-mukhyamantri-kisan-kalyan-yojana-rs-12500-crore-supplementary-budget-17-december-2026',
+  'src': [('Nav Bharat Live – कमल योजना के बाद अब CM किसान कल्याण: UP के 2.55 करोड़ किसानों को ₹5,000 (20 Dec 2026)',
+           'https://navbharatlive.com/uttar-pradesh/up-budget-after-kamal-yojana-cm-kisan-kalyan-5000-rupees-for-farmers-kns18'),
+          ("Outlook India – Women, Farmers & Welfare Schemes Dominate UP's ₹80,447 Cr Supplementary Budget (17 Dec 2026)",
+           'https://www.outlookindia.com/elections/up-polls-2027-cm-yogi-women-farmers-welfare-ups-80447-cr-supplementary-budget'),
+          ('Free Press Journal – UP proposes ₹80,447 crore additional spending (17 Dec 2026)',
+           'https://freepressjournal.in/business/up-proposes-80447-crore-additional-spending-know-which-two-schemes-account-for-over-90')]}]
