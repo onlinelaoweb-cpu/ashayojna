@@ -660,3 +660,15 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs added inside refreshed pages. Small-savings rates due 1 Jan 2027.
 - Dupcheck 329 items, 0 duplicates, 0 warnings. PROBLEMS 0. LASTMOD 2026-12-21. Mobile 390px no overflow. Short links sirlist, hrrabi, nominee. Published main fc86305d (hash confirmed).
 - H2 photos: workflow 50793924434 success; SIR khabar got Unsplash photo (Zoshua Colah), main abb0ea34; Haryana khabar got none (photo request sent).
+
+## 2026-12-22 (routine)
+- NEW (0): Part A skipped (quality over quantity).
+- REFRESHED (5, Part B, verified 22 Dec): pm-mudra-yojana (PIB 8 Apr 2026; Swarajya 11 Nov: CGFMU extended to 31 Mar 2031, single source; mudra.org.in blocked), pmegp-yojana (PIB 28 Oct 2026; Rajya Sabha Q1694 via Kashmir Life: 2021-26 cycle ended, 2026-31 approval not found; CORRECTION release date 28 Oct not 29 Oct; kviconline blocked), pm-svanidhi-yojana (Cabinet/PMIndia, MoHUA FAQ, PIB May 2026; subsidy/cashback now official; portal blocked), pm-vishwakarma-yojana (PIB Sep 2025/Jul 2026, Lok Sabha; PIB Rs 41,188 cr loan figure left out as implausible; portal blocked, registration-open status unconfirmed), pm-awas-yojana-urban-2 (pmaymis ISS page, MoHUA Mar 2026, PIB 11 Sep, AIR Oct/Nov, Lok Sabha; sanctioned 24 lakh+ per AIR, women share 92% PIB; pmay-urban.gov.in blocked).
+- KHABAR (2): rbi-loan-recovery-agent-rules-calling-hours-phone-lock-from-1-january-2027 (RBI press release 6 Aug 2026 + directions RBI/2026-27/223, Business Today; IIBF agent point only Business Today; rules are from Aug, peg = start 1 Jan), up-mukhyamantri-kisan-kalyan-yojana-rs-12500-crore-supplementary-budget-17-december-2026 (Nav Bharat Live, Outlook, FPJ; Rs 5,000/farmer single source, no order read). No deadline rows (no dated last dates).
+  Queries (~32 by 2 subagents): PAN-Aadhaar, 1 Jan 2027 rules, RBI circulars, tatkal, EPFO, SSC, ITR/TDS, TRAI, railway, UPI, UPSC, cabinet, small savings, IRDAI, consumer affairs, recovery agents; scholarships, PM-KISAN, ration e-KYC, Ayushman, paddy/wheat, women instalments, pensions, Karnataka SSP, Ladki Bahin, Kamal Yojana, UP supplementary budget.
+- UPDATES (0): none met the 2-source bar; Part F trial decision still pending.
+- GUIDE (cluster 2 money): ais-tis-form-26as-check-before-itr-guide (incometaxindia.gov.in Form 168 FAQ, NSDL AIS FAQ; incometax.gov.in AIS page blocked; Form 168 start date, fees, exact menu paths unconfirmed).
+- Part E: FAQs added inside refreshed pages (Mudra, PMEGP, SVANidhi, Vishwakarma, PMAY-U); no seo_boost entry. Small-savings rates due 1 Jan 2027.
+- Dupcheck 332 items, 0 duplicates, 0 warnings. PROBLEMS 0. LASTMOD 2026-12-22. Mobile 390px no overflow. Short links recoveryrule, upkisan, aistis. Published main 379850e (hash confirmed).
+- H2 photos: workflow 51051025857 success but NO photo found for either khabar (emoji scenes stay); photo request sent. Subagents had some fetches refused (PROVENANCE_REQUIRED) on mudra.org.in, kviconline, pmsvanidhi/pmvishwakarma/pmay-urban portals, indiapost, nsiindia, incometax.gov.in.
+- AGENT.md: removed the finished one-time 22 Dec section.
