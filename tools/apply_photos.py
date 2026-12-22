@@ -3,6 +3,9 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "up-mukhyamantri-kisan-kalyan-yojana-rs-12500-crore-supplementary-budget-17-december-2026": (.02, .03, .92),
+ "ais-tis-form-26as-check-before-itr-guide": (0, .075, .92),
+ "rbi-loan-recovery-agent-rules-calling-hours-phone-lock-from-1-january-2027": (0, .075, .92),
  "haryana-rabi-crop-insurance-agristack-id-31-december-2026": (0, .02, 1.0),
  "bank-nominee-add-death-claim-guide": (0, .03, 1.0),
  "aadhaar-pvc-card-order-guide": (0, .04, 1.0),

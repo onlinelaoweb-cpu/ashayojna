@@ -672,3 +672,6 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 332 items, 0 duplicates, 0 warnings. PROBLEMS 0. LASTMOD 2026-12-22. Mobile 390px no overflow. Short links recoveryrule, upkisan, aistis. Published main 379850e (hash confirmed).
 - H2 photos: workflow 51051025857 success but NO photo found for either khabar (emoji scenes stay); photo request sent. Subagents had some fetches refused (PROVENANCE_REQUIRED) on mudra.org.in, kviconline, pmsvanidhi/pmvishwakarma/pmay-urban portals, indiapost, nsiindia, incometax.gov.in.
 - AGENT.md: removed the finished one-time 22 Dec section.
+
+## 22 Dec 2026 (evening) - owner photos
+- Owner sent 3 photos (appear AI-generated, Gemini mark cropped out): photos/up-mukhyamantri-kisan-kalyan-yojana-rs-12500-crore-supplementary-budget-17-december-2026.jpg, photos/ais-tis-form-26as-check-before-itr-guide.jpg, photos/rbi-loan-recovery-agent-rules-calling-hours-phone-lock-from-1-january-2027.jpg. CROPS + credits.json + CREDITS.md added. Keep these; daily runs must not replace them.
