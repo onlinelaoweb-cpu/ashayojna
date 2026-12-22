@@ -675,3 +675,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 
 ## 22 Dec 2026 (evening) - owner photos
 - Owner sent 3 photos (appear AI-generated, Gemini mark cropped out): photos/up-mukhyamantri-kisan-kalyan-yojana-rs-12500-crore-supplementary-budget-17-december-2026.jpg, photos/ais-tis-form-26as-check-before-itr-guide.jpg, photos/rbi-loan-recovery-agent-rules-calling-hours-phone-lock-from-1-january-2027.jpg. CROPS + credits.json + CREDITS.md added. Keep these; daily runs must not replace them.
+- 22 Dec late: re-cropped the 21 Dec owner photos (nominee, Aadhaar PVC, Haryana rabi) to remove the Gemini mark (owner request).
