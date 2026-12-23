@@ -3,6 +3,8 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "trai-network-outage-compensation-rebate-validity-from-1-january-2027": (.04, 0, .92),
+ "nsp-central-scholarships-31-december-2026-last-week-list-verification-january": (0, .06, .92),
  "up-mukhyamantri-kisan-kalyan-yojana-rs-12500-crore-supplementary-budget-17-december-2026": (.02, .03, .92),
  "ais-tis-form-26as-check-before-itr-guide": (0, .075, .92),
  "rbi-loan-recovery-agent-rules-calling-hours-phone-lock-from-1-january-2027": (0, .075, .92),

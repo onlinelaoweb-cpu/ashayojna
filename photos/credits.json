@@ -1895,10 +1895,13 @@
   "out": "img/news-"
  },
  "trai-network-outage-compensation-rebate-validity-from-1-january-2027": {
-  "name": "Zoshua Colah",
-  "link": "https://unsplash.com/@zoshuacolah",
-  "id": "h3GRyo_jkzU",
-  "query": "indian government office documents",
+  "name": "Owner-supplied",
+  "query": "owner-supplied hero image (appears AI-generated)",
+  "out": "img/news-"
+ },
+ "nsp-central-scholarships-31-december-2026-last-week-list-verification-january": {
+  "name": "Owner-supplied",
+  "query": "owner-supplied hero image (appears AI-generated)",
   "out": "img/news-"
  }
 }
