@@ -81,8 +81,11 @@ def _webp1(fp):
     try:
         from PIL import Image
         Image.open(fp).convert("RGB").save(fp[:-4]+".webp", "WEBP", quality=78, method=4)
+        return True
     except Exception:
-        pass
+        try: os.remove(fp[:-4]+".webp")
+        except OSError: pass
+        return False
 def _make_webp():
     try:
         import PIL  # noqa
@@ -90,7 +93,8 @@ def _make_webp():
         return
     from concurrent.futures import ProcessPoolExecutor
     fs = [os.path.join(d, f) for d in (OUT+"/img", OUT+"/img/t") if os.path.isdir(d) for f in os.listdir(d) if f.endswith(".jpg") and not os.path.exists(os.path.join(d, f[:-4]+".webp"))]
-    with ProcessPoolExecutor() as ex: list(ex.map(_webp1, fs, chunksize=16))
+    with ProcessPoolExecutor() as ex: ok = sum(ex.map(_webp1, fs, chunksize=16))
+    print(f"webp: {ok}/{len(fs)} made" + ("" if ok == len(fs) else " (pages fall back to JPG for the rest)"))
 if __name__ == "__main__": _make_webp()
 def _timg(name):
     return "/img/t/"+name if os.path.exists(OUT+"/img/t/"+name) else "/img/"+name
