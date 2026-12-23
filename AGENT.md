@@ -309,3 +309,4 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - After `python3 build.py`, commit `pagedates.json` together with the other source changes. Never edit its dates by hand.
 - Last dates for a khabar post come from its row in `deadlines.py` (or a `last-date-<d>-<month>-<yyyy>` slug); build.py adds the 'last date has passed' note by itself, so keep those rows correct.
 - Set a per-page `VERIFIED` date only when the page was truly re-verified that day (for yojana pages it also drives sitemap lastmod and schema dateModified).
+- English home (23 Dec 2026, owner request): shows `img/home-banner-en*.{jpg,webp}` (1600x738, Gemini mark cropped off) in the same `hbanner` block; English og:image stays og-image.png.

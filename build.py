@@ -561,15 +561,16 @@ def build(lang):
         _lb = (f"{_lf} दिन बचे" if lang=="hi" else f"{_lf} days left") if _lf > 0 else ("आज आख़िरी दिन" if lang=="hi" else "Last day today")
         _dr += f'<a href="khabar/{_x["news"]}.html"><b>{_dd.day}<small>{_mo[_dd.month-1]}</small></b><span>{e(_x[lang][0])}</span><em class="dlleft" data-d="{_x["date"]}">{_lb}</em></a>'
     _used = {_hn["slug"]} | {x["news"] for x in [x for x in sorted(_dl2.DEADLINES, key=lambda x: x["date"]) if _d2.date.fromisoformat(x["date"]) >= _t0][:3]}
-    _tnfp = "" if lang=="hi" else ' fetchpriority="high"'  # Hindi home: the banner is the priority image
+    _tnfp = ""  # Home: the banner (hi and en) is the priority image
     topnews = (f'<section class="topnews"><a class="tn-hero" href="khabar/{_hn["slug"]}.html"><img src="/img/news-{_hn["slug"]}-{lang}.jpg" alt="" width="1200" height="630"{_tnfp}>'
                f'<div class="tn-t"><span class="tn-tag">{_tag}</span><h2>{e(_hd["title"])}</h2></div></a>'
                + (f'<aside class="tn-dl"><h3>⏰ {"अगली अंतिम तारीख़ें" if lang=="hi" else "Next deadlines"}</h3>{_dr}<a class="tn-all" href="deadlines.html">{"सभी तारीख़ें देखें →" if lang=="hi" else "See all deadlines →"}</a></aside>' if _dr else "")
                + '</section><script>document.querySelectorAll(".tn-dl .dlleft").forEach(function(s){var n=Math.round((Date.parse(s.dataset.d+"T00:00:00Z")-Date.parse(new Date(Date.now()+19800000).toISOString().slice(0,10)+"T00:00:00Z"))/864e5);if(n<0){s.closest("a").style.display="none";return}'
                + 's.textContent=n>0?(n+(document.documentElement.lang=="hi"?" दिन बचे":" days left")):(document.documentElement.lang=="hi"?"आज आख़िरी दिन":"Last day today")})</script>')
-    # Home banner (Hindi home only; the banner text is Hindi). Also the share preview image of the Hindi home page.
-    hbanner = ('<picture class="hbanner"><source type="image/webp" srcset="/img/home-banner-v2-800.webp 800w, /img/home-banner-v2.webp 1600w" sizes="(max-width:1040px) 100vw, 1008px">'
-               '<img src="/img/home-banner-v2.jpg" width="1600" height="738" alt="आशा योजना – हर सरकारी योजना की सही जानकारी" loading="eager" fetchpriority="high" decoding="async"></picture>') if lang=="hi" else ""
+    # Home banner: Hindi home uses home-banner-v2 (also its share image); English home uses home-banner-en (owner request 23 Dec 2026).
+    _hb, _hbalt = ("home-banner-v2", "आशा योजना – हर सरकारी योजना की सही जानकारी") if lang=="hi" else ("home-banner-en", "Asha Yojana – Right information on every government scheme: a woman holding a phone in a green field at sunrise")
+    hbanner = (f'<picture class="hbanner"><source type="image/webp" srcset="/img/{_hb}-800.webp 800w, /img/{_hb}.webp 1600w" sizes="(max-width:1040px) 100vw, 1008px">'
+               f'<img src="/img/{_hb}.jpg" width="1600" height="738" alt="{_hbalt}" loading="eager" fetchpriority="high" decoding="async"></picture>')
     body = hbanner + f"""<section class="hero"><p style="margin:0 0 4px;font-size:15px;opacity:.9">{t["dedtop"]}</p><h1>{t["h1"]}</h1>
 <p>{t["hp"]}</p>
 <p style="margin:0 0 10px"><a class="btn" href="find.html">{t["findgo"]}</a> <a class="btn btn2" href="calculators.html">{t["calcall"]}</a> <a class="btn btn2" href="deadlines.html">⏰ {"अंतिम तारीख़ें" if lang=="hi" else "Deadlines"}</a> <a class="btn btn2" href="kist.html">💰 {"किस्त ट्रैकर" if lang=="hi" else "Instalment tracker"}</a></p><input id="q" class="search" type="search" placeholder="{t["ph"]}" autocomplete="off"><div id="res" class="grid"></div></section>
