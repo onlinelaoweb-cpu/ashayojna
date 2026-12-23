@@ -297,3 +297,9 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 
 ## Home banner (20 Dec 2026, owner request)
 - Hindi home page shows `img/home-banner-v2*.{jpg,webp}` above the hero, and `img/home-banner-v2.jpg` (1600x738) is the Hindi home share image (og:image, also used by the /w/ and /f/ share links). Keep these files and the `hbanner` block in build.py; English home keeps og-image.png.
+
+## Audit fixes (23 Dec 2026, owner approved)
+- Real dates: `pagedates.json` (commit it) holds first-publish dates and content fingerprints. build.py fills sitemap `<lastmod>` and schema datePublished/dateModified from it: yojana = VERIFIED iso, khabar = post date, guides = date their text last changed, other pages = date their content last changed. New pages get the build date (IST). Do not hand-edit dates there; `LASTMOD` no longer drives the sitemap. `tools/seed_pagedates.py` was a one-time seed from git history.
+- Khabar posts whose last date (from deadlines.py rows for that post, or a `last-date-<d>-<month>-<yyyy>` slug) has passed get a "आख़िरी तारीख़ निकल चुकी है" note automatically at build.
+- build.py writes a WebP copy of every JPG in site/img and site/img/t; on-page <img> use WebP, og:image and JSON-LD keep JPG. Keep making JPGs as before.
+- New static page `terms` (Terms of Use, hi+en, footer link); Contact page expanded. Edit them in static_hi.py / static_en.py.

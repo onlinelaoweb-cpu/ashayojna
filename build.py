@@ -30,6 +30,24 @@ SEO_TITLES = {
  "up-samuhik-vivah-yojana": {"hi": "यूपी सामूहिक विवाह योजना: ₹1 लाख, दुल्हन को ₹64,000 – आवेदन", "en": "UP Samuhik Vivah Yojana: ₹1 Lakh, ₹64,000 to Bride – Apply"},
 }
 LASTMOD = "2026-12-23"
+# ---- real page dates (sitemap lastmod, datePublished/dateModified) - audit fix 23 Dec 2026 ----
+# pagedates.json keeps first-publish dates and content fingerprints; a page's date moves only when its content changes.
+import hashlib
+TODAY = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=5, minutes=30)).date().isoformat()  # IST
+PD = json.load(open("pagedates.json", encoding="utf-8")) if os.path.exists("pagedates.json") else {}
+def _fp(obj): return hashlib.sha1(json.dumps(obj, sort_keys=True, ensure_ascii=False, default=str).encode()).hexdigest()[:12]
+def pdate(key, obj=None):
+    """first-publish date (and fingerprint-based modified date) for a page key like 'guides/<slug>'"""
+    r = PD.get(key)
+    if r is None: r = PD[key] = {"pub": TODAY, "mod": TODAY}
+    if obj is not None:
+        h = _fp(obj)
+        if r.get("h") != h:
+            if "h" in r: r["mod"] = TODAY
+            r["h"] = h
+    r.setdefault("mod", r["pub"])
+    return r
+SMOD = {}   # url -> lastmod for sitemap
 PUBLISHER = {"@type":"Organization","name":"Asha Yojana","url":SITE_URL,"logo":{"@type":"ImageObject","url":SITE_URL+"/img/icon-512.png","width":512,"height":512}}
 OUT = "site"
 e = html.escape
@@ -58,6 +76,22 @@ def _make_thumbs():
             except Exception:
                 pass
 _make_thumbs()
+# audit fix 23 Dec 2026: WebP copies of every JPG (about half the size); pages show WebP, og:image/schema keep JPG
+def _webp1(fp):
+    try:
+        from PIL import Image
+        Image.open(fp).convert("RGB").save(fp[:-4]+".webp", "WEBP", quality=78, method=4)
+    except Exception:
+        pass
+def _make_webp():
+    try:
+        import PIL  # noqa
+    except Exception:
+        return
+    from concurrent.futures import ProcessPoolExecutor
+    fs = [os.path.join(d, f) for d in (OUT+"/img", OUT+"/img/t") if os.path.isdir(d) for f in os.listdir(d) if f.endswith(".jpg") and not os.path.exists(os.path.join(d, f[:-4]+".webp"))]
+    with ProcessPoolExecutor() as ex: list(ex.map(_webp1, fs, chunksize=16))
+if __name__ == "__main__": _make_webp()
 def _timg(name):
     return "/img/t/"+name if os.path.exists(OUT+"/img/t/"+name) else "/img/"+name
 shutil.copy("BingSiteAuth.xml", OUT+"/BingSiteAuth.xml")
@@ -79,7 +113,7 @@ UPD = {"hi":"15 नवंबर 2026","en":"15 November 2026"}
 T = {
  "hi": dict(lang="hi", loc="hi_IN", font="Noto+Sans+Devanagari", site=SITE_NAME, home="होम", other="English", otherlbl="Read in English",
    ded="माँ आशा जी को समर्पित", tagline="सरकारी योजनाओं की सरल हिंदी जानकारी। यह एक <b>निजी, गैर-सरकारी</b> सूचना वेबसाइट है और किसी सरकारी विभाग से संबद्ध नहीं है।",
-   info="जानकारी", aboutl="हमारे बारे में", contactl="संपर्क करें", privl="गोपनीयता नीति", disl="अस्वीकरण", catl="श्रेणियाँ", statel="राज्य",
+   info="जानकारी", aboutl="हमारे बारे में", contactl="संपर्क करें", privl="गोपनीयता नीति", disl="अस्वीकरण", termsl="उपयोग की शर्तें", catl="श्रेणियाँ", statel="राज्य",
    copy="आवेदन से पहले हमेशा आधिकारिक वेबसाइट पर जानकारी की पुष्टि करें।", more="पूरी जानकारी →", ad="विज्ञापन",
    central="केंद्र सरकार", lastchk="अंतिम जाँच", what="योजना क्या है?", ben="मुख्य लाभ", elig="पात्रता – कौन आवेदन कर सकता है?", notelig="कौन पात्र नहीं है / ध्यान रखें",
    docs="ज़रूरी दस्तावेज़", steps="आवेदन कैसे करें? (स्टेप बाय स्टेप)", faq="अक्सर पूछे जाने वाले सवाल", also="इन्हें भी देखें",
@@ -95,7 +129,7 @@ T = {
    homedesc="पीएम किसान, आयुष्मान भारत, उज्ज्वला, सुकन्या समृद्धि, मुद्रा लोन और भारत के सभी राज्यों की मुख्य योजनाओं की सरल हिंदी जानकारी।"),
  "en": dict(lang="en", loc="en_IN", font="Noto+Sans", site=SITE_NAME_EN, home="Home", other="हिन्दी", otherlbl="हिंदी में पढ़ें",
    ded="Dedicated to my mother, Asha ji", tagline="Simple information on government schemes. This is a <b>private, non-government</b> information website and is not affiliated with any government department.",
-   info="Information", aboutl="About us", contactl="Contact us", privl="Privacy Policy", disl="Disclaimer", catl="Categories", statel="States",
+   info="Information", aboutl="About us", contactl="Contact us", privl="Privacy Policy", disl="Disclaimer", termsl="Terms of Use", catl="Categories", statel="States",
    copy="Always confirm the information on the official website before applying.", more="Full details →", ad="Advertisement",
    central="Central Government", lastchk="Last checked", what="What is the scheme?", ben="Key benefits", elig="Eligibility – who can apply", notelig="Who is not eligible / things to note",
    docs="Documents required", steps="How to apply (step by step)", faq="Frequently asked questions", also="Also see",
@@ -283,6 +317,7 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
     if len(desc) < 60 and not noindex:
         desc = desc.rstrip("।. ") + (" | आशा योजना – सरकारी योजनाओं की सरल और भरोसेमंद जानकारी" if lang=="hi" else " | Asha Yojana – simple, reliable information on government schemes")
     t = T[lang]; pfx = "" if lang=="hi" else "en/"
+    if not noindex and (pfx+path) not in SMOD: pdate("page/"+pfx+path, [title, desc, body])  # hub/static pages: date moves only when content changes
     H = lang=="hi"
     mains = [("index.html",'<img class="mi" src="/img/nav-home.svg" width="22" height="22" alt="">',t["home"]),("find.html",'<img class="mi" src="/img/nav-find.svg" width="22" height="22" alt="">',t["findl"]),("guides/index.html",'<img class="mi" src="/img/nav-guides.svg" width="22" height="22" alt="">',"गाइड" if H else "Guides"),("calculators.html",'<img class="mi" src="/img/nav-calc.svg" width="22" height="22" alt="">',"कैलकुलेटर" if H else "Calculators"),("status.html",'<img class="mi" src="/img/nav-status.svg" width="22" height="22" alt="">',"स्टेटस" if H else "Status"),("deadlines.html",'<img class="mi" src="/img/nav-dates.svg" width="22" height="22" alt="">',"अंतिम तारीख़ें" if H else "Deadlines"),("updates.html",'<img class="mi" src="/img/nav-khabar.svg" width="22" height="22" alt="">',"सरकारी अपडेट" if H else "Govt updates"),("weekly.html",'<img class="mi" src="/img/nav-weekly.svg" width="22" height="22" alt="">',"इस हफ़्ते" if H else "This week"),("khabar/index.html",'<img class="mi" src="/img/nav-khabar.svg" width="22" height="22" alt="">',"ताज़ा खबर" if H else "Updates")]
     btm = [("index.html",'<img src="/img/nav-home.svg" width="32" height="32" alt="">',"होम" if H else "Home"),("find.html",'<img src="/img/nav-find.svg" width="32" height="32" alt="">',"खोजक" if H else "Find"),("deadlines.html",'<img src="/img/nav-dates.svg" width="32" height="32" alt="">',"तारीख़ें" if H else "Dates"),("guides/index.html",'<img src="/img/nav-guides.svg" width="32" height="32" alt="">',"गाइड" if H else "Guides"),("calculators.html",'<img src="/img/nav-calc.svg" width="32" height="32" alt="">',"कैलकुलेटर" if H else "Calculators"),("saved.html",'<img src="/img/nav-saved.svg" width="32" height="32" alt="">',"सेव" if H else "Saved")]
@@ -342,7 +377,7 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
 <main class="w">{body}{share}</main>
 <footer class="ft"><div class="w"><div class="fcta"><div><b>{"रोज़ नई योजनाओं की खबर चाहिए?" if lang=="hi" else "Want daily scheme updates?"}</b><span>{"हमारे WhatsApp चैनल या Facebook पेज से जुड़ें, मुफ़्त" if lang=="hi" else "Join our WhatsApp channel or Facebook page, free"}</span></div><div class="wbtns"><a class="btn wabtn" href="{WA_URL}" target="_blank" rel="noopener"><img src="/img/logo-whatsapp-white.png" width="22" height="22" alt="" > WhatsApp</a>{fbbtn(lang, True)}</div></div>
 <div class="fgrid"><div><b class="fb"><img src="/img/logo-icon.png" width="30" height="30" alt="" style="vertical-align:-8px;margin-right:8px">{sn}</b><p>{t['tagline']}</p><p class="fd"><i>{t['ded']}</i></p><p class="fsoc"><a href="{base}khabar/index.html">📰 {"खबर" if lang=="hi" else "Updates"}</a><a href="{FB_URL}" target="_blank" rel="noopener">👍 Facebook</a><a href="{SITE_URL}/{pfx}feed.xml">📡 RSS</a><a href="#" id="pushbtn">🔔 {"नई खबर की सूचना" if lang=="hi" else "Get alerts"}</a></p></div>
-<div><b>{t['info']}</b><a href="{base}about.html">{t['aboutl']}</a><a href="{base}contact.html">{t['contactl']}</a><a href="{base}privacy-policy.html">{t['privl']}</a><a href="{base}disclaimer.html">{t['disl']}</a></div>
+<div><b>{t['info']}</b><a href="{base}about.html">{t['aboutl']}</a><a href="{base}contact.html">{t['contactl']}</a><a href="{base}privacy-policy.html">{t['privl']}</a><a href="{base}disclaimer.html">{t['disl']}</a><a href="{base}terms.html">{t['termsl']}</a></div>
 <div><b>{"उपयोगी टूल" if lang=="hi" else "Tools"}</b><a href="{base}find.html">🔎 {t["findl"]}</a><a href="{base}calculators.html">🧮 {"कैलकुलेटर" if lang=="hi" else "Calculators"}</a><a href="{base}guides/index.html">📘 {"गाइड" if lang=="hi" else "Guides"}</a><a href="{base}status.html">📋 {"स्टेटस जाँचें" if lang=="hi" else "Check status"}</a><a href="{base}checklist.html">📝 {"दस्तावेज़ चेकलिस्ट" if lang=="hi" else "Document checklist"}</a><a href="{base}kist.html">💰 {"किस्त ट्रैकर" if lang=="hi" else "Instalment tracker"}</a><a href="{base}portals.html">🌐 {"आधिकारिक पोर्टल" if lang=="hi" else "Official portals"}</a><a href="{base}glossary.html">🔤 {"Full Form / मतलब" if lang=="hi" else "Full forms"}</a><a href="{base}how-we-verify.html">🔍 {"हम कैसे जाँचते हैं" if lang=="hi" else "How we verify"}</a></div>
 <div><b>{t['catl']}</b>{catlinks}</div></div>
 <div class="fstates"><b>{t['statel']}</b><div>{statelinks}</div></div>
@@ -373,6 +408,14 @@ def _perf_tune(h, path):
     # listing pages: cards sit directly under the h1, so use h2 to keep heading order
     if path in ("khabar/index.html", "guides/index.html"):
         h = h.replace("<h3>", "<h2>").replace("</h3>", "</h2>")
+    # on-page images: use the WebP copy when it exists (meta og:image and JSON-LD keep the JPG)
+    def _wp(m):
+        u = m.group(1)
+        return m.group(0).replace(u, u[:-4]+".webp") if os.path.exists(OUT+u[:-4]+".webp") else m.group(0)
+    def _wimg(m):
+        return re.sub(r'(/img/[^"\s,]+\.jpg)', _wp, m.group(0))
+    h = re.sub(r'<img\b[^>]*>', _wimg, h)
+    h = re.sub(r'<source\b[^>]*>', _wimg, h)
     return h
 
 def card(y, base, lang):
@@ -382,7 +425,9 @@ def card(y, base, lang):
 URLS = []
 def build(lang):
     t = T[lang]; pfx = "" if lang=="hi" else "en/"; SN = t["site"]
-    def reg(p): URLS.append(pfx+p)
+    def reg(p, mod=None):
+        URLS.append(pfx+p)
+        if mod: SMOD[pfx+p] = mod
     ul = lambda a: "<ul>"+"".join(f"<li>{e(i)}</li>" for i in a)+"</ul>"
     ol = lambda a: "<ol class='steps'>"+"".join(f"<li>{e(i)}</li>" for i in a)+"</ol>"
     def ncard(n, base):
@@ -450,10 +495,11 @@ def build(lang):
 </article>
 {wabox(lang)}
 <h2>{t["also"]}</h2><div class="grid">{relcards}</div>{SAVEJS}"""
-        ld = [{"@context":"https://schema.org","@type":"Article","headline":y["name"],"description":y["short"],"inLanguage":t["lang"],"dateModified":data_daily.VERIFIED.get(y0["slug"],{}).get("iso",LASTMOD),"image":[f'{SITE_URL}/img/{y0["slug"]}-{lang}.jpg'],"mainEntityOfPage":f'{SITE_URL}/{pfx}yojana/{y0["slug"]}.html',"author":{"@type":"Organization","name":SN},"publisher":{"@type":"Organization","name":SN}},
+        _ypub = pdate("yojana/"+y0["slug"])["pub"]; _ymod = max(_ypub, data_daily.VERIFIED.get(y0["slug"],{}).get("iso",_ypub))
+        ld = [{"@context":"https://schema.org","@type":"Article","headline":y["name"],"description":y["short"],"inLanguage":t["lang"],"datePublished":_ypub,"dateModified":_ymod,"image":[f'{SITE_URL}/img/{y0["slug"]}-{lang}.jpg'],"mainEntityOfPage":f'{SITE_URL}/{pfx}yojana/{y0["slug"]}.html',"author":{"@type":"Organization","name":SN},"publisher":{"@type":"Organization","name":SN}},
               {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":t["home"],"item":SITE_URL+"/"+pfx},{"@type":"ListItem","position":2,"name":cname(y0["cat"],lang),"item":f'{SITE_URL}/{pfx}category/{y0["cat"]}.html'},{"@type":"ListItem","position":3,"name":y["name"]}]},
               {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in y["faq"]]}]
-        p = f"yojana/{y0['slug']}.html"; reg(p)
+        p = f"yojana/{y0['slug']}.html"; reg(p, _ymod)
         page(lang, p, f'{SEO_TITLES.get(y0["slug"], {}).get(lang) or (y["name"] + t["ttl"])} | {SN}', y["short"], body, "../", ld, img=f'{SITE_URL}/img/{y0["slug"]}-{lang}.jpg')
 
     # ---------- Category pages ----------
@@ -631,16 +677,28 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
         li += f'<li>📋 <a href="../status.html">{"स्टेटस कैसे जाँचें" if hi else "How to check status"}</a></li><li>⏰ <a href="../deadlines.html">{"अंतिम तारीख़ें" if hi else "Upcoming deadlines"}</a></li>'
         li += "".join(f'<li>📰 <a href="{x["slug"]}.html">{e(x[lang]["title"])}</a></li>' for x in oth)
         return f'<h2>{"आगे क्या करें" if hi else "What to do next"}</h2><ul>{li}</ul>'
+    _MON = {m: i+1 for i, m in enumerate(["january","february","march","april","may","june","july","august","september","october","november","december"])}
+    def _nexp(n, lang):
+        # audit fix 23 Dec 2026: say plainly when the last date reported in a post has passed
+        import deadlines as _dlx
+        dl = [x["date"] for x in _dlx.DEADLINES if x.get("news") == n["slug"]]
+        m = re.search(r"last-date-(\d{1,2})-([a-z]+)-(\d{4})", n["slug"])
+        if not dl and m and m.group(2) in _MON: dl = [f"{m.group(3)}-{_MON[m.group(2)]:02d}-{int(m.group(1)):02d}"]
+        if not dl or max(dl) >= TODAY: return ""
+        dd = _fd(max(dl), lang)
+        if lang == "hi":
+            return f'<div class="warn" role="note">⏳ <b>ध्यान दें:</b> इस खबर में बताई गई आख़िरी तारीख़ ({dd}) निकल चुकी है। तारीख़ बढ़ी हो या नया मौका खुला हो, तो आधिकारिक पोर्टल पर पक्का करें। आने वाली तारीख़ें: <a href="../deadlines.html">अंतिम तारीख़ें</a>।</div>'
+        return f'<div class="warn" role="note">⏳ <b>Note:</b> the last date reported in this post ({dd}) has passed. Check the official portal in case it was extended or a new round has opened. Upcoming dates: <a href="../deadlines.html">Deadlines</a>.</div>'
     for n in NS:
         d = n[lang]; ry = next((x for x in Y if x["slug"]==n["related"]), None) if n.get("related") else None
         srcs = "".join(f'<li><a href="{u}" target="_blank" rel="noopener nofollow">{e(nm)}</a></li>' for nm,u in n["src"])
-        nb = (f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › <a href="index.html">{ntitle}</a></nav><article><p class="meta">{n["icon"]} {pubh}: {_fd(n["date"], lang)}</p><h1>{e(d["title"])}</h1><img class="nhero" src="/img/news-{n["slug"]}-{lang}.jpg" alt="{e(d["title"])}" width="1200" height="630">'
+        nb = (f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › <a href="index.html">{ntitle}</a></nav><article><p class="meta">{n["icon"]} {pubh}: {_fd(n["date"], lang)}</p><h1>{e(d["title"])}</h1>{_nexp(n, lang)}<img class="nhero" src="/img/news-{n["slug"]}-{lang}.jpg" alt="{e(d["title"])}" width="1200" height="630">'
               + _pcredit(n["slug"])
               + "".join(f"<p>{e(x)}</p>" + (wabox(lang) if i==1 else "") for i,x in enumerate(d["body"]))
               + (f'<p><a class="btn" href="../yojana/{n["related"]}.html">{n["icon"]} {relh}: {e(view(ry,lang)["name"])}</a></p>' if ry else (lambda g: f'<p><a class="btn" href="../guides/{g["slug"]}.html">📘 {"पूरा गाइड" if lang=="hi" else "Full guide"}: {e(g[lang]["title"])}</a></p>')(next(g for g in guides.GUIDES if g["slug"]==n["relguide"]))) + _nextsteps(n, lang, NS) + f'<h2>{srcl}</h2><ul>{srcs}</ul><div class="warn">{t["warn"]}</div></article>')
         iu = f'{SITE_URL}/img/news-{n["slug"]}-{lang}.jpg'
         nld = {"@context":"https://schema.org","@type":"NewsArticle","headline":d["title"],"description":d["summary"],"inLanguage":t["lang"],"datePublished":n["date"]+"T06:00:00+05:30","dateModified":n["date"]+"T06:00:00+05:30","image":[iu],"mainEntityOfPage":f'{SITE_URL}/{pfx}khabar/{n["slug"]}.html',"author":{"@type":"Organization","name":SN,"url":SITE_URL},"publisher":PUBLISHER}
-        p = f'khabar/{n["slug"]}.html'; reg(p)
+        p = f'khabar/{n["slug"]}.html'; reg(p, n["date"])
         page(lang, p, f'{d["title"]} | {SN}', d["summary"], nb, "../", nld, img=iu)
     p = "khabar/index.html"; reg(p)
     page(lang, p, f"{ntitle} | {SN}", nsub, f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › {ntitle}</nav><h1>📰 {ntitle}</h1><p class="lead">{nsub}</p><div class="grid">{"".join(ncard(n,"../") for n in NS)}</div>{wabox(lang)}', "../")
@@ -666,9 +724,10 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
               f'<h2>{stp}</h2>{ol(d["steps"])}' + wabox(lang) + (f'<h2>{dcp}</h2>{ul(d["docs"])}' if d["docs"] else "") + f'<h2>{tpp}</h2>{ul(d["tips"])}'
               + (f'<p>{rl}</p>' if rl else "") + _moreg(g, lang) + f'<h2>{ofl}</h2><ul>{srcs}</ul><div class="warn">{t["warn"]}</div></article>')
         giu = f'{SITE_URL}/img/guide-{g["slug"]}-{lang}.jpg'
+        _gd = pdate("guides/"+g["slug"], {k: g.get(k) for k in ("hi", "en", "src", "rel", "icon")})
         gld = [{"@context":"https://schema.org","@type":"HowTo","name":d["title"],"description":d["desc"],"inLanguage":t["lang"],"image":[giu],"step":[{"@type":"HowToStep","position":i+1,"text":x} for i,x in enumerate(d["steps"])]},
-               {"@context":"https://schema.org","@type":"Article","headline":d["title"],"description":d["desc"],"inLanguage":t["lang"],"dateModified":LASTMOD,"image":[giu],"mainEntityOfPage":f'{SITE_URL}/{pfx}guides/{g["slug"]}.html',"author":{"@type":"Organization","name":SN},"publisher":PUBLISHER}]
-        p = f'guides/{g["slug"]}.html'; reg(p)
+               {"@context":"https://schema.org","@type":"Article","headline":d["title"],"description":d["desc"],"inLanguage":t["lang"],"datePublished":_gd["pub"],"dateModified":_gd["mod"],"image":[giu],"mainEntityOfPage":f'{SITE_URL}/{pfx}guides/{g["slug"]}.html',"author":{"@type":"Organization","name":SN},"publisher":PUBLISHER}]
+        p = f'guides/{g["slug"]}.html'; reg(p, _gd["mod"])
         page(lang, p, f'{d["title"]} | {SN}', d["desc"], gb, "../", gld, img=giu)
     p = "guides/index.html"; reg(p)
     page(lang, p, f"{gt} | {SN}", gsub, f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › {gt}</nav><h1><img class="h1i" src="/img/nav-guides.svg" width="40" height="40" alt=""> {gt}</h1><p class="lead">{gsub}</p><div class="grid">{"".join(gcard(g,"../") for g in guides.GUIDES)}</div><p><a class="btn" href="../status.html">📋 {"स्टेटस जाँचें" if lang=="hi" else "Check scheme status"}</a></p>{wabox(lang)}', "../")
@@ -832,11 +891,12 @@ if not PH:
     def alts(u):
         hi, en_ = (u[3:], u) if u.startswith("en/") else (u, "en/"+u)
         return f'<xhtml:link rel="alternate" hreflang="hi" href="{SITE_URL}/{hi}"/><xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/{en_}"/>'
-    open(OUT+"/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'+"".join(f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{LASTMOD}</lastmod>{alts(u)}</url>" for u in URLS)+"</urlset>")
+    open(OUT+"/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'+"".join(f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{SMOD.get(u) or PD.get("page/"+u, {}).get("mod", TODAY)}</lastmod>{alts(u)}</url>" for u in URLS)+"</urlset>")
 open(OUT+"/robots.txt","w").write("User-agent: *\nAllow: /\n"+("" if PH else f"Sitemap: {SITE_URL}/sitemap.xml\n"))
 if ADSENSE_PUB: open(OUT+"/ads.txt","w").write(f"google.com, {ADSENSE_PUB.replace('ca-','')}, DIRECT, f08c47fec0942fa0\n")
 open(OUT+"/.nojekyll","w").write("")
 if not PH: open(OUT+"/CNAME","w").write(SITE_URL.replace("https://",""))
+json.dump(PD, open("pagedates.json", "w", encoding="utf-8"), indent=0, sort_keys=True, ensure_ascii=False)
 print("built", len(URLS), "pages")
 
 # GitHub runs schedules only from the default branch (main), so ship the workflow inside site/ too

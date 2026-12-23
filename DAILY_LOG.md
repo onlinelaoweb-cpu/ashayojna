@@ -688,3 +688,10 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 334 items, 0 duplicates, 0 warnings. PROBLEMS 0. LASTMOD 2026-12-23. Mobile 390px no overflow (khabar + PMSBY). Short links nspjan, traiout, pmsby. Published main 595e40d (hash confirmed), later auto photo commit 80f0df6.
 - H2 photos: workflow 51234303078 success; TRAI khabar got Unsplash photo (Zoshua Colah); NSP khabar got none (photo request sent).
 - Owner photos 23 Dec 2026 (~09:20 IST, Gemini-made; Gemini mark bottom right cropped out; no visible credit): nsp-central-scholarships-31-december-2026-last-week-list-verification-january (student at a laptop in a library; replaced emoji scene), trai-network-outage-compensation-rebate-validity-from-1-january-2027 (two men checking phones in a market street, mobile tower behind; replaced Unsplash photo, credit removed). Illustrative only.
+
+## 23 Dec 2026 - audit fixes (owner said yes to P1+P2)
+- Sitemap lastmod now real per page (was today's date on all 704 URLs); pagedates.json added.
+- Passed-deadline note on khabar posts (12 Hindi + 12 English posts got it today).
+- datePublished added to yojana and guide Article schema; guide dateModified now real (was today daily).
+- Terms of Use page (hi+en) + footer link; Contact page expanded (only facts already on the site).
+- WebP copies of all images used on pages (~94 MB JPG -> ~56 MB WebP).
