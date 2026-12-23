@@ -49,7 +49,7 @@ cd ../pub && git rm -rq . && cp -a ../<repo>/site/. . && touch .nojekyll
 git add -A && git commit -m "Daily: add N schemes (...)" && git push origin main
 cd ../<repo> && update DAILY_LOG.md && git add -A && git commit -m "Log" && git push origin source
 ```
-Set `LASTMOD` in build.py to today (sitemap). Leave `UPD` alone unless you re-verified existing pages.
+(Superseded 23 Dec 2026: do NOT set LASTMOD; sitemap dates come from pagedates.json, see 'Daily routine: dates' at the end.) Leave `UPD` alone unless you re-verified existing pages.
 After pushing, confirm the remote hash equals the local one (`git ls-remote origin main`).
 Commit trailers: `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`.
 
@@ -303,3 +303,9 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Khabar posts whose last date (from deadlines.py rows for that post, or a `last-date-<d>-<month>-<yyyy>` slug) has passed get a "आख़िरी तारीख़ निकल चुकी है" note automatically at build.
 - build.py writes a WebP copy of every JPG in site/img and site/img/t; on-page <img> use WebP, og:image and JSON-LD keep JPG. Keep making JPGs as before.
 - New static page `terms` (Terms of Use, hi+en, footer link); Contact page expanded. Edit them in static_hi.py / static_en.py.
+
+## Daily routine: dates (owner OK 2026-12-23; overrides every older LASTMOD instruction in this file and in the task prompt)
+- Do NOT edit `LASTMOD` in build.py any more; sitemap lastmod and schema dates are generated from `pagedates.json`.
+- After `python3 build.py`, commit `pagedates.json` together with the other source changes. Never edit its dates by hand.
+- Last dates for a khabar post come from its row in `deadlines.py` (or a `last-date-<d>-<month>-<yyyy>` slug); build.py adds the 'last date has passed' note by itself, so keep those rows correct.
+- Set a per-page `VERIFIED` date only when the page was truly re-verified that day (for yojana pages it also drives sitemap lastmod and schema dateModified).
