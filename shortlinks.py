@@ -24,3 +24,5 @@ LINKS.update({"delhibijli": "khabar/delhi-power-subsidy-opt-in-portal-postponed-
 LINKS.update({"sirlist": "khabar/sir-final-voter-list-22-december-2026-check-name-appeal.html", "hrrabi": "khabar/haryana-rabi-crop-insurance-agristack-id-31-december-2026.html", "nominee": "guides/bank-nominee-add-death-claim-guide.html"})
 
 LINKS.update({"recoveryrule": "khabar/rbi-loan-recovery-agent-rules-calling-hours-phone-lock-from-1-january-2027.html", "upkisan": "khabar/up-mukhyamantri-kisan-kalyan-yojana-rs-12500-crore-supplementary-budget-17-december-2026.html", "aistis": "guides/ais-tis-form-26as-check-before-itr-guide.html"})
+
+LINKS.update({"nspjan": "khabar/nsp-central-scholarships-31-december-2026-last-week-list-verification-january.html", "traiout": "khabar/trai-network-outage-compensation-rebate-validity-from-1-january-2027.html", "pmsby": "yojana/pm-suraksha-bima-yojana.html"})

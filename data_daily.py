@@ -6025,3 +6025,124 @@ y["note"] = "स्रोत जाँचे (22 दिसंबर 2026): pmaym
 e["note"] = "Sources checked (22 Dec 2026): pmaymis.gov.in ISS page, MoHUA ISS summary PDF (Mar 2026), PIB (11 Sep 2026), AIR/News On Air (17 Oct and 20 Nov 2026), Lok Sabha Q.3141 (18 Dec 2025) and Q.2189 (12 Feb 2026), PMAY-U newsletter (Apr 2026). CORRECTION: the ISS 4% rate, ₹8 lakh, 12 years and ₹1.80 lakh are now confirmed from the official portal (earlier only one report); sanctioned houses updated from 18.38 lakh to over 24 lakh; the women share is 92% per PIB (the earlier page said 97%; the figures differ by date/base and we could not confirm why). Could not confirm: pmay-urban.gov.in could not be opened (helpline kept as before); the 24 lakh figure is from AIR alone with no vertical-wise split; the 20.80 lakh October 2026 figure appeared only on one news site that could not be opened; the extension to 30 Sept 2026 has no official confirmation."
 VERIFIED[_s] = _D1222
 
+
+
+# ===== Part B refresh 23 Dec 2026 =====
+_D1223 = {"hi": "23 दिसंबर 2026", "en": "23 December 2026", "iso": "2026-12-23"}
+
+def _ref(s, hi_about=None, en_about=None, hi_faq=(), en_faq=(), hi_note=None, en_note=None, hi_name=None, en_name=None, hi_short=None, en_short=None, rep=()):
+    y = _y(s); e = _EN[s]
+    for old_hi, new_hi, old_en, new_en in rep:
+        assert old_hi in y["about"] and old_en in e["about"], (s, old_hi)
+        y["about"] = y["about"].replace(old_hi, new_hi); e["about"] = e["about"].replace(old_en, new_en)
+    if hi_about: y["about"] += " " + hi_about
+    if en_about: e["about"] += " " + en_about
+    y["faq"] = list(y["faq"]) + list(hi_faq); e["faq"] = list(e["faq"]) + list(en_faq)
+    if hi_note: y["note"] = hi_note
+    if en_note: e["note"] = en_note
+    if hi_name: y["name"] = hi_name
+    if en_name: e["name"] = en_name
+    if hi_short: y["short"] = hi_short
+    if en_short: e["short"] = en_short
+    VERIFIED[s] = _D1223
+
+# ---- PMJJBY ----
+_ref("pm-jeevan-jyoti-bima-yojana",
+ rep=[("आउटलुक मनी (22 जुलाई 2026, वित्त मंत्रालय का लोकसभा जवाब) के अनुसार 1 जुलाई 2026 तक 27.84 करोड़ नामांकन हुए।",
+       "पीआईबी (संसद में दिए जवाब पर आधारित, जुलाई 2026) के अनुसार 1 जुलाई 2026 तक 27.84 करोड़ नामांकन हुए।",
+       "Outlook Money (22 Jul 2026, citing a Finance Ministry Lok Sabha reply) reports 27.84 crore enrolments as of 1 July 2026.",
+       "As per PIB (based on a reply in Parliament, July 2026) there were 27.84 crore enrolments as of 1 July 2026.")],
+ hi_about="वित्तीय सेवा विभाग के पेज के अनुसार कवर का साल 1 जून से 31 मई है; नामांकन और क्लेम अब जन सुरक्षा पोर्टल से भी हो सकते हैं (पीआईबी, 9 मई 2026)। पीआईबी (9 मई 2026) के अनुसार 29 अप्रैल 2026 तक 27.43 करोड़ नामांकन हुए, जिनमें 12.72 करोड़ महिलाएँ हैं, और अब तक 10,75,625 क्लेम में ₹21,512.50 करोड़ चुकाए गए।",
+ en_about="As per the Department of Financial Services page the cover year runs 1 June to 31 May, and enrolment and claims can now also be handled through the Jan Suraksha portal (PIB, 9 May 2026). As per PIB (9 May 2026), enrolments stood at 27.43 crore on 29 April 2026, including 12.72 crore women, and 10,75,625 claims worth ₹21,512.50 crore had been paid so far.",
+ hi_faq=[
+  ("साल के बीच में जुड़ें तो प्रीमियम कितना?", "वित्तीय सेवा विभाग और पीआईबी (9 मई 2026) के अनुसार आनुपातिक प्रीमियम लगता है: सितंबर-नवंबर में ₹342, दिसंबर-फ़रवरी में ₹228 और मार्च-मई में ₹114। यानी अभी (दिसंबर) जुड़ने पर ₹228। कवर अगले 31 मई तक रहता है। बैंक से पुष्टि कर लें।"),
+  ("क्लेम कितने दिन में मिलता है?", "बैंक की क्लेम प्रक्रिया (कोटक बैंक की प्रति, बिना तारीख़) के अनुसार नॉमिनी क्लेम फ़ॉर्म जल्द से जल्द, बेहतर है 30 दिन के भीतर, जमा करे। बैंक 7 दिन में बीमा कंपनी को भेजता है, और कंपनी लगभग 7+7 दिन में निपटाती है। यह प्रक्रिया की समय-सीमा है, गारंटी नहीं; आपके बैंक का समय अलग हो सकता है।"),
+  ("30 दिन की प्रतीक्षा का क्या मतलब है?", "वित्तीय सेवा विभाग के पेज के अनुसार नामांकन से 30 दिन तक बीमा 'लियन' में रहता है और इस दौरान दुर्घटना के अलावा अन्य कारण से मृत्यु का क्लेम नहीं मिलता। कोटक की प्रक्रिया के अनुसार इस अवधि में दुर्घटना से मृत्यु पर दुर्घटना का सबूत चाहिए।"),
+  ("हेल्पलाइन?", "jansuraksha.gov.in के होमपेज पर टोल-फ़्री 1800-180-1111 और 1800-110-001 दिए हैं (पेज की प्रति बिना तारीख़ की थी, इसलिए इस्तेमाल से पहले पोर्टल पर मिला लें)।"),
+ ],
+ en_faq=[
+  ("What premium do I pay if I join mid-year?", "As per the Department of Financial Services and PIB (9 May 2026) a pro-rata premium applies: ₹342 for September-November, ₹228 for December-February and ₹114 for March-May. So joining now (December) costs ₹228, and cover runs to the next 31 May. Confirm with your bank."),
+  ("How long does a claim take?", "As per the bank claim procedure (Kotak Bank's copy, undated) the nominee should submit the claim form as soon as possible, preferably within 30 days. The bank forwards it in 7 days and the insurer settles in about 7+7 days. These are procedure timelines, not a guarantee; your bank's timing may differ."),
+  ("What does the 30-day waiting period mean?", "As per the Department of Financial Services page the cover is under a 30-day lien from enrolment, and a death from a cause other than accident in that period is not claimable. As per the Kotak procedure, an accidental death in that window needs proof of the accident."),
+  ("Is there a helpline?", "The jansuraksha.gov.in home page lists toll-free 1800-180-1111 and 1800-110-001 (our copy of the page was undated, so match them against the portal before use)."),
+ ],
+ hi_note="स्रोत जाँचे (23 दिसंबर 2026): पीआईबी (9 मई 2026, PRID 2259251; जुलाई 2026, PRID 2287200), वित्तीय सेवा विभाग का PMJJBY पेज, jansuraksha.gov.in का होमपेज, कोटक बैंक की PMJJBY क्लेम प्रक्रिया (बिना तारीख़), द्रिष्टि IAS और आउटलुक मनी (पहले के)। ₹436 और ₹2 लाख की पुष्टि पीआईबी (मई/जुलाई 2026) से हुई; दिसंबर 2026 की कोई तारीख़ वाली पुष्टि नहीं मिली। सुधार: पहले 27.84 करोड़ का स्रोत 'लोकसभा जवाब' लिखा था, पीआईबी इसे संसद के जवाब पर आधारित बताता है। नहीं मिला: PMJJBY के ऑटो-डेबिट की आधिकारिक अवधि (1 जून की तारीख़ PMSBY के नियमों में है), jansuraksha.gov.in का FAQ पेज (खुला नहीं)।",
+ en_note="Sources checked (23 Dec 2026): PIB (9 May 2026, PRID 2259251; July 2026, PRID 2287200), Department of Financial Services PMJJBY page, jansuraksha.gov.in home page, Kotak Bank's PMJJBY claim procedure (undated), plus Drishti IAS and Outlook Money from before. ₹436 and ₹2 lakh are confirmed by PIB (May/July 2026); we found no dated confirmation from December 2026. CORRECTION: the 27.84 crore figure was earlier credited to a 'Lok Sabha reply'; PIB describes it as based on a reply in Parliament. Not found: the official auto-debit window for PMJJBY (the 1 June date is in the PMSBY rules) and the jansuraksha.gov.in FAQ page (would not open).",
+ hi_name="प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY): ₹436 में ₹2 लाख का जीवन बीमा, क्लेम कैसे करें",
+ en_name="PMJJBY: ₹2 Lakh Life Cover for ₹436 a Year – Premium, Eligibility and How to Claim",
+ hi_short="₹436 प्रति वर्ष में ₹2 लाख का जीवन बीमा (उम्र 18-50); कवर का साल 1 जून से 31 मई, इसलिए 1 जून से पहले खाते में बैलेंस रखें।",
+ en_short="₹2 lakh life cover for ₹436 a year (age 18-50). The cover year runs 1 June to 31 May, so keep balance in your account before 1 June.")
+
+# ---- PMSBY ----
+_ref("pm-suraksha-bima-yojana",
+ hi_about="वित्तीय सेवा विभाग के पेज के अनुसार PMSBY में आत्महत्या कवर नहीं है, हत्या कवर है और अस्पताल का ख़र्च नहीं मिलता। कवर का साल 1 जून से 31 मई है। पीआईबी (9 मई 2026) के अनुसार 29 अप्रैल 2026 तक 58.09 करोड़ नामांकन हुए (27.45 करोड़ महिलाएँ) और 1,84,662 क्लेम में ₹3,667.52 करोड़ चुकाए गए।",
+ en_about="As per the Department of Financial Services page, PMSBY does not cover suicide, does cover murder, and does not reimburse hospital expenses. The cover year is 1 June to 31 May. As per PIB (9 May 2026), enrolments were 58.09 crore on 29 April 2026 (27.45 crore women) and 1,84,662 claims worth ₹3,667.52 crore had been paid.",
+ hi_faq=[
+  ("क्या आत्महत्या या हत्या कवर है?", "वित्तीय सेवा विभाग के पेज के अनुसार आत्महत्या कवर नहीं है; हत्या कवर है। अस्पताल में भर्ती का ख़र्च इस योजना से नहीं मिलता। आंशिक विकलांगता का ₹1 लाख तभी मिलता है जब एक आँख की रोशनी, एक हाथ या एक पैर का स्थायी नुक़सान जैसी तय शर्त पूरी हो; बाक़ी मामलों में कुछ नहीं मिलता।"),
+  ("प्रीमियम कब कटता है और कवर कब शुरू होता है?", "एसबीआई के PMSBY नियमों और पीआईबी दस्तावेज़ (8 मई 2025) के अनुसार प्रीमियम हर साल 1 जून तक ऑटो-डेबिट होता है। डेबिट देर से हुआ तो कवर डेबिट की तारीख़ से शुरू होता है। देर से जुड़ने पर पूरा सालाना प्रीमियम देना होता है और कवर डेबिट की तारीख़ से मिलता है (वित्तीय सेवा विभाग)।"),
+  ("कवर कब ख़त्म हो जाता है?", "वित्तीय सेवा विभाग और एसबीआई नियमों के अनुसार 70 साल की उम्र पूरी होने पर, खाता बंद होने पर या प्रीमियम के लिए खाते में पैसे न होने पर कवर बंद हो जाता है।"),
+  ("क्लेम की समय-सीमा क्या है?", "बैंक की क्लेम प्रक्रिया (कोटक बैंक की प्रति, बिना तारीख़) के अनुसार दुर्घटना के बाद क्लेम फ़ॉर्म बेहतर है 30 दिन के भीतर जमा करें। बैंक 7 दिन में बीमा कंपनी को भेजता है, और कंपनी 7 दिन में प्रक्रिया व 7 दिन में भुगतान करती है। मृत्यु के क्लेम में FIR/पंचनामा, पोस्टमार्टम रिपोर्ट और मृत्यु प्रमाण पत्र, और विकलांगता में सिविल सर्जन का प्रमाण पत्र लगता है। सड़क, रेल, डूबने और अपराध की घटनाओं की पुलिस को सूचना देनी होती है।"),
+  ("हेल्पलाइन?", "jansuraksha.gov.in के होमपेज पर टोल-फ़्री 1800-180-1111 और 1800-110-001 दिए हैं (पेज की प्रति बिना तारीख़ की थी, इस्तेमाल से पहले पोर्टल पर मिला लें)।"),
+ ],
+ en_faq=[
+  ("Is suicide or murder covered?", "As per the Department of Financial Services page, suicide is not covered; murder is covered. Hospital expenses are not reimbursed under this scheme. The ₹1 lakh for partial disability is paid only for specified losses such as irrecoverable loss of sight of one eye or loss of use of a hand or foot; other cases get nothing."),
+  ("When is the premium debited and when does cover start?", "As per SBI's PMSBY rules and the PIB document (8 May 2025) the premium is auto-debited on or before 1 June each year. If the debit happens later, cover starts from the debit date. Late joiners pay the full annual premium and get cover from the debit date (Department of Financial Services)."),
+  ("When does cover end?", "As per the Department of Financial Services and SBI rules, cover ends at age 70, if the account is closed, or if the account does not have enough balance for the premium."),
+  ("What is the claim time limit?", "As per the bank claim procedure (Kotak Bank's copy, undated), submit the claim form preferably within 30 days of the accident. The bank forwards it in 7 days and the insurer processes in 7 days and pays in 7 days. A death claim needs the FIR/panchnama, post-mortem report and death certificate; a disability claim needs a civil surgeon's certificate. Road, rail, drowning and crime incidents must be reported to the police."),
+  ("Is there a helpline?", "The jansuraksha.gov.in home page lists toll-free 1800-180-1111 and 1800-110-001 (our copy of the page was undated, so match them against the portal before use)."),
+ ],
+ hi_note="स्रोत जाँचे (23 दिसंबर 2026): पीआईबी (9 मई 2026, PRID 2259251; जुलाई 2026, PRID 2287200; 8 मई 2025 का दस्तावेज़), वित्तीय सेवा विभाग का PMSBY पेज, एसबीआई के PMSBY नियम (प्रीमियम वाला हिस्सा पुराना ₹12 दिखाता है, इसलिए प्रीमियम के लिए इस्तेमाल नहीं किया), कोटक बैंक की क्लेम प्रक्रिया (बिना तारीख़), jansuraksha.gov.in का होमपेज। ₹20 और ₹2 लाख की पुष्टि पीआईबी (मई/जुलाई 2026) से हुई; दिसंबर 2026 की तारीख़ वाली पुष्टि नहीं मिली। नहीं मिला: PMSBY की कोई प्रतीक्षा अवधि, jansuraksha.gov.in का FAQ पेज (खुला नहीं), और 'PMJJBY+PMSBY साथ में ₹4 लाख' वाला दावा, जिसे हमने नहीं रखा।",
+ en_note="Sources checked (23 Dec 2026): PIB (9 May 2026, PRID 2259251; July 2026, PRID 2287200; the 8 May 2025 document), Department of Financial Services PMSBY page, SBI's PMSBY rules (the premium section still shows the old ₹12, so not used for the premium), Kotak Bank's claim procedure (undated), jansuraksha.gov.in home page. ₹20 and ₹2 lakh are confirmed by PIB (May/July 2026); we found no dated confirmation from December 2026. Not found: any waiting period for PMSBY, the jansuraksha.gov.in FAQ page (would not open), and the claim that PMJJBY and PMSBY together pay ₹4 lakh, which we did not keep.",
+ hi_name="प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY): ₹20 में ₹2 लाख का दुर्घटना बीमा, क्लेम कैसे करें",
+ en_name="PMSBY: ₹2 Lakh Accident Cover for ₹20 a Year – Premium, Exclusions and How to Claim",
+ hi_short="दुर्घटना में मृत्यु या पूर्ण विकलांगता पर ₹2 लाख, आंशिक विकलांगता पर ₹1 लाख, सिर्फ़ ₹20 सालाना (उम्र 18-70); कवर का साल 1 जून से 31 मई।",
+ en_short="₹2 lakh for accidental death or total disability and ₹1 lakh for partial disability, for ₹20 a year (age 18-70). Cover year 1 June to 31 May.")
+
+# ---- NMMSS ----
+_ref("central-nmmss-scholarship",
+ hi_about="2026-27 के लिए NSP पर आवेदन 1 जून 2026 से खुले थे और 15 नवंबर 2026 को बंद हो गए; संस्थान (L1) सत्यापन 30 नवंबर और ज़िला (L2) सत्यापन 15 दिसंबर 2026 तक था (पीआईबी, 31 अक्टूबर 2026)। यानी 2026-27 का चक्र अब बंद है; अगले चक्र की तारीख़ें NSP पर देखें। करियर्स360 (31 अक्टूबर 2026) के अनुसार 30 अक्टूबर तक 90,483 नए और 1,99,531 नवीनीकरण आवेदन आए थे।",
+ en_about="For 2026-27 applications on NSP opened on 1 June 2026 and closed on 15 November 2026; institute (L1) verification ran to 30 November and district (L2) verification to 15 December 2026 (PIB, 31 Oct 2026). So the 2026-27 cycle is now closed; check NSP for next year's dates. As per Careers360 (31 Oct 2026), 90,483 fresh and 1,99,531 renewal applications had come in by 30 October.",
+ hi_faq=[
+  ("क्या 2026-27 के लिए अब भी आवेदन हो सकता है?", "नहीं। पीआईबी (31 अक्टूबर 2026) के अनुसार आवेदन 15 नवंबर 2026 को बंद हुए और सत्यापन की आख़िरी तारीख़ 15 दिसंबर 2026 थी। जो आवेदन कर चुके हैं, वे NSP पर अपना स्टेटस देखें। अगले साल की खिड़की के लिए NSP और अपने स्कूल के नोडल अधिकारी से पूछते रहें। व्हाट्सऐप पर 'तारीख़ बढ़ गई' जैसे फ़ॉरवर्ड पर तब तक भरोसा न करें जब तक NSP या मंत्रालय का नोटिस न दिखे।"),
+  ("आवेदन 'डिफ़ेक्टिव' दिखे तो क्या करें?", "करियर्स360/CareerIndia जैसे निजी समाचार स्रोतों (3 दिसंबर 2026) के अनुसार NSP में 'Defective' टैब खोलकर साफ़ स्कैन दोबारा अपलोड करें, फिर सबमिट करें और संस्थान के नोडल अधिकारी से संपर्क करें। यह आधिकारिक निर्देश नहीं है, और 2026-27 की सुधार-अवधि अब निकल चुकी हो सकती है; स्कूल से पूछें।"),
+ ],
+ en_faq=[
+  ("Can I still apply for 2026-27?", "No. As per PIB (31 Oct 2026), applications closed on 15 November 2026 and the last verification date was 15 December 2026. If you applied, check your status on NSP. For next year's window keep asking NSP and your school's nodal officer. Do not trust WhatsApp forwards saying 'date extended' unless an NSP or ministry notice is visible."),
+  ("What if my application shows as defective?", "As per private news sources (CareerIndia, 3 Dec 2026), open the 'Defective' tab on NSP, re-upload clear scans, resubmit and contact the institute nodal officer. This is not an official instruction, and the 2026-27 correction window may already be over; ask your school."),
+ ],
+ hi_note="स्रोत जाँचे (23 दिसंबर 2026): पीआईबी (31 अक्टूबर 2026, PRID 2330936), करियर्स360 (31 अक्टूबर 2026), CareerIndia (3 दिसंबर 2026, निजी), और 20 नवंबर को पढ़े गए स्रोत। राशि, आय सीमा और 2026-27 की तारीख़ें पीआईबी से मेल खाती हैं। नहीं मिला: दस्तावेज़ों की आधिकारिक सूची, हेल्पलाइन, 2026-27 से आगे की मंज़ूरी का दस्तावेज़, scholarships.gov.in खुद नहीं खोला गया।",
+ en_note="Sources checked (23 Dec 2026): PIB (31 Oct 2026, PRID 2330936), Careers360 (31 Oct 2026), CareerIndia (3 Dec 2026, private), plus the sources read on 20 Nov. The amount, income limit and 2026-27 dates agree with PIB. Not found: an official document list, a helpline, any approval beyond 2026-27; scholarships.gov.in itself was not opened.",
+ hi_short="कक्षा 9-12 के मेधावी, कम आय वाले छात्रों को ₹12,000 सालाना सीधे बैंक खाते में; 2026-27 की NSP आवेदन खिड़की 15 नवंबर 2026 को बंद हो चुकी है।",
+ en_short="₹12,000 a year, paid to the bank account, for meritorious Class 9-12 students from low-income families. The 2026-27 NSP application window closed on 15 November 2026.")
+
+# ---- AP Talliki Vandanam ----
+_ref("ap-talliki-vandanam",
+ hi_about="जीओएमएस नं. 26 (स्कूल शिक्षा विभाग, 10 अक्तूबर 2026) के बारे में GKToday की रिपोर्ट के अनुसार 2026-27 की मंज़ूरी संशोधित हुई और दूसरे चरण की सहायता 3,29,201 विद्यार्थियों और 2,93,173 माताओं के लिए मंज़ूर हुई; कुल लाभार्थी 68,05,791 (पहले 67,47,190) और राशि ₹10,208.69 करोड़ है। इस रिपोर्ट में यह पुष्टि नहीं है कि पैसा खातों में पहुँच गया। GKToday (22 जुलाई 2026) के अनुसार पहले समूह में 64,76,590 सत्यापित विद्यार्थी थे, जो 41,07,502 माताओं/अभिभावकों से जुड़े हैं।",
+ en_about="As per GKToday's report on G.O.Ms.No.26 (School Education Department, 10 October 2026), the 2026-27 sanction was revised and phase-two assistance was approved for 3,29,201 students and 2,93,173 mothers; the total is 68,05,791 beneficiaries (earlier 67,47,190) and ₹10,208.69 crore. The report does not confirm that the money was credited. As per GKToday (22 Jul 2026) the first group was 64,76,590 verified students linked to 41,07,502 mothers or guardians.",
+ hi_faq=[
+  ("दूसरा चरण (फ़ेज़-2) क्या है?", "GKToday के अनुसार जीओएमएस नं. 26 (10 अक्तूबर 2026) ने 3,29,201 और विद्यार्थियों की सहायता मंज़ूर की, जिससे कुल लाभार्थी 68.06 लाख हुए। भुगतान हुआ या नहीं, यह रिपोर्ट में नहीं है और हमें दिसंबर 2026 की कोई ख़बर नहीं मिली; अपने ग्राम/वार्ड सचिवालय में पूछें।"),
+  ("2026-27 का भुगतान कब शुरू हुआ?", "डेक्कन क्रॉनिकल और GKToday (जुलाई 2026) के अनुसार 22 जुलाई 2026 से, और ट्रांसफ़र 24 जुलाई तक चले। भुगतान पात्रता और सत्यापित बैंक खाते पर निर्भर बताया गया।"),
+ ],
+ en_faq=[
+  ("What is phase two?", "As per GKToday, G.O.Ms.No.26 (10 Oct 2026) approved assistance for 3,29,201 more students, taking the total to 68.06 lakh beneficiaries. The report does not say the money was paid and we found no December 2026 news; ask at your village/ward secretariat."),
+  ("When did the 2026-27 payments start?", "As per Deccan Chronicle and GKToday (July 2026), on 22 July 2026, with transfers continuing to 24 July. Payment was described as depending on eligibility and a verified bank account."),
+ ],
+ hi_note="स्रोत जाँचे (23 दिसंबर 2026): डेक्कन क्रॉनिकल (16 व 22 जुलाई 2026), GKToday (22 जुलाई और जीओएमएस 26 पर रिपोर्ट, 2026), द हंस इंडिया (8 अक्तूबर 2026), और 21 नवंबर के स्रोत। सुधार: पहले 7 अक्तूबर की कैबिनेट का हवाला था; आदेश (जीओएमएस 26, 10 अक्तूबर) GKToday की रिपोर्ट में मिला। पात्रता की ज़मीन/आय/बिजली/उपस्थिति सीमाएँ 2025-26 के नियमों की हैं और 2026-27 के लिए दोबारा पुष्ट नहीं हुईं। नहीं मिला: आवेदन का रास्ता, दस्तावेज़ों की पूरी सूची, आधिकारिक हेल्पलाइन (व्हाट्सऐप नंबर की पुष्टि नहीं), दिसंबर 2026 का कोई भुगतान समाचार।",
+ en_note="Sources checked (23 Dec 2026): Deccan Chronicle (16 and 22 Jul 2026), GKToday (22 Jul 2026 and its report on G.O.Ms.No.26), The Hans India (8 Oct 2026), plus the sources of 21 Nov. Update: the page earlier cited the 7 Oct Cabinet; the order itself (G.O.Ms.No.26, 10 Oct) is described in GKToday's report. The land/income/electricity/attendance limits are the 2025-26 rules and are not re-confirmed for 2026-27. Not found: an application route, a full document list, an official helpline (the WhatsApp number is unconfirmed), any December 2026 payment news.")
+
+# ---- Sikkim Aama ----
+_ref("sikkim-aama-sashaktikaran-yojana",
+ hi_about="निजी पोर्टल govtschemes.in (22 दिसंबर 2026 को देखा) के अनुसार पात्र 18 से 59 साल की वे माताएँ हैं जो नौकरी में नहीं हैं (अविवाहित, विधवा, तलाकशुदा, अलग रह रही और गोद लेने वाली माताएँ भी), जिनके पास सिक्किम सब्जेक्ट सर्टिफ़िकेट/COI या निवास प्रमाण पत्र, मतदाता पहचान पत्र और PHH/AAY राशन श्रेणी है। यह जानकारी सरकारी पेज से पुष्ट नहीं है। सिक्किम हेराल्ड (21 जुलाई अंक, 5 अगस्त 2026) में योजना को एकल माताओं की आजीविका, बच्चों की पढ़ाई और स्वास्थ्य के लिए सहायता बताया गया है, जिसमें राशि या नियम नहीं हैं; यानी लाभार्थी की परिभाषा अलग-अलग स्रोतों में एक जैसी नहीं है।",
+ en_about="As per the private portal govtschemes.in (viewed 22 Dec 2026), eligible mothers are aged 18 to 59 and not in employment (including unmarried, widowed, divorced, separated and adoptive mothers), holding a Sikkim Subject Certificate/COI or residence certificate, a voter card and PHH/AAY ration status. This is not confirmed by a government page. The Sikkim Herald (21 July issue, dated 5 Aug 2026) describes the scheme as help for single mothers for livelihood, children's education and healthcare, with no amounts or rules, so who counts as a beneficiary is not described the same way in every source.",
+ hi_faq=[
+  ("किसे नहीं मिलता?", "निजी पोर्टल govtschemes.in के अनुसार जिसके परिवार में कोई सदस्य नियमित सरकारी, PSU या बैंक की नौकरी में है, जिसका पति/पत्नी या स्वयं सरकारी ठेकेदार/सप्लायर है, या जो कोई सरकारी पेंशन ले रही है; सिक्किम से स्थायी रूप से बाहर जाने या मृत्यु पर भुगतान रुकता है। यह सरकारी पेज से पुष्ट नहीं है।"),
+  ("आवेदन ऑनलाइन है या ऑफ़लाइन?", "govtschemes.in के अनुसार ऑफ़लाइन, ब्लॉक डेवलपमेंट ऑफ़िस (BDO) के ज़रिए, जहाँ से जाँच कई स्तरों पर होकर ज़िला कलेक्टर तक जाती है। हमने विभाग की साइट से इसकी पुष्टि नहीं की; अपने BDO से पूछें।"),
+  ("हाल का चेक वितरण कब हुआ?", "अगस्त 2025 में मुख्यमंत्री ने रंगपो में पहली किस्त के चेक दिए (ThePrint)। govtschemes.in पर एक 30 सितंबर 2026 की सूचना के अनुसार 3 और 4 अक्तूबर 2026 को रंगांग-यांगांग क्षेत्र में चेक वितरण तय था; यह निजी स्रोत है और नवंबर-दिसंबर 2026 की कोई ख़बर नहीं मिली।"),
+ ],
+ en_faq=[
+  ("Who is excluded?", "As per the private portal govtschemes.in, a family with a member in regular government, PSU or bank employment, an applicant or spouse who is a government contractor or supplier, or anyone drawing a government pension; payment stops on permanent migration out of Sikkim or on death. Not confirmed by a government page."),
+  ("Is the application online or offline?", "As per govtschemes.in it is offline, through the Block Development Office (BDO), with scrutiny at several levels up to the District Collector. We have not confirmed this on the department's site; ask your BDO."),
+  ("When was the latest cheque distribution?", "In August 2025 the Chief Minister handed over first-instalment cheques at Rangpo (ThePrint). A 30 September 2026 notice on govtschemes.in says cheque distribution was scheduled in the Rangang-Yangang area on 3 and 4 October 2026; this is a private source and we found no news for November-December 2026."),
+ ],
+ hi_note="राशि और नियम बदल सकते हैं और यहाँ की जानकारी रिपोर्टों पर आधारित है। आवेदन से पहले BDO या विभाग से पक्का करें। स्रोत जाँचे (23 दिसंबर 2026, पहले 18 दिसंबर): ThePrint/PTI (10 अगस्त 2025), नामची ज़िला NIC पोर्टल (सितंबर 2025), सिक्किम हेराल्ड (अगस्त 2026), govtschemes.in (निजी पोर्टल, 22 दिसंबर 2026)। नहीं मिला: आधिकारिक आवेदन तारीख़, हेल्पलाइन, विभाग की साइट और गाइडलाइन पीडीएफ़ (नहीं पढ़ी), 2026 की किस्त की पुष्टि, और 2027 में 50,000 माताओं तक विस्तार की ख़बर (एक निजी साइट पर, सरकारी पुष्टि नहीं, इसलिए नहीं रखी)।",
+ en_note="Amounts and rules can change and this is based on reports. Confirm with your BDO or the department before applying. Sources checked (23 Dec 2026, earlier 18 Dec): ThePrint/PTI (10 Aug 2025), Namchi district NIC portal (Sep 2025), Sikkim Herald (Aug 2026), govtschemes.in (private portal, 22 Dec 2026). Not found: an official application date, a helpline, the department's site and guideline PDF (not read), confirmation of a 2026 instalment, and a reported expansion to 50,000 mothers in 2027 (on one private site, no official confirmation, so not included).")
