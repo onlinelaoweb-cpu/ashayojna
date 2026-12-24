@@ -310,3 +310,18 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Last dates for a khabar post come from its row in `deadlines.py` (or a `last-date-<d>-<month>-<yyyy>` slug); build.py adds the 'last date has passed' note by itself, so keep those rows correct.
 - Set a per-page `VERIFIED` date only when the page was truly re-verified that day (for yojana pages it also drives sitemap lastmod and schema dateModified).
 - English home (23 Dec 2026, owner request): shows `img/home-banner-en*.{jpg,webp}` (1600x738, Gemini mark cropped off) in the same `hbanner` block; English og:image stays og-image.png.
+
+## Part I addendum 8 - Search Console export 2026-12-25 (owner, 3 months to 22 Dec; Web only)
+- Totals: 760 clicks, 67.9k impressions, CTR 1.1%; India 749 clicks; mobile 654 / desktop 104 (desktop pos 17.5 vs mobile 9.4). Peak 7 Dec 81 clicks; last 7 days ~10 clicks and ~1,150 impressions a day (about -85% from peak), average position drifted from ~9-10 to ~13-16. Do not panic: new-page boost and trending topics (VB-G RAM G, TN cow-goat) are cooling; 24-31 Dec is also slow. central-vb-g-ram-g alone = 150 clicks (20%).
+- Part B priority list for the next 3-4 days (verified facts only, answer the query in title/first line/FAQ; no invented amounts or dates; nothing is written before the sources are read):
+  1. en/guides/nsp-otr-scholarship-status-guide (5,292 imp, 7 clicks, pos 9.7; 50+ variants: how to know OTR number, forgot OTR, OTR eKYC/face, login, CSC).
+  2. TN free milch cow-goat: the khabar (5,370 imp, 46 clicks) is past its 17 Dec last date; build an evergreen yojana page (status, portal, how to apply) + Hindi; queries 'tnahschemes', 'free goat scheme tamilnadu apply online'.
+  3. uttarakhand-nanda-gaura (2,538 imp, 13 clicks): spelling variants gaura/gora/gauri/nanda devi/kanya dhan in title/first line, latest last-date status.
+  4. birth-certificate-online-guide (hi 943 imp, 4 clicks) and death-certificate-registration-guide: put the verified 'kitne din' answer in the title/first line, hedge by state.
+  5. en/yojana/karnataka-yuva-nidhi (1,097 imp, 4 clicks): 'is it stopped / amount' FAQ from current news.
+  6. PFMS error wording (frozen, pending at PFMS, not sent to PFMS, data not found on PFMS): FAQ in dbt-payment-not-received-pfms-status-guide (pos 5.4) only if an official or two-source meaning is read.
+  7. central-nikshay-poshan-yojana and pm-matru-vandana-yojana: 'paisa/kist kab aayegi' answers from official sources only.
+  8. Update status on expired deadlines that still rank: maharashtra-rabi-crop-insurance (15 Dec), rajasthan-pension-annual-verification, karnataka ration e-KYC; en/guides/pm-kisan-ekyc-guide (677 imp, 0 clicks).
+- Smaller: 'mahila shetkari praman patra' (Maharashtra), 'pension kab aayegi' (consider a state-wise official-date tracker inside kist.html), marriage-certificate guide title ('kahan aur kaise banta hai').
+- Ignore: foreign-country impressions (Brazil, Argentina, Vietnam...), pasted SMS queries, acronym queries at position 60-90 (pmjjby, pmsby, pmvvy), http:// URL variants.
+- Owner to send next: Discover performance export and the Page indexing export (re-check of the 9 'crawled - not indexed' pages was due 24 Dec).
