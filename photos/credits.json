@@ -1903,5 +1903,19 @@
   "name": "Owner-supplied",
   "query": "owner-supplied hero image (appears AI-generated)",
   "out": "img/news-"
+ },
+ "up-free-ration-chana-soybean-oil-salt-cabinet-17-december-2026": {
+  "name": "Barney Goodman",
+  "link": "https://unsplash.com/@bgoodpic",
+  "id": "tsIXJXdyXt0",
+  "query": "food grains sacks market",
+  "out": "img/news-"
+ },
+ "bihar-sugarcane-farmers-state-aid-rs-20-per-quintal-cabinet-11-december-2026": {
+  "name": "SHUXIN WU",
+  "link": "https://unsplash.com/@liday",
+  "id": "njW2zvLRw7Q",
+  "query": "sugarcane field",
+  "out": "img/news-"
  }
 }
