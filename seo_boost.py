@@ -266,3 +266,13 @@ for _sl, _hi, _en in (
 # ---- 18 Dec 2026 ----
 BOOST["himachal-mukhyamantri-kanyadan-yojana"] = {"hi": [("हिमाचल कन्यादान योजना में कितनी सहायता मिलती है?", "रिपोर्टों के अनुसार बेटी की शादी पर ₹51,000 तक की सहायता है और आय सीमा लगभग ₹50,000 बताई गई है। पिछले सालों की राशि अलग रही है और शुभ विवाह योजना में विलय की स्थिति पक्की नहीं है, इसलिए आवेदन से पहले CDPO या ज़िला कार्यक्रम अधिकारी के कार्यालय में पूछ लें।")],
  "en": [("How much aid does the Himachal Kanyadan Yojana give?", "As per reports the aid is up to ₹51,000 for a daughter's marriage, with an income limit of about ₹50,000. Amounts differed in earlier years and the merger with the Shubh Vivah scheme is unconfirmed, so ask the CDPO or District Programme Officer office before applying.")]}
+
+# ---- 24 Dec 2026: Part E FAQs (facts as on the refreshed pages: NHA FAQ, Drishti IAS, PIB) ----
+for _sl, _hi, _en in (
+ ("ayushman-vay-vandana-yojana", ("आयुष्मान वय वंदना में कार्ड बनने के बाद इलाज के लिए इंतज़ार करना पड़ता है?", "NHA की बुज़ुर्गों वाली FAQ के अनुसार कोई प्रतीक्षा अवधि नहीं है और कार्ड बनने के बाद पहले दिन से कैशलेस इलाज मिल सकता है। इलाज सूचीबद्ध अस्पताल में और योजना के पैकेज के तहत ही होता है; अस्पताल से पहले पूछ लें।"),
+  ("Is there a waiting period after the Ayushman Vay Vandana card is made?", "As per the NHA FAQ for senior citizens there is no waiting period, and cashless treatment can start from day one after the card is made. Treatment is at a listed hospital and under the scheme's packages; check with the hospital first.")),
+ ("pm-kusum-yojana", ("PM-KUSUM का पूरा नाम क्या है?", "PM-KUSUM का पूरा नाम प्रधानमंत्री किसान ऊर्जा सुरक्षा एवं उत्थान महाभियान है। ड्रिष्टि IAS के अनुसार इसके तीन घटक हैं: A (ग्रिड से जुड़े सोलर प्लांट), B (अलग सोलर पंप) और C (मौजूदा पंपों का सोलराइज़ेशन)।"),
+  ("What is the full form of PM-KUSUM?", "PM-KUSUM stands for Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan. As per Drishti IAS it has three components: A (grid-connected solar plants), B (stand-alone solar pumps) and C (solarisation of existing pumps).")),
+):
+    _b = BOOST.setdefault(_sl, {"hi": [], "en": []})
+    _b["hi"] = list(_b.get("hi", [])) + [_hi]; _b["en"] = list(_b.get("en", [])) + [_en]

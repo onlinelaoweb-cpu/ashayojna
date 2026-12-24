@@ -6146,3 +6146,166 @@ _ref("sikkim-aama-sashaktikaran-yojana",
  ],
  hi_note="राशि और नियम बदल सकते हैं और यहाँ की जानकारी रिपोर्टों पर आधारित है। आवेदन से पहले BDO या विभाग से पक्का करें। स्रोत जाँचे (23 दिसंबर 2026, पहले 18 दिसंबर): ThePrint/PTI (10 अगस्त 2025), नामची ज़िला NIC पोर्टल (सितंबर 2025), सिक्किम हेराल्ड (अगस्त 2026), govtschemes.in (निजी पोर्टल, 22 दिसंबर 2026)। नहीं मिला: आधिकारिक आवेदन तारीख़, हेल्पलाइन, विभाग की साइट और गाइडलाइन पीडीएफ़ (नहीं पढ़ी), 2026 की किस्त की पुष्टि, और 2027 में 50,000 माताओं तक विस्तार की ख़बर (एक निजी साइट पर, सरकारी पुष्टि नहीं, इसलिए नहीं रखी)।",
  en_note="Amounts and rules can change and this is based on reports. Confirm with your BDO or the department before applying. Sources checked (23 Dec 2026, earlier 18 Dec): ThePrint/PTI (10 Aug 2025), Namchi district NIC portal (Sep 2025), Sikkim Herald (Aug 2026), govtschemes.in (private portal, 22 Dec 2026). Not found: an official application date, a helpline, the department's site and guideline PDF (not read), confirmation of a 2026 instalment, and a reported expansion to 50,000 mothers in 2027 (on one private site, no official confirmation, so not included).")
+
+
+# ======================= 2026-12-24 Part B refresh (5 pages) =======================
+_D1224 = {"hi": "24 दिसंबर 2026", "en": "24 December 2026", "iso": "2026-12-24"}
+
+def _ref24(s, **kw):
+    _ref(s, **kw)
+    VERIFIED[s] = _D1224
+
+def _rf(s, old_q_hi, new_hi, new_en):
+    """replace the FAQ whose Hindi question starts with old_q_hi (same index in English)."""
+    y = _y(s); e = _EN[s]
+    i = next(k for k, q in enumerate(y["faq"]) if q[0].startswith(old_q_hi))
+    y["faq"] = list(y["faq"]); e["faq"] = list(e["faq"])
+    y["faq"][i] = new_hi; e["faq"][i] = new_en
+
+def _rl(s, field, i, new_hi, new_en):
+    y = _y(s); e = _EN[s]
+    y[field] = list(y[field]); e[field] = list(e[field])
+    y[field][i] = new_hi; e[field][i] = new_en
+
+def _fact(s, label_hi, new_hi, new_en):
+    y = _y(s); e = _EN[s]
+    i = next(k for k, f in enumerate(y["facts"]) if f[0] == label_hi)
+    y["facts"] = list(y["facts"]); e["facts"] = list(e["facts"])
+    y["facts"][i] = tuple(new_hi); e["facts"][i] = tuple(new_en)
+
+# ---- 1) PM Ujjwala ----
+_s = "pm-ujjwala-yojana"
+_fact(_s, "सब्सिडी वाले रिफ़िल", ("सब्सिडी वाले रिफ़िल", "FY 2025-26 में साल में 9 तक; FY 2026-27 में रिपोर्ट के अनुसार साल में 4 तक"),
+      ("Subsidised refills", "Up to 9 a year in FY 2025-26; reported as up to 4 a year in FY 2026-27"))
+_rl(_s, "benefits", 2,
+    "कैबिनेट के अगस्त 2025 के फ़ैसले (PMO पेज) के अनुसार FY 2025-26 में ₹300 की सब्सिडी साल में 9 रिफ़िल तक थी। FY 2026-27 में भी ₹300 की सब्सिडी जारी रहने की रिपोर्ट है (द हिंदू के हवाले से, 21 दिसंबर 2026), और हंस इंडिया (23 दिसंबर 2026, वित्त मंत्री के संसद में बयान के हवाले से) के अनुसार साल में 4 रिफ़िल तक। 4 की संख्या हमें सिर्फ़ इसी एक रिपोर्ट में मिली और कोई सरकारी विज्ञप्ति नहीं पढ़ी जा सकी; गैस एजेंसी से ताज़ा नियम पूछें",
+    "As per the Cabinet decision of August 2025 (PMO page) the ₹300 subsidy covered up to 9 refills in FY 2025-26. Reports say the ₹300 subsidy continues in FY 2026-27 (citing The Hindu, 21 Dec 2026), and Hans India (23 Dec 2026, citing the Finance Minister in Parliament) says up to 4 refills a year. We found the figure 4 only in this one report and could not read a government release; ask your gas agency for the latest rule")
+_rf(_s, "उज्ज्वला में कितनी सब्सिडी",
+    ("उज्ज्वला में कितनी सब्सिडी मिलती है?", "₹300 प्रति 14.2 किलो सिलेंडर (5 किलो पर अनुपात में)। FY 2026-27 में भी जारी रहने की रिपोर्ट है; हंस इंडिया (23 दिसंबर 2026) ने वित्त मंत्री के हवाले से साल में 4 रिफ़िल तक बताया है। पिछले साल FY 2025-26 में सीमा 9 रिफ़िल थी (कैबिनेट, अगस्त 2025)। सरकारी विज्ञप्ति हमने नहीं पढ़ी, इसलिए गैस एजेंसी या pmuy.gov.in से पक्का करें।"),
+    ("How much subsidy does Ujjwala give?", "₹300 per 14.2 kg cylinder (pro-rata for 5 kg). It is reported to continue in FY 2026-27; Hans India (23 Dec 2026), citing the Finance Minister, says up to 4 refills a year, against 9 in FY 2025-26 (Cabinet, Aug 2025). We did not read a government release, so confirm with your gas agency or pmuy.gov.in."))
+_rf(_s, "क्या FY 2026-27 में ₹300",
+    ("क्या FY 2026-27 में ₹300 सब्सिडी जारी है?", "हाँ, रिपोर्टों के अनुसार। द हिंदू के हवाले से द रीडर (21 दिसंबर 2026) और समाचार जगत (1 अक्तूबर 2026) ने FY 2026-27 के लिए ₹300 की सब्सिडी जारी रहने और लगभग ₹12,000 करोड़ के ख़र्च की बात कही है। हमें पीआईबी की FY 2026-27 वाली विज्ञप्ति नहीं मिली, इसलिए अंतिम पुष्टि गैस एजेंसी या pmuy.gov.in से करें।"),
+    ("Is the ₹300 subsidy continuing in FY 2026-27?", "Yes, as per reports. The Reader (citing The Hindu, 21 Dec 2026) and Samachar Jagat (1 Oct 2026) say the ₹300 subsidy continues for FY 2026-27 with an outlay of about ₹12,000 crore. We did not find a PIB release for FY 2026-27, so get final confirmation from your gas agency or pmuy.gov.in."))
+_ref24(_s,
+ hi_about="राज्यसभा में दिए जवाब पर आधारित रिपोर्ट (द हिंदू के हवाले से द रीडर, 21 दिसंबर 2026) के अनुसार कुल कनेक्शन लगभग 10.57 करोड़ हैं (उत्तर प्रदेश लगभग 1.90 करोड़, पश्चिम बंगाल 1.24 करोड़, बिहार 1.21 करोड़) और FY 2025-26 में रिफ़िल 6.5% बढ़कर 49.21 करोड़ हुए।",
+ en_about="As per a report on a Rajya Sabha reply (The Reader, citing The Hindu, 21 Dec 2026), total connections are about 10.57 crore (Uttar Pradesh about 1.90 crore, West Bengal 1.24 crore, Bihar 1.21 crore) and refills rose 6.5% to 49.21 crore in FY 2025-26.",
+ hi_faq=[("दिल्ली में उज्ज्वला लाभार्थी को सिलेंडर कितने का पड़ता है?", "हंस इंडिया (23 दिसंबर 2026, वित्त मंत्री के हवाले से) के अनुसार दिल्ली में 14.2 किलो का सिलेंडर ₹942 का है और ₹300 की सब्सिडी के बाद उज्ज्वला लाभार्थी को ₹642 पड़ता है। दूसरे शहरों में बाज़ार भाव अलग होता है, इसलिए रक़म बदलेगी।")],
+ en_faq=[("What does an Ujjwala beneficiary pay for a cylinder in Delhi?", "As per Hans India (23 Dec 2026, citing the Finance Minister) a 14.2 kg cylinder costs ₹942 in Delhi and an Ujjwala beneficiary effectively pays ₹642 after the ₹300 subsidy. The market price differs in other cities, so the amount will differ.")],
+ hi_note="स्रोत जाँचे (24 दिसंबर 2026): हंस इंडिया (23 दिसंबर 2026), द रीडर/द हिंदू (21 दिसंबर 2026), समाचार जगत (1 अक्तूबर 2026), पीआईबी (अगस्त 2025, PRID 2154132), pmuy.gov.in का मुख्य पेज (23 नवंबर को पढ़ा)। पीआईबी की FY 2026-27 विज्ञप्ति और pmuy.gov.in दोबारा नहीं पढ़ पाए; 4 रिफ़िल की संख्या सिर्फ़ एक रिपोर्ट में है। eKYC नियम और हेल्पलाइन की पुष्टि नहीं हुई।",
+ en_note="Sources checked (24 Dec 2026): Hans India (23 Dec 2026), The Reader/The Hindu (21 Dec 2026), Samachar Jagat (1 Oct 2026), PIB (Aug 2025, PRID 2154132), the pmuy.gov.in home page (read 23 Nov). We could not read a PIB FY 2026-27 release or re-open pmuy.gov.in; the figure of 4 refills is in one report only. The eKYC rule and a helpline were not confirmed.",
+ hi_short="गरीब परिवार की महिला को मुफ़्त एलपीजी कनेक्शन और सिलेंडर पर ₹300 की सब्सिडी; FY 2026-27 में भी जारी, रिपोर्ट के अनुसार साल में 4 रिफ़िल तक।",
+ en_short="Free LPG connection for women from poor families and a ₹300 subsidy per cylinder; reported to continue in FY 2026-27 with up to 4 refills a year.")
+
+# ---- 2) PM-KUSUM ----
+_s = "pm-kusum-yojana"
+_fact(_s, "स्थिति", ("स्थिति", "पात्र प्रोजेक्ट्स के पूरा होने की समय-सीमा 31 मार्च 2027 तक बढ़ी (नए आवेदन की तारीख़ नहीं)"),
+      ("Status", "Completion deadline for eligible projects extended to 31 March 2027 (not a new-application date)"))
+_ref24(_s,
+ rep=[("किन घटकों पर यह लागू है, यह स्रोतों में साफ़ नहीं।",
+       "यह प्रोजेक्ट पूरा करने की समय-सीमा है, नए किसानों के आवेदन की आख़िरी तारीख़ नहीं। रिन्यूएबल वॉच (31 मार्च 2026) के अनुसार फ़ीडर-स्तर के प्रोजेक्ट (घटक A और C) में वित्तीय क्लोज़र 30 सितंबर 2026 तक और कमीशनिंग 31 मार्च 2027 तक है, जबकि व्यक्तिगत पंप (घटक B और C) की कमीशनिंग के लिए यही रिपोर्ट 30 सितंबर 2026 लिखती है; एनर्जेटिका (30 मार्च 2026) सब पर 31 मार्च 2027 बताती है। दोनों रिपोर्टें अलग हैं, इसलिए अपने राज्य की एजेंसी से पूछें। देरी की वजह बैंकों/वित्तीय संस्थाओं से ऋण मिलने में देरी बताई गई है।",
+       "which components this covers is not clear in the sources.",
+       "This is a project-completion deadline, not a last date for new farmer applications. As per Renewable Watch (31 Mar 2026) feeder-level projects (Components A and C) get financial closure till 30 Sep 2026 and commissioning till 31 Mar 2027, while for individual pumps (Components B and C) the same report gives 30 Sep 2026 for commissioning; Energetica (30 Mar 2026) gives 31 Mar 2027 for all. The two reports differ, so ask your state agency. The reason given is delay in loans from banks/financial institutions.")],
+ hi_faq=[
+  ("PM-KUSUM की समय-सीमा 31 मार्च 2027 का क्या मतलब है?", "रिपोर्टों (एनर्जेटिका, रिन्यूएबल वॉच, मार्च 2026) के अनुसार MNRE ने उन प्रोजेक्ट्स की समय-सीमा बढ़ाई जिनके बिजली ख़रीद समझौते (PPA) या वर्क ऑर्डर 31 दिसंबर 2025 तक जारी हो चुके थे, क्योंकि बैंक ऋण में देरी हुई। यह प्रोजेक्ट पूरा करने की तारीख़ है, किसानों के नए आवेदन की नहीं। बाद की और बढ़ोतरी सिर्फ़ मामला-दर-मामला बताई गई है।"),
+  ("PM-KUSUM 2.0 आ गई क्या?", "नहीं। मार्च 2026 की रिपोर्ट के अनुसार PM-KUSUM 2.0 अभी तैयार की जा रही है और अधिसूचित नहीं हुई; मौजूदा देनदारियाँ उसमें शामिल की जानी बताई गई हैं। दिसंबर 2026 तक कोई अधिसूचना हमें नहीं मिली।"),
+  ("PM-KUSUM के तीन घटक A, B, C क्या हैं?", "ड्रिष्टि IAS के अनुसार A: बंजर/परती ज़मीन पर ग्रिड से जुड़े सोलर प्लांट; B: अलग (ऑफ़-ग्रिड) सोलर कृषि पंप; C: ग्रिड से जुड़े मौजूदा पंपों का सोलराइज़ेशन। आपके लिए सबसे आम घटक B और C हैं।"),
+ ],
+ en_faq=[
+  ("What does the 31 March 2027 PM-KUSUM deadline mean?", "As per reports (Energetica, Renewable Watch, Mar 2026) MNRE extended the timeline for projects whose power purchase agreements (PPA) or work orders were issued by 31 December 2025, because of delays in bank loans. It is a project-completion date, not a last date for farmers to apply. Any further extension is described only as case-by-case."),
+  ("Has PM-KUSUM 2.0 started?", "No. As per a March 2026 report PM-KUSUM 2.0 is still being formulated and is not notified; existing liabilities are said to be taken into it. We found no notification up to December 2026."),
+  ("What are Components A, B and C of PM-KUSUM?", "As per Drishti IAS: A is grid-connected solar plants on barren/fallow land; B is stand-alone (off-grid) solar agricultural pumps; C is solarisation of existing grid-connected pumps. B and C are the most common for individual farmers."),
+ ],
+ hi_note="स्रोत जाँचे (24 दिसंबर 2026): रिन्यूएबल वॉच (31 मार्च 2026), एनर्जेटिका (30 मार्च 2026), ड्रिष्टि IAS (अप्रैल 2026), डीडी न्यूज़ (16 दिसंबर 2025), साथ में 22 नवंबर वाले स्रोत। MNRE का मूल आदेश और pmkusum.mnre.gov.in हम नहीं पढ़ पाए। 30/30/10 सब्सिडी बँटवारा और पंप साइज़ किसी 2026 स्रोत में नहीं मिला, इसलिए राज्य के अनुसार बदल सकता है; घटक B/C की तारीख़ पर रिपोर्टें अलग हैं।",
+ en_note="Sources checked (24 Dec 2026): Renewable Watch (31 Mar 2026), Energetica (30 Mar 2026), Drishti IAS (Apr 2026), DD News (16 Dec 2025), plus the sources of 22 Nov. We could not read MNRE's original order or pmkusum.mnre.gov.in. The 30/30/10 subsidy split and pump sizes were not found in any 2026 source, so they may vary by state; reports differ on the Component B/C date.")
+
+# ---- 3) Ayushman Vay Vandana ----
+_s = "ayushman-vay-vandana-yojana"
+_rep_hi = "हमारे स्रोत यह साफ़ नहीं करते कि ₹5 लाख परिवार के कई बुज़ुर्गों में बँटता है या हर बुज़ुर्ग के लिए अलग है, और वह 'अतिरिक्त' है या नहीं; इसलिए इसे पक्का न मानें और अस्पताल/हेल्पलाइन से पूछें।"
+_ref24(_s,
+ rep=[(_rep_hi, "", "Our sources do not make clear whether the ₹5 lakh is shared among several seniors of a family or is separate for each, or whether it is 'additional', so do not assume either; ask the hospital/helpline.", "")],
+ hi_about="पीआईबी (29 अक्तूबर 2026) और NHA की बुज़ुर्गों वाली FAQ के अनुसार: जो परिवार पहले से PM-JAY में हैं, उनके 70+ सदस्यों को परिवार के सामान्य ₹5 लाख के अलावा अलग से ₹5 लाख तक का कवर मिलता है, जो सिर्फ़ 70+ सदस्यों के लिए है। एक परिवार में दो या ज़्यादा 70+ बुज़ुर्ग हों तो यह ₹5 लाख उनके बीच साझा होता है। योजना 29 अक्तूबर 2024 को शुरू हुई; पीआईबी के अनुसार 20 अक्तूबर 2026 तक लगभग 23.46 लाख भर्तियाँ (₹5,668.80 करोड़ के दावे) मंज़ूर हुईं। इलाज पहले दिन से कैशलेस है, कोई प्रतीक्षा अवधि नहीं।",
+ en_about="As per PIB (29 Oct 2026) and the NHA FAQ for senior citizens: in families already under PM-JAY, the 70+ members get up to ₹5 lakh a year over and above the family's normal ₹5 lakh, and this extra cover is only for the 70+ members. If a family has two or more 70+ seniors the ₹5 lakh is shared among them. The scheme began on 29 October 2024; as per PIB about 23.46 lakh hospital admissions worth ₹5,668.80 crore were authorised up to 20 October 2026. Treatment is cashless from day one, with no waiting period.",
+ hi_faq=[
+  ("घर में दो बुज़ुर्ग हों तो कवर कैसे बँटता है?", "NHA की FAQ के अनुसार एक परिवार में दो या ज़्यादा 70+ सदस्य हों तो ₹5 लाख की सीमा उनके बीच साझा होती है। जो परिवार पहले से PM-JAY में है, उसके बाक़ी सदस्यों का सामान्य ₹5 लाख अलग रहता है।"),
+  ("मेरे पास पहले से प्राइवेट बीमा, ESIC या CGHS है, तो?", "NHA की FAQ के अनुसार निजी बीमा या ESIC वाले बुज़ुर्ग भी पात्र हैं। CGHS वाले बुज़ुर्ग CGHS या PM-JAY में से एक चुन सकते हैं, और सरकारी योजना छोड़ने के बाद वापस नहीं आ सकते। ECHS या CAPF के लिए नियम हमें इस FAQ में नहीं मिले; पूछ कर तय करें।"),
+ ],
+ en_faq=[
+  ("How is the cover split when a home has two seniors?", "As per the NHA FAQ, if a family has two or more members aged 70+, the ₹5 lakh limit is shared among them. In a family already under PM-JAY, the other members' normal ₹5 lakh stays separate."),
+  ("I already have private insurance, ESIC or CGHS. Can I still get it?", "As per the NHA FAQ, seniors with private insurance or ESIC are eligible. CGHS beneficiaries can choose either CGHS or PM-JAY, and cannot return once they give up a government scheme. We did not find the rule for ECHS or CAPF in this FAQ; check before deciding."),
+ ],
+ hi_note="स्रोत जाँचे (24 दिसंबर 2026): पीआईबी (29 अक्तूबर 2026, PRID 2330009), NHA की बुज़ुर्गों वाली FAQ (बिना तारीख़), ऑर्गनाइज़र (4 नवंबर 2026), वनइंडिया (31 जनवरी 2026), साथ में 22 नवंबर वाले स्रोत। हेल्पलाइन 1800-110-770 सिर्फ़ वनइंडिया में मिली, NHA/पीआईबी में नहीं। ताज़ा कार्ड गिनती और ECHS का नियम पुष्ट नहीं हुए।",
+ en_note="Sources checked (24 Dec 2026): PIB (29 Oct 2026, PRID 2330009), the NHA FAQ for senior citizens (undated), Organiser (4 Nov 2026), OneIndia (31 Jan 2026), plus the sources of 22 Nov. The 1800-110-770 helpline was found only in OneIndia, not on NHA/PIB. The latest card count and the ECHS rule are not confirmed.",
+ hi_short="70+ बुज़ुर्गों को ₹5 लाख तक कैशलेस इलाज, कार्ड सिर्फ़ आधार से (आयुष्मान ऐप या beneficiary.nha.gov.in)। पहले से PM-JAY वाले परिवार में 70+ को अलग से ₹5 लाख तक।",
+ en_short="Cashless treatment up to ₹5 lakh for 70+ seniors; the card needs only Aadhaar (Ayushman App or beneficiary.nha.gov.in). In a family already under PM-JAY, the 70+ members get up to ₹5 lakh extra.")
+_rl(_s, "benefits", 0,
+    "₹5 लाख प्रति परिवार प्रति वर्ष कैशलेस इलाज (पीआईबी); PM-JAY वाले परिवार के 70+ सदस्यों को इसके अलावा ₹5 लाख तक अलग से, और कई 70+ सदस्य हों तो यह राशि साझा (NHA FAQ)",
+    "Cashless treatment of ₹5 lakh per family per year (PIB); 70+ members of a family already under PM-JAY get up to ₹5 lakh extra, shared if there are several 70+ members (NHA FAQ)")
+_rl(_s, "elig", 2,
+    "CGHS वाले बुज़ुर्ग CGHS या PM-JAY में से एक चुन सकते हैं (सरकारी योजना छोड़ने पर वापसी नहीं, NHA FAQ)",
+    "CGHS beneficiaries can choose either CGHS or PM-JAY (no return once a government scheme is given up, NHA FAQ)")
+_rf(_s, "वय वंदना में कितना कवर",
+    ("वय वंदना में कितना कवर मिलता है?", "पीआईबी (29 अक्तूबर 2026) और NHA की FAQ के अनुसार ₹5 लाख प्रति परिवार प्रति वर्ष; जो परिवार पहले से PM-JAY में है, उसके 70+ सदस्यों को इसके अलावा अलग से ₹5 लाख तक, जो सिर्फ़ 70+ के लिए है और उनके बीच साझा होता है।"),
+    ("How much cover does Vay Vandana give?", "As per PIB (29 Oct 2026) and the NHA FAQ, ₹5 lakh per family per year; in a family already under PM-JAY, the 70+ members get up to ₹5 lakh extra, only for the 70+ members and shared among them."))
+_rf(_s, "कार्ड कैसे बनेगा",
+    ("कार्ड कैसे बनेगा?", "NHA की FAQ के अनुसार beneficiary.nha.gov.in पर या आयुष्मान ऐप में आधार e-KYC से। इसके लिए सिर्फ़ आधार चाहिए। जो बुज़ुर्ग पहले से PM-JAY में हैं, उन्हें टॉप-अप के लिए e-KYC दोबारा करना होता है। पोर्टल की स्क्रीन बदल सकती है; अटकने पर नज़दीकी आयुष्मान केंद्र/अस्पताल के आयुष्मान मित्र से पूछें।"),
+    ("How is the card made?", "As per the NHA FAQ, through Aadhaar e-KYC on beneficiary.nha.gov.in or the Ayushman App. Only Aadhaar is needed. Seniors already under PM-JAY must redo e-KYC for the top-up. Portal screens can change; if stuck, ask the Ayushman Mitra at a nearby Ayushman centre/hospital."))
+
+# ---- 4) NPS Vatsalya ----
+_s = "nps-vatsalya-yojana"
+_fact(_s, "शुरुआत", ("शुरुआत", "₹250 (NPS ट्रस्ट की FAQ, 16 जून 2026)"), ("Opening amount", "₹250 (NPS Trust FAQ, 16 Jun 2026)"))
+_fact(_s, "सालाना न्यूनतम", ("सालाना न्यूनतम", "₹250; अधिकतम की कोई सीमा नहीं (NPS ट्रस्ट)"), ("Annual minimum", "₹250; no upper limit (NPS Trust)"))
+_rl(_s, "benefits", 0,
+    "खाता ₹250 से खुल सकता है और सालाना कम से कम ₹250 जमा करना होता है, ऊपर कोई सीमा नहीं (NPS ट्रस्ट की FAQ, 16 जून 2026)। ₹1,000 वाला आँकड़ा सितंबर 2024 के पुराने नियम का है और कुछ पुराने पन्नों पर अब भी दिखता है",
+    "The account can be opened with ₹250 and needs at least ₹250 a year, with no upper limit (NPS Trust FAQ, 16 Jun 2026). The ₹1,000 figure is from the older September 2024 rule and still shows on some old pages")
+_rl(_s, "notelig", 1,
+    "जिनके पास बच्चे के नाम पहले से यह खाता है (एक बच्चे का एक ही खाता, NPS ट्रस्ट FAQ)",
+    "A child who already has this account (only one account per child, NPS Trust FAQ)")
+_rl(_s, "docs", 0,
+    "अभिभावक का KYC (आधार, ड्राइविंग लाइसेंस, पासपोर्ट, वोटर आईडी आदि में से) और अभिभावक का PAN या फ़ॉर्म 60",
+    "Guardian's KYC (Aadhaar, driving licence, passport, voter ID etc.) and the guardian's PAN or Form 60")
+_rl(_s, "docs", 1,
+    "बच्चे की जन्म-तिथि का प्रमाण (जन्म प्रमाण पत्र, स्कूल छोड़ने का/मैट्रिक प्रमाण पत्र, नाबालिग का PAN या पासपोर्ट)",
+    "Proof of the child's date of birth (birth certificate, school leaving/matric certificate, minor's PAN or passport)")
+_rf(_s, "न्यूनतम कितना",
+    ("न्यूनतम कितना जमा करना है?", "NPS ट्रस्ट की आधिकारिक FAQ (16 जून 2026) के अनुसार खाता खोलते समय ₹250 और साल में कम से कम ₹250; अधिकतम की कोई सीमा नहीं, योगदान कितनी बार भी कर सकते हैं। बिज़नेस टुडे, आउटलुक बिज़नेस और बिज़नेस स्टैंडर्ड (जनवरी-फ़रवरी 2026) भी यही बताते हैं। ₹1,000 सितंबर 2024 का पुराना नियम है।"),
+    ("What is the minimum to deposit?", "As per the official NPS Trust FAQ (16 Jun 2026) ₹250 to open and at least ₹250 a year; there is no upper limit and any number of contributions is allowed. Business Today, Outlook Business and Business Standard (Jan-Feb 2026) say the same. ₹1,000 was the older September 2024 rule."))
+_rf(_s, "क्या 18 से पहले",
+    ("क्या 18 से पहले पैसे निकल सकते हैं?", "NPS ट्रस्ट की FAQ के अनुसार खाता खुलने के 3 साल बाद अपने योगदान (रिटर्न नहीं) का 25% तक, सिर्फ़ पढ़ाई, तय गंभीर बीमारियों या 75% से ज़्यादा दिव्यांगता के लिए; 18 से पहले अधिकतम 2 बार और 18 से 21 के बीच (KYC के बाद) 2 बार।"),
+    ("Can money be withdrawn before 18?", "As per the NPS Trust FAQ, after 3 years up to 25% of your own contributions (not returns), only for education, specified serious illnesses or disability above 75%; at most 2 times before 18 and 2 more times between 18 and 21 (after KYC)."))
+_rf(_s, "18 साल पर",
+    ("18 साल पर क्या होता है?", "NPS ट्रस्ट की FAQ और बिज़नेस टुडे (जनवरी-फ़रवरी 2026) के अनुसार नया KYC और नॉमिनी ज़रूरी है। 21 साल तक आप खाता चला सकते हैं, पूरी राशि NPS के सामान्य खाते में ले जा सकते हैं या बाहर निकल सकते हैं: 80% तक एकमुश्त और कम से कम 20% से एन्युटी; राशि ₹8 लाख से कम हो तो पूरा निकाल सकते हैं। KYC न हो तो 21 तक लेन-देन बंद रहता है।"),
+    ("What happens at 18?", "As per the NPS Trust FAQ and Business Today (Jan-Feb 2026), fresh KYC and a nominee are required. Until 21 you can continue, move the whole corpus to regular NPS, or exit: up to 80% as a lump sum and at least 20% for an annuity; if the corpus is below ₹8 lakh it can be withdrawn in full. Without KYC no transactions are allowed till 21."))
+_rf(_s, "क्या टैक्स",
+    ("क्या टैक्स में छूट मिलती है?", "NPS ट्रस्ट की FAQ के अनुसार ₹50,000 तक की कटौती, सिर्फ़ पुरानी कर व्यवस्था में। नियम बदल सकते हैं; अपने टैक्स सलाहकार से पक्का करें।"),
+    ("Is there a tax benefit?", "As per the NPS Trust FAQ, a deduction of up to ₹50,000, in the old tax regime only. Rules can change; confirm with a tax adviser."))
+_ref24(_s,
+ hi_about="NPS ट्रस्ट की FAQ (16 जून 2026) के अनुसार खाता 18 साल से कम उम्र के भारतीय नागरिक (NRI/OCI समेत) के नाम खुलता है, एक बच्चे का एक ही खाता हो सकता है और 18 साल पर नया KYC ज़रूरी है। खाता PFRDA के पॉइंट ऑफ़ प्रेज़ेंस (बैंक, India Post, पेंशन फ़ंड) या eNPS पोर्टल से खोला जा सकता है। योजना सितंबर 2024 में शुरू हुई थी (पीआईबी)।",
+ en_about="As per the NPS Trust FAQ (16 Jun 2026) the account is opened in the name of an Indian citizen below 18 (including NRI/OCI), only one account is allowed per child, and fresh KYC is needed at 18. It can be opened through a PFRDA point of presence (banks, India Post, pension funds) or the eNPS portal. The scheme began in September 2024 (PIB).",
+ hi_note="स्रोत जाँचे (24 दिसंबर 2026): NPS ट्रस्ट की NPS वात्सल्य FAQ (अपडेट 16 जून 2026), बिज़नेस टुडे (8 जनवरी और 13 फ़रवरी 2026), आउटलुक बिज़नेस (14 जनवरी 2026), बिज़नेस स्टैंडर्ड (16 जनवरी 2026), पीआईबी (सितंबर 2024), साथ में 23 नवंबर वाले स्रोत। PFRDA का FAQ पेज और DFS की PDF पुरानी राशि (₹1,000) दिखाते हैं। जनवरी 2026 के नए दिशानिर्देशों की लागू होने की तारीख़ और हेल्पलाइन की पुष्टि नहीं हुई।",
+ en_note="Sources checked (24 Dec 2026): NPS Trust NPS Vatsalya FAQ (updated 16 Jun 2026), Business Today (8 Jan and 13 Feb 2026), Outlook Business (14 Jan 2026), Business Standard (16 Jan 2026), PIB (Sep 2024), plus the sources of 23 Nov. The PFRDA FAQ page and a DFS PDF still show the older ₹1,000. The effective date of the January 2026 guidelines and a helpline were not confirmed.",
+ hi_short="माता-पिता बच्चे के नाम ₹250 से NPS खाता खोल सकते हैं (NPS ट्रस्ट की FAQ, जून 2026); 3 साल बाद सीमित निकासी, 18 साल पर नया KYC।",
+ en_short="Parents can open an NPS account in a child's name from ₹250 (NPS Trust FAQ, June 2026); limited withdrawal after 3 years, fresh KYC at 18.")
+
+# ---- 5) PMGKAY ----
+_s = "pm-garib-kalyan-anna-yojana"
+_fact(_s, "हेल्पलाइन", ("हेल्पलाइन", "राज्य का टोल-फ़्री PDS नंबर (nfsa.gov.in पर राज्यवार सूची); राशन कार्ड पोर्टेबिलिटी 14445"),
+      ("Helpline", "Your state's toll-free PDS number (state list on nfsa.gov.in); ration-card portability 14445"))
+_y(_s)["helpline"] = "राज्य का टोल-फ़्री PDS नंबर (nfsa.gov.in पर राज्यवार सूची) · राशन कार्ड पोर्टेबिलिटी (ONORC) हेल्पलाइन: 14445 (महाराष्ट्र खाद्य विभाग के पेज के अनुसार)"
+_EN[_s]["helpline"] = "Your state's toll-free PDS number (state list on nfsa.gov.in) · One Nation One Ration Card helpline: 14445 (as per a Maharashtra food department page)"
+_rl(_s, "docs", 2, "आय प्रमाण पत्र (कई राज्यों में; राज्य के नियम अनुसार)", "Income certificate (in many states; as per state rules)")
+_rl(_s, "docs", 3, "पासपोर्ट फोटो और मोबाइल नंबर (राज्य अनुसार)", "Passport photo and mobile number (varies by state)")
+_rf(_s, "राशन कम मिल रहा",
+    ("राशन कम मिल रहा है तो?", "पहले nfsa.gov.in या अपने राज्य के खाद्य विभाग पोर्टल पर अपनी पात्रता और कोटा देखें, फिर राज्य के टोल-फ़्री PDS नंबर (nfsa.gov.in पर राज्यवार सूची) या ज़िला पूर्ति कार्यालय में शिकायत करें। हमें 1967 के राष्ट्रीय हेल्पलाइन होने की पुष्टि नहीं मिली; वह महाराष्ट्र के पेज पर सिर्फ़ BSNL/MTNL ग्राहकों के लिए लिखा है।"),
+    ("What if I get less ration?", "First check your entitlement and quota on nfsa.gov.in or your state food department portal, then complain on your state's toll-free PDS number (state list on nfsa.gov.in) or at the district supply office. We could not confirm 1967 as a national helpline; a Maharashtra page lists it only for BSNL/MTNL customers."))
+_rf(_s, "राशन कार्ड सूची में मेरा नाम",
+    ("राशन कार्ड सूची में मेरा नाम नहीं है, क्या करूँ?", "PRS के अनुसार कई जगह PHH/AAY सूचियाँ अपडेट नहीं हुईं। nfsa.gov.in पर अपनी राज्य-सूची देखें और ज़िला पूर्ति कार्यालय में आवेदन या शिकायत दर्ज करें, या राज्य का टोल-फ़्री PDS नंबर आज़माएँ।"),
+    ("My name is not on the ration card list, what to do?", "As per PRS the PHH/AAY lists have not been updated in many places. Check your state list on nfsa.gov.in and file an application or complaint at the district supply office, or try your state's toll-free PDS number."))
+_ref24(_s,
+ hi_about="पीआईबी (कैबिनेट, 29 नवंबर 2023) के अनुसार योजना 1 जनवरी 2024 से पाँच साल के लिए जारी रखी गई, यानी दिसंबर 2028 तक (पत्रिका, 5 अगस्त 2026); हमें इसके बाद किसी और बढ़ोतरी की ख़बर नहीं मिली। पीआईबी (31 दिसंबर 2025) के अनुसार लगभग 80 करोड़ लोगों को मुफ़्त अनाज मिल रहा है। 'एक देश एक राशन कार्ड' (ONORC) में उसी राशन कार्ड से देश की किसी भी उचित मूल्य की दुकान से अनाज लिया जा सकता है (nfsa.gov.in की मेरा राशन FAQ)।",
+ en_about="As per PIB (Cabinet, 29 Nov 2023) the scheme was continued for five years from 1 January 2024, i.e. till December 2028 (Patrika, 5 Aug 2026); we found no later extension. As per PIB (31 Dec 2025) about 80 crore people receive free grain. Under 'One Nation One Ration Card' (ONORC) the same ration card can be used to collect grain from any fair price shop in the country (nfsa.gov.in Mera Ration FAQ).",
+ hi_faq=[("दूसरे राज्य में राशन कैसे लें?", "nfsa.gov.in की मेरा राशन FAQ के अनुसार ONORC में अपने उसी राशन कार्ड से किसी भी उचित मूल्य की दुकान से अपना हिस्सा ले सकते हैं (आधार से बायोमेट्रिक सत्यापन होता है)। पोर्टेबिलिटी की शिकायत के लिए 14445 बताया गया है (महाराष्ट्र खाद्य विभाग का पेज)। मात्रा और दुकान की व्यवस्था राज्य के अनुसार थोड़ी अलग हो सकती है।")],
+ en_faq=[("How do I take ration in another state?", "As per the nfsa.gov.in Mera Ration FAQ, under ONORC you can collect your share with the same ration card at any fair price shop (verified with Aadhaar biometrics). For portability complaints 14445 is listed (a Maharashtra food department page). Quantity and shop arrangements may differ a little by state.")],
+ hi_note="स्रोत जाँचे (24 दिसंबर 2026): पीआईबी (29 नवंबर 2023, PRID 1980689; 31 दिसंबर 2025, PRID 2210211), PRS 2026-27 अनुदान-माँग रिपोर्ट, पत्रिका (5 अगस्त 2026), nfsa.gov.in की मेरा राशन FAQ और राज्य टोल-फ़्री पेज, महाराष्ट्र खाद्य विभाग का NFSA पेज (बिना तारीख़)। हेल्पलाइन 1967 राष्ट्रीय नंबर के रूप में पुष्ट नहीं हुई, इसलिए हटाई गई। अंतिम तारीख़ का सरकारी आदेश हमने नहीं पढ़ा (PRS के पाठ में '2029' भी है); राशन कार्ड के दस्तावेज़ और प्रक्रिया राज्य-अनुसार हैं।",
+ en_note="Sources checked (24 Dec 2026): PIB (29 Nov 2023, PRID 1980689; 31 Dec 2025, PRID 2210211), PRS Demand for Grants 2026-27 analysis, Patrika (5 Aug 2026), the nfsa.gov.in Mera Ration FAQ and state toll-free page, the Maharashtra food department NFSA page (undated). Helpline 1967 could not be confirmed as a national number, so it was removed. We did not read an official order stating the end date (PRS's text also says '2029'); ration-card documents and process vary by state.",
+ hi_short="पात्र राशन कार्ड धारकों को हर महीने मुफ़्त अनाज: PHH को 5 किलो प्रति व्यक्ति, AAY को 35 किलो प्रति परिवार; 1 जनवरी 2024 से 5 साल, यानी दिसंबर 2028 तक।",
+ en_short="Free monthly grain for eligible ration card holders: 5 kg per person (PHH) or 35 kg per family (AAY); five years from 1 January 2024, i.e. till December 2028.")

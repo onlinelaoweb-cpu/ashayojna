@@ -244,6 +244,11 @@
 "mod": "2026-12-06",
 "pub": "2026-11-29"
 },
+"guides/stand-up-india-loan-apply-guide": {
+"h": "c7a1c648c1c1",
+"mod": "2026-12-24",
+"pub": "2026-12-24"
+},
 "guides/uan-activation-umang-face-authentication-guide": {
 "h": "3c97e7b8f8f9",
 "mod": "2026-12-01",
@@ -285,13 +290,13 @@
 "pub": "2026-12-23"
 },
 "page/category/bima.html": {
-"h": "8203832b882b",
-"mod": "2026-12-23",
+"h": "bf30c2ad548e",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/category/ghar.html": {
-"h": "447440cf0005",
-"mod": "2026-12-23",
+"h": "b2d0fd210410",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/category/kisan.html": {
@@ -315,13 +320,13 @@
 "pub": "2026-12-23"
 },
 "page/category/swasthya.html": {
-"h": "bbc9a0b5319e",
-"mod": "2026-12-23",
+"h": "19f35d903278",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/checklist.html": {
-"h": "89ef32fcbaad",
-"mod": "2026-12-23",
+"h": "3e78cb87d306",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/contact.html": {
@@ -330,8 +335,8 @@
 "pub": "2026-12-23"
 },
 "page/deadlines.html": {
-"h": "141c78eca6a9",
-"mod": "2026-12-23",
+"h": "abf100304123",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/disclaimer.html": {
@@ -350,13 +355,13 @@
 "pub": "2026-12-23"
 },
 "page/en/category/bima.html": {
-"h": "96487b7402ed",
-"mod": "2026-12-23",
+"h": "7194e7c2b543",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/en/category/ghar.html": {
-"h": "b26998979a47",
-"mod": "2026-12-23",
+"h": "d01540526e60",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/en/category/kisan.html": {
@@ -380,13 +385,13 @@
 "pub": "2026-12-23"
 },
 "page/en/category/swasthya.html": {
-"h": "3a03261eea4b",
-"mod": "2026-12-23",
+"h": "e54eeb1ae119",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/en/checklist.html": {
-"h": "bfeea442d105",
-"mod": "2026-12-23",
+"h": "66559212e612",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/en/contact.html": {
@@ -395,8 +400,8 @@
 "pub": "2026-12-23"
 },
 "page/en/deadlines.html": {
-"h": "5a40b0f50780",
-"mod": "2026-12-23",
+"h": "d81a4c918273",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/en/disclaimer.html": {
@@ -405,8 +410,8 @@
 "pub": "2026-12-23"
 },
 "page/en/find.html": {
-"h": "8b1db208cfde",
-"mod": "2026-12-23",
+"h": "e9c8838d9c80",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/en/glossary.html": {
@@ -415,8 +420,8 @@
 "pub": "2026-12-23"
 },
 "page/en/guides/index.html": {
-"h": "dc3ed5f2bf60",
-"mod": "2026-12-23",
+"h": "b42b372cb481",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/en/how-we-verify.html": {
@@ -425,13 +430,13 @@
 "pub": "2026-12-23"
 },
 "page/en/index.html": {
-"h": "689121c75dbe",
+"h": "eb026113a8c0",
 "mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/en/khabar/index.html": {
-"h": "93f8d0276cb5",
-"mod": "2026-12-23",
+"h": "eeaa55c650ae",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/en/kist.html": {
@@ -655,18 +660,18 @@
 "pub": "2026-12-23"
 },
 "page/en/updates.html": {
-"h": "3ec32081702d",
-"mod": "2026-12-23",
+"h": "43a0c916d9a7",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/en/weekly.html": {
-"h": "41076d700ccd",
-"mod": "2026-12-23",
+"h": "00c0fdb9681b",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/find.html": {
-"h": "f965a87ddbfc",
-"mod": "2026-12-23",
+"h": "531364f2f8d2",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/glossary.html": {
@@ -675,8 +680,8 @@
 "pub": "2026-12-23"
 },
 "page/guides/index.html": {
-"h": "04729368ab50",
-"mod": "2026-12-23",
+"h": "304157cae762",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/how-we-verify.html": {
@@ -685,13 +690,13 @@
 "pub": "2026-12-23"
 },
 "page/index.html": {
-"h": "0c7d27142abe",
-"mod": "2026-12-23",
+"h": "3ea380119e96",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/khabar/index.html": {
-"h": "3d8d500ab434",
-"mod": "2026-12-23",
+"h": "2cffffa66fdc",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/kist.html": {
@@ -915,13 +920,13 @@
 "pub": "2026-12-23"
 },
 "page/updates.html": {
-"h": "889e732349da",
-"mod": "2026-12-23",
+"h": "70f31f7fa053",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "page/weekly.html": {
-"h": "78cb3af4334c",
-"mod": "2026-12-23",
+"h": "137de40413f7",
+"mod": "2026-12-24",
 "pub": "2026-12-23"
 },
 "yojana/ap-annadata-sukhibhava": {
