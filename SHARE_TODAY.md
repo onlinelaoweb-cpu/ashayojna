@@ -33,4 +33,6 @@
 और योजनाएँ: https://ashayojana.com/f/
 
 # Photo list
-(updated after the H2 photo run)
+(optional; the auto workflow found no photo for these two)
+- up-free-ration-chana-soybean-oil-salt-cabinet-17-december-2026 -> photos/<slug>.jpg ; keywords: ration shop grains, lentils chana sack, cooking oil bottle (landscape, no clear faces, no logos or text)
+- bihar-sugarcane-farmers-state-aid-rs-20-per-quintal-cabinet-11-december-2026 -> photos/<slug>.jpg ; keywords: sugarcane field, sugarcane harvest, cane trolley (landscape, no clear faces, no logos or text)
