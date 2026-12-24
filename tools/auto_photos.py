@@ -162,6 +162,8 @@ OVERRIDE["himachal-mukhyamantri-kanyadan-yojana"] = "indian wedding bride hands 
 REFRESH["himachal-mukhyamantri-kanyadan-yojana"] = "indian wedding bride hands mehndi"
 PRIORITY = set(list(REFRESH)[-60:])
 OVERRIDE["haryana-rabi-crop-insurance-agristack-id-31-december-2026"] = "mustard field india"  # 21 Dec owner request: pick by API
+OVERRIDE["up-free-ration-chana-soybean-oil-salt-cabinet-17-december-2026"] = "food grains sacks market"  # 24 Dec owner request (first query found nothing)
+OVERRIDE["bihar-sugarcane-farmers-state-aid-rs-20-per-quintal-cabinet-11-december-2026"] = "sugarcane field"  # 24 Dec owner request
 OVERRIDE.update(REFRESH)
 def query_for(n):
     if n.get("slug") in OVERRIDE: return OVERRIDE[n["slug"]]
