@@ -19,6 +19,7 @@ CONTACT_EMAIL = "ashayojana.contact@gmail.com"                          # apna c
 PH = "YOUR-DOMAIN" in SITE_URL
 # Search-Console driven title overrides (25 Nov 2026): only wording from facts already on the page.
 SEO_TITLES = {
+ "tamilnadu-free-milch-cow-goat-scheme": {"hi": "तमिलनाडु मुफ़्त गाय-बकरी योजना 2026: पात्रता, आवेदन और स्थिति", "en": "Tamil Nadu Free Cow & Goat Scheme 2026: Eligibility, Apply & Status"},
  "punjab-free-electricity": {"hi": "पंजाब 300 यूनिट मुफ़्त बिजली: पात्रता, शर्तें व आवेदन", "en": "Punjab 300 Units Free Electricity: Eligibility & How to Apply"},
  "uttarakhand-nanda-gaura": {"hi": "गौरा/गोरा देवी कन्या धन योजना (नंदा गौरा), उत्तराखंड – आवेदन", "en": "Gaura/Gora Devi Kanya Dhan Yojana (Nanda Gaura) Uttarakhand: Apply"},
  "westbengal-ayushman-bharat-swasthya-sathi": {"hi": "पश्चिम बंगाल आयुष्मान भारत (स्वास्थ्य साथी) – पात्रता व आवेदन", "en": "West Bengal Ayushman Bharat (Swasthya Sathi): Eligibility & Apply"},
