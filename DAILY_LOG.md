@@ -705,3 +705,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs in refreshed pages + seo_boost (Vay Vandana waiting period, PM-KUSUM full form). Small-savings rates due 1 Jan 2027 (not yet).
 - Dupcheck 337 items, 0 duplicates, 0 warnings. PROBLEMS 0. Mobile 390px no overflow (khabar, Vay Vandana, guide). Short links upration, bihargannaa, ayushvay. Published main bc91f677 (hash confirmed).
 - H2 photos: workflow 51492441239 success but NO photo found for either khabar (emoji scenes stay); photo request sent.
+- H2 photos RERUN 24 Dec (owner request, 2nd dispatch run 51493941824 after OVERRIDE queries 'food grains sacks market' / 'sugarcane field' in tools/auto_photos.py): success, 2 new Unsplash photos, credits Barney Goodman (UP ration khabar) and SHUXIN WU (Bihar sugarcane khabar), on source and main. Triggers stay off, MAX_EXTRA 0. Earlier 'no photo' line above is superseded.
