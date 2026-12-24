@@ -195,7 +195,8 @@ def _pcredit(slug):
     q = "?utm_source=ashayojana&utm_medium=referral"
     site, home = ("Pexels", "https://www.pexels.com/") if c.get("site") == "Pexels" else ("Unsplash", "https://unsplash.com/" + q)
     link = c["link"] if site == "Pexels" else c["link"] + q  # UTM referral tags are an Unsplash rule
-    return f'<p class="pcr">Photo: <a href="{html.escape(link)}" target="_blank" rel="noopener nofollow">{html.escape(c["name"])}</a> / <a href="{html.escape(home)}" target="_blank" rel="noopener nofollow">{site}</a></p>'
+    ex = "".join(f' &amp; <a href="{html.escape(x["link"] + (q if site == "Unsplash" else ""))}" target="_blank" rel="noopener nofollow">{html.escape(x["name"])}</a>' for x in c.get("extra", []))
+    return f'<p class="pcr">Photo: <a href="{html.escape(link)}" target="_blank" rel="noopener nofollow">{html.escape(c["name"])}</a>{ex} / <a href="{html.escape(home)}" target="_blank" rel="noopener nofollow">{site}</a></p>'
 ART = set()  # slugs with custom drawn art (tools/make_images.py) instead of a photo
 def _hasimg(slug): return slug in ART or os.path.exists(f"photos/{slug}.jpg")
 def _phero(slug, outprefix, lang, alt):

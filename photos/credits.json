@@ -1917,5 +1917,18 @@
   "id": "njW2zvLRw7Q",
   "query": "sugarcane field",
   "out": "img/news-"
+ },
+ "tamilnadu-free-milch-cow-goat-scheme": {
+  "name": "Gautam N",
+  "link": "https://unsplash.com/photos/gQ4uhqLIr1E",
+  "id": "gQ4uhqLIr1E",
+  "query": "owner supplied (cow)",
+  "out": "img/",
+  "extra": [
+   {
+    "name": "Karthick Gislen",
+    "link": "https://unsplash.com/photos/QmZ6fXRcRcQ"
+   }
+  ]
  }
 }
