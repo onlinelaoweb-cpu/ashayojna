@@ -6344,3 +6344,13 @@ B("tamilnadu-free-milch-cow-goat-scheme", "tamilnadu", "kisan", "🐄", "https:/
  ("स्रोत जाँचे (25 दिसंबर 2026): डीटी नेक्स्ट (28 नवंबर 2026) और अन्य समाचार रिपोर्टें। सरकारी आदेश या पोर्टल का पाठ हमने नहीं पढ़ा। कोई हेल्पलाइन नंबर नहीं दिया गया क्योंकि वह सिर्फ़ एक ही स्रोत में था। रिपोर्टों के अनुसार दी गई बातें बदल सकती हैं।",
   "Sources checked (25 Dec 2026): DT Next (28 Nov 2026) and other news reports. We did not read a government order or the portal text. No helpline is given because it appeared in only one source. Details given 'as reported' may change."))
 tags.TAGS["tamilnadu-free-milch-cow-goat-scheme"] = "w f wid dis"
+
+# ---- 2026-12-25 VB-G RAM G: PIB (30 Jun 2026) re-read + hedged transition FAQ ----
+_D1225 = {"hi": "25 दिसंबर 2026", "en": "25 December 2026", "iso": "2026-12-25"}
+_y("central-vb-g-ram-g")["faq"] = list(_y("central-vb-g-ram-g")["faq"]) + [
+ ("क्या सभी राज्यों में नया कानून चालू है?", "पीआईबी (30 जून 2026) के अनुसार अधिनियम 1 जुलाई 2026 से पूरे ग्रामीण भारत में लागू हुआ; उस समय 29 राज्य/केंद्रशासित प्रदेशों ने बजट प्रावधान किया था और 24 राज्यों ने अपनी राज्य योजना अधिसूचित कर दी थी। द वायर (1 जुलाई 2026) की शीर्षक-पंक्ति के अनुसार जिन राज्यों ने योजना अधिसूचित नहीं की थी, उन्हें केंद्र ने छह महीने तक पुरानी योजना जारी रखने दी, 125 दिन और 40% राज्य-खर्च जैसे बदलावों के साथ। हम लेख का पूरा पाठ नहीं पढ़ पाए, इसलिए तारीख़ें और राज्यों के नाम पक्के नहीं हैं। आपके राज्य में क्या चल रहा है, यह पंचायत/ब्लॉक कार्यालय से पूछें।"),
+ ("चल रहे काम बंद हुए क्या?", "पीआईबी (30 जून 2026) के अनुसार चल रहे काम बिना रुकावट जारी रहेंगे और e-KYC वाले मौजूदा जॉब कार्ड नए ग्रामीण रोज़गार गारंटी कार्ड जारी होने तक मान्य रहेंगे।")]
+_EN["central-vb-g-ram-g"]["faq"] = list(_EN["central-vb-g-ram-g"]["faq"]) + [
+ ("Is the new law running in every state?", "As per PIB (30 Jun 2026) the Act came into force across rural India on 1 July 2026; at that time 29 States/UTs had made budget provisions and 24 States had notified their State Scheme. As per the headline and summary of The Wire (1 Jul 2026), states that had not notified the scheme were allowed by the Centre to continue the earlier scheme for six months, with changes such as 125 days and 40% state cost share. We could not read the full article, so the dates and state names are not confirmed. Ask your panchayat/block office what is running in your state."),
+ ("Were ongoing works stopped?", "As per PIB (30 Jun 2026) ongoing works continue without interruption and existing e-KYC-verified job cards stay valid until the new Gramin Rozgar Guarantee Cards are issued.")]
+VERIFIED["central-vb-g-ram-g"] = _D1225
