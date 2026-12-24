@@ -144,7 +144,7 @@ dict(slug="maharashtra-gramin-pashudhan-udyojakta-yojana-applications-open-26-no
 ),
 
 
-dict(slug="tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026", date="2026-11-29", icon="🐐", related="tamilnadu-magalir-urimai-thogai",
+dict(slug="tamil-nadu-free-milch-cow-goat-scheme-applications-17-december-2026", date="2026-11-29", icon="🐐", related="tamilnadu-free-milch-cow-goat-scheme",
  src=[("DT Next – TN govt launches portal for 2 livestock schemes (28 Nov 2026)", "https://www.dtnext.in/news/tamilnadu/tn-govt-launches-portal-for-2-livestock-schemes"), ("OneIndia Tamil – free cow and goat scheme 2026: eligibility, benefits, how to apply (29 Nov 2026)", "https://tamil.oneindia.com/news/chennai/tamil-nadu-govt-free-cow-and-goat-scheme-2026-eligibility-benefits-and-application-process-849223.html"), ("DT Next – TN Revised Budget 2026-27: free milch cow scheme revived, goat programme (5 Aug 2026)", "https://www.dtnext.in/amp/story/news/tamilnadu/tn-budget-2026-govt-revives-jayalalithaas-free-milch-cow-scheme-launches-goat-distribution-programme-for-vulnerable-women")],
  hi=dict(title="तमिलनाडु: महिलाओं को मुफ़्त दुधारू गाय और बकरी योजना, आवेदन 17 दिसंबर तक", summary="तमिलनाडु के पशुपालन विभाग ने मुफ़्त दुधारू गाय और 'वेत्री मगलिर' बकरी-पालन योजना के लिए ऑनलाइन आवेदन खोले हैं; रिपोर्टों के अनुसार अंतिम तारीख़ 17 दिसंबर 2026 है।",
   body=["DT Next (28 नवंबर 2026) के अनुसार तमिलनाडु सरकार ने पशुपालन विभाग की दो योजनाओं, मुफ़्त दुधारू गाय वितरण और वेत्री मगलिर बकरी-पालन योजना, के लिए पोर्टल tnahschemes.tn.gov.in शुरू किया है। पहले चरण में 100 ब्लॉकों में 30,000 महिलाओं को 5-5 बकरियाँ और 10,000 लाभार्थियों को एक-एक दुधारू गाय दी जाएगी। आवेदन ई-सेवा केंद्र या ऑनलाइन किए जा सकते हैं, और रिपोर्टों के अनुसार अंतिम तारीख़ 17 दिसंबर 2026 है।",

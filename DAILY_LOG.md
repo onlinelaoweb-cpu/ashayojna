@@ -706,3 +706,8 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 337 items, 0 duplicates, 0 warnings. PROBLEMS 0. Mobile 390px no overflow (khabar, Vay Vandana, guide). Short links upration, bihargannaa, ayushvay. Published main bc91f677 (hash confirmed).
 - H2 photos: workflow 51492441239 success but NO photo found for either khabar (emoji scenes stay); photo request sent.
 - H2 photos RERUN 24 Dec (owner request, 2nd dispatch run 51493941824 after OVERRIDE queries 'food grains sacks market' / 'sugarcane field' in tools/auto_photos.py): success, 2 new Unsplash photos, credits Barney Goodman (UP ration khabar) and SHUXIN WU (Bihar sugarcane khabar), on source and main. Triggers stay off, MAX_EXTRA 0. Earlier 'no photo' line above is superseded.
+
+## 25 Dec 2026 (owner "Go ahead" after Search Console analysis)
+- NSP OTR guide (nsp-otr-scholarship-status-guide): tips 11 -> 15 in hi+en. Added forgot reference/password options, face-auth order, enrolment-ID one-month rule, mobile change, CSC Rs 30 + official help links; PM-USP CSSS date hedged (30-11 seen 28 Nov; later announcements 31-12-2026 / 15-01-2027 / 31-01-2027, live date unconfirmed). Not published: Buddy4Study helpline, helpdesk email (not on official pages).
+- NEW yojana page tamilnadu-free-milch-cow-goat-scheme (cow + Vetri Magalir goat; all "as reported", window closed 17 Dec, no extension found; Aadhaar conflict flagged; helpline 1800-425-5888 NOT published: single source). Khabar post related -> new page.
+- Dupcheck 338 items 0 duplicates; PROBLEMS 0; 390px no overflow. Still open: AGENT.md addendum 8 items 3-8.

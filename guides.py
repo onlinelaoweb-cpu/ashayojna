@@ -1348,3 +1348,21 @@ NEW = [dict(slug="stand-up-india-loan-apply-guide", icon="🏭", rel=["central-s
 )]
 
 GUIDES += NEW
+
+# 2026-12-25 OTR guide refresh (Search Console: "how to find OTR number" queries)
+_g = [x for x in GUIDES if x['slug'] == 'nsp-otr-scholarship-status-guide'][0]
+_g['hi']['tips'][7] = "अंतिम तारीख हर योजना की अलग है और पोर्टल की घोषणाओं में बदलती रहती है। 28 नवंबर को PM-USP CSSS के नए छात्र आवेदन की तारीख 30-11-2026 दिखी थी; बाद में पोर्टल की घोषणा-सूची में 31-12-2026 (नए छात्र), 15-01-2027 (रिन्यूअल, संस्थान) और 31-01-2027 (L2) दिखीं। आज की तारीख हमने पक्की नहीं की है, इसलिए अपनी योजना की तारीख पोर्टल की घोषणाओं में खुद देखें।"
+_g['en']['tips'][7] = "Last dates differ by scheme and change in the portal's announcements. On 28 Nov the portal showed 30-11-2026 as the student date for fresh PM-USP CSSS applications; the later announcements list showed 31-12-2026 (fresh students), 15-01-2027 (renewal, institute) and 31-01-2027 (L2). We have not confirmed the live date today, so check your own scheme's date in the portal announcements."
+_g['hi']['tips'][4] = "OTR नंबर भूल गए? OTR FAQ के अनुसार लॉगिन पेज पर \"Forgot OTR Number\" चुनें और e-KYC में इस्तेमाल हुआ आधार नंबर डालें। रेफ़रेंस नंबर भूले हों तो \"Forgot Reference no\", पासवर्ड भूले हों तो \"Forget Password\" विकल्प है। प्रोफ़ाइल बदलनी हो तो OTR से लॉगिन करके \"Update Profile\" में जाएँ (आधार विवरण के लिए \"refresh e-KYC\")।"
+_g['en']['tips'][4] = "Forgot your OTR number? Per the OTR FAQ, choose \"Forgot OTR Number\" on the login page and enter the Aadhaar number used in your e-KYC. If you forgot the reference number there is a \"Forgot Reference no\" option, and for the password a \"Forget Password\" option. To change details, log in with your OTR and use \"Update Profile\" (\"refresh e-KYC\" for Aadhaar details)."
+_g['hi']['tips'] += [
+ "चेहरा-प्रमाणीकरण का क्रम (OTR FAQ): पहले रेफ़रेंस नंबर मिलता है, फिर NSP OTR ऐप में \"eKYC with FaceAuth\" चुनकर चेहरा-प्रमाणीकरण करें। दोनों ऐप (UIDAI FaceRD और NSP OTR) फ़िलहाल सिर्फ़ Android के लिए बताए गए हैं।",
+ "अगर OTR आधार एनरोलमेंट ID से बना है, तो FAQ के अनुसार एक महीने के भीतर आधार का विवरण देना होगा, वरना OTR निलंबित हो सकता है।",
+ "मोबाइल नंबर बदलना हो तो FAQ के अनुसार आधार OTP और फिर नए मोबाइल का OTP लगता है। बैंक खाते की आधार-सीडिंग देखने के लिए लॉगिन के बाद Profile में Aadhar Seeding देखें।",
+ "CSC से OTR बनवाने पर पोर्टल के अनुसार प्रति छात्र ₹30 लगते हैं और छात्र/अभिभावक का खुद मौजूद होना ज़रूरी है। हेल्पडेस्क और शिकायत के लिए पोर्टल पर scholarships.gov.in/nsphelpdesk और nsp.gov.in/grievanceregistration/ दिए हैं। किसी और जगह दिया हेल्पलाइन नंबर सीधे न अपनाएँ।"]
+_g['en']['tips'] += [
+ "Face-authentication order (OTR FAQ): first you get a reference number, then pick \"eKYC with FaceAuth\" in the NSP OTR app. Both apps (UIDAI FaceRD and NSP OTR) are described as Android-only for now.",
+ "If the OTR was made with an Aadhaar enrolment ID, the FAQ says Aadhaar details must be added within one month or the OTR may be suspended.",
+ "To change the mobile number the FAQ describes an Aadhaar OTP and then an OTP on the new mobile. To check bank Aadhaar seeding, look under Aadhar Seeding in your Profile after login.",
+ "At a CSC the portal says the charge is Rs 30 per student and the student/guardian must be present. For help and complaints the portal lists scholarships.gov.in/nsphelpdesk and nsp.gov.in/grievanceregistration/. Do not trust a helpline number that is not on those pages."]
+_g['src'] = [s for s in _g['src']]

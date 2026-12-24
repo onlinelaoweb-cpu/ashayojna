@@ -195,8 +195,8 @@
 "pub": "2026-12-02"
 },
 "guides/nsp-otr-scholarship-status-guide": {
-"h": "a5f529401c03",
-"mod": "2026-12-18",
+"h": "6b9e31549966",
+"mod": "2026-12-25",
 "pub": "2026-11-28"
 },
 "guides/pan-aadhaar-link-status-guide": {
@@ -300,8 +300,8 @@
 "pub": "2026-12-23"
 },
 "page/category/kisan.html": {
-"h": "06e513561b1c",
-"mod": "2026-12-23",
+"h": "d6e04781b612",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/category/mahila.html": {
@@ -325,8 +325,8 @@
 "pub": "2026-12-23"
 },
 "page/checklist.html": {
-"h": "3e78cb87d306",
-"mod": "2026-12-24",
+"h": "7f2e64cad918",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/contact.html": {
@@ -365,8 +365,8 @@
 "pub": "2026-12-23"
 },
 "page/en/category/kisan.html": {
-"h": "bcc5c106829d",
-"mod": "2026-12-23",
+"h": "3cae0d85b320",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/en/category/mahila.html": {
@@ -390,8 +390,8 @@
 "pub": "2026-12-23"
 },
 "page/en/checklist.html": {
-"h": "66559212e612",
-"mod": "2026-12-24",
+"h": "714aacc51c5d",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/en/contact.html": {
@@ -410,8 +410,8 @@
 "pub": "2026-12-23"
 },
 "page/en/find.html": {
-"h": "e9c8838d9c80",
-"mod": "2026-12-24",
+"h": "32127c19eac2",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/en/glossary.html": {
@@ -430,7 +430,7 @@
 "pub": "2026-12-23"
 },
 "page/en/index.html": {
-"h": "2287e28c3893",
+"h": "d07a91e57912",
 "mod": "2026-12-25",
 "pub": "2026-12-23"
 },
@@ -475,8 +475,8 @@
 "pub": "2026-12-23"
 },
 "page/en/portals.html": {
-"h": "d217698b39f4",
-"mod": "2026-12-23",
+"h": "ab2dd64a287a",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/en/ppf-calculator.html": {
@@ -620,8 +620,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/tamilnadu.html": {
-"h": "2423cbf260d2",
-"mod": "2026-12-23",
+"h": "58a049c107b5",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/en/state/telangana.html": {
@@ -670,8 +670,8 @@
 "pub": "2026-12-23"
 },
 "page/find.html": {
-"h": "531364f2f8d2",
-"mod": "2026-12-24",
+"h": "6db889293d8b",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/glossary.html": {
@@ -690,7 +690,7 @@
 "pub": "2026-12-23"
 },
 "page/index.html": {
-"h": "5e61b53cdb46",
+"h": "7002ac938de8",
 "mod": "2026-12-25",
 "pub": "2026-12-23"
 },
@@ -735,8 +735,8 @@
 "pub": "2026-12-23"
 },
 "page/portals.html": {
-"h": "9bc5dd827a25",
-"mod": "2026-12-23",
+"h": "1421408855a7",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/ppf-calculator.html": {
@@ -880,8 +880,8 @@
 "pub": "2026-12-23"
 },
 "page/state/tamilnadu.html": {
-"h": "ad5f3b94ceb8",
-"mod": "2026-12-23",
+"h": "0c9426c88327",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/state/telangana.html": {
@@ -1516,6 +1516,10 @@
 "yojana/tamilnadu-cm-elderly-health-insurance": {
 "mod": "2026-12-13",
 "pub": "2026-12-13"
+},
+"yojana/tamilnadu-free-milch-cow-goat-scheme": {
+"mod": "2026-12-25",
+"pub": "2026-12-25"
 },
 "yojana/tamilnadu-magalir-urimai-thogai": {
 "mod": "2026-11-15",
