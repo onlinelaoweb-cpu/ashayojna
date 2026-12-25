@@ -1,4 +1,9 @@
 {
+"guides/aadhaar-authentication-history-check-guide": {
+"h": "fccd5bedaa98",
+"mod": "2026-12-25",
+"pub": "2026-12-25"
+},
 "guides/aadhaar-bank-dbt-seeding": {
 "h": "e24331ac9850",
 "mod": "2026-12-09",
@@ -325,7 +330,7 @@
 "pub": "2026-12-23"
 },
 "page/checklist.html": {
-"h": "7f2e64cad918",
+"h": "8a89b88fb465",
 "mod": "2026-12-25",
 "pub": "2026-12-23"
 },
@@ -390,7 +395,7 @@
 "pub": "2026-12-23"
 },
 "page/en/checklist.html": {
-"h": "714aacc51c5d",
+"h": "8a42b9f786ac",
 "mod": "2026-12-25",
 "pub": "2026-12-23"
 },
@@ -420,8 +425,8 @@
 "pub": "2026-12-23"
 },
 "page/en/guides/index.html": {
-"h": "b42b372cb481",
-"mod": "2026-12-24",
+"h": "4480ea1b96dd",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/en/how-we-verify.html": {
@@ -430,13 +435,13 @@
 "pub": "2026-12-23"
 },
 "page/en/index.html": {
-"h": "d07a91e57912",
+"h": "2f303e1b1587",
 "mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/en/khabar/index.html": {
-"h": "eeaa55c650ae",
-"mod": "2026-12-24",
+"h": "40183953c0a2",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/en/kist.html": {
@@ -665,7 +670,7 @@
 "pub": "2026-12-23"
 },
 "page/en/weekly.html": {
-"h": "905fe49994ed",
+"h": "f0dd14dd5300",
 "mod": "2026-12-25",
 "pub": "2026-12-23"
 },
@@ -680,8 +685,8 @@
 "pub": "2026-12-23"
 },
 "page/guides/index.html": {
-"h": "304157cae762",
-"mod": "2026-12-24",
+"h": "1ee4a41e170e",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/how-we-verify.html": {
@@ -690,13 +695,13 @@
 "pub": "2026-12-23"
 },
 "page/index.html": {
-"h": "7002ac938de8",
+"h": "1674815e8147",
 "mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/khabar/index.html": {
-"h": "2cffffa66fdc",
-"mod": "2026-12-24",
+"h": "4c6757313aef",
+"mod": "2026-12-25",
 "pub": "2026-12-23"
 },
 "page/kist.html": {
@@ -925,7 +930,7 @@
 "pub": "2026-12-23"
 },
 "page/weekly.html": {
-"h": "e7a2be0bc56c",
+"h": "1bca549ad5bf",
 "mod": "2026-12-25",
 "pub": "2026-12-23"
 },

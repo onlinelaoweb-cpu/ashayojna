@@ -30,3 +30,5 @@ LINKS.update({"nspjan": "khabar/nsp-central-scholarships-31-december-2026-last-w
 LINKS.update({"upration": "khabar/up-free-ration-chana-soybean-oil-salt-cabinet-17-december-2026.html", "bihargannaa": "khabar/bihar-sugarcane-farmers-state-aid-rs-20-per-quintal-cabinet-11-december-2026.html", "ayushvay": "yojana/ayushman-vay-vandana-yojana.html"})
 
 LINKS.update({"vbgramg": "yojana/central-vb-g-ram-g.html", "deathcert": "guides/death-certificate-registration-guide.html", "bijlinew": "guides/new-electricity-connection-guide.html"})
+
+LINKS.update({"fraudcomp": "khabar/rbi-digital-fraud-compensation-85-percent-rs-25000-sms-alert-rule-from-1-january-2027.html", "rajpension": "khabar/rajasthan-social-security-pension-rs-100-hike-rs-1450-from-1-january-2027.html"})
