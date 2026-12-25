@@ -32,4 +32,5 @@ https://ashayojana.com/f/rajpension/
 
 और योजनाएँ: https://ashayojana.com/f/
 
-# Photo list (only if still without photo after H2)
+# Photo list
+- rajasthan-social-security-pension-rs-100-hike-rs-1450-from-1-january-2027 -> photos/<slug>.jpg (keywords: elderly woman India, old age pension village, senior citizen Rajasthan)
