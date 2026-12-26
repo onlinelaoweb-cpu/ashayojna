@@ -1958,8 +1958,8 @@
   "out": "img/news-"
  },
  "aadhaar-mobile-email-verify-linked-number-guide": {
-  "name": "Site illustration",
-  "query": "emoji scene made with tools/scene_art.py (phone, ID card, tick)",
+  "name": "Owner-supplied",
+  "query": "owner-supplied images, en + hi (appear AI-generated); Gemini mark removed",
   "out": "img/guide-"
  }
 }
