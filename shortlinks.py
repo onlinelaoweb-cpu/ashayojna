@@ -35,3 +35,5 @@ LINKS.update({"fraudcomp": "khabar/rbi-digital-fraud-compensation-85-percent-rs-
 
 LINKS.update({'census27': 'khabar/census-2027-self-enumeration-10-24-january-2027-house-visits-25-january.html', 'kccnew': 'khabar/kisan-credit-card-new-rbi-rules-six-year-tenure-collateral-free-2-lakh-from-1-january-2027.html'})
 LINKS.update({"aadhaarmob": "guides/aadhaar-mobile-email-verify-linked-number-guide.html"})
+
+LINKS.update({"pmkisan24": "khabar/pm-kisan-24th-instalment-not-received-status-check-ekyc-land-seeding.html"})

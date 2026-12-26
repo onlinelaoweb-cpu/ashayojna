@@ -327,3 +327,13 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Owner to send next: Discover performance export and the Page indexing export (re-check of the 9 'crawled - not indexed' pages was due 24 Dec).
 - Owner posters (26 Dec 2026): a khabar can show a full portrait poster per language as its hero: put img/poster-news-<slug>-<lang>.jpg (1200x1600, Gemini mark removed). build.py _nposter uses it; cards/og keep img/news-<slug>-<lang>.jpg. Per-language crops: photos/<lang>/<slug>.jpg + LANGCROPS in tools/apply_photos.py.
 - Image cache-busting (26 Dec 2026, owner request): build.py ends with a pass that adds ?v=<md5 of the file> to every /img/ URL in site/*.html (src, srcset, og:image, JSON-LD). Replaced photos with the same file name now show at once. Keep it last, after shortlinks.
+
+## 26 Dec 2026 (owner approved): share images, captions, layout
+- 16:9 share images: after `tools/make_images.py` / `tools/apply_photos.py` (new photos, news, guides), run `python3 tools/og_images.py`
+  (about 2 min) before `build.py`. It writes img/og/<same name> at 1200x675 (generated cards padded, photos re-cropped inside the
+  reviewed 630 crop) and img/og/state-<key>-<lang>.jpg. build.py uses img/og/ for og:image and lists it first in JSON-LD; when a
+  file is missing it falls back to the 1200x630 image, so nothing breaks. Commit img/og/.
+- Owner-supplied (Gemini/AI) photos: credits.json name "Owner-supplied" -> page shows a small "प्रतीकात्मक तस्वीर" /
+  "Representative image" caption under the hero automatically. Keep that name for every owner photo.
+- Share/save row now sits after the hero and the first text block (build.py _place_tshare); yojana pages show a "ताज़ा अपडेट"
+  box with the newest khabar whose `related` is that scheme (build.py _latest). Set `related` on every khabar that is about a scheme.

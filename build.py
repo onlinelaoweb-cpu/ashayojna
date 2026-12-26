@@ -188,10 +188,17 @@ def cname(k, lang): return CATS[k][0] if lang=="hi" else CATS_EN[k][0]
 def cdesc(k, lang): return CATS[k][2] if lang=="hi" else CATS_EN[k][1]
 def sname(k, lang): return STATES[k][0] if lang=="hi" else STATES[k][1]
 
-def _pcredit(slug):
+_CRED = None
+def _pcredit(slug, lang="hi"):
     # auto photos (tools/auto_photos.py) record the photographer in photos/credits.json; Unsplash asks for visible credit
-    try: c = json.load(open("photos/credits.json", encoding="utf-8")).get(slug)
-    except Exception: c = None
+    global _CRED
+    if _CRED is None:
+        try: _CRED = json.load(open("photos/credits.json", encoding="utf-8"))
+        except Exception: _CRED = {}
+    c = _CRED.get(slug)
+    # owner-supplied images (Gemini/AI-made) get a small "representative image" caption (owner request 26 Dec 2026)
+    if c and c.get("name") == "Owner-supplied":
+        return f'<p class="pcr">{"प्रतीकात्मक तस्वीर" if lang == "hi" else "Representative image"}</p>'
     if not c or not c.get("link"): return ""  # own/blurred images carry no credit
     q = "?utm_source=ashayojana&utm_medium=referral"
     site, home = ("Pexels", "https://www.pexels.com/") if c.get("site") == "Pexels" else ("Unsplash", "https://unsplash.com/" + q)
@@ -202,7 +209,7 @@ ART = set()  # slugs with custom drawn art (tools/make_images.py) instead of a p
 def _hasimg(slug): return slug in ART or os.path.exists(f"photos/{slug}.jpg")
 def _phero(slug, outprefix, lang, alt):
     if not _hasimg(slug): return ""
-    return f'<img class="nhero" src="/img/{outprefix}{slug}-{lang}.jpg" alt="{html.escape(alt)}" width="1200" height="630">' + _pcredit(slug)
+    return f'<img class="nhero" src="/img/{outprefix}{slug}-{lang}.jpg" alt="{html.escape(alt)}" width="1200" height="630">' + _pcredit(slug, lang)
 def _cn(n, lang, t):
     return f"{n} योजना" if (n==1 and lang=="hi") else (f"{n} scheme" if n==1 else f"{n} {t['cnt']}")
 
@@ -223,6 +230,14 @@ _MON = {"hi":["जनवरी","फ़रवरी","मार्च","अप�
 def _fd(iso, lang):
     y, m, d = iso.split("-")
     return f"{int(d)} {_MON[lang][int(m)-1]} {y}"
+
+def _latest(slug, lang):
+    # 26 Dec 2026: newest Taaza Khabar posts linked to this scheme (news.py "related"), shown near the top of the yojana page
+    items = sorted([n for n in news.NEWS if n.get("related") == slug], key=lambda n: n["date"], reverse=True)[:3]
+    if not items: return ""
+    lab = "🆕 ताज़ा अपडेट" if lang == "hi" else "🆕 Latest updates"
+    lis = "".join(f'<li><a href="../khabar/{n["slug"]}.html">{html.escape(n[lang]["title"])}</a> <small>{_fd(n["date"], lang)}</small></li>' for n in items)
+    return f'<aside class="ylat"><b>{lab}</b><ul>{lis}</ul></aside>'
 
 def _savebtn(slug, lang):
     return (f'<p><button class="savebtn" type="button" data-slug="{slug}" data-on="{"✅ सेव किया गया" if lang=="hi" else "✅ Saved"}" data-off="{"🔖 बाद के लिए सेव करें" if lang=="hi" else "🔖 Save for later"}">'
@@ -314,6 +329,31 @@ def _echeck(items, lang):
               'b.forEach(function(x){x.addEventListener("change",u)})})()</script>').replace('@H@', '1' if hi else '0')
 
 NOADS = {"404.html","saved.html","checklist.html","contact.html"}  # no AdSense loader on thin utility pages (policy: no ads on screens without publisher content)
+def _og(u):
+    m = re.match(re.escape(SITE_URL) + r"/img/([^/?]+\.jpg)$", u or "")
+    return f"{SITE_URL}/img/og/{m.group(1)}" if m and os.path.exists("img/og/" + m.group(1)) else None
+
+def _place_tshare(body, top):
+    # 26 Dec 2026 (owner request): share/save row no longer sits right under the h1; it goes after the hero image and the
+    # first text block (first content paragraph, or the yojana facts box), so the first phone screen shows heading, photo, text.
+    i = body.find("</h1>") + 5
+    win = body[i:i+9000]
+    import re as _re
+    hero_end = 0
+    m = _re.search(r'<div class="nposter">.*?</div>|<img class="nhero"[^>]*>', win, _re.S)
+    if m:
+        hero_end = m.end()
+        c = _re.match(r'\s*<p class="pcr">.*?</p>', win[hero_end:], _re.S)
+        if c: hero_end += c.end()
+    cand = None
+    for m2 in _re.finditer(r'<p(?: class="lead")?>.*?</p>|<div class="facts">.*?</div></div>', win, _re.S):
+        if "savebtn" in m2.group(0): continue
+        cand = m2.end(); break
+    pos = max(hero_end, cand or 0)
+    if not cand and not hero_end: pos = 0
+    if cand is None and hero_end: pos = hero_end
+    return body[:i+pos] + top + body[i+pos:]
+
 def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=True, img=None, imgw=1200, imgh=630):
     if len(title) > 70 and " | " in title:
         title = title.rsplit(" | ", 1)[0]
@@ -331,6 +371,10 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
     mnav = "".join(f'<a href="{base}{u}"><span>{i}</span> {e(l)}</a>' for u,i,l in mains)
     nav = "".join(f'<a href="{base}category/{k}.html">{v[1]} {e(cname(k,lang))}</a>' for k,v in CATS.items())
     nav = f'<button type="button" class="navall" aria-label="{"सभी श्रेणियाँ" if H else "All categories"}" onclick="var n=this.parentNode;n.classList.toggle(&quot;open&quot;);this.textContent=n.classList.contains(&quot;open&quot;)?&quot;{"बंद करें ▴" if H else "Close ▴"}&quot;:&quot;{"सभी ▾" if H else "All ▾"}&quot;">{"सभी ▾" if H else "All ▾"}</button>' + f'<a class="navst" href="{base}index.html#states">📍 {"राज्य चुनें" if H else "Choose state"} ▾</a>' + nav
+    for _d in (ld if isinstance(ld, list) else [ld] if ld else []):
+        if isinstance(_d, dict) and isinstance(_d.get("image"), list) and _d["image"]:
+            _o = _og(_d["image"][0])
+            if _o and _o not in _d["image"]: _d["image"] = [_o] + _d["image"]
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""
     url = f"{SITE_URL}/{pfx}{path}"
     sw = f"{base}en/{path}" if lang=="hi" else f"{base}../{path}"
@@ -342,6 +386,9 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
     canon = "" if (PH or noindex) else f'<link rel="canonical" href="{url}">'
     robots = '<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">'
     imgurl = img or f"{SITE_URL}/og-image.png"
+    # 26 Dec 2026: 16:9 copy (img/og/, tools/og_images.py) is the share image when it exists; JSON-LD lists it first
+    _ogu = _og(imgurl)
+    if _ogu: imgurl, imgw, imgh = _ogu, 1200, 675
     css = (f"{base}style.css" if lang=="hi" else f"{base}../style.css") + "?v=" + CSSV
     sn = e(t["site"])
     statelinks = "".join(f'<a href="{base}state/{k}.html">{e(sname(k,lang))}</a>' for k in STATES)
@@ -368,7 +415,7 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
           f'<a class="ti fb" href="https://www.facebook.com/sharer/sharer.php?u={u_}" target="_blank" rel="noopener nofollow" aria-label="Facebook" title="Facebook">{ic("logo-facebook.png","Facebook")}</a>'
           f'<a class="ti xx" href="https://twitter.com/intent/tweet?url={u_}&text={tt_}" target="_blank" rel="noopener nofollow" aria-label="X" title="X">{ic("logo-x-white.png","X",18)}</a>'
           f'<button class="ti cp2" type="button" data-u="{e(url)}" data-t="{e(title)}" aria-label="Copy link" title="Copy link">🔗</button></div>')
-        body = body.replace("</h1>", "</h1>" + top, 1)
+        body = _place_tshare(body, top)
         share = share.replace("</script></section>", "</script></section>")
     h = f"""<!doctype html><html lang="{t['lang']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
@@ -482,8 +529,7 @@ def build(lang):
         body = f"""<nav class="bc">{crumb}</nav>
 <article><h1>{e(y["name"])}</h1>
 {_phero(y0["slug"], "", lang, y["name"])}<p class="meta">{y0["icon"]} {where} · {e(y["ministry"])} · {t["lastchk"]}: {data_daily.VERIFIED.get(y0["slug"],{}).get(lang, UPD[lang])}</p>
-{_savebtn(y0["slug"], lang)}
-<div class="facts">{facts}</div><script>document.querySelectorAll(".facts div").forEach(function(d){{d.style.cursor="pointer";d.addEventListener("click",function(){{var h=document.querySelector("article h2");if(h)h.scrollIntoView({{behavior:"smooth",block:"start"}})}})}})</script>
+{_latest(y0["slug"], lang)}<div class="facts">{facts}</div>{_savebtn(y0["slug"], lang)}<script>document.querySelectorAll(".facts div").forEach(function(d){{d.style.cursor="pointer";d.addEventListener("click",function(){{var h=document.querySelector("article h2");if(h)h.scrollIntoView({{behavior:"smooth",block:"start"}})}})}})</script>
 {_note(y["note"], lang, data_daily.SRCLINKS.get(y0["slug"]))}
 <nav class="jump">{"".join(f'<a href="#{i}">{l}</a>' for i,l in _jump(lang))}</nav>
 {adslot(t)}
@@ -535,7 +581,8 @@ def build(lang):
         body = f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › {e(nm)}</nav><h1>📍 {e(h1)}</h1><p class="lead">{t["statenote"]}</p>{intro}{adslot(t)}<div class="grid">{cards}</div><p style="margin-top:18px"><a class="btn" href="../index.html#central">{t["seecentral"]}</a></p>'
         p = f"state/{k}.html"; reg(p)
         desc = (f"{nm} की पेंशन, बेटियों, किसान, स्वास्थ्य और रोज़गार से जुड़ी सरकारी योजनाओं की सरल जानकारी।" if lang=="hi" else f"Simple information on {nm} government schemes for pension, girls, farmers, health and jobs.")
-        page(lang, p, f"{h1} | {SN}", desc, body, "../")
+        _sog = f"img/og/state-{k}-{lang}.jpg"  # 26 Dec 2026: own 16:9 share card per state (tools/og_images.py)
+        page(lang, p, f"{h1} | {SN}", desc, body, "../", **({"img": f"{SITE_URL}/{_sog}", "imgw": 1200, "imgh": 675} if os.path.exists(_sog) else {}))
 
     # ---------- Home ----------
     chips = "".join(f'<a class="chip" href="category/{k}.html">{v[1]} {e(cname(k,lang))}</a>' for k,v in CATS.items())
@@ -573,7 +620,8 @@ def build(lang):
     # Home banner: Hindi home uses home-banner-v2 (also its share image); English home uses home-banner-en (owner request 23 Dec 2026).
     _hb, _hbalt = ("home-banner-v2", "आशा योजना – हर सरकारी योजना की सही जानकारी") if lang=="hi" else ("home-banner-en", "Asha Yojana – Right information on every government scheme: a woman holding a phone in a green field at sunrise")
     hbanner = (f'<picture class="hbanner"><source type="image/webp" srcset="/img/{_hb}-800.webp 800w, /img/{_hb}.webp 1600w" sizes="(max-width:1040px) 100vw, 1008px">'
-               f'<img src="/img/{_hb}.jpg" width="1600" height="738" alt="{_hbalt}" loading="eager" fetchpriority="high" decoding="async"></picture>')
+               f'<img src="/img/{_hb}.jpg" width="1600" height="738" alt="{_hbalt}" loading="eager" fetchpriority="high" decoding="async"></picture>'
+               f'<p class="pcr hbcap">{"प्रतीकात्मक तस्वीर" if lang=="hi" else "Representative image"}</p>')
     body = hbanner + f"""<section class="hero"><p style="margin:0 0 4px;font-size:15px;opacity:.9">{t["dedtop"]}</p><h1>{t["h1"]}</h1>
 <p>{t["hp"]}</p>
 <p style="margin:0 0 10px"><a class="btn" href="find.html">{t["findgo"]}</a> <a class="btn btn2" href="calculators.html">{t["calcall"]}</a> <a class="btn btn2" href="deadlines.html">⏰ {"अंतिम तारीख़ें" if lang=="hi" else "Deadlines"}</a> <a class="btn btn2" href="kist.html">💰 {"किस्त ट्रैकर" if lang=="hi" else "Instalment tracker"}</a></p><input id="q" class="search" type="search" placeholder="{t["ph"]}" autocomplete="off"><div id="res" class="grid"></div></section>
@@ -706,7 +754,7 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
         d = n[lang]; ry = next((x for x in Y if x["slug"]==n["related"]), None) if n.get("related") else None
         srcs = "".join(f'<li><a href="{u}" target="_blank" rel="noopener nofollow">{e(nm)}</a></li>' for nm,u in n["src"])
         nb = (f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › <a href="index.html">{ntitle}</a></nav><article><p class="meta">{n["icon"]} {pubh}: {_fd(n["date"], lang)}</p><h1>{e(d["title"])}</h1>{_nexp(n, lang)}{_nposter(n["slug"], lang, d["title"])}'
-              + _pcredit(n["slug"])
+              + _pcredit(n["slug"], lang)
               + "".join(f"<p>{e(x)}</p>" + (wabox(lang) if i==1 else "") for i,x in enumerate(d["body"]))
               + (f'<p><a class="btn" href="../yojana/{n["related"]}.html">{n["icon"]} {relh}: {e(view(ry,lang)["name"])}</a></p>' if ry else (lambda g: f'<p><a class="btn" href="../guides/{g["slug"]}.html">📘 {"पूरा गाइड" if lang=="hi" else "Full guide"}: {e(g[lang]["title"])}</a></p>')(next(g for g in guides.GUIDES if g["slug"]==n["relguide"]))) + _nextsteps(n, lang, NS) + f'<h2>{srcl}</h2><ul>{srcs}</ul><div class="warn">{t["warn"]}</div></article>')
         iu = f'{SITE_URL}/img/news-{n["slug"]}-{lang}.jpg'

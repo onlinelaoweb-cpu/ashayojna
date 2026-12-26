@@ -1959,5 +1959,10 @@
   "name": "Owner-supplied",
   "query": "owner-supplied images, en + hi (appear AI-generated); Gemini mark removed",
   "out": "img/guide-"
+ },
+ "pm-kisan-24th-instalment-not-received-status-check-ekyc-land-seeding": {
+  "name": "Owner-supplied",
+  "query": "same owner-supplied farmer-with-phone image as pm-kisan-samman-nidhi (appears AI-generated); Gemini mark removed",
+  "out": "img/news-"
  }
 }

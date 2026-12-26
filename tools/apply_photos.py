@@ -4,6 +4,7 @@ import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
  "pm-kisan-samman-nidhi": (0, .03, 1.0),
+ "pm-kisan-24th-instalment-not-received-status-check-ekyc-land-seeding": (0, .03, 1.0),
  "aadhaar-mobile-email-verify-linked-number-guide": (0, 0, 1.0),
  "kisan-credit-card-new-rbi-rules-six-year-tenure-collateral-free-2-lakh-from-1-january-2027": (.06, .045, .88),
  "trai-network-outage-compensation-rebate-validity-from-1-january-2027": (.04, 0, .92),
@@ -86,7 +87,14 @@ LANGCROPS = {("kisan-credit-card-new-rbi-rules-six-year-tenure-collateral-free-2
 POLY = {"epf-balance-passbook-check-guide": [(.455, .280), (.756, .312), (.583, .693), (.266, .641)]}
 # OVAL: soft-edged oval blur for faces, fractional boxes (x0,y0,x1,y1).
 OVAL = {"telangana-indiramma-family-insurance-last-day-18-december-2026": [(.580,.150,.668,.275), (.497,.352,.578,.470), (.462,.428,.562,.580)], "central-aicte-pragati-scholarship": [(.485,.335,.665,.515)], "central-aicte-saksham-scholarship": [(.295,.215,.37,.34), (.39,.31,.465,.44)], "up-cm-kamal-yojana": [(.575, .305, .735, .445)], "central-pm-usp-csss-scholarship": [(.50, .272, .655, .382)], "gujarat-namo-lakshmi-yojana": [(.630, .358, .690, .548)], "rajasthan-kalibai-bheel-scooty-yojana": [(0.35, 0.37, 0.412, 0.42), (0.39, 0.505, 0.43, 0.532)], "apaar-id-student-guide": [(0.16, 0.535, 0.2, 0.612), (0.085, 0.432, 0.12, 0.495), (0.122, 0.37, 0.148, 0.415), (0.306, 0.352, 0.329, 0.39), (0.342, 0.371, 0.364, 0.413), (0.394, 0.413, 0.422, 0.472), (0.499, 0.468, 0.534, 0.537), (0.513, 0.336, 0.535, 0.372), (0.608, 0.346, 0.63, 0.38), (0.725, 0.378, 0.75, 0.425), (0.903, 0.386, 0.939, 0.444)], "apprenticeship-registration-naps-nats-guide": [(0.3, 0.432, 0.408, 0.5), (0.672, 0.416, 0.762, 0.482), (0.528, 0.598, 0.612, 0.664)], "ayushman-bharat-pmjay": [(.465, .515, .568, .640)], "maharashtra-lek-ladki-yojana": [(.345, .368, .405, .488), (.606, .345, .670, .452)], "mudra-loan-apply-steps-guide": [(.325, .366, .380, .450), (.390, .408, .432, .478), (.624, .408, .672, .490)], "udid-card-disability-certificate-online-guide": [(.482, .567, .526, .649)], "rajasthan-scholarship-scooty-last-date-31-december-2026": [(.545, .262, .775, .456)]}
-def run():
+def _taller(x0, y0, w, h, OH):
+    # turn the reviewed 1200:630 crop into 1200:OH without showing anything outside it (Gemini marks, poster borders):
+    # same top and bottom, a little narrower around its centre
+    if OH == 630: return x0, y0, w, h
+    nw = int(h*1200/OH)
+    return x0 + (w - nw)//2, y0, nw, h
+def run(OH=630, sub=""):
+    # OH=675, sub="og/" -> 16:9 share images in img/og/ (26 Dec 2026); default keeps the 1200x630 heroes
     import glob
     slugs = [os.path.basename(f)[:-4] for f in sorted(glob.glob("photos/*.jpg"))]
     try: cred = json.load(open("photos/credits.json", encoding="utf-8"))
@@ -104,19 +112,20 @@ def run():
         for (a, b, c, d) in OVAL.get(slug, []):
             mask = Image.new("L", im.size, 0); ImageDraw.Draw(mask).ellipse((int(a*W), int(b*H), int(c*W), int(d*H)), fill=255)
             im = Image.composite(im.filter(ImageFilter.GaussianBlur(W//45)), im, mask.filter(ImageFilter.GaussianBlur(W//150)))
-        pre = cred.get(slug, {}).get("out", "img/news-")  # news default; guides -> img/guide-, schemes -> img/
+        pre = cred.get(slug, {}).get("out", "img/news-").replace("img/", "img/" + sub, 1)  # news default; guides -> img/guide-, schemes -> img/
         if slug in FIT:
             a, b = FIT[slug]; part = im.crop((0, int(a*H), W, int(b*H)))
-            bh = int(W*630/1200); mid = int((a+b)/2*H)
-            bg = im.crop((0, mid-bh//2, W, mid-bh//2+bh)).resize((1200, 630)).filter(ImageFilter.GaussianBlur(30))
-            fg = part.resize((int(part.width*630/part.height), 630), Image.LANCZOS)
+            bh = int(W*OH/1200); mid = int((a+b)/2*H)
+            bg = im.crop((0, mid-bh//2, W, mid-bh//2+bh)).resize((1200, OH)).filter(ImageFilter.GaussianBlur(30))
+            fg = part.resize((int(part.width*OH/part.height), OH), Image.LANCZOS)
             bg.paste(fg, ((1200-fg.width)//2, 0))
             for lang in ("hi", "en"): bg.save(f"{pre}{slug}-{lang}.jpg", quality=86)
             continue
         w = int(wf*W); h = int(w*630/1200); x0 = int(x0f*W)
         if h > H: h = H; w = int(h*1200/630); x0 = (W-w)//2  # very wide photo: trim the sides, never pad with black
         y0 = min(int((y0f if y0f is not None else max(0.0, (H-h)*0.4/H))*H), H-h)
-        out = im.crop((x0, y0, x0+w, y0+h)).resize((1200, 630), Image.LANCZOS)
+        x0, y0, w, h = _taller(x0, y0, w, h, OH)
+        out = im.crop((x0, y0, x0+w, y0+h)).resize((1200, OH), Image.LANCZOS)
         if slug in BRIGHT: out = ImageEnhance.Brightness(out).enhance(BRIGHT[slug])
         for lang in ("hi", "en"): out.save(f"{pre}{slug}-{lang}.jpg", quality=86)
     # per-language photos (26 Dec 2026): photos/hi/<slug>.jpg or photos/en/<slug>.jpg replaces that language's crop (LANGCROPS, else CROPS)
@@ -126,6 +135,7 @@ def run():
             x0f, y0f, wf = LANGCROPS.get((slug, lang), CROPS.get(slug, (0, 0, 1.0)))
             im = Image.open(f).convert("RGB"); W, H = im.size
             w = int(wf*W); h = int(w*630/1200); x0 = int(x0f*W); y0 = min(int(y0f*H), H-h)
-            pre = cred.get(slug, {}).get("out", "img/news-")
-            im.crop((x0, y0, x0+w, y0+h)).resize((1200, 630), Image.LANCZOS).save(f"{pre}{slug}-{lang}.jpg", quality=86)
+            x0, y0, w, h = _taller(x0, y0, w, h, OH)
+            pre = cred.get(slug, {}).get("out", "img/news-").replace("img/", "img/" + sub, 1)
+            im.crop((x0, y0, x0+w, y0+h)).resize((1200, OH), Image.LANCZOS).save(f"{pre}{slug}-{lang}.jpg", quality=86)
 if __name__ == "__main__": run()
