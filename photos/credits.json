@@ -1944,5 +1944,12 @@
   "id": "1CoZtpg2oFQ",
   "query": "owner supplied (elderly man with cane)",
   "out": "img/news-"
+ },
+ "census-2027-self-enumeration-10-24-january-2027-house-visits-25-january": {
+  "name": "Saad Ahmad",
+  "link": "https://unsplash.com/@saadahmad_umn",
+  "id": "XZtSq4mxasI",
+  "query": "indian ration shop",
+  "out": "img/news-"
  }
 }
