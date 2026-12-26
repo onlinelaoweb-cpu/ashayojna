@@ -323,3 +323,4 @@ li{overflow-wrap:anywhere}
 .hbanner{display:block;margin:0 0 14px;border-radius:18px;overflow:hidden}
 .hbanner img{display:block;width:100%;height:auto}
 @media(max-width:640px){.hbanner{border-radius:12px;margin-bottom:10px}}
+.nposter{max-width:560px;margin:6px auto 16px}.nposter .nhero{margin:0;max-height:none!important;object-fit:contain}
