@@ -1956,5 +1956,10 @@
   "name": "Owner-supplied",
   "query": "owner-supplied posters, en + hi (appear AI-generated); Gemini mark removed",
   "out": "img/news-"
+ },
+ "aadhaar-mobile-email-verify-linked-number-guide": {
+  "name": "Site illustration",
+  "query": "emoji scene made with tools/scene_art.py (phone, ID card, tick)",
+  "out": "img/guide-"
  }
 }
