@@ -697,10 +697,15 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
         if lang == "hi":
             return f'<div class="warn" role="note">⏳ <b>ध्यान दें:</b> इस खबर में बताई गई आख़िरी तारीख़ ({dd}) निकल चुकी है। तारीख़ बढ़ी हो या नया मौका खुला हो, तो आधिकारिक पोर्टल पर पक्का करें। आने वाली तारीख़ें: <a href="../deadlines.html">अंतिम तारीख़ें</a>।</div>'
         return f'<div class="warn" role="note">⏳ <b>Note:</b> the last date reported in this post ({dd}) has passed. Check the official portal in case it was extended or a new round has opened. Upcoming dates: <a href="../deadlines.html">Deadlines</a>.</div>'
+    def _nposter(slug, lang, title):
+        # owner poster (26 Dec 2026): img/poster-news-<slug>-<lang>.jpg (1200x1600, text in that language) shown whole as the article hero; cards/og keep the wide crop
+        if os.path.exists(f"img/poster-news-{slug}-{lang}.jpg"):
+            return f'<div class="nposter"><img class="nhero" src="/img/poster-news-{slug}-{lang}.jpg" alt="{e(title)}" width="1200" height="1600"></div>'
+        return f'<img class="nhero" src="/img/news-{slug}-{lang}.jpg" alt="{e(title)}" width="1200" height="630">'
     for n in NS:
         d = n[lang]; ry = next((x for x in Y if x["slug"]==n["related"]), None) if n.get("related") else None
         srcs = "".join(f'<li><a href="{u}" target="_blank" rel="noopener nofollow">{e(nm)}</a></li>' for nm,u in n["src"])
-        nb = (f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › <a href="index.html">{ntitle}</a></nav><article><p class="meta">{n["icon"]} {pubh}: {_fd(n["date"], lang)}</p><h1>{e(d["title"])}</h1>{_nexp(n, lang)}<img class="nhero" src="/img/news-{n["slug"]}-{lang}.jpg" alt="{e(d["title"])}" width="1200" height="630">'
+        nb = (f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › <a href="index.html">{ntitle}</a></nav><article><p class="meta">{n["icon"]} {pubh}: {_fd(n["date"], lang)}</p><h1>{e(d["title"])}</h1>{_nexp(n, lang)}{_nposter(n["slug"], lang, d["title"])}'
               + _pcredit(n["slug"])
               + "".join(f"<p>{e(x)}</p>" + (wabox(lang) if i==1 else "") for i,x in enumerate(d["body"]))
               + (f'<p><a class="btn" href="../yojana/{n["related"]}.html">{n["icon"]} {relh}: {e(view(ry,lang)["name"])}</a></p>' if ry else (lambda g: f'<p><a class="btn" href="../guides/{g["slug"]}.html">📘 {"पूरा गाइड" if lang=="hi" else "Full guide"}: {e(g[lang]["title"])}</a></p>')(next(g for g in guides.GUIDES if g["slug"]==n["relguide"]))) + _nextsteps(n, lang, NS) + f'<h2>{srcl}</h2><ul>{srcs}</ul><div class="warn">{t["warn"]}</div></article>')

@@ -1951,5 +1951,10 @@
   "id": "XZtSq4mxasI",
   "query": "indian ration shop",
   "out": "img/news-"
+ },
+ "kisan-credit-card-new-rbi-rules-six-year-tenure-collateral-free-2-lakh-from-1-january-2027": {
+  "name": "Owner-supplied",
+  "query": "owner-supplied posters, en + hi (appear AI-generated); Gemini mark removed",
+  "out": "img/news-"
  }
 }

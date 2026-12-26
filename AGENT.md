@@ -325,3 +325,4 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 - Smaller: 'mahila shetkari praman patra' (Maharashtra), 'pension kab aayegi' (consider a state-wise official-date tracker inside kist.html), marriage-certificate guide title ('kahan aur kaise banta hai').
 - Ignore: foreign-country impressions (Brazil, Argentina, Vietnam...), pasted SMS queries, acronym queries at position 60-90 (pmjjby, pmsby, pmvvy), http:// URL variants.
 - Owner to send next: Discover performance export and the Page indexing export (re-check of the 9 'crawled - not indexed' pages was due 24 Dec).
+- Owner posters (26 Dec 2026): a khabar can show a full portrait poster per language as its hero: put img/poster-news-<slug>-<lang>.jpg (1200x1600, Gemini mark removed). build.py _nposter uses it; cards/og keep img/news-<slug>-<lang>.jpg. Per-language crops: photos/<lang>/<slug>.jpg + LANGCROPS in tools/apply_photos.py.

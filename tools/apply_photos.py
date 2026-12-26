@@ -3,6 +3,7 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "kisan-credit-card-new-rbi-rules-six-year-tenure-collateral-free-2-lakh-from-1-january-2027": (.06, .045, .88),
  "trai-network-outage-compensation-rebate-validity-from-1-january-2027": (.04, 0, .92),
  "nsp-central-scholarships-31-december-2026-last-week-list-verification-january": (0, .06, .92),
  "up-mukhyamantri-kisan-kalyan-yojana-rs-12500-crore-supplementary-budget-17-december-2026": (.02, .03, .92),
@@ -77,6 +78,8 @@ BLUR = {"sim-binding-whatsapp-messaging-apps-1-january-2027": [(.432,.414,.585,.
 BRIGHT = {"pm-jay-public-hospital-packages-proposal": 1.25}
 # FIT: tall subjects a wide crop would cut off. slug -> (y0, y1) fractions kept; shown whole over a blurred copy.
 FIT = {"central-pm-usp-csss-scholarship": (.17, .68), "rajasthan-kalibai-bheel-scooty-yojana": (.09, .93), "apprenticeship-registration-naps-nats-guide": (.352, .815), "epf-balance-passbook-check-guide": (.24, .73), "rajasthan-scholarship-scooty-last-date-31-december-2026": (.215, .87)}
+# LANGCROPS: (slug, lang) -> crop for photos/<lang>/<slug>.jpg (one photo per language)
+LANGCROPS = {("kisan-credit-card-new-rbi-rules-six-year-tenure-collateral-free-2-lakh-from-1-january-2027", "hi"): (.07, .055, .85)}
 # POLY: soft blur inside a polygon (fractional points), e.g. a tilted phone screen with app text.
 POLY = {"epf-balance-passbook-check-guide": [(.455, .280), (.756, .312), (.583, .693), (.266, .641)]}
 # OVAL: soft-edged oval blur for faces, fractional boxes (x0,y0,x1,y1).
@@ -114,4 +117,13 @@ def run():
         out = im.crop((x0, y0, x0+w, y0+h)).resize((1200, 630), Image.LANCZOS)
         if slug in BRIGHT: out = ImageEnhance.Brightness(out).enhance(BRIGHT[slug])
         for lang in ("hi", "en"): out.save(f"{pre}{slug}-{lang}.jpg", quality=86)
+    # per-language photos (26 Dec 2026): photos/hi/<slug>.jpg or photos/en/<slug>.jpg replaces that language's crop (LANGCROPS, else CROPS)
+    for lang in ("hi", "en"):
+        for f in sorted(glob.glob(f"photos/{lang}/*.jpg")):
+            slug = os.path.basename(f)[:-4]
+            x0f, y0f, wf = LANGCROPS.get((slug, lang), CROPS.get(slug, (0, 0, 1.0)))
+            im = Image.open(f).convert("RGB"); W, H = im.size
+            w = int(wf*W); h = int(w*630/1200); x0 = int(x0f*W); y0 = min(int(y0f*H), H-h)
+            pre = cred.get(slug, {}).get("out", "img/news-")
+            im.crop((x0, y0, x0+w, y0+h)).resize((1200, 630), Image.LANCZOS).save(f"{pre}{slug}-{lang}.jpg", quality=86)
 if __name__ == "__main__": run()
