@@ -735,3 +735,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - GUIDE (cluster 1): aadhaar-mobile-email-verify-linked-number-guide (PIB 2 May 2023 official; LatestLY + VakilKaro private, OTP flow conflict hedged). First draft (LPG e-KYC) dropped: already exists. NOTE: grep slug= misses guides; list via python import guides. Could not verify: official click steps, mismatch wording, fee.
 - Part E: FAQ kisan-credit-card (seo_boost). Small-savings rates due 1 Jan 2027.
 - Dupcheck 344 items, 0 duplicates, 0 warnings. PROBLEMS 0. Mobile 390px no overflow (khabar census, guide, rythu bharosa). Short links census27, kccnew, aadhaarmob.
+- Published main 50874ee (hash confirmed). H2 photos: workflow 51885231865 success; census khabar got Unsplash photo (Saad Ahmad); KCC khabar got none (photo request sent).

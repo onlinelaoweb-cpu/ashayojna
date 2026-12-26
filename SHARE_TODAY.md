@@ -45,5 +45,4 @@ https://ashayojana.com/f/aadhaarmob/
 और योजनाएँ: https://ashayojana.com/f/
 
 # Photo list
-- census-2027-self-enumeration-10-24-january-2027-house-visits-25-january -> photos/<slug>.jpg (keywords: household survey India, village house, mobile phone form)
 - kisan-credit-card-new-rbi-rules-six-year-tenure-collateral-free-2-lakh-from-1-january-2027 -> photos/<slug>.jpg (keywords: farmer field India, tractor, wheat field)
