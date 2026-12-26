@@ -32,3 +32,6 @@ LINKS.update({"upration": "khabar/up-free-ration-chana-soybean-oil-salt-cabinet-
 LINKS.update({"vbgramg": "yojana/central-vb-g-ram-g.html", "deathcert": "guides/death-certificate-registration-guide.html", "bijlinew": "guides/new-electricity-connection-guide.html"})
 
 LINKS.update({"fraudcomp": "khabar/rbi-digital-fraud-compensation-85-percent-rs-25000-sms-alert-rule-from-1-january-2027.html", "rajpension": "khabar/rajasthan-social-security-pension-rs-100-hike-rs-1450-from-1-january-2027.html"})
+
+LINKS.update({'census27': 'khabar/census-2027-self-enumeration-10-24-january-2027-house-visits-25-january.html', 'kccnew': 'khabar/kisan-credit-card-new-rbi-rules-six-year-tenure-collateral-free-2-lakh-from-1-january-2027.html'})
+LINKS.update({"aadhaarmob": "guides/aadhaar-mobile-email-verify-linked-number-guide.html"})

@@ -278,3 +278,7 @@ for _sl, _hi, _en in (
 ):
     _b = BOOST.setdefault(_sl, {"hi": [], "en": []})
     _b["hi"] = list(_b.get("hi", [])) + [_hi]; _b["en"] = list(_b.get("en", [])) + [_en]
+
+BOOST["kisan-credit-card"] = {
+ "hi": [("1 जनवरी 2027 से KCC के नए नियम क्या हैं?", "RBI के निर्देशों और रिपोर्टों के अनुसार 1 जनवरी 2027 या उसके बाद मंज़ूर KCC ऋण में छह साल की संयुक्त सुविधा मिलती है और ₹2 लाख तक के कृषि ऋण में बिना गारंटी/मार्जिन के। पुराने ऋण नवीनीकरण या परिपक्वता तक पुराने नियम पर चलेंगे। ब्याज दर और बैंक-वार फ़ॉर्म हमें पक्के नहीं मिले, इसलिए अपने बैंक से लिखित जानकारी लें। पूरी ख़बर हमारे Taaza Khabar पन्ने पर है।")],
+ "en": [("What are the new KCC rules from 1 January 2027?", "As per the RBI directions and reports, KCC loans sanctioned on or after 1 January 2027 get a six-year composite facility, and agricultural loans up to Rs 2 lakh need no collateral or margin. Older loans stay on the old rules until renewal or maturity. We did not find the interest rate or bank-wise forms confirmed, so ask your bank in writing. The full report is in our Taaza Khabar post.")]}

@@ -14,6 +14,11 @@
 "mod": "2026-12-20",
 "pub": "2026-12-20"
 },
+"guides/aadhaar-mobile-email-verify-linked-number-guide": {
+"h": "a166a52a63bf",
+"mod": "2026-12-26",
+"pub": "2026-12-26"
+},
 "guides/aadhaar-pvc-card-order-guide": {
 "h": "4168e7bb4c9a",
 "mod": "2026-12-17",
@@ -305,8 +310,8 @@
 "pub": "2026-12-23"
 },
 "page/category/kisan.html": {
-"h": "d6e04781b612",
-"mod": "2026-12-25",
+"h": "3ef1d4cd763e",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/category/mahila.html": {
@@ -315,8 +320,8 @@
 "pub": "2026-12-23"
 },
 "page/category/rozgar.html": {
-"h": "54c786128e88",
-"mod": "2026-12-23",
+"h": "fbed105f45bb",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/category/shiksha.html": {
@@ -330,8 +335,8 @@
 "pub": "2026-12-23"
 },
 "page/checklist.html": {
-"h": "a5ce218bcbda",
-"mod": "2026-12-25",
+"h": "3fd533f89532",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/contact.html": {
@@ -340,8 +345,8 @@
 "pub": "2026-12-23"
 },
 "page/deadlines.html": {
-"h": "f2b7b413c2f9",
-"mod": "2026-12-25",
+"h": "142c2b6656ba",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/disclaimer.html": {
@@ -370,8 +375,8 @@
 "pub": "2026-12-23"
 },
 "page/en/category/kisan.html": {
-"h": "3cae0d85b320",
-"mod": "2026-12-25",
+"h": "6ce41348a33a",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/category/mahila.html": {
@@ -380,8 +385,8 @@
 "pub": "2026-12-23"
 },
 "page/en/category/rozgar.html": {
-"h": "ed2baf4ac30c",
-"mod": "2026-12-23",
+"h": "f6825760b674",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/category/shiksha.html": {
@@ -395,8 +400,8 @@
 "pub": "2026-12-23"
 },
 "page/en/checklist.html": {
-"h": "3bd18ed0e312",
-"mod": "2026-12-25",
+"h": "5710957242f2",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/contact.html": {
@@ -405,8 +410,8 @@
 "pub": "2026-12-23"
 },
 "page/en/deadlines.html": {
-"h": "c834e0367252",
-"mod": "2026-12-25",
+"h": "0941ffb6d2d9",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/disclaimer.html": {
@@ -415,8 +420,8 @@
 "pub": "2026-12-23"
 },
 "page/en/find.html": {
-"h": "32127c19eac2",
-"mod": "2026-12-25",
+"h": "5afab8953436",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/glossary.html": {
@@ -425,8 +430,8 @@
 "pub": "2026-12-23"
 },
 "page/en/guides/index.html": {
-"h": "4480ea1b96dd",
-"mod": "2026-12-25",
+"h": "0b89dea7ff1c",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/how-we-verify.html": {
@@ -435,13 +440,13 @@
 "pub": "2026-12-23"
 },
 "page/en/index.html": {
-"h": "2f303e1b1587",
-"mod": "2026-12-25",
+"h": "70bb049cd675",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/khabar/index.html": {
-"h": "40183953c0a2",
-"mod": "2026-12-25",
+"h": "b6619a712d8d",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/kist.html": {
@@ -480,8 +485,8 @@
 "pub": "2026-12-23"
 },
 "page/en/portals.html": {
-"h": "48c8b18d0b40",
-"mod": "2026-12-25",
+"h": "828eedb29415",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/ppf-calculator.html": {
@@ -505,8 +510,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/ap.html": {
-"h": "c64af80d27e9",
-"mod": "2026-12-23",
+"h": "efa50996773d",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/state/arunachal.html": {
@@ -630,8 +635,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/telangana.html": {
-"h": "575f60af2258",
-"mod": "2026-12-23",
+"h": "61aeba9a169b",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/state/tripura.html": {
@@ -665,18 +670,18 @@
 "pub": "2026-12-23"
 },
 "page/en/updates.html": {
-"h": "262af62070f1",
-"mod": "2026-12-25",
+"h": "6b639823147a",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/en/weekly.html": {
-"h": "f0dd14dd5300",
-"mod": "2026-12-25",
+"h": "2dd008ba8d8d",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/find.html": {
-"h": "6db889293d8b",
-"mod": "2026-12-25",
+"h": "d78a555c2c37",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/glossary.html": {
@@ -685,8 +690,8 @@
 "pub": "2026-12-23"
 },
 "page/guides/index.html": {
-"h": "1ee4a41e170e",
-"mod": "2026-12-25",
+"h": "6da9a4376fbf",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/how-we-verify.html": {
@@ -695,13 +700,13 @@
 "pub": "2026-12-23"
 },
 "page/index.html": {
-"h": "1674815e8147",
-"mod": "2026-12-25",
+"h": "d25be32225ab",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/khabar/index.html": {
-"h": "4c6757313aef",
-"mod": "2026-12-25",
+"h": "36e8be82bb3a",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/kist.html": {
@@ -740,8 +745,8 @@
 "pub": "2026-12-23"
 },
 "page/portals.html": {
-"h": "7956aaa2497f",
-"mod": "2026-12-25",
+"h": "ccd7eaeeb32e",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/ppf-calculator.html": {
@@ -765,8 +770,8 @@
 "pub": "2026-12-23"
 },
 "page/state/ap.html": {
-"h": "701c6a7df0f1",
-"mod": "2026-12-23",
+"h": "99a44f8a1f04",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/state/arunachal.html": {
@@ -890,8 +895,8 @@
 "pub": "2026-12-23"
 },
 "page/state/telangana.html": {
-"h": "2c6024a4f034",
-"mod": "2026-12-23",
+"h": "b81f6dd2cda2",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/state/tripura.html": {
@@ -925,13 +930,13 @@
 "pub": "2026-12-23"
 },
 "page/updates.html": {
-"h": "9792a9a139a8",
-"mod": "2026-12-25",
+"h": "ba83be540782",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "page/weekly.html": {
-"h": "1bca549ad5bf",
-"mod": "2026-12-25",
+"h": "cdb7bb180a43",
+"mod": "2026-12-26",
 "pub": "2026-12-23"
 },
 "yojana/ap-annadata-sukhibhava": {

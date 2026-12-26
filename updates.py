@@ -211,3 +211,4 @@ ITEMS += [{'cat': 'documents',
            'https://www.outlookmoney.com/personal-finance/irdai-tightens-insurance-sales-rules-policies-to-name-authorised-seller-from-january-2027'),
           ('Trilegal – IRDAI intermediary reforms (Amendment Regulations notified 30 Jul 2026)',
            'https://trilegal.com/knowledge-repository/update/irdai-intermediary-reforms-from-periodic-renewals-to-continuous-supervision/')]}]
+
