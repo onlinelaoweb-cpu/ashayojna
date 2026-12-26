@@ -3,6 +3,7 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "pm-kisan-samman-nidhi": (0, .03, 1.0),
  "aadhaar-mobile-email-verify-linked-number-guide": (0, 0, 1.0),
  "kisan-credit-card-new-rbi-rules-six-year-tenure-collateral-free-2-lakh-from-1-january-2027": (.06, .045, .88),
  "trai-network-outage-compensation-rebate-validity-from-1-january-2027": (.04, 0, .92),

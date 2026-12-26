@@ -483,10 +483,8 @@
   "out": "img/"
  },
  "pm-kisan-samman-nidhi": {
-  "name": "Guru Moorthy Gokul",
-  "link": "https://unsplash.com/@mp_gokul",
-  "id": "BnsyVc5z0zs",
-  "query": "indian farmer field",
+  "name": "Owner-supplied",
+  "query": "owner-supplied image (appears AI-generated), farmer with phone; Gemini mark removed; replaces Unsplash photo by Guru Moorthy Gokul",
   "out": "img/"
  },
  "pm-kisan-maandhan-yojana": {
