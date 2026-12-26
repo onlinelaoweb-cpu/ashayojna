@@ -912,5 +912,23 @@ if not PH: open(OUT+"/CNAME","w").write(SITE_URL.replace("https://",""))
 json.dump(PD, open("pagedates.json", "w", encoding="utf-8"), indent=0, sort_keys=True, ensure_ascii=False)
 print("built", len(URLS), "pages")
 
+# ---------- image cache-busting (owner request 26 Dec 2026) ----------
+# every /img/ URL in the HTML gets ?v=<content hash>, so a replaced photo (same file name) shows at once instead of a cached old copy
+_IMGV = {}
+def _imgv(m):
+    u = m.group(1); rel = u.split("/img/", 1)[1]
+    fp = os.path.join(OUT, "img", rel)
+    if fp not in _IMGV:
+        _IMGV[fp] = hashlib.md5(open(fp, "rb").read()).hexdigest()[:8] if os.path.isfile(fp) else ""
+    return u + ("?v=" + _IMGV[fp] if _IMGV[fp] else "")
+_IMGRE = _re.compile(r'((?:https://ashayojana\.com)?/img/[A-Za-z0-9_./%-]+\.(?:jpg|jpeg|webp|png|svg|gif))(?![?\w.])')
+_nv = 0
+for _dp, _dn, _fn in os.walk(OUT):
+    for _f in _fn:
+        if not _f.endswith(".html"): continue
+        _fp2 = os.path.join(_dp, _f); _h = open(_fp2, encoding="utf-8").read(); _h2 = _IMGRE.sub(_imgv, _h)
+        if _h2 != _h: open(_fp2, "w", encoding="utf-8").write(_h2); _nv += 1
+print("img versions:", _nv, "pages")
+
 # GitHub runs schedules only from the default branch (main), so ship the workflow inside site/ too
 shutil.copytree(".github", "site/.github", dirs_exist_ok=True)
