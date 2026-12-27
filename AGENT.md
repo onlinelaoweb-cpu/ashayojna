@@ -337,3 +337,8 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
   "Representative image" caption under the hero automatically. Keep that name for every owner photo.
 - Share/save row now sits after the hero and the first text block (build.py _place_tshare); yojana pages show a "ताज़ा अपडेट"
   box with the newest khabar whose `related` is that scheme (build.py _latest). Set `related` on every khabar that is about a scheme.
+
+## Low-value clean-up (27 Dec 2026, owner approved) - prune.py
+- `prune.py` MERGED: thin/superseded khabar folded into a newer page; build makes the old hi+en URL an instant redirect (canonical + meta refresh) and drops the post from lists, feeds and sitemap. NOINDEX: old expired short posts kept for old links, noindex, out of sitemap/feeds. Never delete entries.
+- When a new khabar supersedes an older one on the same topic (new extension, next instalment), prefer updating the newer post and add the older slug to MERGED instead of leaving a chain of short posts.
+- State hubs with fewer than 3 schemes are noindex automatically until the state gets a 3rd scheme. State hubs now show an at-a-glance table (first fact of each scheme, audience tags, official site), state news, upcoming dates and guides, all built from existing data.
