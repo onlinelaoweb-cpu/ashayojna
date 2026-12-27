@@ -748,3 +748,21 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 349 items, 0 duplicates, 0 warnings. PROBLEMS 0. Mobile 390px no overflow (khabar Punjab, ITR guide, Punjab yojana). Short links punjabstay, itrlate, mhdrought, itrrefund.
 - TODO: khabar 'punjab-mawan-dhiyan-satkar-second-instalment-1-december-2026' says next instalment 1 Jan; the new post links the update.
 - Published main 54e5aae (hash confirmed). H2 photos: workflow 52045006183 success; all 3 khabar got Unsplash photos (Rohit Dey Punjab stay, Zoshua Colah ITR, Guru Moorthy Gokul drought); on source and main (img pulled). No photo request needed.
+
+## 2026-12-27 (weekly health + growth check, scheduled)
+- Health: build.py OK (682 pages), check.py PROBLEMS: 0. Local build of home page has GA G-MGNDZDNDG8, AdSense ca-pub-5169642227203900, canonical, og:image, hreflang (en); ads.txt and robots.txt OK in build output. origin/main = 70bca90 (og-image rebuild by Action, 10:31 IST) and 54e5aae (last routine publish) is its ancestor: consistent.
+- NOT DONE: live-site fetch (ashayojana.com) blocked: shell proxy 403 for the host, WebFetch permission unanswered. So live home/sitemap/robots/ads.txt and 5 random live pages were NOT verified; only the local build was. Nothing counted broken.
+- Link rot: pages 46-60 (chhattisgarh-mahtari-vandan .. haryana-chirayu-ayushman-bharat) NOT TESTED, WebFetch refused (provenance). Nothing counted broken. Next week: retry 46-60 first, then 61-75 (site/yojana sorted; now 168 pages).
+- News watch: no page found wrong. Ladli Behna 43rd (13 Dec, Rs 1,831 cr, newsonair 13 Dec) and PM-KISAN status already on site. Gap seen (headline-level only, article text not read): PM Surya Ghar portal reopens for fresh applications 4 Jan 2027 with stricter installation deadlines (Angel One, Free Press Journal, Mercom, Energetica); site page has no mention. Not edited (needs the article read + 2 sources).
+- Next week priority list (leads from headlines/search only; daily routine must read the source before writing):
+  1. UPDATE pm-surya-ghar-muft-bijli-yojana: fresh applications from 4 Jan 2027 - https://www.angelone.in/news/government-schemes/pm-surya-ghar-muft-bijli-yojana-to-accept-fresh-applications-from-january-4-2027 (+ https://mercomindia.com/pm-surya-ghar-revises-timelines-portal-to-reopen-on-january-4-2027)
+  2. NEW SHRESHTA scheme scholarships for SC students - https://sarkariyojana.com/scheme/shreshta-scheme-scholarships-scheduled-caste-students/ (find official/PIB source; not on site)
+  3. NEW horticulture nursery subsidy up to Rs 10 lakh - https://www.cmv360.com/hi/news/government-s-big-scheme-for-farmers-up-to-10-lakh-subsidy-for-setting-up-a-nursery (identify scheme/dept; not on site)
+  4. CHECK NSP 2026-27 portal opening/guidelines timeline vs our scholarship pages - https://www.indiascholarships.in/news/nsp-2026-27-portal-opening-guidelines-timeline
+  5. REFRESH up-cm-kamal-yojana (launch 11 Dec, first Rs 10,000 instalment, registration) - https://newsonair.gov.in/up-govt-launches-cm-kamal-yojana-to-promote-womens-entrepreneurship/
+  6. FOLLOW-UP punjab mawan dhiyan satkar: High Court stay, 1 Jan instalment; find next hearing - https://cleartax.in/s/mukh-mantri-mawan-dheeyan-satkar-yojana
+  7. Ladli Behna 44th instalment (Jan 2027) expected date after 43rd on 13 Dec - https://newsonair.gov.in/mp-cm-mohan-yadav-to-release-43rd-instalment-of-ladli-behna-scheme-in-singrauli/
+  8. Ladki Bahin (Maharashtra) next instalment + e-KYC deadline (dates in sources conflict 2025/2026) - https://www.angelone.in/news/government-schemes/ladki-bahin-yojana-e-kyc-deadline-nears-9-days-left-to-complete-verification
+  9. Delhi Mahila Samriddhi/Laxmi Rs 2,500 registration + instalments - https://www.tribuneindia.com/news/india/delhi-to-begin-registration-for-2500-aid-to-women-tomorrow/amp
+  10. PM-KISAN next instalment after 22nd (13 Mar 2026): cabinet extension to 2030-31 already on site; check 26th/next date - https://www.pmindia.gov.in/en/news_updates/cabinet-approves-continuation-of-the-pm-kisan-scheme-from-2026-27-to-2030-31-with-a-financial-outlay-of-rs-3-15-lakh-crore/
+  (Only 2-3 truly NEW schemes found; rest are refresh/upcoming-instalment items. Not padded.)
