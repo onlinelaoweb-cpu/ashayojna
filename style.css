@@ -331,3 +331,7 @@ li{overflow-wrap:anywhere}
 .stw{overflow-x:auto;margin:6px 0 14px}.stbl{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;min-width:560px}
 .stbl th,.stbl td{border:1px solid var(--bd);padding:7px 8px;text-align:left;vertical-align:top}.stbl th{background:var(--warn)}
 .stbl td:first-child{font-weight:600;min-width:140px}
+/* 27 Dec 2026: eligibility checker */
+.elf>label,.elrow label{display:block;margin:0 0 10px}.elf label b{display:block;margin-bottom:4px}.elf .search{width:100%;max-width:420px}
+.elrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:420px){.elrow{grid-template-columns:1fr}}
+.elwhy{font-size:13px;color:var(--g);margin:6px 0 0}.elmore{margin:18px 0}.elmore summary{cursor:pointer;font-weight:700;color:var(--g);font-size:18px}
