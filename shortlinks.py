@@ -39,3 +39,5 @@ LINKS.update({"aadhaarmob": "guides/aadhaar-mobile-email-verify-linked-number-gu
 LINKS.update({"pmkisan24": "khabar/pm-kisan-24th-instalment-not-received-status-check-ekyc-land-seeding.html"})
 
 LINKS.update({"punjabstay": "khabar/punjab-high-court-stays-mawan-dhiyan-satkar-yojana-1-january-instalment-in-doubt-24-december-2026.html", "itrlate": "khabar/belated-itr-ay-2026-27-last-date-31-december-2026-late-fee-1000-5000-revised-return-fee-from-january.html", "mhdrought": "khabar/maharashtra-drought-relief-package-rs-2000-per-month-january-may-2027-announced-15-december-2026.html", "itrrefund": "guides/itr-refund-status-check-reissue-guide.html"})
+
+LINKS.update({"suryaghar": "khabar/pm-surya-ghar-portal-reopen-4-january-2027-new-applications-7-day-vendor-rule.html"})

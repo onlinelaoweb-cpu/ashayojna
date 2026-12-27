@@ -75,6 +75,7 @@ CROPS = {
  "karnataka-ration-card-ekyc-deadline-30-november": (.24, .452, .76),
  "stand-up-india-extended-2031": (0, .084, 1.0),
  "pm-surya-ghar-50-lakh-installations": (0, .20, 1.0),
+ "pm-surya-ghar-portal-reopen-4-january-2027-new-applications-7-day-vendor-rule": (0, .20, 1.0),
  "pm-surya-ghar-archiving-inactive-applications-30-november-2026": (0, .12, 1.0),
 }
 BLUR = {"sim-binding-whatsapp-messaging-apps-1-january-2027": [(.432,.414,.585,.604)], "west-bengal-annapurna-money-from-14-december-2026": [(.135,.52,.185,.585),(.245,.665,.30,.73),(.435,.575,.49,.67)], "up-cm-kamal-yojana": [(.195, .562, .278, .602)], "pm-jay-public-hospital-packages-proposal": [(.30, .735, .40, .775), (.67, .755, .77, .79)]}
