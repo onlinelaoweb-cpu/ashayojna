@@ -678,24 +678,85 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
     reg("index.html")
     page(lang, "index.html", f"{SN}{t['homettl']}", t["homedesc"], body, "", ld, **({"img": SITE_URL+"/img/home-banner-v2.jpg", "imgw": 1600, "imgh": 738} if lang=="hi" else {}))
 
-    # ---------- Scheme finder ----------
-    fidx = 0 if lang=="hi" else 1
-    opts = f'<option value="">{t["findall"]}</option>' + "".join(f'<option value="{k}">{e(sname(k,lang))}</option>' for k in STATES)
-    boxes = "".join(f'<label class="aud"><input type="checkbox" value="{k}"> {e(v[fidx])}</label>' for k,v in tags.AUD.items())
-    fj = json.dumps([{"t":view(y0,lang)["name"],"s":view(y0,lang)["short"],"u":f'yojana/{y0["slug"]}.html',"st":y0.get("state",""),"a":tags.TAGS.get(y0["slug"],"").split(),"c":sname(y0["state"],lang) if y0.get("state") else t["central"]} for y0 in Y], ensure_ascii=False)
-    fbody = ('<nav class="bc"><a href="index.html">'+t["home"]+'</a> › '+e(t["findl"])+'</nav><h1><img class="h1i" src="/img/nav-find.svg" width="40" height="40" alt=""> '+e(t["findh"])+'</h1><p class="lead">'+t["findp"]+'</p>'
-      '<div class="finder"><label><b>'+t["findst"]+'</b><br><select id="fs" class="search" style="max-width:340px">'+opts+'</select></label>'
-      '<p><b>'+t["findwho"]+'</b></p><div class="auds">'+boxes+'</div><button id="fb" class="btn" type="button">'+t["findbtn"]+'</button></div>'
-      '<p class="note">⚠️ '+t["findnote"]+'</p><h2 id="fh" style="display:none">'+t["findres"]+'</h2><div id="fr" class="grid"><p>'+t["findnone"]+'</p></div>'
-      '<script>const F='+fj+';const fr=document.getElementById("fr"),fh=document.getElementById("fh");'
-      'document.getElementById("fb").addEventListener("click",()=>{const st=document.getElementById("fs").value;'
-      'const w=[...document.querySelectorAll(".aud input:checked")].map(x=>x.value);'
-      'if(!w.length){fr.innerHTML="<p>'+t["findnone"]+'</p>";fh.style.display="none";return}'
-      'let m=F.filter(d=>(st===""||d.st===""||d.st===st)&&d.a.some(x=>w.includes(x)));'
-      'm.sort((a,b)=>(a.st===""?1:0)-(b.st===""?1:0));fh.style.display="";'
-      'fr.innerHTML=m.length?m.map(d=>\'<a class="card" href="\'+d.u+\'"><span class="tg">\'+d.c+\'</span><h3>\'+d.t+\'</h3><p>\'+d.s+\'</p><span class="more">'+t["more"]+'</span></a>\').join(""):"<p>'+t["nores"]+'</p>"});</script>')
+    # ---------- Scheme finder / eligibility checker (27 Dec 2026: rules from elig.py) ----------
+    import elig as _el
+    H_ = lang == "hi"
+    opts = f'<option value="">{"राज्य चुनें (नहीं चुना तो सिर्फ़ केंद्र की योजनाएँ)" if H_ else "Choose state (none = central schemes only)"}</option>' + "".join(f'<option value="{k}">{e(sname(k,lang))}</option>' for k in STATES)
+    _FL = {"hi": dict(
+        h="कौन सी योजना मेरे लिए? पात्रता जाँच", lead="अपनी कुछ बातें चुनें। हम आपकी उम्र, आय, काम, वर्ग और परिवार की स्थिति को हर योजना की पात्रता से मिलाकर बताएँगे कि कौन सी योजनाएँ आपके काम की हो सकती हैं, और क्यों।",
+        st="आपका राज्य", age="आपकी उम्र (साल)", g="आप हैं", gf="महिला", gm="पुरुष", go="अन्य / ट्रांसजेंडर", inc="परिवार की सालाना आय", occ="आपका मुख्य काम", cat="वर्ग",
+        incs=["पता नहीं / नहीं बताना","₹1 लाख तक","₹1 से 2.5 लाख","₹2.5 से 5 लाख","₹5 से 8 लाख","₹8 लाख से ज़्यादा"],
+        occs=[("","पता नहीं / कुछ और"),("farmer","किसान / खेती"),("student","छात्र / छात्रा"),("business","अपना कारोबार / स्वरोज़गार / कारोबार शुरू करना है"),("worker","मज़दूर / असंगठित क्षेत्र / रेहड़ी"),("salaried","नौकरी (वेतन)"),("unemployed","बेरोज़गार युवा"),("home","गृहिणी / घर का काम")],
+        cats=[("","नहीं बताना"),("general","सामान्य"),("obc","OBC"),("sc","SC"),("st","ST")],
+        x="इनमें से जो लागू हो, टिक करें", xs=[("bpl","BPL / गरीबी रेखा या अंत्योदय राशन कार्ड"),("disability","दिव्यांग (परिवार में या खुद)"),("widow","विधवा / एकल / बेसहारा महिला"),("girl_child","घर में बेटी (18 साल से कम)"),("pregnant","गर्भवती / नई माँ"),("studentk","परिवार में स्कूल-कॉलेज का छात्र"),("minority","अल्पसंख्यक समुदाय")],
+        btn="योजनाएँ दिखाएँ", r1="आपके लिए सबसे मेल खाती योजनाएँ", r1n="इनकी जो शर्तें हमें पता हैं, वो आपकी भरी जानकारी से मेल खाती हैं।",
+        r2="शायद आपके काम की – एक-दो बात जाँच लें", r2n="इनकी कोई शर्त आपने नहीं भरी या हमें साफ़ नहीं मिली (? वाली)। योजना पेज पर पढ़ लें।",
+        r3="सबके लिए खुली या ज़्यादातर लोगों पर लागू योजनाएँ", none="कोई योजना पूरी तरह मेल नहीं खाई। उम्र या आय की जगह 'पता नहीं' चुनकर फिर देखें।",
+        note="यह सिर्फ़ एक अनुमान है, पात्रता की पक्की गारंटी नहीं। नियम हर योजना के पेज से लिए गए हैं; आवेदन से पहले आधिकारिक पोर्टल पर पुष्टि करें। आपकी भरी जानकारी कहीं भेजी या सहेजी नहीं जाती, सब आपके फ़ोन में ही जाँचा जाता है।",
+        fit="आप जैसे लोगों के लिए बनी", ry="उम्र", rg="सिर्फ़ महिलाएँ", rm="सिर्फ़ पुरुष", ri="आय सीमा", ro="काम", rc="वर्ग", ok="✓", q="?", lakh="लाख", more="पूरी जानकारी →", cnt="योजनाएँ",
+        occn={"farmer":"किसान","student":"छात्र","business":"कारोबार","worker":"मज़दूर/असंगठित","salaried":"नौकरी","unemployed":"बेरोज़गार"},
+        catn={"sc":"SC","st":"ST","obc":"OBC","ews":"EWS","minority":"अल्पसंख्यक","general":"सामान्य"},
+        needn={"bpl":"BPL/राशन कार्ड","disability":"दिव्यांग","widow":"विधवा/एकल महिला","girl_child":"बेटी के लिए","pregnant":"गर्भवती/नई माँ","senior":"60+ बुज़ुर्ग"}),
+      "en": dict(
+        h="Which scheme is for me? Eligibility check", lead="Pick a few details about yourself. We match your age, income, work, category and family situation with each scheme's eligibility and show which schemes may suit you, and why.",
+        st="Your state", age="Your age (years)", g="You are", gf="Woman", gm="Man", go="Other / transgender", inc="Family yearly income", occ="Your main work", cat="Category",
+        incs=["Don't know / skip","Up to ₹1 lakh","₹1 to 2.5 lakh","₹2.5 to 5 lakh","₹5 to 8 lakh","Above ₹8 lakh"],
+        occs=[("","Don't know / other"),("farmer","Farmer / farming"),("student","Student"),("business","Own business / self-employed / want to start one"),("worker","Labourer / unorganised / street vendor"),("salaried","Salaried job"),("unemployed","Unemployed youth"),("home","Homemaker")],
+        cats=[("","Prefer not to say"),("general","General"),("obc","OBC"),("sc","SC"),("st","ST")],
+        x="Tick whatever applies", xs=[("bpl","BPL / poverty-line or Antyodaya ration card"),("disability","Disability (self or family)"),("widow","Widow / single / destitute woman"),("girl_child","Daughter under 18 at home"),("pregnant","Pregnant / new mother"),("studentk","School or college student in the family"),("minority","Minority community")],
+        btn="Show schemes", r1="Best matches for you", r1n="Every condition we know for these matches what you filled in.",
+        r2="May suit you: check one or two points", r2n="One of their conditions was left blank by you or is unclear to us (marked ?). Read the scheme page.",
+        r3="Open to all or to most people", none="No scheme matched fully. Try 'Don't know' for age or income and look again.",
+        note="This is only an estimate, not a guarantee of eligibility. Rules come from each scheme page; confirm on the official portal before applying. What you fill in is not sent or saved anywhere; it is checked on your phone only.",
+        fit="Made for people like you", ry="Age", rg="Women only", rm="Men only", ri="Income limit", ro="Work", rc="Category", ok="✓", q="?", lakh="lakh", more="Full details →", cnt="schemes",
+        occn={"farmer":"farmer","student":"student","business":"business","worker":"unorganised worker","salaried":"salaried","unemployed":"unemployed"},
+        catn={"sc":"SC","st":"ST","obc":"OBC","ews":"EWS","minority":"minority","general":"General"},
+        needn={"bpl":"BPL/ration card","disability":"disability","widow":"widow/single woman","girl_child":"for a daughter","pregnant":"pregnant/new mother","senior":"60+ senior"})}
+    L_ = _FL[lang]
+    fj = json.dumps([dict(t=view(y0,lang)["name"], s=view(y0,lang)["short"], u=f'yojana/{y0["slug"]}.html', st=y0.get("state") or "",
+                          c=sname(y0["state"],lang) if y0.get("state") else t["central"], a=tags.TAGS.get(y0["slug"], "").split(), **_el.ELIG.get(y0["slug"], {}))
+                     for y0 in Y if not _el.ELIG.get(y0["slug"], {}).get("closed")], ensure_ascii=False)
+    _sel = lambda i, items: f'<select id="{i}" class="search">' + "".join(f'<option value="{v}">{e(n)}</option>' for v, n in items) + '</select>'
+    fbody = (f'<nav class="bc"><a href="index.html">{t["home"]}</a> › {e(t["findl"])}</nav><h1><img class="h1i" src="/img/nav-find.svg" width="40" height="40" alt=""> {e(L_["h"])}</h1><p class="lead">{e(L_["lead"])}</p>'
+      f'<form class="finder elf" onsubmit="return false"><label><b>{L_["st"]}</b><select id="fs" class="search">{opts}</select></label>'
+      f'<div class="elrow"><label><b>{L_["age"]}</b><input id="fa" class="search" type="number" min="0" max="110" inputmode="numeric" placeholder="35"></label>'
+      f'<label><b>{L_["g"]}</b>' + _sel("fg", [("", "–"), ("f", L_["gf"]), ("m", L_["gm"]), ("o", L_["go"])]) + '</label></div>'
+      f'<div class="elrow"><label><b>{L_["inc"]}</b>' + _sel("fi", list(enumerate(L_["incs"]))) + '</label>'
+      f'<label><b>{L_["cat"]}</b>' + _sel("fc", L_["cats"]) + '</label></div>'
+      f'<label><b>{L_["occ"]}</b>' + _sel("fo", L_["occs"]) + '</label>'
+      f'<p><b>{L_["x"]}</b></p><div class="auds">' + "".join(f'<label class="aud"><input type="checkbox" value="{k}"> {e(v)}</label>' for k, v in L_["xs"]) + '</div>'
+      f'<button id="fb" class="btn" type="button">{L_["btn"]}</button></form>'
+      f'<p class="note">⚠️ {L_["note"]}</p><div id="fr"></div>'
+      '<script>(function(){const F=' + fj + ',L=' + json.dumps({k: L_[k] for k in ("r1","r1n","r2","r2n","r3","none","ry","rg","rm","ri","ro","rc","lakh","more","cnt","fit","occn","catn","needn")}, ensure_ascii=False) + ';'
+      r'''const B=[[null,null],[0,100000],[100000,250000],[250000,500000],[500000,800000],[800000,1e12]];
+const $=i=>document.getElementById(i);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+const lk=n=>"₹"+(n>=100000?(Math.round(n/10000)/10)+" "+L.lakh:n.toLocaleString("en-IN"));
+function run(){const st=$("fs").value,ag=$("fa").value===""?null:+$("fa").value,g=$("fg").value,ib=B[+$("fi").value],oc=$("fo").value,ca=$("fc").value;
+const X=new Set([...document.querySelectorAll(".elf .aud input:checked")].map(x=>x.value));
+const out=[[],[],[]];
+const SOFT={w:()=>g==="f",d:()=>X.has("girl_child"),f:()=>oc==="farmer",e:()=>ag!=null&&ag>=60,s:()=>oc==="student"||X.has("studentk"),b:()=>oc==="business"||oc==="unemployed",g:()=>X.has("bpl"),wid:()=>X.has("widow"),dis:()=>X.has("disability")};
+for(const d of F){if(d.st&&d.st!==st)continue;let fail=false,unk=0,spec=0,im=0;const R=[];
+ const add=(ok,txt,w)=>{if(ok===false)fail=true;else if(ok===null)unk++;else if(w===0)im=1;else spec++;R.push((ok===null?"? ":"✓ ")+txt)};
+ if(d.age&&(d.age[0]!=null||d.age[1]!=null)){const txt=L.ry+" "+(d.age[0]??"")+(d.age[1]!=null?"–"+d.age[1]:"+");
+   const viaKid=d.occ&&d.occ.includes("student")&&oc!=="student"&&X.has("studentk");
+   if(!viaKid)add(ag==null?null:!((d.age[0]!=null&&ag<d.age[0])||(d.age[1]!=null&&ag>d.age[1])),txt)}
+ if(d.g==="f")add(g===""?null:g==="f"?true:g==="o"?null:false,L.rg);
+ if(d.g==="m")add(g===""?null:g==="f"?false:true,L.rm);
+ if(d.inc){add(ib[0]==null?null:ib[0]>=d.inc?false:ib[1]<=d.inc?true:null,L.ri+" "+lk(d.inc),0)}
+ if(d.occ&&d.occ.length){let ok=d.occ.includes(oc)||(d.occ.includes("student")&&X.has("studentk"));add(ok?true:(oc===""?null:false),L.ro+": "+d.occ.map(o=>L.occn[o]||o).join("/"))}
+ if(d.caste&&d.caste.length){let ok=d.caste.includes(ca)||(d.caste.includes("minority")&&X.has("minority"));
+   let maybe=d.caste.includes("ews")&&ca==="general";add(ok?true:(ca===""||maybe)?null:false,L.rc+": "+d.caste.map(c=>L.catn[c]||c).join("/"))}
+ for(const n of (d.need||[])){if(n==="senior"){if(!d.age)add(ag==null?null:ag>=60,L.needn.senior);continue}add(X.has(n),L.needn[n]||n)}
+ if(fail)continue;if((d.a||[]).some(a=>SOFT[a]&&SOFT[a]())){spec++;R.unshift("✓ "+L.fit)}
+ out[spec===0?(unk||im?1:2):(unk?1:0)].push([spec,d,R])}
+const card=([s,d,R])=>'<a class="card" href="'+d.u+'"><span class="tg">'+esc(d.c)+'</span><h3>'+esc(d.t)+'</h3><p>'+esc(d.s)+'</p>'+(R.length?'<p class="elwhy">'+R.map(esc).join(" · ")+'</p>':'')+'<span class="more">'+L.more+'</span></a>';
+const sec=(arr,h,n,open)=>{arr.sort((a,b)=>(b[1].st?1:0)-(a[1].st?1:0)||b[0]-a[0]);return arr.length?(open?'<h2>'+h+' ('+arr.length+')</h2>'+(n?'<p>'+n+'</p>':'')+'<div class="grid">'+arr.map(card).join("")+'</div>':'<details class="elmore"><summary>'+h+' ('+arr.length+')</summary><div class="grid">'+arr.map(card).join("")+'</div></details>'):""};
+let h=sec(out[0],L.r1,L.r1n,1)+sec(out[1],L.r2,L.r2n,1)+sec(out[2],L.r3,"",0);
+if(!out[0].length&&!out[1].length)h='<p class="note">'+L.none+'</p>'+h;
+$("fr").innerHTML=h;$("fr").scrollIntoView({behavior:"smooth",block:"start"})}
+$("fb").addEventListener("click",run)})();</script>''')
     reg("find.html")
-    page(lang, "find.html", f'{t["findh"]} | {SN}', t["findp"], fbody, "")
+    page(lang, "find.html", f'{L_["h"]} | {SN}', L_["lead"], fbody, "")
 
 
     # ---------- SSY calculator ----------
