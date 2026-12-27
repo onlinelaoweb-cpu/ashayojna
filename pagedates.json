@@ -299,6 +299,11 @@
 "mod": "2026-12-23",
 "pub": "2026-12-23"
 },
+"page/author.html": {
+"h": "0931a703e8d2",
+"mod": "2026-12-27",
+"pub": "2026-12-27"
+},
 "page/calculators.html": {
 "h": "cc5ea56875eb",
 "mod": "2026-12-23",
@@ -363,6 +368,11 @@
 "h": "b1e5d4f722bf",
 "mod": "2026-12-23",
 "pub": "2026-12-23"
+},
+"page/en/author.html": {
+"h": "1cd6e7f86386",
+"mod": "2026-12-27",
+"pub": "2026-12-27"
 },
 "page/en/calculators.html": {
 "h": "d1288dbe70d7",

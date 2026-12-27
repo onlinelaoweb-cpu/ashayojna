@@ -303,6 +303,11 @@ def gicon(g):
     c = CATICON[k[1:]] if k[0]=="#" else (TICON[k[1:]] if k[0]=="@" else GICON[k])
     return f'<span class="tic" style="background:linear-gradient(145deg,{c[0]},{c[1]})">{c[2]}</span>'
 
+AUTHOR = {"hi": "प्रभाष", "en": "Prabhash"}  # 27 Dec 2026: owner approved showing his name as author/editor (only the name)
+def _byline(lang, base):
+    return f' · ✍️ {"संपादन" if lang=="hi" else "Edited by"}: <a href="{base}author.html">{AUTHOR[lang]}</a>'
+def _person(lang):
+    return {"@type": "Person", "name": "Prabhash", "url": SITE_URL + ("/en" if lang=="en" else "") + "/author.html"}
 def _askq(lang):
     sub = "सवाल" if lang=="hi" else "Question"
     if FORM_URL:
@@ -433,7 +438,7 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
 <main class="w">{body}{share}</main>
 <footer class="ft"><div class="w"><div class="fcta"><div><b>{"रोज़ नई योजनाओं की खबर चाहिए?" if lang=="hi" else "Want daily scheme updates?"}</b><span>{"हमारे WhatsApp चैनल या Facebook पेज से जुड़ें, मुफ़्त" if lang=="hi" else "Join our WhatsApp channel or Facebook page, free"}</span></div><div class="wbtns"><a class="btn wabtn" href="{WA_URL}" target="_blank" rel="noopener"><img src="/img/logo-whatsapp-white.png" width="22" height="22" alt="" > WhatsApp</a>{fbbtn(lang, True)}</div></div>
 <div class="fgrid"><div><b class="fb"><img src="/img/logo-icon.png" width="30" height="30" alt="" style="vertical-align:-8px;margin-right:8px">{sn}</b><p>{t['tagline']}</p><p class="fd"><i>{t['ded']}</i></p><p class="fsoc"><a href="{base}khabar/index.html">📰 {"खबर" if lang=="hi" else "Updates"}</a><a href="{FB_URL}" target="_blank" rel="noopener">👍 Facebook</a><a href="{SITE_URL}/{pfx}feed.xml">📡 RSS</a><a href="#" id="pushbtn">🔔 {"नई खबर की सूचना" if lang=="hi" else "Get alerts"}</a></p></div>
-<div><b>{t['info']}</b><a href="{base}about.html">{t['aboutl']}</a><a href="{base}contact.html">{t['contactl']}</a><a href="{base}privacy-policy.html">{t['privl']}</a><a href="{base}disclaimer.html">{t['disl']}</a><a href="{base}terms.html">{t['termsl']}</a></div>
+<div><b>{t['info']}</b><a href="{base}about.html">{t['aboutl']}</a><a href="{base}author.html">{"लेखक / संपादक" if lang=="hi" else "Author / editor"}</a><a href="{base}contact.html">{t['contactl']}</a><a href="{base}privacy-policy.html">{t['privl']}</a><a href="{base}disclaimer.html">{t['disl']}</a><a href="{base}terms.html">{t['termsl']}</a></div>
 <div><b>{"उपयोगी टूल" if lang=="hi" else "Tools"}</b><a href="{base}find.html">🔎 {t["findl"]}</a><a href="{base}calculators.html">🧮 {"कैलकुलेटर" if lang=="hi" else "Calculators"}</a><a href="{base}guides/index.html">📘 {"गाइड" if lang=="hi" else "Guides"}</a><a href="{base}status.html">📋 {"स्टेटस जाँचें" if lang=="hi" else "Check status"}</a><a href="{base}checklist.html">📝 {"दस्तावेज़ चेकलिस्ट" if lang=="hi" else "Document checklist"}</a><a href="{base}kist.html">💰 {"किस्त ट्रैकर" if lang=="hi" else "Instalment tracker"}</a><a href="{base}portals.html">🌐 {"आधिकारिक पोर्टल" if lang=="hi" else "Official portals"}</a><a href="{base}glossary.html">🔤 {"Full Form / मतलब" if lang=="hi" else "Full forms"}</a><a href="{base}how-we-verify.html">🔍 {"हम कैसे जाँचते हैं" if lang=="hi" else "How we verify"}</a></div>
 <div><b>{t['catl']}</b>{catlinks}</div></div>
 <div class="fstates"><b>{t['statel']}</b><div>{statelinks}</div></div>
@@ -530,7 +535,7 @@ def build(lang):
         relcards = "".join(card(x,"../",lang) for x in rel)
         body = f"""<nav class="bc">{crumb}</nav>
 <article><h1>{e(y["name"])}</h1>
-{_phero(y0["slug"], "", lang, y["name"])}<p class="meta">{y0["icon"]} {where} · {e(y["ministry"])} · {t["lastchk"]}: {data_daily.VERIFIED.get(y0["slug"],{}).get(lang, UPD[lang])}</p>
+{_phero(y0["slug"], "", lang, y["name"])}<p class="meta">{y0["icon"]} {where} · {e(y["ministry"])} · {t["lastchk"]}: {data_daily.VERIFIED.get(y0["slug"],{}).get(lang, UPD[lang])}{_byline(lang, "../")}</p>
 {_latest(y0["slug"], lang)}<div class="facts">{facts}</div>{_savebtn(y0["slug"], lang)}<script>document.querySelectorAll(".facts div").forEach(function(d){{d.style.cursor="pointer";d.addEventListener("click",function(){{var h=document.querySelector("article h2");if(h)h.scrollIntoView({{behavior:"smooth",block:"start"}})}})}})</script>
 {_note(y["note"], lang, data_daily.SRCLINKS.get(y0["slug"]))}
 <nav class="jump">{"".join(f'<a href="#{i}">{l}</a>' for i,l in _jump(lang))}</nav>
@@ -551,7 +556,7 @@ def build(lang):
 {wabox(lang)}
 <h2>{t["also"]}</h2><div class="grid">{relcards}</div>{SAVEJS}"""
         _ypub = pdate("yojana/"+y0["slug"])["pub"]; _ymod = max(_ypub, data_daily.VERIFIED.get(y0["slug"],{}).get("iso",_ypub))
-        ld = [{"@context":"https://schema.org","@type":"Article","headline":y["name"],"description":y["short"],"inLanguage":t["lang"],"datePublished":_ypub,"dateModified":_ymod,"image":[f'{SITE_URL}/img/{y0["slug"]}-{lang}.jpg'],"mainEntityOfPage":f'{SITE_URL}/{pfx}yojana/{y0["slug"]}.html',"author":{"@type":"Organization","name":SN},"publisher":{"@type":"Organization","name":SN}},
+        ld = [{"@context":"https://schema.org","@type":"Article","headline":y["name"],"description":y["short"],"inLanguage":t["lang"],"datePublished":_ypub,"dateModified":_ymod,"image":[f'{SITE_URL}/img/{y0["slug"]}-{lang}.jpg'],"mainEntityOfPage":f'{SITE_URL}/{pfx}yojana/{y0["slug"]}.html',"author":_person(lang),"publisher":{"@type":"Organization","name":SN}},
               {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":t["home"],"item":SITE_URL+"/"+pfx},{"@type":"ListItem","position":2,"name":cname(y0["cat"],lang),"item":f'{SITE_URL}/{pfx}category/{y0["cat"]}.html'},{"@type":"ListItem","position":3,"name":y["name"]}]},
               {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in y["faq"]]}]
         p = f"yojana/{y0['slug']}.html"; reg(p, _ymod)
@@ -847,12 +852,12 @@ $("fb").addEventListener("click",run)})();</script>''')
     for n in NS:
         d = n[lang]; ry = next((x for x in Y if x["slug"]==n["related"]), None) if n.get("related") else None
         srcs = "".join(f'<li><a href="{u}" target="_blank" rel="noopener nofollow">{e(nm)}</a></li>' for nm,u in n["src"])
-        nb = (f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › <a href="index.html">{ntitle}</a></nav><article><p class="meta">{n["icon"]} {pubh}: {_fd(n["date"], lang)}</p><h1>{e(d["title"])}</h1>{_nexp(n, lang)}{_nposter(n["slug"], lang, d["title"])}'
+        nb = (f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › <a href="index.html">{ntitle}</a></nav><article><p class="meta">{n["icon"]} {pubh}: {_fd(n["date"], lang)}{_byline(lang, "../")}</p><h1>{e(d["title"])}</h1>{_nexp(n, lang)}{_nposter(n["slug"], lang, d["title"])}'
               + _pcredit(n["slug"], lang)
               + "".join(f"<p>{e(x)}</p>" for x in d["body"])  # 26 Dec 2026: WhatsApp/Facebook box moved after the article
               + (f'<p><a class="btn" href="../yojana/{n["related"]}.html">{n["icon"]} {relh}: {e(view(ry,lang)["name"])}</a></p>' if ry else (lambda g: f'<p><a class="btn" href="../guides/{g["slug"]}.html">📘 {"पूरा गाइड" if lang=="hi" else "Full guide"}: {e(g[lang]["title"])}</a></p>')(next(g for g in guides.GUIDES if g["slug"]==n["relguide"]))) + _nextsteps(n, lang, NS) + f'<h2>{srcl}</h2><ul>{srcs}</ul><div class="warn">{t["warn"]}</div></article>' + wabox(lang))
         iu = f'{SITE_URL}/img/news-{n["slug"]}-{lang}.jpg'
-        nld = {"@context":"https://schema.org","@type":"NewsArticle","headline":d["title"],"description":d["summary"],"inLanguage":t["lang"],"datePublished":n["date"]+"T06:00:00+05:30","dateModified":n["date"]+"T06:00:00+05:30","image":[iu],"mainEntityOfPage":f'{SITE_URL}/{pfx}khabar/{n["slug"]}.html',"author":{"@type":"Organization","name":SN,"url":SITE_URL},"publisher":PUBLISHER}
+        nld = {"@context":"https://schema.org","@type":"NewsArticle","headline":d["title"],"description":d["summary"],"inLanguage":t["lang"],"datePublished":n["date"]+"T06:00:00+05:30","dateModified":n["date"]+"T06:00:00+05:30","image":[iu],"mainEntityOfPage":f'{SITE_URL}/{pfx}khabar/{n["slug"]}.html',"author":_person(lang),"publisher":PUBLISHER}
         p = f'khabar/{n["slug"]}.html'
         if n["slug"] in prune.NOINDEX:  # old thin post: kept for old links, out of sitemap and search
             page(lang, p, f'{d["title"]} | {SN}', d["summary"], nb, "../", nld, img=iu, noindex=True)
@@ -879,13 +884,13 @@ $("fb").addEventListener("click",run)})();</script>''')
         d = g[lang]
         srcs = "".join(f'<li><a href="{u}" target="_blank" rel="noopener nofollow">{e(nm)}</a></li>' for nm,u in g["src"])
         rl = "".join(f'<a class="btn" href="../yojana/{r}.html">{e(view(next(x for x in Y if x["slug"]==r),lang)["name"])}</a> ' for r in g["rel"])
-        gb = (f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › <a href="index.html">{gt}</a></nav><article><h1><span class="h1t">{gicon(g)}</span> {e(d["title"])}</h1><p class="lead">{e(d["intro"])}</p>' + _phero(g["slug"], "guide-", lang, d["title"]) + ''
+        gb = (f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › <a href="index.html">{gt}</a></nav><article><h1><span class="h1t">{gicon(g)}</span> {e(d["title"])}</h1><p class="meta">📘 {"गाइड" if lang=="hi" else "Guide"}{_byline(lang, "../")}</p><p class="lead">{e(d["intro"])}</p>' + _phero(g["slug"], "guide-", lang, d["title"]) + ''
               f'<h2>{stp}</h2>{ol(d["steps"])}' + (f'<h2>{dcp}</h2>{ul(d["docs"])}' if d["docs"] else "") + f'<h2>{tpp}</h2>{ul(d["tips"])}'
               + (f'<p>{rl}</p>' if rl else "") + _moreg(g, lang) + f'<h2>{ofl}</h2><ul>{srcs}</ul><div class="warn">{t["warn"]}</div></article>' + wabox(lang))
         giu = f'{SITE_URL}/img/guide-{g["slug"]}-{lang}.jpg'
         _gd = pdate("guides/"+g["slug"], {k: g.get(k) for k in ("hi", "en", "src", "rel", "icon")})
         gld = [{"@context":"https://schema.org","@type":"HowTo","name":d["title"],"description":d["desc"],"inLanguage":t["lang"],"image":[giu],"step":[{"@type":"HowToStep","position":i+1,"text":x} for i,x in enumerate(d["steps"])]},
-               {"@context":"https://schema.org","@type":"Article","headline":d["title"],"description":d["desc"],"inLanguage":t["lang"],"datePublished":_gd["pub"],"dateModified":_gd["mod"],"image":[giu],"mainEntityOfPage":f'{SITE_URL}/{pfx}guides/{g["slug"]}.html',"author":{"@type":"Organization","name":SN},"publisher":PUBLISHER}]
+               {"@context":"https://schema.org","@type":"Article","headline":d["title"],"description":d["desc"],"inLanguage":t["lang"],"datePublished":_gd["pub"],"dateModified":_gd["mod"],"image":[giu],"mainEntityOfPage":f'{SITE_URL}/{pfx}guides/{g["slug"]}.html',"author":_person(lang),"publisher":PUBLISHER}]
         p = f'guides/{g["slug"]}.html'; reg(p, _gd["mod"])
         page(lang, p, f'{d["title"]} | {SN}', d["desc"], gb, "../", gld, img=giu)
     p = "guides/index.html"; reg(p)
