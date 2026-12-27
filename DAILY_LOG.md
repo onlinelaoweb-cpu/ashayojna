@@ -747,3 +747,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs added inside the refreshed pages (Punjab x3, Delhi x2, Ladli Beti x3, ISSS x4); KCC/NMMS earlier. Small-savings rates due 1 Jan 2027 (next run).
 - Dupcheck 349 items, 0 duplicates, 0 warnings. PROBLEMS 0. Mobile 390px no overflow (khabar Punjab, ITR guide, Punjab yojana). Short links punjabstay, itrlate, mhdrought, itrrefund.
 - TODO: khabar 'punjab-mawan-dhiyan-satkar-second-instalment-1-december-2026' says next instalment 1 Jan; the new post links the update.
+- Published main 54e5aae (hash confirmed). H2 photos: workflow 52045006183 success; all 3 khabar got Unsplash photos (Rohit Dey Punjab stay, Zoshua Colah ITR, Guru Moorthy Gokul drought); on source and main (img pulled). No photo request needed.

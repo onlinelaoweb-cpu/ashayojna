@@ -39,4 +39,4 @@ https://ashayojana.com/f/mhdrought/
 और योजनाएँ: https://ashayojana.com/f/
 
 # Photo list
-(तय होगा H2 के बाद)
+सभी 3 खबरों को Unsplash फ़ोटो मिल गई; फ़ोटो-अनुरोध की ज़रूरत नहीं.
