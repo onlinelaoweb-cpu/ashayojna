@@ -327,3 +327,7 @@ li{overflow-wrap:anywhere}
 
 .ylat{background:#fff7e6;border:1px solid #f3d9a4;border-left:4px solid #e8a33d;border-radius:12px;padding:10px 14px;margin:10px 0 12px}.ylat b{display:block;font-size:.95rem;margin-bottom:4px}.ylat ul{margin:0;padding-left:1.1rem}.ylat li{margin:4px 0;line-height:1.45}.ylat a{color:#0f5a4a;font-weight:600}.ylat small{color:#5f6b78;white-space:nowrap}
 .hbcap{margin:-10px 4px 12px;text-align:right}
+/* 27 Dec 2026: state hub at-a-glance table */
+.stw{overflow-x:auto;margin:6px 0 14px}.stbl{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;min-width:560px}
+.stbl th,.stbl td{border:1px solid var(--bd);padding:7px 8px;text-align:left;vertical-align:top}.stbl th{background:var(--warn)}
+.stbl td:first-child{font-weight:600;min-width:140px}

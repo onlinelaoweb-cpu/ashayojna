@@ -7,6 +7,8 @@ EN = en6.EN
 CALC = calcdata.CALC
 import seo_boost; seo_boost.apply(Y, EN)  # extra FAQ for real Google queries
 import seo_auto; seo_auto.apply(Y, EN)
+import prune  # 27 Dec 2026: merged/noindexed thin khabar posts (see prune.py)
+news.NEWS = [n for n in news.NEWS if n["slug"] not in prune.MERGED]
 
 # ======= CONFIG: sirf ye 4 cheezein badalni hain =======
 SITE_NAME   = "आशा योजना"
@@ -565,6 +567,34 @@ def build(lang):
         page(lang, p, f"{nm}{t['cattl']} | {SN}", ds, body, "../")
 
     # ---------- State pages ----------
+    _SPFX = {"westbengal": ("west-bengal", "westbengal"), "tamilnadu": ("tamil-nadu", "tamilnadu"), "ap": ("ap", "andhra"), "jk": ("jk", "jammu")}
+    def _statextra(k, items, lang):
+        """27 Dec 2026 (AdSense low-value fix): state hub gets an at-a-glance table built only from facts already on
+        each scheme page (first fact, audience, official site), plus this state's news, upcoming dates and guides."""
+        hi = lang == "hi"; ss = {y["slug"] for y in items}
+        rows = ""
+        for y in items:
+            v = view(y, lang); f0 = (v.get("facts") or [("", "")])[0]
+            aud = ", ".join(tags.AUD[a][0 if hi else 1].split(" ", 1)[-1] for a in tags.TAGS.get(y["slug"], "").split() if a in tags.AUD)
+            dom = re.sub(r"^https?://(www\.)?", "", v["url"]).split("/")[0] if v.get("url") else ""
+            rows += (f'<tr><td><a href="../yojana/{y["slug"]}.html">{e(v["name"])}</a></td><td>{e(f0[0])}: {e(f0[1])}</td>'
+                     f'<td>{e(aud) or "–"}</td><td>{e(dom) or "–"}</td></tr>')
+        th = ("योजना", "मुख्य बात", "किसके लिए", "आधिकारिक साइट") if hi else ("Scheme", "Key fact", "For whom", "Official site")
+        top = (f'<h2>{"एक नज़र में" if hi else "At a glance"}</h2><p>' + (f"{sname(k,lang)} की हर योजना की एक मुख्य बात, ये किसके लिए है और आधिकारिक साइट। पूरी पात्रता, दस्तावेज़ और आवेदन का तरीका योजना के पेज पर है।" if hi else f"One key fact for each {sname(k,lang)} scheme, who it is for and its official site. Full eligibility, documents and steps are on each scheme page.")
+               + f'</p><div class="stw"><table class="stbl"><tr>' + "".join(f"<th>{x}</th>" for x in th) + f'</tr>{rows}</table></div>')
+        pf = _SPFX.get(k, (k,))
+        nl = sorted([n for n in news.NEWS if n["slug"] not in prune.NOINDEX and (n.get("related") in ss or any(n["slug"].startswith(x + "-") for x in pf))], key=lambda n: n["date"], reverse=True)[:6]
+        nls = {n["slug"] for n in nl}
+        dl = sorted([d for d in __import__("deadlines").DEADLINES if d["date"] >= TODAY and (d.get("related") in ss or d.get("news") in nls or any(d.get("news", "").startswith(x + "-") for x in pf))], key=lambda d: d["date"])[:6]
+        gl = [g for g in guides.GUIDES if ss & set(g.get("rel", []))][:4]
+        bot = ""
+        if dl:
+            bot += f'<h2>⏰ {"आने वाली अंतिम तारीख़ें" if hi else "Upcoming last dates"}</h2><ul>' + "".join(f'<li><b>{_fd(d["date"], lang)}</b> – <a href="../khabar/{d["news"]}.html">{e(d[lang][0])}</a></li>' for d in dl) + '</ul>'
+        if nl:
+            bot += f'<h2>📰 {sname(k,lang)}{" की ताज़ा खबरें" if hi else ": latest updates"}</h2><ul>' + "".join(f'<li>{_fd(n["date"], lang)} – <a href="../khabar/{n["slug"]}.html">{e(n[lang]["title"])}</a></li>' for n in nl) + '</ul>'
+        if gl:
+            bot += f'<h2>📘 {"इन योजनाओं से जुड़े गाइड" if hi else "Guides for these schemes"}</h2><ul>' + "".join(f'<li><a href="../guides/{g["slug"]}.html">{e(g[lang]["title"])}</a></li>' for g in gl) + '</ul>'
+        return top, bot
     for k in STATES:
         items = [y for y in Y if y.get("state")==k]
         nm = sname(k,lang)
@@ -578,11 +608,14 @@ def build(lang):
             intro = f"<p>इस पेज पर {nm} की {len(items)} योजनाएँ सूचीबद्ध हैं। श्रेणियाँ: {e(_cl)}। शुरुआत के लिए: {e('; '.join(_nm))}।</p><p>हर योजना के पेज पर पात्रता, ज़रूरी दस्तावेज़, आवेदन का तरीका और सवाल-जवाब हैं, और जहाँ मिला वहाँ आधिकारिक पोर्टल का लिंक। जो जानकारी हम आधिकारिक स्रोत से पढ़ नहीं सके, उसे पेज पर साफ़ लिखा गया है। आवेदन से पहले संबंधित विभाग या पोर्टल पर नियम और तारीख़ ज़रूर जाँच लें।</p>"
         else:
             intro = f"<p>This page lists {len(items)} schemes of {nm}. Categories: {e(_cl)}. To start with: {e('; '.join(_nm))}.</p><p>Each scheme page covers eligibility, documents, how to apply and FAQs, with the official portal link where we found one. Whatever we could not read from an official source is stated plainly on the page. Check rules and dates with the department or portal before applying.</p>"
-        body = f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › {e(nm)}</nav><h1>📍 {e(h1)}</h1><p class="lead">{t["statenote"]}</p>{intro}{adslot(t)}<div class="grid">{cards}</div><p style="margin-top:18px"><a class="btn" href="../index.html#central">{t["seecentral"]}</a></p>'
-        p = f"state/{k}.html"; reg(p)
+        _sx = _statextra(k, items, lang)  # 27 Dec 2026: data-driven at-a-glance table, state news, dates, guides
+        body = f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › {e(nm)}</nav><h1>📍 {e(h1)}</h1><p class="lead">{t["statenote"]}</p>{intro}{_sx[0]}{adslot(t)}<div class="grid">{cards}</div>{_sx[1]}<p style="margin-top:18px"><a class="btn" href="../index.html#central">{t["seecentral"]}</a></p>'
+        p = f"state/{k}.html"
+        _thin = len(items) < 3  # 27 Dec 2026: hubs with 1-2 schemes are thin lists -> noindex until the state has 3+ schemes
+        if not _thin: reg(p)
         desc = (f"{nm} की पेंशन, बेटियों, किसान, स्वास्थ्य और रोज़गार से जुड़ी सरकारी योजनाओं की सरल जानकारी।" if lang=="hi" else f"Simple information on {nm} government schemes for pension, girls, farmers, health and jobs.")
         _sog = f"img/og/state-{k}-{lang}.jpg"  # 26 Dec 2026: own 16:9 share card per state (tools/og_images.py)
-        page(lang, p, f"{h1} | {SN}", desc, body, "../", **({"img": f"{SITE_URL}/{_sog}", "imgw": 1200, "imgh": 675} if os.path.exists(_sog) else {}))
+        page(lang, p, f"{h1} | {SN}", desc, body, "../", noindex=_thin, **({"img": f"{SITE_URL}/{_sog}", "imgw": 1200, "imgh": 675} if os.path.exists(_sog) else {}))
 
     # ---------- Home ----------
     chips = "".join(f'<a class="chip" href="category/{k}.html">{v[1]} {e(cname(k,lang))}</a>' for k,v in CATS.items())
@@ -759,11 +792,15 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
               + (f'<p><a class="btn" href="../yojana/{n["related"]}.html">{n["icon"]} {relh}: {e(view(ry,lang)["name"])}</a></p>' if ry else (lambda g: f'<p><a class="btn" href="../guides/{g["slug"]}.html">📘 {"पूरा गाइड" if lang=="hi" else "Full guide"}: {e(g[lang]["title"])}</a></p>')(next(g for g in guides.GUIDES if g["slug"]==n["relguide"]))) + _nextsteps(n, lang, NS) + f'<h2>{srcl}</h2><ul>{srcs}</ul><div class="warn">{t["warn"]}</div></article>' + wabox(lang))
         iu = f'{SITE_URL}/img/news-{n["slug"]}-{lang}.jpg'
         nld = {"@context":"https://schema.org","@type":"NewsArticle","headline":d["title"],"description":d["summary"],"inLanguage":t["lang"],"datePublished":n["date"]+"T06:00:00+05:30","dateModified":n["date"]+"T06:00:00+05:30","image":[iu],"mainEntityOfPage":f'{SITE_URL}/{pfx}khabar/{n["slug"]}.html',"author":{"@type":"Organization","name":SN,"url":SITE_URL},"publisher":PUBLISHER}
-        p = f'khabar/{n["slug"]}.html'; reg(p, n["date"])
+        p = f'khabar/{n["slug"]}.html'
+        if n["slug"] in prune.NOINDEX:  # old thin post: kept for old links, out of sitemap and search
+            page(lang, p, f'{d["title"]} | {SN}', d["summary"], nb, "../", nld, img=iu, noindex=True)
+            continue
+        reg(p, n["date"])
         page(lang, p, f'{d["title"]} | {SN}', d["summary"], nb, "../", nld, img=iu)
     p = "khabar/index.html"; reg(p)
     page(lang, p, f"{ntitle} | {SN}", nsub, f'<nav class="bc"><a href="../index.html">{t["home"]}</a> › {ntitle}</nav><h1>📰 {ntitle}</h1><p class="lead">{nsub}</p><div class="grid">{"".join(ncard(n,"../") for n in NS)}</div>{wabox(lang)}', "../")
-    items = "".join(f'<item><title>{e(n[lang]["title"])}</title><link>{SITE_URL}/{pfx}khabar/{n["slug"]}.html</link><guid>{SITE_URL}/{pfx}khabar/{n["slug"]}.html</guid><pubDate>{datetime.datetime.strptime(n["date"],"%Y-%m-%d").strftime("%a, %d %b %Y 06:00:00 +0000")}</pubDate><description>{e(n[lang]["summary"])}</description></item>' for n in NS[:30])
+    items = "".join(f'<item><title>{e(n[lang]["title"])}</title><link>{SITE_URL}/{pfx}khabar/{n["slug"]}.html</link><guid>{SITE_URL}/{pfx}khabar/{n["slug"]}.html</guid><pubDate>{datetime.datetime.strptime(n["date"],"%Y-%m-%d").strftime("%a, %d %b %Y 06:00:00 +0000")}</pubDate><description>{e(n[lang]["summary"])}</description></item>' for n in [n for n in NS if n["slug"] not in prune.NOINDEX][:30])
     os.makedirs(OUT+"/"+pfx, exist_ok=True)
     open(f"{OUT}/{pfx}feed.xml","w",encoding="utf-8").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{e(SN)} – {ntitle}</title><link>{SITE_URL}/{pfx}khabar/index.html</link><description>{e(nsub)}</description><language>{t["lang"]}</language>{items}</channel></rss>')
 
@@ -932,10 +969,23 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
 build("hi"); build("en")
 page("hi", "404.html", f"पेज नहीं मिला | {SITE_NAME}", "पेज नहीं मिला", '<article class="static"><h1>पेज नहीं मिला 🙏</h1><p>यह पेज मौजूद नहीं है। <a href="index.html">होम पेज</a> पर जाएँ।</p><p>Page not found. Go to the <a href="en/index.html">English home page</a>.</p></article>', noindex=True, alt=False)
 
+# ---------- merged khabar posts -> redirect pages (prune.py, 27 Dec 2026) ----------
+for _slug, _tgt in prune.MERGED.items():
+    for _pf in ("", "en/"):
+        _to = f"{SITE_URL}/{_pf}{_tgt}"
+        _fp = os.path.join(OUT, _pf + "khabar", _slug + ".html"); os.makedirs(os.path.dirname(_fp), exist_ok=True)
+        open(_fp, "w", encoding="utf-8").write(
+            f'<!doctype html><html lang="{"en" if _pf else "hi"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<link rel="canonical" href="{_to}"><meta http-equiv="refresh" content="0; url={_to}">'
+            f'<title>{"Moved" if _pf else "यह खबर अब यहाँ है"} | {SITE_NAME_EN if _pf else SITE_NAME}</title><script>location.replace("{_to}")</script></head>'
+            f'<body><p><a href="{_to}">{"This update has moved here" if _pf else "यह खबर अब यहाँ है"}</a></p></body></html>')
+
 # ---------- short share links (shortlinks.py) ----------
 import shortlinks, re as _re
 for _ch, (_src, _med) in shortlinks.CHANNELS.items():
     for _code, _path in shortlinks.LINKS.items():
+        _ms = re.match(r"(en/)?khabar/([^/]+)\.html$", _path or "")
+        if _ms and _ms.group(2) in prune.MERGED: _path = (_ms.group(1) or "") + prune.MERGED[_ms.group(2)]  # follow merges
         _page = open(os.path.join(OUT, _path or "index.html"), encoding="utf-8").read()
         _og = "".join(_re.findall(r'<meta (?:property="og:(?:title|description|image|type|site_name)"|name="twitter:card")[^>]*>', _page))
         _title = _re.search(r"<title>.*?</title>", _page, _re.S).group(0)
