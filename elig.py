@@ -174,6 +174,7 @@ ELIG = {
     "central-aicte-swanath-scholarship": {"age": null, "g": null, "inc": 800000, "occ": ["student"], "caste": null, "need": []},  # Orphans/Covid-affected/martyrs' wards in AICTE courses; income ≤₹8 lakh
     "central-pmss-capf-assam-rifles": {"age": null, "g": null, "inc": null, "occ": ["student"], "caste": null, "need": []},  # Wards/widows of CAPF/Assam Rifles personnel in first professional degree
     "himachal-mukhyamantri-kanyadan-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["girl_child"]},  # Daughter's wedding; ₹50,000 limit only 'as per reports', so null
+    "central-shreshta-sc-residential-education": {"age": null, "g": null, "inc": 250000, "occ": ["student"], "caste": ["sc"], "need": [], "closed": true},  # SHRESHTA: NETS 2027 window closed 30 Nov 2026
     "central-top-class-education-sc": {"age": null, "g": null, "inc": 800000, "occ": ["student"], "caste": ["sc"], "need": []},  # SC student at notified institute; family income up to ₹8 lakh
     "tamilnadu-free-milch-cow-goat-scheme": {"age": [18, 60], "g": "f", "inc": 250000, "occ": null, "caste": null, "need": []},  # Rural woman 18-60, income ≤₹2.5 lakh; transgender too for cow
 }

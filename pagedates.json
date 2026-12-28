@@ -209,6 +209,11 @@
 "mod": "2026-12-02",
 "pub": "2026-12-02"
 },
+"guides/nps-pran-statement-transaction-check-guide": {
+"h": "bb0f56c32437",
+"mod": "2026-12-28",
+"pub": "2026-12-28"
+},
 "guides/nsp-otr-scholarship-status-guide": {
 "h": "6b9e31549966",
 "mod": "2026-12-25",
@@ -320,18 +325,18 @@
 "pub": "2026-12-23"
 },
 "page/category/kisan.html": {
-"h": "3ef1d4cd763e",
-"mod": "2026-12-26",
+"h": "582e22247883",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/category/mahila.html": {
-"h": "30f7401cfa26",
-"mod": "2026-12-27",
+"h": "e2c91ddd2091",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/category/rozgar.html": {
-"h": "fbed105f45bb",
-"mod": "2026-12-26",
+"h": "15bec59fad96",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/category/shiksha.html": {
@@ -345,8 +350,8 @@
 "pub": "2026-12-23"
 },
 "page/checklist.html": {
-"h": "3fd533f89532",
-"mod": "2026-12-26",
+"h": "7e7bcc17970f",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/contact.html": {
@@ -355,8 +360,8 @@
 "pub": "2026-12-23"
 },
 "page/deadlines.html": {
-"h": "317890d867a0",
-"mod": "2026-12-27",
+"h": "f6ae4660317b",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/disclaimer.html": {
@@ -390,18 +395,18 @@
 "pub": "2026-12-23"
 },
 "page/en/category/kisan.html": {
-"h": "6ce41348a33a",
-"mod": "2026-12-26",
+"h": "20ac3306271a",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/category/mahila.html": {
-"h": "cf450af3654b",
-"mod": "2026-12-27",
+"h": "52f0758ab24c",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/category/rozgar.html": {
-"h": "f6825760b674",
-"mod": "2026-12-26",
+"h": "e8f21bd4c71b",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/category/shiksha.html": {
@@ -415,8 +420,8 @@
 "pub": "2026-12-23"
 },
 "page/en/checklist.html": {
-"h": "5710957242f2",
-"mod": "2026-12-26",
+"h": "27aadac0a00c",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/contact.html": {
@@ -425,8 +430,8 @@
 "pub": "2026-12-23"
 },
 "page/en/deadlines.html": {
-"h": "e4d17046d95b",
-"mod": "2026-12-27",
+"h": "9657ca91ec84",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/disclaimer.html": {
@@ -435,8 +440,8 @@
 "pub": "2026-12-23"
 },
 "page/en/find.html": {
-"h": "e8b2d0e0c92b",
-"mod": "2026-12-27",
+"h": "4ea268f54f2d",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/glossary.html": {
@@ -445,8 +450,8 @@
 "pub": "2026-12-23"
 },
 "page/en/guides/index.html": {
-"h": "b044b4538504",
-"mod": "2026-12-27",
+"h": "817b43d51153",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/how-we-verify.html": {
@@ -455,13 +460,13 @@
 "pub": "2026-12-23"
 },
 "page/en/index.html": {
-"h": "a8f88692baa9",
-"mod": "2026-12-27",
+"h": "befe0ce2cf45",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/khabar/index.html": {
-"h": "505e00e676ad",
-"mod": "2026-12-27",
+"h": "2373906d12a6",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/kist.html": {
@@ -500,8 +505,8 @@
 "pub": "2026-12-23"
 },
 "page/en/portals.html": {
-"h": "828eedb29415",
-"mod": "2026-12-26",
+"h": "356a38fb72e4",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/ppf-calculator.html": {
@@ -570,8 +575,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/himachal.html": {
-"h": "21c622890cff",
-"mod": "2026-12-27",
+"h": "85e91c9c39cc",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/state/jharkhand.html": {
@@ -595,8 +600,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/maharashtra.html": {
-"h": "223023d4c365",
-"mod": "2026-12-27",
+"h": "496eb8d99add",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/state/manipur.html": {
@@ -685,18 +690,18 @@
 "pub": "2026-12-23"
 },
 "page/en/updates.html": {
-"h": "26c7bb44acef",
-"mod": "2026-12-27",
+"h": "a40d4e80eb0b",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/en/weekly.html": {
-"h": "9cd79c2854a4",
-"mod": "2026-12-27",
+"h": "a0a2237d4204",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/find.html": {
-"h": "1e4f137620dc",
-"mod": "2026-12-27",
+"h": "7caea96c4d46",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/glossary.html": {
@@ -705,8 +710,8 @@
 "pub": "2026-12-23"
 },
 "page/guides/index.html": {
-"h": "25964de90429",
-"mod": "2026-12-27",
+"h": "0239df540b66",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/how-we-verify.html": {
@@ -715,13 +720,13 @@
 "pub": "2026-12-23"
 },
 "page/index.html": {
-"h": "569591a39d80",
-"mod": "2026-12-27",
+"h": "f20ccfe67d6c",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/khabar/index.html": {
-"h": "0231be47417c",
-"mod": "2026-12-27",
+"h": "45b43a9d8e41",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/kist.html": {
@@ -760,8 +765,8 @@
 "pub": "2026-12-23"
 },
 "page/portals.html": {
-"h": "ccd7eaeeb32e",
-"mod": "2026-12-26",
+"h": "156b7a8920ea",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/ppf-calculator.html": {
@@ -830,8 +835,8 @@
 "pub": "2026-12-23"
 },
 "page/state/himachal.html": {
-"h": "d4a317ffc697",
-"mod": "2026-12-27",
+"h": "180aa67e6f20",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/state/jharkhand.html": {
@@ -855,8 +860,8 @@
 "pub": "2026-12-23"
 },
 "page/state/maharashtra.html": {
-"h": "970c9472f4cd",
-"mod": "2026-12-27",
+"h": "53395f2dc23d",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/state/manipur.html": {
@@ -945,13 +950,13 @@
 "pub": "2026-12-23"
 },
 "page/updates.html": {
-"h": "f28d622dc740",
-"mod": "2026-12-27",
+"h": "cfdb9eb36e7e",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "page/weekly.html": {
-"h": "03de77a57fcd",
-"mod": "2026-12-27",
+"h": "99065edf0281",
+"mod": "2026-12-28",
 "pub": "2026-12-23"
 },
 "yojana/ap-annadata-sukhibhava": {
@@ -1113,6 +1118,10 @@
 "yojana/central-pre-matric-scholarship-disabilities": {
 "mod": "2026-11-23",
 "pub": "2026-11-23"
+},
+"yojana/central-shreshta-sc-residential-education": {
+"mod": "2026-12-28",
+"pub": "2026-12-28"
 },
 "yojana/central-stand-up-india": {
 "mod": "2026-11-18",
