@@ -31,4 +31,4 @@
 और योजनाएँ: https://ashayojana.com/f/
 
 # Photo list
-(filled after photo workflow)
+Alle 2 khabar ko Unsplash photo mil gayi (Rakshit Yadav, Zoshua Colah). Photo request ki zarurat nahi.

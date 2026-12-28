@@ -775,3 +775,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - GUIDE (cluster 2 money): nps-pran-statement-transaction-check-guide (Protean CRA FAQ/PDF, npstrust.org.in, PFRDA circular 10 Aug 2023). Could not verify: current CRA login (user ID vs PRAN), CAS consent screen, fees today; e-challan/RC dropped (parivahan unreadable).
 - Part E: FAQs added inside refreshed pages (WB x4, PM Poshan x1, Namo x1, PM-SYM x1). Small-savings rates due 1 Jan 2027 (next run, announcement usually ~31 Dec).
 - Dupcheck 341 items, 0 duplicates, 0 warnings. PROBLEMS 0. Mobile 390px no overflow (Himachal khabar, SHRESHTA, NPS guide). Short links aadhaarmail, himsukh.
+- Published main c3e32e3 (hash confirmed). H2 photos: workflow 52210618328 success; both khabar got Unsplash photos (Rakshit Yadav Aadhaar, Zoshua Colah Himachal), on source and main. No photo request needed.
