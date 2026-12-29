@@ -184,6 +184,11 @@
 "mod": "2026-12-15",
 "pub": "2026-12-15"
 },
+"guides/lpg-subsidy-not-received-pahal-dbtl-status-guide": {
+"h": "f93e67a857fd",
+"mod": "2026-12-29",
+"pub": "2026-12-29"
+},
 "guides/marriage-certificate-registration-guide": {
 "h": "19a51e9a2a09",
 "mod": "2026-12-01",
@@ -330,13 +335,13 @@
 "pub": "2026-12-23"
 },
 "page/category/mahila.html": {
-"h": "e2c91ddd2091",
-"mod": "2026-12-28",
+"h": "c25b551e38d6",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/category/rozgar.html": {
-"h": "15bec59fad96",
-"mod": "2026-12-28",
+"h": "dccf0f1c234d",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/category/shiksha.html": {
@@ -360,8 +365,8 @@
 "pub": "2026-12-23"
 },
 "page/deadlines.html": {
-"h": "f6ae4660317b",
-"mod": "2026-12-28",
+"h": "35279308b98c",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/disclaimer.html": {
@@ -400,13 +405,13 @@
 "pub": "2026-12-23"
 },
 "page/en/category/mahila.html": {
-"h": "52f0758ab24c",
-"mod": "2026-12-28",
+"h": "d7540cc970a0",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/en/category/rozgar.html": {
-"h": "e8f21bd4c71b",
-"mod": "2026-12-28",
+"h": "bdba7a5d7862",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/en/category/shiksha.html": {
@@ -430,8 +435,8 @@
 "pub": "2026-12-23"
 },
 "page/en/deadlines.html": {
-"h": "9657ca91ec84",
-"mod": "2026-12-28",
+"h": "b5d41106f9b5",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/en/disclaimer.html": {
@@ -440,8 +445,8 @@
 "pub": "2026-12-23"
 },
 "page/en/find.html": {
-"h": "4ea268f54f2d",
-"mod": "2026-12-28",
+"h": "d193889abd04",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/en/glossary.html": {
@@ -450,8 +455,8 @@
 "pub": "2026-12-23"
 },
 "page/en/guides/index.html": {
-"h": "817b43d51153",
-"mod": "2026-12-28",
+"h": "35cba6491096",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/en/how-we-verify.html": {
@@ -460,8 +465,8 @@
 "pub": "2026-12-23"
 },
 "page/en/index.html": {
-"h": "befe0ce2cf45",
-"mod": "2026-12-28",
+"h": "0c1c7b397c75",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/en/khabar/index.html": {
@@ -630,8 +635,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/odisha.html": {
-"h": "d0b806ba43a9",
-"mod": "2026-12-27",
+"h": "b08a8c665d5e",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/en/state/punjab.html": {
@@ -650,8 +655,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/tamilnadu.html": {
-"h": "3dae95df8a03",
-"mod": "2026-12-27",
+"h": "591bf3b4887c",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/en/state/telangana.html": {
@@ -695,13 +700,13 @@
 "pub": "2026-12-23"
 },
 "page/en/weekly.html": {
-"h": "a0a2237d4204",
-"mod": "2026-12-28",
+"h": "5ab478317298",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/find.html": {
-"h": "7caea96c4d46",
-"mod": "2026-12-28",
+"h": "0b05a39b6d40",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/glossary.html": {
@@ -710,8 +715,8 @@
 "pub": "2026-12-23"
 },
 "page/guides/index.html": {
-"h": "0239df540b66",
-"mod": "2026-12-28",
+"h": "b749ad933625",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/how-we-verify.html": {
@@ -720,8 +725,8 @@
 "pub": "2026-12-23"
 },
 "page/index.html": {
-"h": "f20ccfe67d6c",
-"mod": "2026-12-28",
+"h": "b126136d6101",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/khabar/index.html": {
@@ -890,8 +895,8 @@
 "pub": "2026-12-23"
 },
 "page/state/odisha.html": {
-"h": "3f52f6a31289",
-"mod": "2026-12-27",
+"h": "73fe26d2e156",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/state/punjab.html": {
@@ -910,8 +915,8 @@
 "pub": "2026-12-23"
 },
 "page/state/tamilnadu.html": {
-"h": "816adba5aef7",
-"mod": "2026-12-27",
+"h": "ce7776d6205a",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "page/state/telangana.html": {
@@ -955,8 +960,8 @@
 "pub": "2026-12-23"
 },
 "page/weekly.html": {
-"h": "99065edf0281",
-"mod": "2026-12-28",
+"h": "9c8afbad9fad",
+"mod": "2026-12-29",
 "pub": "2026-12-23"
 },
 "yojana/ap-annadata-sukhibhava": {

@@ -45,3 +45,5 @@ LINKS.update({"suryaghar": "khabar/pm-surya-ghar-portal-reopen-4-january-2027-ne
 LINKS.update({"aadhaarmail": "khabar/aadhaar-email-update-free-till-31-december-2026-aadhaar-app-rs-75-after.html", "himsukh": "khabar/himachal-mukhya-mantri-sukh-swasthya-bima-yojana-rs-10-lakh-cover-from-1-january-2027.html"})
 
 LINKS.update({"aadhaaremail2": "khabar/aadhaar-email-update-free-till-31-december-2026-aadhaar-app-rs-75-after.html", "himsukh2": "khabar/himachal-mukhya-mantri-sukh-swasthya-bima-yojana-rs-10-lakh-cover-from-1-january-2027.html"})
+
+LINKS.update({"lpgsubsidy": "guides/lpg-subsidy-not-received-pahal-dbtl-status-guide.html", "edrive": "yojana/central-pm-e-drive.html"})

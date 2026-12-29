@@ -1479,3 +1479,95 @@ dict(slug="nps-pran-statement-transaction-check-guide", icon="🧾", rel=["atal-
    "We cannot say which login option (user ID vs PRAN, app vs web) is live for your account right now. Some older FAQ sections name the CRA's old website, so we have not given that address here."])),
 ]
 
+
+
+GUIDES += [
+{'slug': 'lpg-subsidy-not-received-pahal-dbtl-status-guide',
+ 'icon': '🔥',
+ 'rel': ['pm-ujjwala-yojana'],
+ 'src': [('PIB – DBTL-PAHAL, Aadhaar/biometric verification, helplines (1 Dec 2025)',
+          'https://pib.gov.in/PressReleasePage.aspx?PRID=2197009'),
+         ('myScheme (Govt of India) – PAHAL (DBTL) LPG scheme', 'https://www.myscheme.gov.in/schemes/pahal-dbtl'),
+         ('Right to Information wiki – How to check LPG subsidy / connection status (secondary, 2026)',
+          'https://righttoinformation.wiki/check-status/lpg-subsidy-status')],
+ 'hi': {'title': 'LPG सब्सिडी बैंक में नहीं आई? PAHAL/DBTL स्टेटस, आधार-बैंक लिंक और शिकायत',
+        'desc': 'घरेलू LPG सब्सिडी बैंक खाते में आ रही है या नहीं, यह जाँचने, आधार-बैंक लिंक ठीक करने और बायोमेट्रिक सत्यापन व शिकायत के '
+                'सरल कदम।',
+        'intro': 'घरेलू LPG सिलेंडर में PAHAL (DBTL) व्यवस्था के तहत उपभोक्ता सिलेंडर का तय खुदरा दाम चुकाता है और सब्सिडी, जहाँ लागू हो, '
+                 'सीधे बैंक खाते में जाती है। PIB (1 दिसंबर 2025) के अनुसार यह व्यवस्था जनवरी 2015 से चल रही है और इसमें आधार आधारित '
+                 'सत्यापन तथा बायोमेट्रिक पहचान का उपयोग होता है। सब्सिडी कितनी है और किसे मिलती है, यह समय-समय पर बदल सकता है, इसलिए यहाँ '
+                 'कोई रकम नहीं दी गई है। अपनी स्थिति हमेशा अपने गैस वितरक, तेल कंपनी के पोर्टल और बैंक पासबुक से मिलाकर देखें।',
+        'steps': ['अपनी LPG आईडी निकालें। यह गैस पासबुक, रसीद या कंपनी के SMS में मिलती है। न मिले तो अपने वितरक से लिखित में पूछें या '
+                  "अपनी तेल कंपनी (इंडेन, भारत गैस, एचपी गैस) के आधिकारिक पोर्टल/ऐप का 'LPG आईडी जानें' विकल्प देखें।",
+                  'अपनी कंपनी के आधिकारिक पोर्टल या ऐप पर रजिस्टर्ड मोबाइल नंबर और OTP से लॉगिन करें और देखें कि आपके कनेक्शन पर आधार और '
+                  'बैंक खाता जुड़ा (सीडेड) दिख रहा है या नहीं। पोर्टल का पता खुद टाइप करें या कंपनी की असली साइट/ऐप से जाएँ; किसी अनजान '
+                  'लिंक पर LPG आईडी न डालें।',
+                  "सिलेंडर की डिलीवरी के बाद बैंक पासबुक या मोबाइल बैंकिंग में देखें कि कोई रकम आई या नहीं। पोर्टल पर 'प्रोसेस्ड' दिखना "
+                  'पैसा आने का पक्का सबूत नहीं है; असली जाँच बैंक के खाते से ही होती है।',
+                  'myScheme पर दी जानकारी के अनुसार जिनके पास आधार है वे उसे LPG रिकॉर्ड और बैंक खाते से जोड़ते हैं; जिनके पास आधार नहीं '
+                  'है वे सिर्फ़ बैंक खाता LPG रिकॉर्ड से जोड़कर भी सब्सिडी पा सकते हैं। पहले बैंक में आधार/खाता जोड़ें, फिर वितरक के पास '
+                  'नाम और खाता नंबर मिलाकर अपडेट कराएँ।',
+                  'बैंक खाता और वितरक के रिकॉर्ड में आपका नाम एक जैसा होना चाहिए। अंतर हो तो बैंक या वितरक से नाम सुधरवाएँ। खाता निष्क्रिय '
+                  'या बंद हो तो सब्सिडी अटक सकती है, इसलिए खाता चालू रखें।',
+                  "बायोमेट्रिक आधार सत्यापन (e-KYC) अगर बाक़ी है तो उसका तरीका (घर से ऐप, डिलीवरी पर या एजेंसी पर) हमारी 'LPG आधार e-KYC' "
+                  'गाइड में है। PIB के अनुसार नए उज्ज्वला उपभोक्ताओं का कनेक्शन देने से पहले बायोमेट्रिक सत्यापन होता है।',
+                  'सब्सिडी न आए तो पहले वितरक को लिखित शिकायत दें: LPG आईडी, डिलीवरी की तारीख, बैंक खाते के अंतिम चार अंक साथ दें। PIB के '
+                  'अनुसार सब्सिडी और सामान्य पूछताछ के लिए टोल-फ्री 1800 2333 555 है। हल न हो तो तेल कंपनी के पोर्टल पर शिकायत दर्ज करें।',
+                  "अगर आप सब्सिडी छोड़ना चाहते हैं, तो myScheme के अनुसार इसके लिए वितरक को 'फ़ॉर्म 5' देना या तेल कंपनियों के पोर्टल पर "
+                  'पंजीकरण करना होता है। यह पूरी तरह आपकी इच्छा पर है।'],
+        'docs': ['LPG आईडी / गैस पासबुक या कनेक्शन की रसीद',
+                 'आधार कार्ड (आधार लिंक या बायोमेट्रिक के लिए)',
+                 'बैंक पासबुक या खाते का विवरण',
+                 'रजिस्टर्ड मोबाइल नंबर (OTP के लिए)',
+                 'वितरक की शिकायत की पावती (यदि शिकायत की हो)'],
+        'tips': ['गैस रिसाव या दुर्घटना की स्थिति में PIB के अनुसार आपातकालीन हेल्पलाइन 1906 है; सब्सिडी की शिकायत के लिए उसका उपयोग न '
+                 'करें।',
+                 "ठगों से सावधान: कोई फ़ोन करके 'सब्सिडी चालू करने' के नाम पर OTP, UPI पिन या आधार OTP माँगे तो कभी न दें। असली कंपनी ऐसी "
+                 'जानकारी नहीं माँगती।',
+                 'सरकार डुप्लिकेट कनेक्शन हटाने के लिए आधार, बैंक खाता, राशन कार्ड, नाम-पता आदि का मिलान करती है (PIB)। एक ही परिवार के '
+                 'नाम पर कई कनेक्शन से परेशानी हो सकती है।',
+                 'प्रक्रिया, ऐप और पोर्टल हर तेल कंपनी और राज्य में थोड़े अलग हो सकते हैं। अंतिम जानकारी के लिए अपने वितरक से पूछें।',
+                 'उज्ज्वला उपभोक्ता अलग लाभ के पात्र हो सकते हैं; उसके नियम और रकम के लिए हमारी उज्ज्वला योजना वाली पेज देखें।']},
+ 'en': {'title': 'LPG Subsidy Not Credited? Check PAHAL/DBTL Status, Aadhaar-Bank Link and Complain',
+        'desc': 'Simple steps to check whether your domestic LPG subsidy reaches your bank account, fix Aadhaar-bank linking, do biometric '
+                'verification and complain if it does not.',
+        'intro': 'Under the PAHAL (DBTL) arrangement for domestic LPG, you pay the fixed retail price of the cylinder and any subsidy that '
+                 'applies is transferred straight to your bank account. According to PIB (1 December 2025) the system has run since '
+                 'January 2015 and uses Aadhaar-based verification and biometric authentication. How much subsidy applies and to whom can '
+                 "change over time, so no amount is quoted here. Always cross-check with your gas distributor, your oil company's portal "
+                 'and your bank passbook.',
+        'steps': ['Find your LPG ID. It is on your gas passbook, receipt or company SMS. If you cannot find it, ask your distributor in '
+                  "writing or use the 'know your LPG ID' option on your oil company's official portal or app (Indane, Bharat Gas or HP "
+                  'Gas).',
+                  "Log in on your company's official portal or app with your registered mobile number and OTP, and see whether Aadhaar and "
+                  "a bank account show as linked (seeded) to your connection. Type the address yourself or go via the company's genuine "
+                  'site or app; never enter your LPG ID on an unknown link.',
+                  "After a refill is delivered, check your bank passbook or mobile banking for a credit. A 'processed' status on a portal "
+                  'is not firm proof of payment; the bank account is the real check.',
+                  'As per myScheme, consumers with Aadhaar link it to their LPG record and bank account; consumers without Aadhaar can '
+                  'still receive the subsidy by linking only the bank account to the LPG record. Link Aadhaar or the account at the bank '
+                  'first, then have the distributor update the same details.',
+                  "Your name should be the same in the bank and the distributor's record. If it differs, get it corrected at the bank or "
+                  'distributor. A closed or inactive bank account can hold up the subsidy, so keep the account working.',
+                  'If biometric Aadhaar verification (e-KYC) is still pending, the ways to do it (app from home, at delivery or at the '
+                  "agency) are in our 'LPG Aadhaar e-KYC' guide. PIB says new Ujjwala consumers are biometrically authenticated before the "
+                  'connection is released.',
+                  'If the subsidy does not arrive, first complain to the distributor in writing with your LPG ID, delivery date and the '
+                  'last four digits of the bank account. PIB lists the toll-free 1800 2333 555 for subsidy and general queries. If it '
+                  "stays unresolved, lodge a complaint on your oil company's portal.",
+                  "If you want to give up the subsidy, myScheme says you submit 'Form 5' to the distributor or register on the oil "
+                  "companies' portals. This is entirely voluntary."],
+        'docs': ['LPG ID / gas passbook or connection receipt',
+                 'Aadhaar card (for Aadhaar linking or biometric)',
+                 'Bank passbook or account details',
+                 'Registered mobile number (for OTP)',
+                 'Acknowledgement of your complaint to the distributor (if you made one)'],
+        'tips': ['For a gas leak or accident, PIB gives the emergency helpline 1906; do not use it for subsidy complaints.',
+                 "Beware of fraud: if a caller offers to 'activate your subsidy' and asks for an OTP, UPI PIN or Aadhaar OTP, never share "
+                 'it. Genuine companies do not ask for these.',
+                 'The government matches Aadhaar, bank account, ration card and name-address records to remove duplicate connections '
+                 '(PIB). Several connections in one household may cause trouble.',
+                 'Portals, apps and processes differ slightly between oil companies and states, so confirm the final steps with your '
+                 'distributor.',
+                 'Ujjwala consumers may have separate benefits; see our PM Ujjwala Yojana page for its rules and amounts.']}},
+]
