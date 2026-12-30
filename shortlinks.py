@@ -47,3 +47,4 @@ LINKS.update({"aadhaarmail": "khabar/aadhaar-email-update-free-till-31-december-
 LINKS.update({"aadhaaremail2": "khabar/aadhaar-email-update-free-till-31-december-2026-aadhaar-app-rs-75-after.html", "himsukh2": "khabar/himachal-mukhya-mantri-sukh-swasthya-bima-yojana-rs-10-lakh-cover-from-1-january-2027.html"})
 
 LINKS.update({"lpgsubsidy": "guides/lpg-subsidy-not-received-pahal-dbtl-status-guide.html", "edrive": "yojana/central-pm-e-drive.html"})
+LINKS.update({"kvsreg": "khabar/kvs-admission-2027-28-class-1-balvatika-online-registration-4-23-january-2027.html", "appmply": "khabar/andhra-pradesh-pmply-rs-20000-one-time-aid-breadwinner-death-bpl-families-apply-rdo-26-december-2026.html", "kanyasum": "yojana/up-kanya-sumangala-yojana.html"})

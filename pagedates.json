@@ -269,6 +269,11 @@
 "mod": "2026-12-06",
 "pub": "2026-11-29"
 },
+"guides/skill-india-digital-hub-register-free-courses-certificate-guide": {
+"h": "fe93388e3178",
+"mod": "2026-12-30",
+"pub": "2026-12-30"
+},
 "guides/stand-up-india-loan-apply-guide": {
 "h": "c7a1c648c1c1",
 "mod": "2026-12-24",
@@ -355,8 +360,8 @@
 "pub": "2026-12-23"
 },
 "page/checklist.html": {
-"h": "7e7bcc17970f",
-"mod": "2026-12-28",
+"h": "4fb48d06343f",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/contact.html": {
@@ -365,8 +370,8 @@
 "pub": "2026-12-23"
 },
 "page/deadlines.html": {
-"h": "35279308b98c",
-"mod": "2026-12-29",
+"h": "1ad949f65128",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/disclaimer.html": {
@@ -425,8 +430,8 @@
 "pub": "2026-12-23"
 },
 "page/en/checklist.html": {
-"h": "27aadac0a00c",
-"mod": "2026-12-28",
+"h": "9555ef4eadbf",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/en/contact.html": {
@@ -435,8 +440,8 @@
 "pub": "2026-12-23"
 },
 "page/en/deadlines.html": {
-"h": "b5d41106f9b5",
-"mod": "2026-12-29",
+"h": "bf8ee3f4b133",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/en/disclaimer.html": {
@@ -455,8 +460,8 @@
 "pub": "2026-12-23"
 },
 "page/en/guides/index.html": {
-"h": "35cba6491096",
-"mod": "2026-12-29",
+"h": "b58223ad6944",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/en/how-we-verify.html": {
@@ -465,13 +470,13 @@
 "pub": "2026-12-23"
 },
 "page/en/index.html": {
-"h": "0c1c7b397c75",
-"mod": "2026-12-29",
+"h": "7d21e2aed397",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/en/khabar/index.html": {
-"h": "2373906d12a6",
-"mod": "2026-12-28",
+"h": "ac032a5f2382",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/en/kist.html": {
@@ -535,8 +540,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/ap.html": {
-"h": "99b50b3c6fb6",
-"mod": "2026-12-27",
+"h": "862e18cd257b",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/en/state/arunachal.html": {
@@ -695,13 +700,13 @@
 "pub": "2026-12-23"
 },
 "page/en/updates.html": {
-"h": "a40d4e80eb0b",
-"mod": "2026-12-28",
+"h": "851ed7651682",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/en/weekly.html": {
-"h": "5ab478317298",
-"mod": "2026-12-29",
+"h": "ddb76c7aa6be",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/find.html": {
@@ -715,8 +720,8 @@
 "pub": "2026-12-23"
 },
 "page/guides/index.html": {
-"h": "b749ad933625",
-"mod": "2026-12-29",
+"h": "33419d133e99",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/how-we-verify.html": {
@@ -725,13 +730,13 @@
 "pub": "2026-12-23"
 },
 "page/index.html": {
-"h": "b126136d6101",
-"mod": "2026-12-29",
+"h": "eb8ae9e3978d",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/khabar/index.html": {
-"h": "45b43a9d8e41",
-"mod": "2026-12-28",
+"h": "bc14a9a08d25",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/kist.html": {
@@ -795,8 +800,8 @@
 "pub": "2026-12-23"
 },
 "page/state/ap.html": {
-"h": "3a8fb10e6cba",
-"mod": "2026-12-27",
+"h": "e67a90eb6f5e",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/state/arunachal.html": {
@@ -955,13 +960,13 @@
 "pub": "2026-12-23"
 },
 "page/updates.html": {
-"h": "cfdb9eb36e7e",
-"mod": "2026-12-28",
+"h": "843ae06473d5",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "page/weekly.html": {
-"h": "9c8afbad9fad",
-"mod": "2026-12-29",
+"h": "8c1e12e44732",
+"mod": "2026-12-30",
 "pub": "2026-12-23"
 },
 "yojana/ap-annadata-sukhibhava": {

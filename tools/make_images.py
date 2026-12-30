@@ -35,6 +35,7 @@ SCENES = {"aadhaar-email-update-free-till-31-december-2026-aadhaar-app-rs-75-aft
           "bihar-pmfby-rabi-2026-27-applications":["🌾","☔","📝"],"karnataka-ration-card-ekyc-deadline-30-november":["🪪","🍚","📱"],
           "pm-jay-public-hospital-packages-proposal":["🏥","🩺","💳"],"jeevan-pramaan-life-certificate-30-november-2026":["👴","📱","🪪"],
           "karnataka-drought-relief-rs-5000-farmers":["🌾","☀️","💰"],"mp-ladli-behna-42nd-instalment-13-november-2026":["👩","💰","🏦"]}
+SCENES.update({'andhra-pradesh-pmply-rs-20000-one-time-aid-breadwinner-death-bpl-families-apply-rdo-26-december-2026': ['🛡️', '👨\u200d👩\u200d👧', '💰'], 'kvs-admission-2027-28-class-1-balvatika-online-registration-4-23-january-2027': ['🏫', '🎒', '📝']})
 def scene(em, cat, site, date):
     c1, c2 = SCENE_BG[cat]
     a, b2, c = (em + ["📄","📄"])[:3]
@@ -110,3 +111,4 @@ with sync_playwright() as p:
 sys.path.insert(0, "tools")
 import apply_photos; apply_photos.run()   # real photos (photos/<slug>.jpg) override the scene images
 print("images", n)
+

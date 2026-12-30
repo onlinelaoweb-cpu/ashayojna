@@ -1571,3 +1571,72 @@ GUIDES += [
                  'distributor.',
                  'Ujjwala consumers may have separate benefits; see our PM Ujjwala Yojana page for its rules and amounts.']}},
 ]
+
+
+GUIDES += [{'en': {'desc': "Simple steps to register on Skill India Digital Hub (SIDH), pick a course and get a digital certificate, plus how to avoid fake 'certificate fee' scams.",
+         'docs': ['Aadhaar card (for eKYC)',
+                  'Mobile number linked to Aadhaar (for OTP)',
+                  'Email ID (if you have one)',
+                  'Details of your education (for the profile)',
+                  'A smartphone or computer with internet'],
+         'intro': 'Skill India Digital Hub (SIDH) is the online platform of the Ministry of Skill Development and Entrepreneurship (MSDE), launched on 13 September 2023. According to PIB (February '
+                  '2026) it offers course discovery, enrolment, assessment and certification, is integrated with UIDAI and DigiLocker, and has over 1.5 crore registered candidates. Vikaspedia says '
+                  'registration is free. Whether a particular course is free or paid can differ by course and training provider, so read the course page before you enrol.',
+         'steps': ['Open the official portal skillindiadigital.gov.in by typing it yourself, or install the Skill India Digital app (Android/iOS) from the Play Store or App Store, as mentioned in '
+                   'government-linked sources. Do not go through ads or WhatsApp links.',
+                   "Choose 'Register'. PIB describes Aadhaar-based eKYC registration and OTP-enabled mobile access. Enter the OTP sent to your Aadhaar-linked mobile number and keep your name as it "
+                   'is on Aadhaar.',
+                   'Vikaspedia says you get a Learner ID on registration. Note it down, with your login method, somewhere safe.',
+                   'Complete your profile: education, interests, state/district and language. The portal supports many languages (PIB: more than 21) and suggests courses based on your profile.',
+                   'Search for courses by sector or keyword and look at online or offline (training-centre) options. Read the details first: duration, training provider, whether there is a fee, and '
+                   'how assessment works.',
+                   'Enrol in the course you want and complete it: study the material and take the quizzes, assignments or assessment. For offline courses, also confirm the centre details with the '
+                   'provider.',
+                   'After completing the course and assessment, download your digital certificate/credential from the portal. PIB says these are digitally verifiable and the platform is linked with '
+                   'DigiLocker; Vikaspedia says they carry a QR code.',
+                   'Keep the certificate and your QR digital CV in your profile to show employers or institutions. If your name or date of birth is wrong on a certificate, ask for correction through '
+                   "the portal's help option or the course's training provider."],
+         'tips': ["Registration is described as free (Vikaspedia). If anyone asks for a 'registration fee', 'certificate release fee' or 'job confirmation fee', suspect a scam, and confirm the fee "
+                  'on the course page before paying anything.',
+                  'Never share your OTP, UPI PIN or bank details. Enter the Aadhaar OTP only on the official portal or app.',
+                  "Avoid Telegram/WhatsApp groups promising a 'government certificate and 100% job'. A certificate does not guarantee a job.",
+                  'Fees, duration and recognition differ from course to course. Government pages say some schemes (such as PMKVY) offer free short-term training, but do not assume that every course '
+                  'on the portal is free.',
+                  'Match your name spelling with Aadhaar, otherwise fixing a wrong name on the certificate later becomes difficult.',
+                  'Download your certificate and store it on your phone, in email or in DigiLocker. A genuine certificate can be checked through its QR code or the portal.',
+                  'Apprenticeship and similar opportunities have separate rules and payment terms; read their official conditions before applying. See our apprenticeship guide too.'],
+         'title': 'How to Register on Skill India Digital Hub: Free Courses and Digital Certificates'},
+  'hi': {'desc': "Skill India Digital Hub (SIDH) पर रजिस्ट्रेशन, कोर्स चुनने और डिजिटल सर्टिफ़िकेट पाने के सरल कदम, साथ में फ़र्ज़ी 'सर्टिफ़िकेट फ़ीस' से बचाव।",
+         'docs': ['आधार कार्ड (eKYC के लिए)', 'आधार से जुड़ा मोबाइल नंबर (OTP के लिए)', 'ईमेल आईडी (हो तो)', 'शैक्षणिक योग्यता की जानकारी (प्रोफ़ाइल के लिए)', 'इंटरनेट वाला मोबाइल या कंप्यूटर'],
+         'intro': 'Skill India Digital Hub (SIDH) कौशल विकास एवं उद्यमिता मंत्रालय (MSDE) का ऑनलाइन मंच है, जो 13 सितंबर 2023 को शुरू हुआ। PIB (फ़रवरी 2026) के अनुसार इसमें कोर्स खोजने, नामांकन, '
+                  'मूल्यांकन और प्रमाणन की सुविधा है, यह UIDAI और DigiLocker से जुड़ा है और 1.5 करोड़ से अधिक उम्मीदवार इस पर पंजीकृत हैं। Vikaspedia के अनुसार रजिस्ट्रेशन मुफ़्त है। कौन-सा कोर्स '
+                  'मुफ़्त है और किसकी फ़ीस है, यह हर कोर्स और प्रशिक्षण संस्था पर अलग हो सकता है, इसलिए नामांकन से पहले कोर्स का पेज ज़रूर पढ़ें।',
+         'steps': ['आधिकारिक पोर्टल skillindiadigital.gov.in खुद टाइप करके खोलें, या सरकारी स्रोतों में बताया गया Skill India Digital ऐप (Android/iOS) प्लेस्टोर/ऐप स्टोर से इंस्टॉल करें। किसी '
+                   'विज्ञापन या WhatsApp लिंक से न जाएँ।',
+                   "'रजिस्टर' चुनें। PIB के अनुसार पंजीकरण में आधार आधारित eKYC और OTP वाली मोबाइल पहुँच है। आधार से जुड़े मोबाइल नंबर पर आया OTP डालें। नाम वही रखें जो आधार में है।",
+                   'Vikaspedia के अनुसार रजिस्ट्रेशन पर आपको एक Learner ID मिलती है। उसे और अपना लॉगिन तरीका सुरक्षित लिख लें।',
+                   'अपनी प्रोफ़ाइल पूरी करें: पढ़ाई, रुचि, राज्य/ज़िला, भाषा। पोर्टल कई भाषाओं (PIB: 21 से अधिक) में है और आपकी प्रोफ़ाइल के हिसाब से कोर्स सुझाता है।',
+                   'कोर्स खोजें: क्षेत्र या कीवर्ड से ढूँढें और ऑनलाइन या ऑफ़लाइन (प्रशिक्षण केंद्र वाला) कोर्स देखें। पहले कोर्स का विवरण पढ़ें: अवधि, प्रशिक्षण संस्था, फ़ीस है या नहीं, और '
+                   'मूल्यांकन कैसे होगा।',
+                   'जो कोर्स ठीक लगे उसमें नामांकन (enrol) करें और पूरा करें। सामग्री देखें, क्विज़/असाइनमेंट या मूल्यांकन दें। ऑफ़लाइन कोर्स में केंद्र की जानकारी की पुष्टि संस्था से भी कर लें।',
+                   'कोर्स और मूल्यांकन पूरा होने पर पोर्टल से अपना डिजिटल सर्टिफ़िकेट/क्रेडेंशियल डाउनलोड करें। PIB के अनुसार ये डिजिटल रूप से जाँचे जा सकने वाले (verifiable) होते हैं और प्लेटफ़ॉर्म '
+                   'DigiLocker से जुड़ा है; Vikaspedia के अनुसार इन पर QR कोड होता है।',
+                   'नौकरी/आवेदन में दिखाने के लिए प्रोफ़ाइल में डिजिटल CV (QR वाला) और सर्टिफ़िकेट रखें। सर्टिफ़िकेट में नाम या जन्मतिथि ग़लत हो तो पोर्टल की सहायता सुविधा या कोर्स की प्रशिक्षण '
+                   'संस्था से सुधार माँगें।'],
+         'tips': ["रजिस्ट्रेशन मुफ़्त बताया गया है (Vikaspedia)। कोई 'रजिस्ट्रेशन फ़ीस', 'सर्टिफ़िकेट रिलीज़ फ़ीस' या 'जॉब पक्की करने की फ़ीस' माँगे तो समझें कि ठगी हो सकती है; भुगतान से पहले कोर्स "
+                  'पेज पर फ़ीस की पुष्टि करें।',
+                  'OTP, UPI पिन या बैंक जानकारी किसी को न बताएँ। आधार OTP सिर्फ़ आधिकारिक पोर्टल/ऐप पर डालें।',
+                  "'सरकारी सर्टिफ़िकेट घर बैठे 100% नौकरी' जैसे दावे वाले टेलीग्राम/WhatsApp ग्रुप से बचें। सर्टिफ़िकेट से नौकरी की गारंटी नहीं मिलती।",
+                  'हर कोर्स की फ़ीस, अवधि और मान्यता अलग हो सकती है। कुछ योजनाओं (जैसे PMKVY) के बारे में सरकारी पेज बताते हैं कि प्रशिक्षण मुफ़्त है, पर यह हर कोर्स पर लागू नहीं माना जाए।',
+                  'नाम की स्पेलिंग आधार से मिलाकर रखें, वरना बाद में सर्टिफ़िकेट में नाम की गड़बड़ी सुधारने में परेशानी होती है।',
+                  'सर्टिफ़िकेट डाउनलोड करके अपने फ़ोन, ईमेल या DigiLocker में सुरक्षित रखें। असली सर्टिफ़िकेट की पुष्टि उसके QR कोड/पोर्टल से की जा सकती है।',
+                  'अप्रेंटिसशिप जैसे अवसर अलग नियम और अलग भुगतान शर्तों पर होते हैं; आवेदन से पहले उसकी आधिकारिक शर्तें पढ़ें। हमारी अप्रेंटिसशिप गाइड भी देखें।'],
+         'title': 'Skill India Digital Hub पर रजिस्टर कैसे करें: मुफ़्त कोर्स और डिजिटल सर्टिफ़िकेट'},
+  'icon': '🎓',
+  'rel': ['pm-internship-scheme', 'pm-vishwakarma-yojana'],
+  'slug': 'skill-india-digital-hub-register-free-courses-certificate-guide',
+  'src': [('PIB – Skill India Digital Hub: UIDAI/DigiLocker integration, verifiable credentials (2 Feb 2026)', 'https://pib.gov.in/PressReleasePage.aspx?PRID=2222120'),
+          ('PIB – Skill India Digital Hub campaign: Aadhaar eKYC, OTP access, 21+ languages (22 Feb 2026)', 'https://pib.gov.in/PressReleasePage.aspx?PRID=2231509'),
+          ('Vikaspedia – Skill India Digital Hub (features, apps)', 'https://en.vikaspedia.in/social-welfare/skill-development/skill-india-digital-hub'),
+          ('India.gov.in services – Skill India Digital Hub (PMKVY free short-term training note)', 'https://services.india.gov.in/service/detail/skill-india-digital-hub'),
+          ('Vikaspedia – Skill India Digital (Learner ID, free registration, QR certificates)', 'https://en.vikaspedia.in/education/professional-courses/skill-india-digital')]}]

@@ -1563,3 +1563,109 @@ NEWS += [
    'What is not confirmed: who pays the premium (the beneficiary, or the department or government) is stated clearly only for construction workers; for other categories it is not clear in the reports. We also did not find which hospitals will join, which treatments are covered, whether Rs 10 lakh is per family or per person (reports say both "per eligible beneficiary" and "family"), and how the scheme will work alongside HIMCARE or Ayushman Bharat. We have not read the government order or the Chief Minister\'s office release; this is based on four news reports.',
    'We are not giving any helpline number or payment method because none appeared in the reports. Before paying anyone, confirm with the department or the portal, and do not rely on agents.'])},
 ]
+
+
+NEWS += [{'date': '2026-12-30',
+  'en': {'body': ['Andhra Pradesh minister for rural development (SERP) Kondapalli Srinivas announced on Saturday, 26 December 2026 that poor families in the state will get a one-time ₹20,000 under '
+                  'the Pradhan Mantri Parivar Labh Yojana (PMPLY). The scheme used to be called the National Family Benefit Scheme (NFBS) and is part of the National Social Assistance Programme '
+                  '(NSAP). The Hans India (27 December) and a summary of The Hindu report (26 December) carry broadly the same details.',
+                  'According to these reports the conditions are: the family must be below the poverty line (BPL); the primary breadwinner must have died between the ages of 18 and 60; the death can '
+                  'be natural or accidental; and it must have happened on or after 1 April 2026. The eligibility criteria are said to come from state order G.O.Ms.No.168 of 5 November 2026. A person '
+                  'who already receives an NTR Bharosa pension is not counted as the primary breadwinner.',
+                  'How to apply: collect the form from the NTR Bharosa pension portal and submit it to the Revenue Divisional Officer (RDO) office, with the death certificate, the Aadhaar cards of '
+                  'the deceased and the applicant, and other required documents. A Telugu report adds a BPL or ration card, address proof and bank account details. Village and ward officials are to '
+                  'help with e-KYC. The RDO scrutinises the file, the District Collector approves, and the money is sent by DBT to the Aadhaar-linked bank account.',
+                  'The target for 2026-27 is 10,906 families: 1,326 Scheduled Caste, 730 Scheduled Tribe and 8,850 general category. The report says applicants from all communities can be considered '
+                  'in the general category, subject to district allocations and fund availability. So an application does not guarantee payment.',
+                  'What it means for you: if a BPL family in Andhra Pradesh has lost its main earner after 1 April 2026, keep copies of the death certificate, Aadhaar cards, BPL or ration card and '
+                  'bank passbook ready, and ask the RDO office or your village or ward secretariat for the form and the exact document list. Take the form only from the official portal or office and '
+                  'do not pay anyone to file it. The bank account should be linked to Aadhaar and enabled for DBT, otherwise payment can get stuck. ₹20,000 is a short-term cushion, not a replacement '
+                  'for lost income.',
+                  'What is not confirmed: no report gives a last date to apply or a time limit for payment, and no direct portal link is given. The upper age limit of the breadwinner differs between '
+                  'reports: 18 to 60 in the Hans India and Hindu versions, 18 to 59 in the Telugu GoodReturns report, and "less than 60" on Vikaspedia for the central scheme. If the age is close to '
+                  'the limit, check with the RDO before applying. We have not seen the text of G.O.Ms.No.168; this is based on news reports, so confirm the final rules with the government office.'],
+         'summary': 'Reports say Andhra Pradesh will pay ₹20,000 once to below-poverty-line families that have lost their main earner, under the Pradhan Mantri Parivar Labh Yojana (earlier the '
+                    'National Family Benefit Scheme). The death must be on or after 1 April 2026. The form comes from the NTR Bharosa pension portal and goes to the Revenue Divisional Officer (RDO).',
+         'title': 'Andhra Pradesh: ₹20,000 one-time aid to BPL families after the earning member dies (death on or after 1 April 2026); apply at the RDO office'},
+  'hi': {'body': ['आंध्र प्रदेश के ग्रामीण विकास (SERP) मंत्री कोंडापल्ली श्रीनिवास ने शनिवार, 26 दिसंबर 2026 को बताया कि राज्य में प्रधानमंत्री परिवार लाभ योजना (PMPLY) के तहत ग़रीब परिवारों को '
+                  'एकमुश्त ₹20,000 की सहायता दी जाएगी। यह योजना पहले राष्ट्रीय परिवार लाभ योजना (NFBS) कहलाती थी और राष्ट्रीय सामाजिक सहायता कार्यक्रम (NSAP) का हिस्सा है। The Hans India (27 दिसंबर) '
+                  'और The Hindu की रिपोर्ट के सार (26 दिसंबर) में लगभग यही ब्योरा है।',
+                  'रिपोर्टों के अनुसार शर्तें ये हैं: परिवार ग़रीबी रेखा से नीचे (BPL) हो; परिवार का मुख्य कमाने वाला 18 से 60 वर्ष की उम्र में गुज़रा हो; मृत्यु स्वाभाविक हो या दुर्घटना में; और '
+                  'मृत्यु 1 अप्रैल 2026 या उसके बाद हुई हो। पात्रता का आधार राज्य का आदेश G.O.Ms.No.168 (5 नवंबर 2026) बताया गया है। जो व्यक्ति NTR भरोसा पेंशन ले रहा है, उसे परिवार का मुख्य कमाने '
+                  'वाला नहीं गिना जाएगा।',
+                  'आवेदन कैसे: फ़ॉर्म NTR भरोसा पेंशन पोर्टल से लेना है और उसे संबंधित राजस्व मंडल अधिकारी (RDO) कार्यालय में जमा करना है। साथ में मृत्यु प्रमाणपत्र, मृतक और आवेदक के आधार कार्ड और '
+                  'अन्य ज़रूरी काग़ज़ लगेंगे। एक तेलुगु रिपोर्ट के अनुसार BPL या राशन कार्ड, पते का प्रमाण और बैंक खाते का ब्योरा भी माँगा जा सकता है। गाँव और वार्ड के कर्मचारी e-KYC में मदद करेंगे। '
+                  'RDO जाँच करेगा, ज़िला कलेक्टर मंज़ूरी देगा और रक़म DBT से आधार से जुड़े बैंक खाते में जाएगी।',
+                  'लक्ष्य: 2026-27 के लिए 10,906 परिवार, जिनमें 1,326 अनुसूचित जाति, 730 अनुसूचित जनजाति और 8,850 सामान्य श्रेणी के हैं। रिपोर्ट के अनुसार सभी समुदायों के आवेदकों पर सामान्य श्रेणी '
+                  'में विचार हो सकता है, लेकिन यह ज़िले के आवंटन और फ़ंड की उपलब्धता पर निर्भर है। यानी सभी आवेदकों को पैसा मिलना तय नहीं है।',
+                  'आपके लिए क्या मतलब: अगर आंध्र प्रदेश में किसी BPL परिवार में कमाने वाले की मृत्यु 1 अप्रैल 2026 के बाद हुई है, तो मृत्यु प्रमाणपत्र, आधार, BPL/राशन कार्ड और बैंक पासबुक की '
+                  'प्रतियाँ तैयार रखें और RDO कार्यालय या अपने ग्राम/वार्ड सचिवालय से फ़ॉर्म और ज़रूरी काग़ज़ों की सूची पूछ लें। फ़ॉर्म केवल सरकारी पोर्टल या दफ़्तर से लें और किसी को पैसे देकर आवेदन '
+                  'न करवाएँ। बैंक खाता आधार से जुड़ा और DBT के लिए चालू होना चाहिए, वरना भुगतान अटक सकता है। ₹20,000 का मतलब पूरा ख़र्च नहीं, यह तात्कालिक सहारा है।',
+                  'जो पक्का नहीं है: आवेदन की अंतिम तारीख़ और भुगतान की समय-सीमा किसी रिपोर्ट में नहीं है। पोर्टल का सीधा लिंक भी नहीं दिया गया। कमाने वाले की उम्र की ऊपरी सीमा रिपोर्टों में अलग है: '
+                  'Hans India और Hindu के सार में 18 से 60 वर्ष, जबकि तेलुगु GoodReturns में 18 से 59 वर्ष; केंद्र की योजना के बारे में Vikaspedia 60 से कम बताता है। इसलिए जन्मतिथि सीमा पर हो तो RDO '
+                  'से पूछकर ही आगे बढ़ें। हमने सरकारी आदेश G.O.Ms.No.168 का मूल पाठ नहीं देखा। हम केवल समाचार रिपोर्ट पढ़कर लिख रहे हैं; अंतिम नियम सरकारी कार्यालय से पक्का करें।'],
+         'summary': 'रिपोर्टों के अनुसार आंध्र प्रदेश सरकार प्रधानमंत्री परिवार लाभ योजना (पुरानी राष्ट्रीय परिवार लाभ योजना) के तहत ग़रीबी रेखा से नीचे के उन परिवारों को ₹20,000 एकमुश्त देगी '
+                    'जिन्होंने मुख्य कमाने वाले को खोया है। मृत्यु 1 अप्रैल 2026 या उसके बाद की होनी चाहिए। फ़ॉर्म NTR भरोसा पोर्टल से मिलेगा और RDO कार्यालय में जमा होगा।',
+         'title': 'आंध्र प्रदेश: कमाने वाले की मृत्यु पर BPL परिवार को ₹20,000 एकमुश्त मदद (मृत्यु 1 अप्रैल 2026 या बाद); RDO ऑफ़िस में आवेदन'},
+  'icon': '🛡️',
+  'related': 'central-national-family-benefit-scheme',
+  'slug': 'andhra-pradesh-pmply-rs-20000-one-time-aid-breadwinner-death-bpl-families-apply-rdo-26-december-2026',
+  'src': [('The Hans India – Families losing breadwinner to get Rs 20K one-time aid (27 Dec 2026)',
+           'https://www.thehansindia.com/news/cities/amaravati/families-losing-breadwinner-to-get-rs-20k-one-time-aid-1156232'),
+          ('KhanList (summary of The Hindu report, 26 Dec 2026) – Andhra Pradesh to provide ₹20,000 aid to poor families under PMPLY',
+           'https://khanlist.com/story/andhra-pradesh-to-provide-20000-aid-to-poor-families-under-b2003b2c'),
+          ('Telugu GoodReturns – PMPLY: ₹20,000 for families (27 Dec 2026)',
+           'https://telugu.goodreturns.in/news/under-the-pradhan-mantri-parivar-labh-yojana-scheme-a-sum-of-rs-20-000-will-be-provided-to-a-family-061647.html'),
+          ('Vikaspedia – Pradhan Mantri Parivar Labh Yojana (scheme background)',
+           'https://en.vikaspedia.in/viewcontent/schemesall/central-government-schemes/pradhan-mantri-parivar-labh-yojana?lgn=en')]},
+ {'date': '2026-12-30',
+  'en': {'body': ['According to the public notice of the Kendriya Vidyalaya Sangathan (KVS), which Business Today (26 December) reports as dated 24 December 2026, online registration for Class 1 and '
+                  'Balvatika-1 and Balvatika-3 (where available) for the 2027-28 session opens on 4 January 2027 at 10 am. Daily Jagran and CareerIndia give the closing time as 7 pm on 23 January '
+                  '2027. StaffNews calls these dates "tentative", so confirm on the KVS website.',
+                  'This cycle is much earlier than last year. Daily Jagran says registration for Class 1 and Balvatika in the 2026-27 session ran from 1 March to 2 April 2026. Families used to the '
+                  'March-April rhythm could miss the January window this time.',
+                  'For Balvatika-2 and Class 2 onwards, online registration is expected in the first week of April 2027 and depends on vacant seats. So there is no guarantee of a seat in those '
+                  'classes.',
+                  'What it means for you: if you want your child in a Kendriya Vidyalaya in Class 1 or Balvatika in 2027-28, get the papers ready now. The reports list: a date of birth certificate, '
+                  "address proof, the child's Aadhaar number, a service certificate for parents in government or defence service (used to decide priority), a caste certificate and a disability "
+                  '(CwSN) certificate where applicable, and, for RTE applicants, income proof such as a BPL card, colour-coded ration card or EWS certificate. The name and date of birth you type '
+                  'must match the documents exactly. If you need an EWS certificate, start early because it can take time.',
+                  'Apply early rather than on the last day, when portals can slow down, and use only the official KVS website. Do not trust anyone who charges money to "confirm" a seat. We have not '
+                  'confirmed whether any registration fee applies, so read the notice.',
+                  'What is not confirmed: the age limits, priority categories, selection or lottery dates and the admission guidelines have not been published yet; reports say they will be notified '
+                  'shortly. One unofficial website gives ages as on 31 March 2027 (6 to 8 years for Class 1), but other reports say the age details have not come out, so we do not treat it as '
+                  "settled. The portal address is not printed in the notice; StaffNews says last year used admission.kvs.gov.in, so look for this year's link on the KVS site. We did not see the "
+                  'original notice PDF ourselves; this is based on news reports.'],
+         'summary': 'Reports on the KVS public notice (dated 24 December 2026) say online registration for Class 1 and Balvatika-1/3 runs from 4 January 2027, 10 am, to 23 January, 7 pm. Balvatika-2 '
+                    'and Class 2 onwards open in the first week of April 2027, only for vacant seats. Age limits and selection rules are yet to be published.',
+         'title': 'Kendriya Vidyalaya (KVS) 2027-28: Class 1 and Balvatika online registration from 4 to 23 January 2027'},
+  'hi': {'body': ['केंद्रीय विद्यालय संगठन (KVS) की सार्वजनिक सूचना के अनुसार, जिसका हवाला Business Today (26 दिसंबर) ने 24 दिसंबर 2026 की तारीख़ के साथ दिया है, सत्र 2027-28 में कक्षा 1 और '
+                  'बालवाटिका-1 व बालवाटिका-3 (जहाँ उपलब्ध हों) का ऑनलाइन पंजीकरण 4 जनवरी 2027 को सुबह 10 बजे शुरू होगा। Daily Jagran और CareerIndia के अनुसार अंतिम समय 23 जनवरी 2027 की शाम 7 बजे है। '
+                  'StaffNews इन तारीख़ों को "संभावित" (tentative) लिखता है, इसलिए अंतिम पुष्टि KVS की वेबसाइट पर देखें।',
+                  'पिछले साल के मुक़ाबले यह चक्र काफ़ी जल्दी है: Daily Jagran के अनुसार सत्र 2026-27 में कक्षा 1 और बालवाटिका का पंजीकरण 1 मार्च से 2 अप्रैल 2026 के बीच चला था। जिन परिवारों को '
+                  'मार्च-अप्रैल की आदत है, वे इस बार जनवरी में चूक सकते हैं।',
+                  'बालवाटिका-2 और कक्षा 2 से आगे के लिए पंजीकरण अप्रैल 2027 के पहले सप्ताह में ऑनलाइन होगा और केवल ख़ाली सीटों पर निर्भर रहेगा। यानी इन कक्षाओं की सीट की गारंटी नहीं है।',
+                  'आपके लिए क्या मतलब: अगर आपके बच्चे को 2027-28 में कक्षा 1 या बालवाटिका में केंद्रीय विद्यालय में डालना है, तो अभी से काग़ज़ तैयार रखें। रिपोर्टों में ये दस्तावेज़ गिनाए गए हैं: '
+                  'जन्म प्रमाणपत्र, पते का प्रमाण, बच्चे का आधार नंबर, सरकारी या रक्षा कर्मचारी माता-पिता के लिए सेवा प्रमाणपत्र (प्राथमिकता तय करने के लिए), जहाँ लागू हो वहाँ जाति प्रमाणपत्र और '
+                  'दिव्यांगता (CwSN) प्रमाणपत्र, और RTE के तहत आवेदन करने वालों के लिए BPL कार्ड, रंग-कोडित राशन कार्ड या EWS प्रमाणपत्र जैसा आय प्रमाण। फ़ॉर्म में भरा नाम और जन्मतिथि काग़ज़ों से '
+                  'हूबहू मिलनी चाहिए। EWS प्रमाणपत्र बनवाना हो तो उसमें समय लगता है, इसलिए पहले से शुरू करें।',
+                  'आख़िरी दिन की भीड़ से बचने के लिए जल्दी आवेदन करें, क्योंकि भीड़ में पोर्टल धीमा हो सकता है। आवेदन सिर्फ़ KVS की आधिकारिक वेबसाइट से करें। किसी एजेंट को पैसे देकर "सीट पक्की" '
+                  'कराने के दावे पर भरोसा न करें; पंजीकरण मुफ़्त है या नहीं, यह सूचना में देखें, क्योंकि हमने शुल्क की पुष्टि नहीं की।',
+                  'जो पक्का नहीं है: उम्र की सीमा, प्राथमिकता श्रेणियाँ, चयन या लॉटरी की तारीख़ें और प्रवेश के दिशा-निर्देश अभी जारी नहीं हुए; रिपोर्टों के अनुसार वे "शीघ्र अधिसूचित" होंगे। एक '
+                  'अनौपचारिक वेबसाइट 31 मार्च 2027 के आधार पर कक्षा 1 के लिए 6 से 8 वर्ष बताती है, पर बाक़ी रिपोर्टें कहती हैं कि उम्र का ब्योरा अभी नहीं आया, इसलिए हम उसे पक्का नहीं मान रहे। पोर्टल '
+                  'का लिंक सूचना में नहीं छपा है। StaffNews के अनुसार पिछली बार admission.kvs.gov.in चला था; इस बार का पता KVS की साइट पर देखें। पंजीकरण शुल्क की भी पुष्टि नहीं हुई। हमने मूल सूचना '
+                  '(PDF) ख़ुद नहीं देखी; यह समाचार रिपोर्टों पर आधारित है।'],
+         'summary': 'रिपोर्टों के अनुसार KVS की सार्वजनिक सूचना (24 दिसंबर 2026) में कक्षा 1 और बालवाटिका-1/3 के लिए ऑनलाइन पंजीकरण 4 जनवरी 2027 सुबह 10 बजे से 23 जनवरी शाम 7 बजे तक बताया गया है। '
+                    'बालवाटिका-2 और कक्षा 2 से आगे का पंजीकरण अप्रैल 2027 के पहले सप्ताह में, केवल ख़ाली सीटों पर। उम्र और चयन के नियम अभी आने बाक़ी हैं।',
+         'title': 'केंद्रीय विद्यालय (KVS) 2027-28: कक्षा 1 और बालवाटिका का ऑनलाइन पंजीकरण 4 से 23 जनवरी 2027'},
+  'icon': '🏫',
+  'related': '',
+  'relguide': 'ews-certificate-income-asset-guide',
+  'slug': 'kvs-admission-2027-28-class-1-balvatika-online-registration-4-23-january-2027',
+  'src': [('Business Today – Kendriya Vidyalaya 2027-28 admissions start January 4: timeline, RTE paperwork (26 Dec 2026)',
+           'https://www.businesstoday.in/education/story/kendriya-vidyalaya-2027-28-admissions-start-january-4-check-timeline-rte-paperwork-575733-2026-12-26'),
+          ('Daily Jagran – KVS Admission 2027-28: Class 1, Balvatika registration dates announced (25 Dec 2026)',
+           'https://www.thedailyjagran.com/education/news/kvs-admission-202728-class-1-balvatika-registration-dates-announced-check-list-of-documents-required-here-10341308'),
+          ('CareerIndia – KVS Admission 2027: Class 1, Balvatika registration dates announced (25 Dec 2026)',
+           'https://www.careerindia.com/news/kvs-admission-2027-class-1-balvatika-registration-dates-announced-070687.html'),
+          ('StaffNews – KVS Admission 2027-28: Class I & Balvatika registration dates and documents (24 Dec 2026)', 'https://www.staffnews.in/2026/12/kvs-admission-2027-28-class-i-balwatika.html')]}]

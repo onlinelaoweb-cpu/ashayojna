@@ -111,3 +111,10 @@ DEADLINES += [{'date': '2027-02-28', 'news': 'pm-surya-ghar-portal-reopen-4-janu
 
 
 DEADLINES += [{'date': '2026-12-31', 'news': 'aadhaar-email-update-free-till-31-december-2026-aadhaar-app-rs-75-after', 'related': '', 'hi': ('आधार में ईमेल अपडेट मुफ़्त: आख़िरी तारीख़', 'रिपोर्टों के अनुसार आधार ऐप से ईमेल जोड़ना/बदलना 31 दिसंबर 2026 तक मुफ़्त; उसके बाद सामान्य शुल्क ₹75।'), 'en': ('Aadhaar email update free: last date', 'Reports say adding or changing an email in the Aadhaar App is free till 31 December 2026; the usual fee afterwards is reported as ₹75.')}]
+
+
+DEADLINES += [{'date': '2027-01-23',
+  'en': ('Kendriya Vidyalaya 2027-28: Class 1 / Balvatika-1, 3 registration', 'Reports say online registration runs from 4 January to 23 January 2027 (7 pm); confirm dates on the KVS website.'),
+  'hi': ('केंद्रीय विद्यालय 2027-28: कक्षा 1 / बालवाटिका-1,3 पंजीकरण', 'रिपोर्टों के अनुसार ऑनलाइन पंजीकरण 4 जनवरी 2027 से 23 जनवरी 2027 (शाम 7 बजे) तक; तारीख़ें KVS की साइट पर पक्की करें।'),
+  'news': 'kvs-admission-2027-28-class-1-balvatika-online-registration-4-23-january-2027',
+  'related': ''}]

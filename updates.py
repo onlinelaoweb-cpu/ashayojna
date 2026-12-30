@@ -212,3 +212,21 @@ ITEMS += [{'cat': 'documents',
           ('Trilegal – IRDAI intermediary reforms (Amendment Regulations notified 30 Jul 2026)',
            'https://trilegal.com/knowledge-repository/update/irdai-intermediary-reforms-from-periodic-renewals-to-continuous-supervision/')]}]
 
+
+
+ITEMS += [{'cat': 'seva',
+  'date': '2026-12-26',
+  'en': ('Bank of India: old-series cheque books may be rejected from 1 January 2027',
+         'Reports say a Bank of India public notice dated 15 December says old-series cheque leaves without the prescribed alphanumeric code (printed below the date field) will be discontinued from '
+         '1 January 2027. The advisory applies only to Bank of India account holders.',
+         'If you hold an older Bank of India cheque book, check the leaf for this code and ask your branch for a new book before 31 December if it is missing. One report (8 November) ties the rule '
+         'to cheques of ₹50,000 and above under Positive Pay, while Business Today and FPJ do not mention such a limit, so confirm with your branch. We have not seen the bank notice itself.'),
+  'hi': ('बैंक ऑफ़ इंडिया: पुरानी सीरीज़ की चेक बुक 1 जनवरी 2027 से अस्वीकार हो सकती है',
+         'रिपोर्टों के अनुसार बैंक ऑफ़ इंडिया की 15 दिसंबर की सार्वजनिक सूचना में कहा गया है कि तारीख़ वाले ख़ाने के नीचे छपे निर्धारित अल्फ़ान्यूमेरिक कोड के बिना पुरानी सीरीज़ के चेक पत्ते 1 जनवरी '
+         '2027 से बंद हो जाएँगे। यह सलाह सिर्फ़ बैंक ऑफ़ इंडिया के खाताधारकों के लिए है।',
+         'अगर आपके पास बैंक ऑफ़ इंडिया की पुरानी चेक बुक है, तो पत्ते पर यह कोड देखें और नहीं हो तो 31 दिसंबर से पहले नई चेक बुक माँग लें। एक रिपोर्ट (8 नवंबर) इसे ₹50,000 या अधिक के चेकों (पॉज़िटिव '
+         'पे) से जोड़ती है, जबकि Business Today और FPJ ऐसी सीमा नहीं बताते; इसलिए बैंक या शाखा से पूछ लें। हमने बैंक की मूल सूचना नहीं देखी।'),
+  'src': [('Business Today – Banking changes from January 2027 (26 Dec 2026)',
+           'https://www.businesstoday.in/industry/banks/story/banking-changes-from-january-2027-canara-bank-hdfc-bank-axis-bank-others-announce-sms-alerts-rules-bank-of-india-to-retire-old-cheque-books-575704-2026-12-26'),
+          ('Free Press Journal – Canara Bank, Bank of India & UCO Bank revise banking rules (23 Dec 2026)',
+           'https://freepressjournal.in/business/canara-bank-bank-of-india-uco-bank-revise-banking-rules-key-changes-coming-in-january-2027')]}]
