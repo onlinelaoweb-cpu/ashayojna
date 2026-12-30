@@ -43,3 +43,5 @@ Photos from Pexels (free licence, attribution not required; shown on the page si
 - Owner-supplied 26 Dec 2026 (appears AI-generated; Gemini mark bottom right removed by mirroring the bottom-left corner; no visible credit): pm-kisan-samman-nidhi scheme page (smiling farmer in a wheat and mustard field looking at a phone; illustrative only, not a beneficiary). Replaces the Unsplash photo by Guru Moorthy Gokul.
 
 - 2026-12-28 owner-supplied (sent in chat): photos/aadhaar-email-update-free-till-31-december-2026-aadhaar-app-rs-75-after.jpg (email inbox on phone, cropped), photos/himachal-mukhya-mantri-sukh-swasthya-bima-yojana-rs-10-lakh-cover-from-1-january-2027.jpg (Himachal snow mountains). Replace the Unsplash photos of the same day.
+
+- 2026-12-30 owner-supplied (sent in chat, Unsplash/Pexels website downloads, photographer not stated): photos/andhra-pradesh-pmply-rs-20000-one-time-aid-breadwinner-death-bpl-families-apply-rdo-26-december-2026.jpg (village wall mural, rural India), photos/kvs-admission-2027-28-class-1-balvatika-online-registration-4-23-january-2027.jpg (campus building with lawn, generic; not a KVS school).
