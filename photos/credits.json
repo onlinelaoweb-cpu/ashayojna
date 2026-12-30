@@ -2003,5 +2003,12 @@
   "name": "Owner-supplied",
   "query": "owner-supplied photo: snow mountains and houses, Himachal; replaces Unsplash photo by Zoshua Colah",
   "out": "img/news-"
+ },
+ "kvs-admission-2027-28-class-1-balvatika-online-registration-4-23-january-2027": {
+  "name": "Jayesh Joshi",
+  "link": "https://unsplash.com/@jayeshjoshi12",
+  "id": "Qk7EsSGTJG8",
+  "query": "indian ration shop",
+  "out": "img/news-"
  }
 }
