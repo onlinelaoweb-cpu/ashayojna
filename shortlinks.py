@@ -51,3 +51,4 @@ LINKS.update({"kvsreg": "khabar/kvs-admission-2027-28-class-1-balvatika-online-r
 LINKS.update({"kvsreg2": "khabar/kvs-admission-2027-28-class-1-balvatika-online-registration-4-23-january-2027.html", "appmply2": "khabar/andhra-pradesh-pmply-rs-20000-one-time-aid-breadwinner-death-bpl-families-apply-rdo-26-december-2026.html", "kanyasum2": "yojana/up-kanya-sumangala-yojana.html"})
 
 LINKS.update({"usedcar": "khabar/used-vehicle-dealer-sale-rules-form-29c-10-day-take-back-from-1-january-2027.html", "pensionppo": "guides/central-pension-ppo-status-bhavishya-cpao-guide.html"})
+LINKS.update({"biharpen": "yojana/bihar-samajik-suraksha-pension-yojana.html"})
