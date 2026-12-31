@@ -666,6 +666,16 @@ def build(lang):
                + (f'<aside class="tn-dl"><h3>⏰ {"अगली अंतिम तारीख़ें" if lang=="hi" else "Next deadlines"}</h3>{_dr}<a class="tn-all" href="deadlines.html">{"सभी तारीख़ें देखें →" if lang=="hi" else "See all deadlines →"}</a></aside>' if _dr else "")
                + '</section><script>document.querySelectorAll(".tn-dl .dlleft").forEach(function(s){var n=Math.round((Date.parse(s.dataset.d+"T00:00:00Z")-Date.parse(new Date(Date.now()+19800000).toISOString().slice(0,10)+"T00:00:00Z"))/864e5);if(n<0){s.closest("a").style.display="none";return}'
                + 's.textContent=n>0?(n+(document.documentElement.lang=="hi"?" दिन बचे":" days left")):(document.documentElement.lang=="hi"?"आज आख़िरी दिन":"Last day today")})</script>')
+    # --- recently re-verified scheme pages (31 Dec 2026, owner OK): internal links to the 12 newest VERIFIED pages ---
+    _rv = []
+    for _y in Y:
+        _vv = data_daily.VERIFIED.get(_y["slug"])
+        if _vv and _vv.get("iso"): _rv.append((_vv["iso"], _y["slug"], _vv.get(lang, "")))
+    _rv.sort(reverse=True)
+    _rvh = ""
+    if _rv:
+        _rvh = (f'<h2>🔄 {"हाल में दोबारा जाँची गई योजनाएँ" if lang=="hi" else "Recently re-verified schemes"}</h2><p class="lead">{"इन पेजों की जानकारी हाल में सरकारी या भरोसेमंद स्रोतों से दोबारा जाँची गई।" if lang=="hi" else "The facts on these pages were recently re-checked against official or reputable sources."}</p><div class="chips">'
+                + "".join(f'<a href="yojana/{s}.html">{e(view(next(x for x in Y if x["slug"]==s), lang)["name"])} <small>· {e(d)}</small></a>' for _i, s, d in _rv[:12]) + '</div>')
     # Home banner: Hindi home uses home-banner-v2 (also its share image); English home uses home-banner-en (owner request 23 Dec 2026).
     _hb, _hbalt = ("home-banner-v2", "आशा योजना – हर सरकारी योजना की सही जानकारी") if lang=="hi" else ("home-banner-en", "Asha Yojana – Right information on every government scheme: a woman holding a phone in a green field at sunrise")
     hbanner = (f'<picture class="hbanner"><source type="image/webp" srcset="/img/{_hb}-800.webp 800w, /img/{_hb}.webp 1600w" sizes="(max-width:1040px) 100vw, 1008px">'
@@ -680,6 +690,7 @@ def build(lang):
 <h2>📰 {"ताज़ा खबर" if lang=="hi" else "Latest updates"}</h2><div class="grid">{"".join(ncard(n,"") for n in [n for n in sorted(news.NEWS,key=lambda n:n["date"],reverse=True) if n["slug"] not in _used][:3])}</div><p><a class="btn" href="khabar/index.html">{"सभी खबरें" if lang=="hi" else "All updates"} →</a></p>
 {wabox(lang)}
 <h2>📘 {"उपयोगी गाइड" if lang=="hi" else "Helpful guides"}</h2><div class="grid">{"".join(gcard(g,"") for g in guides.GUIDES[-6:][::-1])}</div><p><a class="btn" href="guides/index.html">{"सभी गाइड" if lang=="hi" else "All guides"} →</a> <a class="btn" href="status.html">{"📋 स्टेटस जाँचें" if lang=="hi" else "📋 Check status"}</a></p>
+{_rvh}
 <h2>🧮 {"उपयोगी टूल" if lang=="hi" else "Handy tools"}</h2><div class="grid">{toolcards}</div>
 {adslot(t)}
 <h2 id="central">{t["central_h"]}</h2><div class="grid">{ccards}</div>
