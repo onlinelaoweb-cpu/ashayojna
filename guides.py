@@ -1639,4 +1639,102 @@ GUIDES += [{'en': {'desc': "Simple steps to register on Skill India Digital Hub 
           ('PIB – Skill India Digital Hub campaign: Aadhaar eKYC, OTP access, 21+ languages (22 Feb 2026)', 'https://pib.gov.in/PressReleasePage.aspx?PRID=2231509'),
           ('Vikaspedia – Skill India Digital Hub (features, apps)', 'https://en.vikaspedia.in/social-welfare/skill-development/skill-india-digital-hub'),
           ('India.gov.in services – Skill India Digital Hub (PMKVY free short-term training note)', 'https://services.india.gov.in/service/detail/skill-india-digital-hub'),
-          ('Vikaspedia – Skill India Digital (Learner ID, free registration, QR certificates)', 'https://en.vikaspedia.in/education/professional-courses/skill-india-digital')]}]
+          ('Vikaspedia – Skill India Digital (Learner ID, free registration, QR certificates)', 'https://en.vikaspedia.in/education/professional-courses/skill-india-digital')]},
+{'slug': 'central-pension-ppo-status-bhavishya-cpao-guide',
+ 'icon': '🧓',
+ 'rel': [],
+ 'src': [("Bhavishya (D/o Pension & Pensioners' Welfare) – About Us: pension sanction and payment tracking (read Dec 2026)", 'https://bhavishya.nic.in/AboutUs.aspx'),
+         ('Bhavishya – Retiree user guide (login, forms, ePPO download, DigiLocker push)', 'https://bhavishya.nic.in/NoticeBoard/English/4RETIREE_Bhavishya.pdf'),
+         ("CPAO – Web Responsive Pensioners' Service (PPO status, orders, payments, grievance) (read Dec 2026)", 'https://cpao.nic.in/WRPS.php'),
+         ('Vikaspedia – Bhavishya pension tracking system (coverage, who registers)', 'https://vikaspedia.in/social-welfare/senior-citizens-welfare/bhavishya-pension-tracking-system')],
+ 'hi': {'title': 'केंद्र सरकार के पेंशनर: PPO और पेंशन की स्थिति कैसे देखें (Bhavishya और CPAO)',
+        'desc': 'केंद्रीय कर्मचारी की पेंशन मंज़ूरी, PPO, ePPO को DigiLocker में पाने और पेंशन भुगतान की स्थिति देखने के सरल कदम।',
+        'intro': 'यह गाइड मुख्यतः उन केंद्र सरकार के कर्मचारियों और पेंशनरों के लिए है जिनकी पेंशन केंद्र के नागरिक विभागों से बनती है। पेंशन एवं पेंशनभोगी कल्याण विभाग का Bhavishya पोर्टल पेंशन '
+                 'मंज़ूरी और भुगतान की प्रक्रिया ऑनलाइन ट्रैक करने के लिए है, और CPAO की वेब सेवा से रिटायर होने के बाद PPO और पेंशन भुगतान की जानकारी देखी जा सकती है। Vikaspedia के अनुसार यह '
+                 'व्यवस्था सचिवालयों के 89 मंत्रालयों/विभागों में लागू है और रेलवे, रक्षा, डाक, परमाणु ऊर्जा, दूरसंचार जैसे कुछ संगठन इसके दायरे से बाहर बताए गए हैं। राज्य सरकार के कर्मचारियों की '
+                 'पेंशन की व्यवस्था राज्य के अपने पोर्टल/कोषागार से चलती है, इसलिए उसके लिए अपने राज्य के पेंशन निदेशालय या कोषागार से पूछें।',
+        'steps': ['पहले तय करें कि आप किस श्रेणी में हैं: रिटायरमेंट के करीब केंद्र सरकार के कर्मचारी (Bhavishya) या रिटायर हो चुके पेंशनर/पारिवारिक पेंशनर (CPAO की सेवा)। अगर आपका विभाग Bhavishya '
+                  'के दायरे में नहीं आता, तो अपने पेंशन स्वीकृत करने वाले कार्यालय से पूछें।',
+                  'Bhavishya पर आपको खुद रजिस्टर करने की ज़रूरत नहीं बताई गई है। रिटायर होने से लगभग 12-15 महीने पहले आपका विवरण जुड़ जाता है और लॉगिन की जानकारी पोर्टल पर दर्ज मोबाइल/ईमेल पर भेजी '
+                  'जाती है (Bhavishya की यूज़र गाइड)। Vikaspedia के अनुसार विवरण आपके DDO/कार्यालय प्रमुख जोड़ते हैं। लॉगिन विवरण न मिला हो तो अपने कार्यालय के पेंशन/स्थापना अनुभाग से पूछें।',
+                  'bhavishya.nic.in खुद टाइप करके खोलें (या pensionersportal.gov.in से Bhavishya चुनें)। लॉगिन आईडी और कैप्चा डालें, फिर पासवर्ड। यूज़र गाइड के अनुसार पहली बार पासवर्ड जन्मतिथि '
+                  "DDMMYYYY होता है और पहले लॉगिन पर रिटायरमेंट की तारीख भी माँगी जाती है; उसके बाद पासवर्ड बदल लें। पासवर्ड भूल जाएँ तो 'Forgot Password' लिंक का इस्तेमाल करें।",
+                  "पहले पन्ने पर आपकी सूचना-पत्रक (Information Sheet) दिखती है, जिसमें 'Sanction Details' (किस अधिकारी ने क्या कार्रवाई की) और 'Payment Details' (रिटायरमेंट लाभ और पेंशन भुगतान) दो "
+                  'हिस्से हैं। हर कार्रवाई पर SMS/ईमेल भी आता है। मोबाइल या ईमेल बदलना हो तो डैशबोर्ड के लिंक से बदलें।',
+                  "'Information to be filled by Retiree' मेनू के फ़ॉर्म भरें: व्यक्तिगत विवरण, कम्यूटेशन और FMA, परिवार का विवरण, नामांकन (Form 1 और Form A), बैंक विवरण और चेकलिस्ट। बीच-बीच में "
+                  "'Save as Draft' करें। गाइड के अनुसार बैंक खाते में IFSC डालने से बैंक का नाम-पता अपने आप भर जाता है।",
+                  "सारा विवरण जाँचकर 'Preview/Print Forms' से 'Submit To HOO' करें। गाइड के अनुसार जमा करने के बाद बदलाव नहीं हो सकता। फ़ॉर्म प्रिंट करके हस्ताक्षर करें और हस्ताक्षरित प्रतियाँ अपने "
+                  'कार्यालय प्रमुख (HOO) को दें।',
+                  "PPO बनने पर 'Download' मेनू से ePPO/eSSA डाउनलोड करें। चाहें तो डैशबोर्ड पर 'Push ePPO in DigiLocker' चुनें और DigiLocker खाते से लिंक करें (नाम, जन्मतिथि और लिंग Bhavishya "
+                  "रिकॉर्ड से मिलना चाहिए)। गाइड के अनुसार लिंक होने पर ePPO DigiLocker के 'Issued Documents' में आ जाता है।",
+                  "रिटायरमेंट के बाद PPO और भुगतान देखने के लिए CPAO की वेब सेवा (cpao.nic.in, 'Web Responsive Pensioners' Service') खोलें। CPAO के पेज के अनुसार रजिस्ट्रेशन में PPO नंबर, जन्मतिथि "
+                  'और रिटायरमेंट/मृत्यु की तारीख लगती है। लॉगिन के बाद प्रोफ़ाइल (बैंक और PAO का विवरण), बैंक को भेजे गए पेंशन/संशोधन आदेश की प्रति और मासिक क्रेडिट (मूल पेंशन, महँगाई राहत, चिकित्सा '
+                  'भत्ता, बकाया) देखे जा सकते हैं।',
+                  'केस की स्थिति (CPAO तक कब पहुँचा और बैंक को कब भेजा गया) देखने के लिए CPAO के पेज के अनुसार रिटायर हो चुके पेंशनर को PPO नंबर, जन्मतिथि और रिटायरमेंट/मृत्यु की तारीख, तथा रिटायर '
+                  'होने वाले कर्मचारी को PAN और रिटायरमेंट की तारीख चाहिए।',
+                  'पेंशन में देरी या ग़लती हो तो पहले अपने बैंक की पेंशन शाखा और PPO जारी करने वाले कार्यालय से लिखित में पूछें। CPAO की साइट पर शिकायत ऑनलाइन दर्ज और ट्रैक करने की सुविधा बताई गई '
+                  'है। शिकायत की रसीद/नंबर सँभालकर रखें।'],
+        'docs': ['PPO नंबर (रिटायर हो चुके पेंशनर के लिए)',
+                 'जन्मतिथि और रिटायरमेंट (या पारिवारिक पेंशन के लिए मृत्यु) की तारीख',
+                 'PAN (रिटायर होने वाले कर्मचारी के लिए, केस स्थिति देखने हेतु)',
+                 'Bhavishya की लॉगिन आईडी (SMS/ईमेल से मिली) और पोर्टल पर दर्ज मोबाइल/ईमेल',
+                 'बैंक पासबुक या चेकबुक (यूज़र गाइड के अनुसार खाता जीवनसाथी के साथ संयुक्त और आप प्राथमिक धारक होने चाहिए)',
+                 'परिवार के सदस्यों की जन्मतिथि सरकारी दस्तावेज़ों के अनुसार',
+                 'स्कैन की हुई फ़ोटो और हस्ताक्षर/अँगूठे का निशान (गाइड के अनुसार प्रत्येक 70 KB तक, JPG/JPEG/PNG), जीवनसाथी का हस्ताक्षर और संयुक्त फ़ोटो',
+                 'DigiLocker खाता (ePPO पाने के लिए, वैकल्पिक)'],
+        'tips': ['यह जानकारी केंद्रीय सिविल कर्मचारियों की पेंशन पर लागू होती है। राज्य सरकार, रेलवे, रक्षा या अन्य संगठनों की पेंशन का तरीका अलग हो सकता है; अपने विभाग या राज्य कोषागार से पुष्टि '
+                 'करें।',
+                 'पोर्टल अपनी अलग तरह से अपडेट होते रहते हैं। यहाँ दिए चरण आधिकारिक पेज और यूज़र गाइड पर आधारित हैं, पर स्क्रीन के नाम बदल सकते हैं।',
+                 "Bhavishya का पासवर्ड और आधार/DigiLocker OTP किसी को न बताएँ। 'पेंशन जल्दी करवाने' के लिए पैसा माँगने वाले, WhatsApp लिंक या फ़ोन वाले लोगों से सावधान रहें; आधिकारिक साइट का पता खुद "
+                 'टाइप करें।',
+                 'Bhavishya की साइट पर तकनीकी सहायता के लिए फ़ोन 011-24640650 / 011-24640651 और ईमेल बताया गया है (सोमवार से शुक्रवार, सुबह 9 से शाम 5:30 बजे, छुट्टी छोड़कर)। CPAO के पेज पर शिकायत '
+                 'के लिए टोल-फ्री 1800-11-77-88 बताया गया है। बदलाव संभव है, इसलिए जाने से पहले संबंधित पेज देख लें।',
+                 "फ़ॉर्म 'Submit To HOO' करने के बाद बदल नहीं सकते, इसलिए नामांकन और बैंक विवरण जमा करने से पहले दोबारा जाँचें।",
+                 'पेंशन जारी रखने के लिए सालाना जीवन प्रमाण भी चाहिए होता है। इसके लिए हमारी जीवन प्रमाण (Jeevan Pramaan) गाइड देखें।',
+                 'Vikaspedia की टिप्पणियों में कुछ उपयोगकर्ताओं ने लॉगिन न मिलने या PPO देर से मिलने की समस्या बताई है। ऐसे में अपने कार्यालय के पेंशन अनुभाग से लिखित में संपर्क करें।']},
+ 'en': {'title': 'Central Government Pensioners: How to Track PPO and Pension Status (Bhavishya and CPAO)',
+        'desc': 'Simple steps to track pension sanction, get your ePPO (including in DigiLocker) and check pension payment details for central government employees.',
+        'intro': "This guide is mainly for central government employees and pensioners whose pension is processed under the central civil departments. The Department of Pension & Pensioners' Welfare "
+                 'runs Bhavishya, a portal to track pension sanction and payment online, and the CPAO web service lets retired pensioners see their PPO and payment details. As per Vikaspedia, the '
+                 'system covers the secretariats of 89 ministries/departments and leaves out some organisations such as Railways, Defence, Posts, Atomic Energy and Telecommunications. State '
+                 "government pensions run through each state's own portal or treasury, so state employees should ask their state pension directorate or treasury office.",
+        'steps': ['First decide which group you are in: a central government employee close to retirement (Bhavishya) or an already retired or family pensioner (CPAO service). If your department is '
+                  'outside Bhavishya, ask the office that sanctions your pension.',
+                  'You are not described as having to register on Bhavishya yourself. As per the Bhavishya retiree guide, your details are added about 12-15 months before retirement and login '
+                  "details go to the mobile number and email on the portal. Vikaspedia says your DDO/Head of Office adds your details. If you never got a login, ask your office's pension or "
+                  'establishment section.',
+                  'Type bhavishya.nic.in yourself (or choose Bhavishya from pensionersportal.gov.in). Enter the login ID and captcha, then the password. As per the guide, the first password is your '
+                  "date of birth as DDMMYYYY, you are asked for your retirement date at the first login, and you should then change the password. Use 'Forgot Password' if you lose it.",
+                  "The first page shows your Information Sheet with two parts: 'Sanction Details' (actions taken by each officer) and 'Payment Details' (retirement benefits and pension payments). "
+                  'You also get an SMS/email for each action. You can update your mobile number or email from a link on the dashboard.',
+                  "Fill the forms under 'Information to be filled by Retiree': personal details, commutation and FMA, family details, nominations (Form 1 and Form A), bank details and the checklist. "
+                  "Use 'Save as Draft' as you go. As per the guide, entering the IFSC fills in the bank name and address automatically.",
+                  "Check everything, then use 'Preview/Print Forms' and 'Submit To HOO'. As per the guide you cannot edit after submitting. Print the forms, sign them and hand the signed copies to "
+                  'your Head of Office (HOO).',
+                  "Once the PPO is made, download the ePPO/eSSA from the 'Download' menu. If you want, choose 'Push ePPO in DigiLocker' on the dashboard and link your DigiLocker account (name, date "
+                  "of birth and gender must match the Bhavishya record). As per the guide, after linking the ePPO appears under 'Issued Documents' in DigiLocker.",
+                  "After retirement, open the CPAO web service (cpao.nic.in, 'Web Responsive Pensioners' Service') to see your PPO and payments. As per the CPAO page, registration uses your PPO "
+                  'number, date of birth and date of retirement or death. After login you can see your profile (bank and PAO details), copies of pension and revision orders sent to the bank, and '
+                  'monthly credits (basic pension, dearness relief, medical allowance, arrears).',
+                  'To see case status (when the case reached CPAO and when it was sent to the bank), the CPAO page says a retired pensioner needs the PPO number, date of birth and date of retirement '
+                  'or death, while a retiring employee needs PAN and date of retirement.',
+                  "If pension is delayed or wrong, first ask your bank's pension branch and the office that issued the PPO, in writing. The CPAO site describes online grievance filing and tracking. "
+                  'Keep the acknowledgement or grievance number safe.'],
+        'docs': ['PPO number (for a retired pensioner)',
+                 'Date of birth and date of retirement (or date of death, for family pension)',
+                 'PAN (for a retiring employee, to check case status)',
+                 'Bhavishya login ID (sent by SMS/email) and the mobile number/email registered on the portal',
+                 'Bank passbook or cheque book (as per the user guide the account should be joint with your spouse, with you as primary holder)',
+                 'Dates of birth of family members as per government documents',
+                 "Scanned photo and signature/thumbprint (as per the guide up to 70 KB each, JPG/JPEG/PNG), spouse's signature and a joint photo",
+                 'DigiLocker account (to receive the ePPO; optional)'],
+        'tips': ['This applies to central civil government pensions. State government, Railways, Defence or other organisations may follow a different process; confirm with your department or state '
+                 'treasury.',
+                 'Portals change over time. The steps here follow the official pages and user guide, but screen names may differ.',
+                 "Never share your Bhavishya password or any Aadhaar/DigiLocker OTP. Beware of people who ask for money to 'speed up' a pension, or who send WhatsApp links or call you; type the "
+                 'official address yourself.',
+                 'The Bhavishya page lists technical help at 011-24640650 / 011-24640651 and an email (Monday to Friday, 9:00 am to 5:30 pm, except holidays). The CPAO page lists toll-free '
+                 '1800-11-77-88 for grievances. These can change, so check the page before you call.',
+                 "You cannot change forms after 'Submit To HOO', so double-check nominations and bank details before submitting.",
+                 'Pension also needs a yearly life certificate. See our Jeevan Pramaan guide for that.',
+                 "Some users commenting on the Vikaspedia page report not receiving a login or a delayed PPO. In that case contact your office's pension section in writing."]}}]

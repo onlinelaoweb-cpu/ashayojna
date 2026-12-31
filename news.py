@@ -1668,4 +1668,59 @@ NEWS += [{'date': '2026-12-30',
            'https://www.thedailyjagran.com/education/news/kvs-admission-202728-class-1-balvatika-registration-dates-announced-check-list-of-documents-required-here-10341308'),
           ('CareerIndia – KVS Admission 2027: Class 1, Balvatika registration dates announced (25 Dec 2026)',
            'https://www.careerindia.com/news/kvs-admission-2027-class-1-balvatika-registration-dates-announced-070687.html'),
-          ('StaffNews – KVS Admission 2027-28: Class I & Balvatika registration dates and documents (24 Dec 2026)', 'https://www.staffnews.in/2026/12/kvs-admission-2027-28-class-i-balwatika.html')]}]
+          ('StaffNews – KVS Admission 2027-28: Class I & Balvatika registration dates and documents (24 Dec 2026)', 'https://www.staffnews.in/2026/12/kvs-admission-2027-28-class-i-balwatika.html')]},
+{'slug': 'used-vehicle-dealer-sale-rules-form-29c-10-day-take-back-from-1-january-2027',
+ 'date': '2026-12-31',
+ 'icon': '🚗',
+ 'related': '',
+ 'relguide': 'digilocker-account-documents-guide',
+ 'src': [('PIB (Ministry of Road Transport & Highways) – new rules for sale and transfer of used vehicles through authorised dealers (16 Dec 2026)',
+          'https://pib.gov.in/PressReleasePage.aspx?PRID=2350384'),
+         ('The Morung Express – Govt notifies new rules for used-vehicle transfer, sale to improve transparency, accountability',
+          'https://www.morungexpress.com/govt-notifies-new-rules-for-used-vehicle-transfer-sale-to-improve-transparency-accountability'),
+         ("Swarajya – India's used vehicle market set for regulatory overhaul with new ownership transfer rules from January 2027",
+          'https://swarajyamag.com/amp/story/business%2Findias-used-vehicle-market-set-for-regulatory-overhaul-with-new-ownership-transfer-rules-from-january-2027')],
+ 'hi': {'title': 'पुरानी गाड़ी डीलर को देने के नए नियम 1 जनवरी 2027 से: 10 दिन में वापस ले सकेंगे, 6 महीने की सीमा',
+        'summary': 'PIB (16 दिसंबर 2026) के अनुसार सड़क परिवहन मंत्रालय के नए नियम 1 जनवरी 2027 से लागू होंगे। अधिकृत डीलर को गाड़ी सौंपने के फ़ॉर्म 29C के बाद मालिक के पास 10 दिन गाड़ी वापस लेने का '
+                   'मौक़ा होगा, डीलर-से-डीलर ट्रांसफ़र की सीमा दो होगी और छह महीने में बिक्री न हुई तो मालिकाना डीलर के पास चला जाएगा।',
+        'body': ['अगर आप अपनी पुरानी कार या बाइक किसी अधिकृत डीलर के ज़रिये बेचने की सोच रहे हैं, तो 1 जनवरी 2027 से प्रक्रिया बदल रही है। PIB पर 16 दिसंबर 2026 को जारी सड़क परिवहन एवं राजमार्ग '
+                 'मंत्रालय की विज्ञप्ति के अनुसार केंद्रीय मोटर वाहन (अठारहवाँ संशोधन) नियम, 2026 अधिसूचित हुए हैं और ये 1 जनवरी 2027 से लागू होंगे। मोरुंग एक्सप्रेस और स्वराज्य की रिपोर्टें भी यही '
+                 'तारीख़ बताती हैं। ये नियम उन मामलों के लिए हैं जहाँ मालिक अपनी गाड़ी बेचने के लिए अधिकृत डीलर को सौंपता है; दो आम लोगों के बीच सीधी बिक्री पर इस ख़बर का दावा नहीं है।',
+                 'विज्ञप्ति के अनुसार मुख्य बातें ये हैं। पहली, मालिक जब फ़ॉर्म 29C जमा करके गाड़ी डीलर को सौंपता है, तो उसके बाद 10 दिन तक वह गाड़ी वापस ले सकता है। इस दौरान न मालिकाना बदला जा '
+                 'सकेगा, न डीलर गाड़ी किसी दूसरे डीलर को दे सकेगा। दूसरी, डीलर से डीलर को गाड़ी जाए तो उसे नए फ़ॉर्म 29CA से VAHAN पोर्टल पर ऑनलाइन दर्ज करना होगा; सिस्टम पावती संख्या बनाएगा और '
+                 'पंजीकरण प्राधिकारी मालिक को सूचना भेजेगा। तीसरी, फ़ॉर्म 30 से मालिकाना बदलने से पहले गाड़ी अधिकतम दो बार डीलरों के बीच जा सकेगी, पिछले डीलर को लौटना भी इसमें गिना जाएगा।',
+                 'चौथी बात छह महीने की समय-सीमा है। अगर फ़ॉर्म 29C के छह महीने के भीतर गाड़ी न बिके और फ़ॉर्म 30 जमा न हो, तो मालिकाना अपने-आप उस डीलर के पास चला जाएगा जिसके पास गाड़ी है। विज्ञप्ति '
+                 'में साफ़ लिखा है कि डीलरों के बीच ट्रांसफ़र से यह छह महीने की घड़ी न बढ़ेगी, न दोबारा शुरू होगी। पाँचवीं, कुछ गाड़ियाँ डीलर को सौंपी ही नहीं जा सकेंगी: जिनका पंजीकरण, बीमा या PUC '
+                 'वैध न हो; जो आपराधिक, दुर्घटना या प्रतिबंधित सामान के मामले से जुड़ी हों; जिन पर चालान, कर या उपयोगकर्ता शुल्क बाक़ी हो; या जो हायर-पर्चेज़, लीज़ या हाइपोथिकेशन (लोन) में हों। '
+                 'मालिकाना बदलने पर भी अमान्य पंजीकरण, बीमा, PUC या बाक़ी चालान और शुल्क रोक बनेंगे।',
+                 'शुल्क के बारे में PIB के अनुसार मालिक को गाड़ी सौंपने या वापस लेने की सूचना पर कोई शुल्क नहीं लगेगा, जबकि डीलर-से-डीलर ट्रांसफ़र की सूचना पर ₹200 लगेंगे। मालिक का ब्योरा VAHAN से '
+                 'अपने-आप आएगा और डीलर के अधिकृत प्रमाण-पत्र राज्य परिवहन प्राधिकरण इलेक्ट्रॉनिक रूप से जारी करेगा।',
+                 'आपके लिए इसका मतलब: गाड़ी देने से पहले चालान, बीमा, PUC और लोन की स्थिति साफ़ कर लें, वरना डीलर उसे ले ही नहीं सकेगा। फ़ॉर्म 29C की प्रति और पावती संभाल कर रखें, और अपना मोबाइल '
+                 'नंबर RC में चालू रखें ताकि डीलर-से-डीलर ट्रांसफ़र की सूचना आपको मिले। मन बदले तो 10 दिन के भीतर ही गाड़ी वापस लेने की बात करें। छह महीने की तारीख़ कैलेंडर में लिख लें। डीलर लिखित '
+                 'में क्या देता है, भुगतान कब और कैसे होगा, यह बिक्री के समय पक्का कर लें; इसे लेकर यह नियम ख़ुद कोई गारंटी नहीं देता।',
+                 'क्या पुष्ट नहीं है: हमने अधिसूचना का पूरा पाठ, राजपत्र संख्या और फ़ॉर्म 29C, 29CA और 30 का ब्योरा ख़ुद नहीं पढ़ा; PIB विज्ञप्ति में ये नहीं हैं। यह भी पता नहीं चला कि बिक्री का '
+                 'पैसा डीलर कितने दिन में देगा, 1 जनवरी से पहले सौंपी गई गाड़ियों पर क्या लागू होगा, और राज्यों में लागू करने का तरीक़ा क्या होगा। इसलिए अपने RTO या अधिकृत डीलर से पुष्टि करके ही आगे '
+                 'बढ़ें।']},
+ 'en': {'title': 'Used-vehicle dealer sale rules from 1 January 2027: 10 days to take your vehicle back, 6-month limit',
+        'summary': "PIB (16 December 2026) says the road ministry's new rules start on 1 January 2027. After you hand a vehicle to an authorised dealer with Form 29C you get 10 days to take it back, "
+                   'dealer-to-dealer transfers are capped at two, and if it is not sold in six months ownership passes to the dealer.',
+        'body': ['If you plan to sell your old car or bike through an authorised dealer, the process changes on 1 January 2027. A Ministry of Road Transport and Highways release on PIB dated 16 '
+                 'December 2026 says the Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 have been notified and take effect from 1 January 2027. Reports by The Morung Express and Swarajya '
+                 'give the same date. The rules are for cases where an owner hands a vehicle to an authorised dealer to be sold; this report does not claim anything about a direct sale between two '
+                 'private people.',
+                 'The main points in the release are these. First, once the owner submits Form 29C and hands the vehicle to the dealer, the owner has 10 days to take it back. During that time '
+                 'ownership cannot be transferred and the dealer cannot pass the vehicle to another dealer. Second, any transfer from one dealer to another has to be recorded online on the VAHAN '
+                 'portal using the new Form 29CA; the system generates an acknowledgement number and the registering authority informs the owner. Third, before ownership is changed through Form 30, '
+                 'the vehicle can move between dealers at most twice, and a return to a previous dealer counts.',
+                 'Fourth is the six-month limit. If the vehicle is not sold and Form 30 is not filed within six months of Form 29C, ownership passes automatically to the dealer holding it. The '
+                 'release states that transfers between dealers do not extend or restart this six-month period. Fifth, some vehicles cannot be accepted by a dealer at all: those without valid '
+                 'registration, insurance or PUC; those tied to criminal, accident or prohibited-goods cases; those with pending challans, tax demands or unpaid user fees; and those under '
+                 'hire-purchase, lease or hypothecation (a loan). A formal ownership transfer is also blocked by invalid registration, insurance or PUC, or by pending challans and fees.',
+                 'On fees, PIB says the owner pays nothing for intimating the handover or the take-back, while the dealer-to-dealer transfer intimation costs Rs 200. Owner details will be fetched '
+                 'automatically from VAHAN, and the State Transport Authority will issue dealer authorisation certificates electronically.',
+                 'What it means for you: before you hand over a vehicle, clear challans, check that insurance and PUC are valid and settle any loan, otherwise the dealer cannot take it. Keep your '
+                 'copy of Form 29C and the acknowledgement, and keep your mobile number active in the RC so that you get the notice of any dealer-to-dealer transfer. If you change your mind, act '
+                 'within the 10 days. Note the six-month date in your calendar. Fix in writing what the dealer will pay and when; these rules do not themselves promise any payment timeline.',
+                 'What is not confirmed: we have not read the full notification, the gazette number or the text of Forms 29C, 29CA and 30; the PIB release does not carry them. We could not find how '
+                 'soon a dealer must pay the sale amount, what applies to vehicles handed over before 1 January, or how each state will implement the rules. Please confirm with your RTO or the '
+                 'authorised dealer before you go ahead.']}}]

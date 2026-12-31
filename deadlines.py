@@ -117,4 +117,5 @@ DEADLINES += [{'date': '2027-01-23',
   'en': ('Kendriya Vidyalaya 2027-28: Class 1 / Balvatika-1, 3 registration', 'Reports say online registration runs from 4 January to 23 January 2027 (7 pm); confirm dates on the KVS website.'),
   'hi': ('केंद्रीय विद्यालय 2027-28: कक्षा 1 / बालवाटिका-1,3 पंजीकरण', 'रिपोर्टों के अनुसार ऑनलाइन पंजीकरण 4 जनवरी 2027 से 23 जनवरी 2027 (शाम 7 बजे) तक; तारीख़ें KVS की साइट पर पक्की करें।'),
   'news': 'kvs-admission-2027-28-class-1-balvatika-online-registration-4-23-january-2027',
-  'related': ''}]
+  'related': ''},
+ {'date': '2027-01-01', 'news': 'used-vehicle-dealer-sale-rules-form-29c-10-day-take-back-from-1-january-2027', 'related': '', 'hi': ('पुरानी गाड़ी डीलर को देने के नए नियम लागू', 'फ़ॉर्म 29C के बाद 10 दिन में गाड़ी वापस लेने का हक़, डीलर-से-डीलर ट्रांसफ़र पर सीमा; 1 जनवरी 2027 से (PIB, 16 दिसंबर 2026)।'), 'en': ('Used-vehicle dealer sale rules start', '10-day take-back after Form 29C, cap on dealer-to-dealer transfers; effective 1 Jan 2027 (PIB, 16 Dec 2026).')}]
