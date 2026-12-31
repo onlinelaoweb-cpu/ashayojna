@@ -382,6 +382,17 @@ def page(lang, path, title, desc, body, base="", ld=None, noindex=False, alt=Tru
         if isinstance(_d, dict) and isinstance(_d.get("image"), list) and _d["image"]:
             _o = _og(_d["image"][0])
             if _o and _o not in _d["image"]: _d["image"] = [_o] + _d["image"]
+    if not ld and not noindex and path not in ("index.html", "404.html"):
+        # generic schema for hubs, categories, calculators and static pages (31 Dec 2026): WebPage/CollectionPage/WebApplication + breadcrumb
+        _u = f"{SITE_URL}/{pfx}{path}"
+        _ty = "WebApplication" if (path.endswith("-calculator.html") or path == "find.html") else "CollectionPage" if path.startswith(("state/", "category/")) or path in ("guides/index.html", "khabar/index.html", "calculators.html", "deadlines.html", "updates.html", "weekly.html") else "WebPage"
+        _pd = PD.get("page/" + pfx + path, {})
+        _main = {"@context": "https://schema.org", "@type": _ty, "name": title, "description": desc, "url": _u, "inLanguage": lang,
+                 "isPartOf": {"@type": "WebSite", "name": SITE_NAME_EN if lang == "en" else SITE_NAME, "url": SITE_URL + "/" + pfx}, "publisher": PUBLISHER}
+        if _ty == "WebApplication": _main.update({"applicationCategory": "FinanceApplication" if "calculator" in path else "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}})
+        if _pd.get("pub"): _main["datePublished"] = _pd["pub"]
+        if _pd.get("mod"): _main["dateModified"] = _pd["mod"]
+        ld = [_main, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": t["home"], "item": SITE_URL + "/" + pfx}, {"@type": "ListItem", "position": 2, "name": title.rsplit(" | ", 1)[0], "item": _u}]}]
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""
     url = f"{SITE_URL}/{pfx}{path}"
     sw = f"{base}en/{path}" if lang=="hi" else f"{base}../{path}"
