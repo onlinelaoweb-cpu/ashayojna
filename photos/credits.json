@@ -572,10 +572,8 @@
   "out": "img/"
  },
  "bihar-samajik-suraksha-pension-yojana": {
-  "name": "Bibek Maharjan",
-  "link": "https://unsplash.com/@bibekmaharjan",
-  "id": "e2NwJPGOgts",
-  "query": "elderly indian woman",
+  "name": "Owner-supplied",
+  "query": "owner-supplied (Unsplash/Pexels website download, photographer not stated): elderly man, black and white",
   "out": "img/"
  },
  "aadhaar-bank-dbt-seeding": {
@@ -2005,10 +2003,13 @@
   "out": "img/news-"
  },
  "used-vehicle-dealer-sale-rules-form-29c-10-day-take-back-from-1-january-2027": {
-  "name": "Zoshua Colah",
-  "link": "https://unsplash.com/@zoshuacolah",
-  "id": "e3mU98_L2hU",
-  "query": "indian government office documents",
+  "name": "Owner-supplied",
+  "query": "owner-supplied (Unsplash/Pexels website download, photographer not stated): handshake at a car showroom",
   "out": "img/news-"
+ },
+ "central-pension-ppo-status-bhavishya-cpao-guide": {
+  "name": "Owner-supplied",
+  "query": "owner-supplied (Unsplash/Pexels website download, photographer not stated): senior woman reading newspaper",
+  "out": "img/guide-"
  }
 }

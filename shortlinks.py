@@ -52,3 +52,4 @@ LINKS.update({"kvsreg2": "khabar/kvs-admission-2027-28-class-1-balvatika-online-
 
 LINKS.update({"usedcar": "khabar/used-vehicle-dealer-sale-rules-form-29c-10-day-take-back-from-1-january-2027.html", "pensionppo": "guides/central-pension-ppo-status-bhavishya-cpao-guide.html"})
 LINKS.update({"biharpen": "yojana/bihar-samajik-suraksha-pension-yojana.html"})
+LINKS.update({"usedcar2": "khabar/used-vehicle-dealer-sale-rules-form-29c-10-day-take-back-from-1-january-2027.html", "biharpen2": "yojana/bihar-samajik-suraksha-pension-yojana.html", "pensionppo2": "guides/central-pension-ppo-status-bhavishya-cpao-guide.html"})

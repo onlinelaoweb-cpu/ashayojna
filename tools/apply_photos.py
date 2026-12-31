@@ -3,6 +3,8 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "central-pension-ppo-status-bhavishya-cpao-guide": (0, .02, 1.0),
+ "bihar-samajik-suraksha-pension-yojana": (0, .08, 1.0),
  "pm-kisan-samman-nidhi": (0, .03, 1.0),
  "pm-kisan-24th-instalment-not-received-status-check-ekyc-land-seeding": (0, .03, 1.0),
  "aadhaar-mobile-email-verify-linked-number-guide": (0, 0, 1.0),
