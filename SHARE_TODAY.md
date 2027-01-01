@@ -44,3 +44,7 @@
 
 और योजनाएँ: https://ashayojana.com/f/
 
+# Photo list (slugs still without photo)
+
+- photos/tamil-nadu-pongal-gift-2027-rs-1000-rice-sugar-sugarcane-2-26-crore-ration-cards-30-december-2026.jpg: Tamil Nadu Pongal gift Rs 1,000 + rice, sugar, sugarcane. Keywords: pongal pot sugarcane, tamil nadu pongal festival, rice bag ration. (auto photo was a Marathi vegetable market, removed)
+- photos/small-savings-rates-unchanged-jan-march-2027-ppf-7-1-ssy-8-2-scss-8-2-31-december-2026.jpg: Small savings rates unchanged Jan-Mar 2027. Keywords: indian rupee coins savings, piggy bank, passbook.
