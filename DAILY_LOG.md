@@ -822,3 +822,7 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Dupcheck 352 items, 0 duplicates, 0 warnings. PROBLEMS 0. Mobile 390px no overflow (Pongal khabar, RBI guide, Deepam, Goa DSSS). Short links pongal27, savrates27, zeroliab, goadsss.
 - Published main 9b403e7 (hash confirmed). H2 photos: workflow 53076911573 success; Pongal got a Unsplash photo (Jayesh Joshi, query 'indian ration shop') but it showed a Marathi vegetable market: REMOVED (photo + credits), emoji scene stays; small-savings got none. Photo request sent for both. Note: auto_photos.py has no TN/Pongal or savings topic match; add OVERRIDE queries.
 - 1 Jan follow-up: owner sent photos (Pongal kolam, coins+rupee note for savings; credit 'Owner-supplied', 'Representative image' caption). Added to photos/, CROPS, credits; rebuilt, PROBLEMS 0, dupcheck 0. Unsplash-link rule for share posts without photo added to AGENT.md.
+
+## 2027-01-01 PMAY-G portal note + helpline re-check
+- pm-awas-yojana-gramin note: old "pmayg.nic.in" wording in the 18 Nov / 19 Dec notes now says official portal (pmayg.dord.gov.in); the 25 Dec line that the old address no longer opens is kept.
+- Helpline: NOT confirmed. pmayg.dord.gov.in refused our fetch and browser (401/blocked); myScheme PMAY-G page lists no helpline; UMANG page needs JS. The 1800-11-6446 number was only seen on private sites, so nothing added and no private site linked. Note on the page says so.
