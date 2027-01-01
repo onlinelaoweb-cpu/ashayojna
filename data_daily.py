@@ -6980,3 +6980,149 @@ _e26["faq"] = [
 _y26["note"] = "स्रोत जाँचे (31 दिसंबर 2026): प्रभात ख़बर (27 दिसंबर 2026; रांची भुगतान, स्टेटस के चरण, टोल-फ़्री नंबर का उल्लेख), द फ़ोटॉन न्यूज़ (5 दिसंबर 2026; नवंबर की किस्त 17 नवंबर से), egovtschemes.com (निजी साइट; स्टेटस का रास्ता, 31 मई 2026), लगातार24 (15 दिसंबर 2025), नेशनल हेराल्ड (6 जनवरी 2025), साथ ही ई-सकाल, आईएमपीआरआई, एशियानेट, द झारखंड स्टोरी और एंजेल वन पहले से दर्ज। प्रभात ख़बर के बाक़ी पन्ने और mmmsy.jharkhand.gov.in खुल नहीं सके। रिपोर्टों में किस्त का महीना अलग-अलग लिखा है (अक्टूबर बनाम नवंबर, 27वीं/28वीं), इसलिए हमने किस्त संख्या नहीं दी। हेल्पलाइन (एक ही स्रोत), जनवरी की तारीख़, राज्यव्यापी ताज़ा संख्या और नए आवेदन की स्थिति की पुष्टि नहीं हुई। आवेदन से पहले आधिकारिक पोर्टल से पक्का करें।"
 _e26["note"] = "Sources checked (31 Dec 2026): Prabhat Khabar (27 Dec 2026; Ranchi payment, status steps, toll-free number mention), The Photon News (5 Dec 2026; November instalment from 17 Nov), egovtschemes.com (private site; status path, 31 May 2026), Lagatar24 (15 Dec 2025), National Herald (6 Jan 2025), plus eSakal, IMPRI, Asianet, The Jharkhand Story and Angel One already recorded. Other Prabhat Khabar pages and mmmsy.jharkhand.gov.in could not be opened. Reports label the instalment month differently (October vs November, 27th/28th), so we give no instalment number. The helpline (single source), a January date, the latest statewide figure and the status of new applications are not confirmed. Confirm on the official portal before applying."
 VERIFIED[_s] = _D3112
+
+
+# ================= 2026-01-01 (1 Jan 2027) Part B refresh =================
+_D0101 = {"hi": "1 जनवरी 2027", "en": "1 January 2027", "iso": "2027-01-01"}
+def _P(s): return next(v for v in _Y if v["slug"] == s), _EN[s]
+_ybak, _ebak = _y, _e
+def _y(s): return next(v for v in _Y if v["slug"] == s)
+def _addl(s, k, hi, en):
+    y, e = _P(s); y[k].append(hi); e[k].append(en)
+
+# --- Goa DSSS ---
+_full("goa-dayanand-social-security-scheme",
+ short=("गोवा में बुज़ुर्गों, विधवाओं, एकल महिलाओं, दिव्यांगों को मासिक सहायता ₹2,500 से ₹4,500; नवंबर 2026 से ₹500 बढ़ोतरी की ख़बर, मौजूदा लाभार्थियों को नया फ़ॉर्म देना है।",
+        "Goa pays seniors, widows, single women and disabled persons ₹2,500 to ₹4,500 a month; a ₹500 rise from November 2026 is reported, and existing beneficiaries must file a fresh form."),
+ about=("दयानंद सामाजिक सुरक्षा योजना (DSSS) गोवा सरकार की योजना है जो 2001 में शुरू हुई। नवंबर 2026 से हर श्रेणी में ₹500 की बढ़ोतरी की ख़बर है और ट्रांसजेंडर व्यक्ति तथा मोटरसाइकिल पायलट भी जोड़े गए हैं। 14 दिसंबर 2026 को मुख्यमंत्री ने मौजूदा लाभार्थियों के लिए नया सत्यापन फ़ॉर्म शुरू किया; ख़बरों के अनुसार बढ़ी राशि नवंबर से लागू होगी और नवंबर-दिसंबर की दोनों किस्तें 15 जनवरी 2027 तक एक साथ दी जानी हैं। हमने अधिसूचना का मूल पाठ नहीं देखा, इसलिए भुगतान की तारीख़ निदेशालय से पक्की करें।",
+        "The Dayanand Social Security Scheme (DSSS) is a Goa government scheme begun in 2001. Reports say every category has been raised by ₹500 from November 2026, and transgender persons and motorcycle pilots have been added. On 14 December 2026 the Chief Minister launched a fresh verification form for existing beneficiaries; per reports the higher amount applies from November and the November and December instalments are to be paid together by 15 January 2027. We have not seen the notification itself, so confirm the payment date with the Directorate."),
+ faq=[(("क्या DSSS की राशि बढ़ी है?", "Has the DSSS amount gone up?"),
+       ("हाँ, नवंबर 2026 से ₹500 की बढ़ोतरी की ख़बर है (बुज़ुर्ग ₹2,500, छोटे बच्चे वाली विधवा ₹4,500)। इसके लिए मौजूदा लाभार्थियों को नया फ़ॉर्म भरना है; नवंबर-दिसंबर की राशि 15 जनवरी 2027 तक एक साथ आनी है (ख़बरों के अनुसार)।",
+        "Yes, a ₹500 rise from November 2026 is reported (seniors ₹2,500, widows with a child under 21 ₹4,500). Existing beneficiaries must fill a fresh form; the November and December amounts are due together by 15 January 2027 (as per reports).")),
+      (("DSSS में नया फ़ॉर्म किसे भरना है?", "Who must fill the new DSSS form?"),
+       ("ख़बरों के अनुसार सभी मौजूदा लाभार्थियों को ₹500 की बढ़ोतरी के लिए नया फ़ॉर्म आधार और बैंक पासबुक की स्व-प्रमाणित प्रति के साथ देना है। समाज कल्याण निदेशक के अनुसार जो फ़ॉर्म नहीं भरेंगे, उनकी मौजूदा पेंशन चलती रहेगी।",
+        "As per reports all existing beneficiaries must submit the new form with self-attested Aadhaar and bank passbook copies to get the ₹500 rise. The Social Welfare Director says those who do not will keep their existing pension.")),
+      (("बढ़ी हुई राशि कब आएगी?", "When will the higher amount arrive?"),
+       ("ख़बरों के अनुसार नवंबर और दिसंबर 2026 की राशि 15 जनवरी 2027 तक एक साथ खाते में आनी है। अधिसूचना हमने नहीं देखी, निदेशालय से पक्का करें।",
+        "Reports say the November and December 2026 amounts are due together by 15 January 2027. We have not seen the notification; confirm with the Directorate.")),
+      (("पति की पेंशन पत्नी के नाम कैसे होगी?", "How is a husband's pension moved to the wife?"),
+       ("रिपोर्ट के अनुसार पति के मृत्यु प्रमाण पत्र के साथ पेंशन ट्रांसफ़र फ़ॉर्म देना होता है।", "As per a report, a pension transfer form is submitted with the husband's death certificate.")),
+      (("60 साल की होने पर गृह आधार वाली महिला क्या करे?", "What should a Griha Aadhar woman do at 60?"),
+       ("मुख्यमंत्री के अनुसार वह गृह आधार बंद कराकर DSSS में नाम लिखा सकती है।", "As per the Chief Minister, she can close Griha Aadhar and enrol under DSSS."))],
+ note=("स्रोत जाँचे (1 जनवरी 2027): Daijiworld (13 नवंबर 2026), DigitalGoa और DynamiteNews (14 दिसंबर 2026), Prudent Media (16 दिसंबर 2026), Times of India (12 दिसंबर 2026), गोवा समाज कल्याण निदेशालय का DSSS पेज (इसमें पुरानी दरें और ₹24,000 आय सीमा अभी दिखती है)। पुष्टि नहीं हुई: अधिसूचना का मूल पाठ और तारीख़, ₹1.5 लाख की आय सीमा व्यक्ति की है या परिवार की, 15 जनवरी का भुगतान, फ़ॉर्म जमा करने की आख़िरी तारीख़ और हेल्पलाइन।",
+       "Sources checked (1 Jan 2027): Daijiworld (13 Nov 2026), DigitalGoa and DynamiteNews (14 Dec 2026), Prudent Media (16 Dec 2026), Times of India (12 Dec 2026) and the Goa Directorate of Social Welfare DSSS page (which still shows the old rates and the ₹24,000 income limit). Not confirmed: the notification text and date, whether the ₹1.5 lakh income limit is personal or family, the 15 January payment, a last date for the fresh form, and a helpline."))
+_addl("goa-dayanand-social-security-scheme", "steps",
+ "मौजूदा लाभार्थी: समाज कल्याण कार्यालय या BDO कार्यालय से नया फ़ॉर्म लें (ख़बरों के अनुसार बाद में पंचायत में भी) और आधार व बैंक पासबुक की स्व-प्रमाणित प्रति के साथ जमा करें। हलफ़नामा नहीं चाहिए और फ़ॉर्म की फ़ोटोकॉपी नहीं चलेगी; सत्यापन के बाद एक साल तक आय या जीवन प्रमाण पत्र नहीं माँगा जाएगा (ख़बरों के अनुसार)",
+ "Existing beneficiaries: take the new form from a Social Welfare or BDO office (later panchayats too, per reports) and submit it with self-attested copies of Aadhaar and the bank passbook. No affidavit is needed and a photocopy of the form is not accepted; once verified, no income or life certificate is asked for a year (per reports)")
+_addl("goa-dayanand-social-security-scheme", "steps",
+ "लगभग 3,700 बंद पेंशन वाले लोगों से भी यही फ़ॉर्म माँगा गया है (DigitalGoa, 14 दिसंबर 2026)",
+ "About 3,700 people whose pensions were stopped have also been asked to submit this form (DigitalGoa, 14 December 2026)")
+VERIFIED["goa-dayanand-social-security-scheme"] = _D0101
+
+# --- Goa CM scholarship ---
+_full("goa-cm-scholarship-portal-2026-27",
+ short=("गोवा सरकार की छात्रवृत्तियाँ (SC/OBC/धनगर, ST, दिव्यांग आदि) राज्य पोर्टल और NSP पर; 2026-27 के आवेदन 12-15 दिसंबर 2026 को बंद हो चुके हैं, अगले चक्र के लिए पोर्टल देखें।",
+        "Goa government scholarships (SC/OBC/Dhangar, ST, disability etc.) via the state portal and NSP; 2026-27 applications closed on 12-15 December 2026, watch the portal for the next cycle."),
+ facts=[(("छात्र आवेदन की अंतिम तारीख", "Student application last date"), ("15 दिसंबर 2026 (पोर्टल के अनुसार; मई 2026 की सूचना में 30 नवंबर थी)", "15 December 2026 (per the portal; the May 2026 notice said 30 November)")),
+        (("जनजातीय कल्याण / दिव्यांग योजनाएँ", "Tribal Welfare / disability schemes"), ("12 दिसंबर / 15 दिसंबर 2026 (पोर्टल के अनुसार)", "12 December / 15 December 2026 (per the portal)")),
+        (("संस्थान और ज़िला सत्यापन", "Institute and district verification"), ("20-21 दिसंबर और 31 दिसंबर 2026 (पोर्टल के अनुसार); अब सब बंद", "20-21 December and 31 December 2026 (per the portal); all closed now")),
+        (("राज्य योजनाएँ", "State schemes"), ("cmscholarship.goa.gov.in", "cmscholarship.goa.gov.in")),
+        (("केंद्र प्रायोजित योजनाएँ", "Centrally sponsored schemes"), ("scholarships.gov.in (NSP)", "scholarships.gov.in (NSP)")),
+        (("राशि", "Amount"), ("योजना के अनुसार अलग; नीचे समाज कल्याण नागरिक चार्टर (अप्रैल 2025) की राशियाँ, 2026-27 में बदली हो सकती हैं", "Differs by scheme; amounts below are from the Social Welfare Citizen Charter (April 2025) and may have changed for 2026-27"))],
+ faq=[(("आवेदन की अंतिम तारीख क्या थी और अब क्या करें?", "What was the last date and what should I do now?"),
+       ("पोर्टल के अनुसार समाज कल्याण की योजनाओं के लिए 15 दिसंबर 2026, जनजातीय कल्याण के लिए 12 दिसंबर और दिव्यांग योजनाओं के लिए 15 दिसंबर थी; संस्थान सत्यापन 20-21 दिसंबर और ज़िला सत्यापन 31 दिसंबर तक। अब ये बंद हैं। नई तारीख़ के लिए cmscholarship.goa.gov.in और समाज कल्याण निदेशालय की सूचनाएँ देखें। मई 2026 की सूचना में 30 नवंबर और 'आगे कोई बढ़ोतरी नहीं' लिखा था; बढ़ोतरी की कोई आधिकारिक सूचना हमने नहीं देखी, सिर्फ़ पोर्टल की तालिका देखी।",
+        "Per the portal: 15 December 2026 for Social Welfare schemes, 12 December for Tribal Welfare and 15 December for disability schemes; institute verification 20-21 December and district verification 31 December. These are now closed. Watch cmscholarship.goa.gov.in and Directorate notices for a new date. The May 2026 notice said 30 November with 'no further extension'; we have not seen an official extension notice, only the portal's table.")),
+      (("कन्या धन में कितना मिलता है?", "How much is Kanya Dhan?"),
+       ("नागरिक चार्टर (अप्रैल 2025) के अनुसार SC छात्रा को ₹25,000 का फ़िक्स्ड डिपॉज़िट; आय ₹1.2 लाख तक और कक्षा 10 पास कर कक्षा 11 में प्रवेश ज़रूरी।",
+        "As per the Citizen Charter (April 2025), ₹25,000 as a fixed deposit for an SC girl; income up to ₹1.2 lakh, passed Class 10 and joined Class 11.")),
+      (("क्या एक से ज़्यादा योजना में आवेदन कर सकते हैं?", "Can I apply under more than one scheme?"),
+       ("सूचना कहती है कि छात्र एक से ज़्यादा योजना में आवेदन न करें और नोडल अधिकारी इसकी जाँच करेंगे।", "The notice says students should not apply under more than one scheme and nodal officers will check this.")),
+      (("आधार ज़रूरी है?", "Is Aadhaar needed?"),
+       ("हाँ, सूचना में आधार सीडिंग राशि पाने के लिए अनिवार्य बताई गई है।", "Yes, the notice makes Aadhaar seeding mandatory to receive the money."))],
+ note=("स्रोत जाँचे (1 जनवरी 2027): गोवा सूचना-विभाग की प्रेस विज्ञप्ति (14 मई 2026, dip.goa.gov.in), cmscholarship.goa.gov.in पोर्टल, दिव्यांग सशक्तीकरण विभाग की सूचना (9 जुलाई 2026, goa.gov.in), जनजातीय कल्याण की NSP सूचना (14 अगस्त 2026), समाज कल्याण नागरिक चार्टर (अप्रैल 2025), myScheme (गगन भरारी)। सहायक: Sarkarijobs.com (15 दिसंबर 2026)। पुष्टि नहीं हुई: 30 नवंबर से 15 दिसंबर की बढ़ोतरी की आधिकारिक सूचना, 2026-27 की राशियाँ, आय सीमा और हेल्पलाइन (सहायक साइट का नंबर नहीं दिया)। पोर्टल पर एक पुरानी (2024) जनजातीय सूचना भी दिखती है।",
+       "Sources checked (1 Jan 2027): Goa DIP press release (14 May 2026, dip.goa.gov.in), the cmscholarship.goa.gov.in portal, Department for Empowerment of Persons with Disabilities notice (9 Jul 2026, goa.gov.in), Tribal Welfare NSP notice (14 Aug 2026), the Social Welfare Citizen Charter (April 2025) and myScheme (Gagan Bharari). Supporting: Sarkarijobs.com (15 Dec 2026). Not confirmed: an official notice for the extension from 30 November to 15 December, 2026-27 amounts, income limits, and a helpline (a helper site's number is not used). The portal also shows an old (2024) tribal notice."))
+for _h, _e in [
+ ("सरल विद्या सहाय (कक्षा 5-8, SC/OBC): SC ₹325 और OBC ₹225 प्रति माह, 11 महीने; पालकों की आय ₹1.2 लाख तक (समाज कल्याण नागरिक चार्टर, अप्रैल 2025)", "Saral Vidya Sahay (Classes 5-8, SC/OBC): SC ₹325 and OBC ₹225 a month for 11 months; parental income up to ₹1.2 lakh (Social Welfare Citizen Charter, April 2025)"),
+ ("कन्या धन (SC): कक्षा 10 पास कर कक्षा 11 में प्रवेश लेने वाली छात्रा को ₹25,000 फ़िक्स्ड डिपॉज़िट; आय ₹1.2 लाख तक", "Kanya Dhan (SC): ₹25,000 as fixed deposit for a girl who passed Class 10 and joined Class 11; income up to ₹1.2 lakh"),
+ ("गगन भरारी (SC): पोस्ट-मैट्रिक छात्र को ₹750 (डे स्कॉलर) या ₹1,500 (हॉस्टल) प्रति माह, 10 महीने; पारिवारिक आय ₹2 लाख से कम", "Gagan Bharari (SC): ₹750 a month (day scholar) or ₹1,500 (hostel) for 10 months for post-matric students; family income below ₹2 lakh"),
+ ("मेरिट अवार्ड (SC/धनगर): बोर्ड में 50-59.99% पर ₹5,000, 60-69.99% पर ₹8,000, 70-74.9% पर ₹10,000, 75%+ पर ₹15,000; आय ₹2 लाख से कम", "Merit award (SC/Dhangar): ₹5,000 for 50-59.99%, ₹8,000 for 60-69.99%, ₹10,000 for 70-74.9%, ₹15,000 for 75%+; income below ₹2 lakh"),
+ ("दिव्यांग छात्र (दिव्यांग सशक्तीकरण विभाग की 9 जुलाई 2026 की सूचना): वज़ीफ़ा कक्षा के अनुसार ₹300 से ₹1,300 प्रति माह तक, 11 महीने; दिव्यांगता कम से कम 40% और पारिवारिक आय ₹8 लाख तक; संपर्क 9834373081, dir-depwd@goa.gov.in", "Disabled students (Department for Empowerment of PwD notice of 9 July 2026): stipend from ₹300 to ₹1,300 a month depending on class, 11 months; disability at least 40% and family income up to ₹8 lakh; contact 9834373081, dir-depwd@goa.gov.in")]:
+    _addl("goa-cm-scholarship-portal-2026-27", "benefits", _h, _e)
+VERIFIED["goa-cm-scholarship-portal-2026-27"] = _D0101
+
+# --- Rajasthan Lado Protsahan ---
+_y_l, _e_l = _P("rajasthan-lado-protsahan-yojana")
+_y_l["faq"] = [(q, ("SOP के अनुसार तीसरी और आगे की किस्तों के लिए संतान संख्या की सीमा नहीं लिखी; पर 5 जून 2026 की पत्रिका रिपोर्ट पहली दो जीवित संतानों तक सीमा बताती है। अपनी बेटी के मामले में स्कूल या महिला अधिकारिता कार्यालय से पक्का करें।") if ("संतान" in q or "तीसरी" in q) and ("सीमा" in a) else a) for q, a in _y_l["faq"]]
+_e_l["faq"] = [(q, ("The SOP sets no child-number limit for the third and later instalments, but a Patrika report of 5 June 2026 says eligibility is limited to the first two living children. Confirm your daughter's case with the school or the women empowerment office.") if (("child" in q.lower() or "third" in q.lower()) and ("limit" in a.lower())) else a) for q, a in _e_l["faq"]]
+_y_l["faq"].append(("लाडो प्रोत्साहन की किस्त किसके खाते में आती है?", "कुल सात किस्तें DBT से: पहली छह माता-पिता/अभिभावक के खाते में और ₹1 लाख वाली सातवीं किस्त स्नातक और 21 साल की उम्र पर बेटी के खाते में (पत्रिका, 5 जून 2026; publicservicesmap)।"))
+_e_l["faq"].append(("To whose account is each Lado instalment paid?", "Seven DBT instalments: the first six to the parent/guardian's account and the seventh, ₹1 lakh, to the girl's own account on graduation and age 21 (Patrika, 5 June 2026; publicservicesmap)."))
+_addl("rajasthan-lado-protsahan-yojana", "steps",
+ "निजी स्कूल की बालिकाओं की प्रविष्टि माध्यमिक शिक्षा के ज़िला शिक्षा अधिकारी और प्रारंभिक शिक्षा के स्कूलों की प्रविष्टि DEO (प्रारंभिक) करते हैं (पत्रिका, 5 जून 2026); सातवीं किस्त के लिए उच्च शिक्षा विभाग स्नातक के दस्तावेज़ अपलोड करता है",
+ "Girls in schools under Secondary Education are entered by the DEO (Secondary) and those under Primary Education by the DEO (Primary) (Patrika, 5 June 2026); for the seventh instalment the Higher Education department uploads the graduation documents")
+_y_l["note"] = _y_l["note"] + " 1 जनवरी 2027 को दोबारा जाँचा: पत्रिका (5 जून 2026), publicservicesmap। आधिकारिक गाइडलाइन PDF फिर नहीं खुली; संतान-संख्या की सीमा पर स्रोत एक जैसे नहीं हैं।"
+_e_l["note"] = _e_l["note"] + " Re-checked 1 Jan 2027: Patrika (5 Jun 2026) and publicservicesmap. The official guideline PDF could not be opened again; sources differ on the child-number limit."
+VERIFIED["rajasthan-lado-protsahan-yojana"] = _D0101
+
+# --- Maharashtra Majhi Kanya Bhagyashree ---
+_y_m, _e_m = _P("maharashtra-majhi-kanya-bhagyashree-yojana")
+_y_m["steps"][3] = "1 अप्रैल 2023 या बाद जन्मी बेटी के लिए लेक लाडकी योजना में आवेदन करें: रिपोर्टों के अनुसार अक्टूबर 2026 से आवेदन MahaDBT पोर्टल पर ऑनलाइन हैं; मदद के लिए आँगनवाड़ी या कॉमन सर्विस सेंटर जाएँ"
+_e_m["steps"][3] = "For a girl born on or after 1 April 2023, apply under Lek Ladki: as per reports applications moved online to the MahaDBT portal from October 2026; get help at the Anganwadi or a Common Service Centre"
+_y_m["about"] += " लेक लाडकी में कुल ₹1,01,000 पाँच किस्तों में मिलते हैं: जन्म पर ₹5,000, कक्षा 1 में ₹6,000, कक्षा 6 में ₹7,000, कक्षा 11 में ₹8,000 और 18 साल पर ₹75,000 (Vikaspedia)।"
+_e_m["about"] += " Lek Ladki pays ₹1,01,000 in five instalments: ₹5,000 at birth, ₹6,000 in Class 1, ₹7,000 in Class 6, ₹8,000 in Class 11 and ₹75,000 at age 18 (Vikaspedia)."
+_y_m["faq"].append(("लेक लाडकी में आवेदन कहाँ करें?", "रिपोर्टों के अनुसार अक्टूबर 2026 से MahaDBT पोर्टल पर ऑनलाइन (आधार-OTP से लॉगिन); मदद के लिए आँगनवाड़ी या CSC। हमने MahaDBT का पेज खोलकर नहीं देखा (eletsonline, 2 नवंबर 2026)।"))
+_e_m["faq"].append(("Where do I apply for Lek Ladki?", "As per reports, online on the MahaDBT portal since October 2026 (Aadhaar-OTP login); help at the Anganwadi or a CSC. We did not open the MahaDBT page itself (eletsonline, 2 November 2026)."))
+_y_m["note"] = _y_m["note"] + " 1 जनवरी 2027 को दोबारा जाँचा: sarkariyojana.com, Swarajya (22 अक्टूबर 2026), Vikaspedia (लेक लाडकी), eletsonline (2 नवंबर 2026); बंद करने का सरकारी आदेश हमने नहीं पढ़ा।"
+_e_m["note"] = _e_m["note"] + " Re-checked 1 Jan 2027: sarkariyojana.com, Swarajya (22 Oct 2026), Vikaspedia (Lek Ladki) and eletsonline (2 Nov 2026); we have not read the government closure order."
+VERIFIED["maharashtra-majhi-kanya-bhagyashree-yojana"] = _D0101
+
+# --- Rajasthan Rajshri ---
+_y_r, _e_r = _P("rajasthan-rajshri-yojana")
+_y_r["steps"].append("लाडो में दूसरी और आगे की किस्तें 1 जुलाई 2026 से शाला दर्पण पोर्टल के ज़रिए ऑनलाइन दी जाती हैं (संशोधित SOP, पत्रिका 5 जून 2026); तीसरी किस्त (कक्षा 1) के लिए दोबारा आवेदन की ज़रूरत नहीं बताई गई")
+_e_r["steps"].append("Under Lado, second and later instalments are paid online through the Shala Darpan portal from 1 July 2026 (revised SOP, Patrika 5 June 2026); no fresh application is said to be needed for the third instalment (Class 1)")
+_y_r["faq"].append(("राजश्री योजना की बची किस्तें अब कहाँ से मिलेंगी?", "राजश्री को लाडो प्रोत्साहन योजना में मिला दिया गया है; बची किस्तें पात्रता के अनुसार लाडो के तहत स्कूल के ज़रिए शाला दर्पण पर दी जाती हैं। पुरानी राजश्री लाभार्थी को सातवीं (₹1 लाख) किस्त मिलेगी या नहीं, यह हमें पक्का नहीं मिला।"))
+_e_r["faq"].append(("Where do the remaining Rajshri instalments come from now?", "Rajshri has been merged into Lado Protsahan; remaining instalments are paid under Lado according to eligibility, through the school on Shala Darpan. We could not confirm whether an old Rajshri beneficiary gets the seventh (₹1 lakh) instalment."))
+_y_r["note"] = _y_r["note"] + " 1 जनवरी 2027 को दोबारा जाँचा: publicservicesmap, पत्रिका (2 सितंबर 2024 और 5 जून 2026); आधिकारिक lpy.pdf फिर नहीं खुली।"
+_e_r["note"] = _e_r["note"] + " Re-checked 1 Jan 2027: publicservicesmap and Patrika (2 Sep 2024 and 5 Jun 2026); the official lpy.pdf could not be opened again."
+VERIFIED["rajasthan-rajshri-yojana"] = _D0101
+# --- Small savings: Jan-Mar 2027 rates unchanged (news reports of DEA memorandum dated 31 Dec 2026; memo itself not read) ---
+import re as _re2
+_QPAT = _re2.compile(r"अक्टूबर[–-]दिसंबर 2026|Oct(?:ober)?[–-]Dec(?:ember)? 2026")
+def _qsub(t):
+    return _QPAT.sub(lambda m: "जनवरी–मार्च 2027" if m.group(0)[0] == "अ" else "Jan-Mar 2027", t)
+for _s in ("sukanya-samriddhi-yojana", "ppf-public-provident-fund", "scss-senior-citizen-savings-scheme", "post-office-monthly-income-scheme", "nsc-national-savings-certificate", "kvp-kisan-vikas-patra"):
+    for _d in _P(_s):
+        for _k, _v in list(_d.items()):
+            if _k == "note":
+                continue
+            if isinstance(_v, str) and _QPAT.search(_v):
+                _d[_k] = _qsub(_v)
+            elif isinstance(_v, list):
+                _d[_k] = [tuple(_qsub(z) if isinstance(z, str) else (tuple(_qsub(w) if isinstance(w, str) else w for w in z) if isinstance(z, tuple) else z) for z in it) if isinstance(it, tuple) else (_qsub(it) if isinstance(it, str) else it) for it in _v]
+    _yy, _ee = _P(_s)
+    _yy["note"] = _yy.get("note", "") + " 1 जनवरी 2027: जनवरी–मार्च 2027 की दरें पिछली तिमाही जैसी ही रहने की ख़बर (Tribune/ANI, Nation Press, Outlook Money, 31 दिसंबर 2026); वित्त मंत्रालय का मूल ज्ञापन हमने नहीं पढ़ा। अगली समीक्षा अप्रैल 2027 के लिए।"
+    _ee["note"] = _ee.get("note", "") + " 1 Jan 2027: reports of 31 Dec 2026 (Tribune/ANI, Nation Press, Outlook Money) say the January-March 2027 rates are unchanged from the previous quarter; we have not read the Finance Ministry memorandum itself. Next review is for April 2027."
+    VERIFIED[_s] = _D0101
+
+# ---- 1 Jan 2027 Part A: AP Deepam-2 ----
+B("ap-deepam-2-free-gas-cylinders", "ap", "ghar", "🔥", "https://apfinance.gov.in",
+ ("दीपम-2 – साल में 3 मुफ़्त गैस सिलेंडर (आंध्र प्रदेश)", "Deepam-2 – 3 Free Gas Cylinders a Year (Andhra Pradesh)"),
+ ("पात्र परिवारों को साल में तीन एलपीजी सिलेंडर मुफ़्त: पूरा दाम देकर बुक करें, राशि 48 घंटे में बैंक खाते में लौटती है।", "Eligible families get three LPG cylinders a year free: book and pay the full price, and the amount comes back to your bank account within 48 hours."),
+ ("आंध्र प्रदेश · मुफ़्त गैस", "Andhra Pradesh · Free gas"), ("नागरिक आपूर्ति विभाग, आंध्र प्रदेश सरकार", "Civil Supplies Department, Government of Andhra Pradesh"),
+ [(("लाभ", "Benefit"), ("साल में 3 सिलेंडर मुफ़्त (खर्च वापस)", "3 cylinders a year free (cost refunded)")), (("रिफ़ंड", "Refund"), ("डिलीवरी के 48 घंटे में बैंक खाते में", "Into the bank account within 48 hours of delivery")), (("शुरुआत", "Launched"), ("1 नवंबर 2024 (श्रीकाकुलम)", "1 November 2024 (Srikakulam)")), (("2026-27 बजट", "2026-27 budget"), ("₹2,601 करोड़ (ThePrint/PTI, 14 फ़रवरी 2026)", "₹2,601 crore (ThePrint/PTI, 14 Feb 2026)"))],
+ ("दीपम-2 आंध्र प्रदेश सरकार की मुफ़्त गैस सिलेंडर योजना है, जो 1 नवंबर 2024 को 'सुपर सिक्स' वादों के तहत शुरू हुई। पात्र परिवार सिलेंडर बुक करते समय पूरा दाम देते हैं और राशि डिलीवरी के 48 घंटे के भीतर बैंक खाते में लौटा दी जाती है। राज्य के 2026-27 बजट भाषण (अनुच्छेद 58) के अनुसार 1.08 करोड़ महिला लाभार्थियों को साल में तीन मुफ़्त सिलेंडर मिल रहे हैं और ₹2,897 करोड़ सीधे खातों में जमा हो चुके हैं। ThePrint/PTI (14 फ़रवरी 2026) के अनुसार 2026-27 के लिए ₹2,601 करोड़ रखे गए हैं।",
+  "Deepam-2 is the Andhra Pradesh government's free gas cylinder scheme, launched on 1 November 2024 under the 'Super Six' promises. Eligible families pay the full price when booking a cylinder and the amount is refunded to the bank account within 48 hours of delivery. As per the state's 2026-27 budget speech (para 58), 1.08 crore women beneficiaries are getting three free cylinders a year and ₹2,897 crore has been credited directly to accounts. As per ThePrint/PTI (14 Feb 2026), ₹2,601 crore is set aside for 2026-27."),
+ [("साल में तीन एलपीजी सिलेंडर मुफ़्त", "Three LPG cylinders a year free"), ("पहले पूरा दाम देना होता है; राशि 48 घंटे में बैंक खाते में वापस (RTV, अप्रैल 2025 की रिपोर्ट)", "You pay the full price first; the amount is refunded to the bank account within 48 hours (RTV, March 2025 report)"), ("रिपोर्टों के अनुसार सिलेंडर के तीन चरण: अप्रैल–जुलाई, अगस्त–नवंबर (एक रिपोर्ट में अगस्त–दिसंबर), दिसंबर–मार्च", "As per reports, three windows: April–July, August–November (one report says August–December), December–March")],
+ [("आंध्र प्रदेश का राशन कार्ड धारक परिवार", "A ration-card holder family of Andhra Pradesh"), ("घरेलू एलपीजी कनेक्शन (व्यावसायिक नहीं)", "A domestic LPG connection (not commercial)"), ("आधार राशन कार्ड, गैस कनेक्शन और बैंक खाते से जुड़ा हो; गैस एजेंसी पर e-KYC पूरा हो", "Aadhaar linked to the ration card, gas connection and bank account; e-KYC done at the gas agency"), ("सरकारी आँकड़ों में लाभार्थी 'महिला' बताई गई हैं; कनेक्शन किसके नाम होना चाहिए, यह हमें आधिकारिक स्रोत में नहीं मिला", "Official figures describe beneficiaries as women; we did not find an official rule on whose name the connection must be in")],
+ [("व्यावसायिक गैस कनेक्शन", "Commercial gas connections"), ("बिना राशन कार्ड वाले परिवार", "Families without a ration card"), ("अक्टूबर 2024 की हंस इंडिया रिपोर्ट के अनुसार आयकर दाता, सरकारी कर्मचारी या भूस्वामी कार्डधारक अपात्र हो सकते हैं (तब अंतिम दिशानिर्देश नहीं आए थे; आज की स्थिति की पुष्टि नहीं)", "As per a Hans India report (Oct 2024), income-tax payers, government employees or landowners among cardholders may be ineligible (final guidelines were then awaited; today's position not confirmed)")],
+ [("आधार कार्ड", "Aadhaar card"), ("राशन कार्ड", "Ration card"), ("चालू एलपीजी कनेक्शन (उपभोक्ता नंबर)", "Active LPG connection (consumer number)"), ("आधार से जुड़ा, चालू बैंक खाता (निष्क्रिय खाता दोबारा चालू कराएँ)", "Aadhaar-linked active bank account (reactivate an inactive account)")],
+ [("अपने गैस एजेंसी पर एलपीजी कनेक्शन, आधार और राशन कार्ड के साथ e-KYC कराएँ", "Complete e-KYC at your gas agency with the LPG connection, Aadhaar and ration card"), ("आधार को राशन कार्ड, गैस कनेक्शन और बैंक खाते से जोड़ें; खाता चालू रखें", "Link Aadhaar to the ration card, gas connection and bank account; keep the account active"), ("हमें समाचार स्रोतों में अलग आवेदन फ़ॉर्म नहीं मिला; पात्रता राशन कार्ड के आँकड़ों से जाँची जाती है। नाम/पात्रता पर शंका हो तो ग्राम/वार्ड सचिवालय या गैस एजेंसी से पूछें", "We found no separate application form in news sources; eligibility is checked against ration card data. If unsure about your name or eligibility, ask the village/ward secretariat or gas agency"), ("हर चरण (अप्रैल–जुलाई, अगस्त–नवंबर, दिसंबर–मार्च) में सिलेंडर बुक करें और पूरा दाम दें", "Book a cylinder in each window (April–July, August–November, December–March) and pay the full price"), ("डिलीवरी की रसीद रखें; 48 घंटे में राशि खाते में आनी चाहिए। न आए तो गैस एजेंसी या ज़िला आपूर्ति कार्यालय में शिकायत करें", "Keep the delivery receipt; the refund should arrive within 48 hours. If not, complain to the gas agency or the district supply office")],
+ ("apfinance.gov.in – आंध्र प्रदेश वित्त विभाग, बजट भाषण 2026-27 (आधिकारिक; दीपम का अपना पोर्टल हमें पुष्ट नहीं मिला)", "apfinance.gov.in – Andhra Pradesh Finance Department, Budget Speech 2026-27 (official; a separate Deepam portal was not confirmed)"), NOHELP,
+ [(("कितने सिलेंडर मुफ़्त मिलते हैं?", "How many cylinders are free?"), ("साल में तीन। राज्य के 2026-27 बजट भाषण के अनुसार 1.08 करोड़ महिला लाभार्थियों को यह मिल रहा है।", "Three a year. As per the state's 2026-27 budget speech, 1.08 crore women beneficiaries are getting this.")), (("क्या सिलेंडर सचमुच मुफ़्त मिलता है?", "Is the cylinder really given free?"), ("आपको बुकिंग पर पूरा दाम देना होता है और राशि डिलीवरी के 48 घंटे में बैंक खाते में लौटती है (RTV, मार्च 2025)।", "You pay the full price at booking and the amount is refunded to your bank account within 48 hours of delivery (RTV, March 2025).")), (("अगर किसी चरण में सिलेंडर न लिया तो?", "What if I skip a window?"), ("रिपोर्टों के अनुसार हर चरण का सिलेंडर उसी अवधि में लेना होता है, मार्च 2025 में पहले सिलेंडर की अंतिम तारीख़ 31 मार्च बताई गई थी; आगे बढ़ाने का नियम हमें नहीं मिला।", "As per reports each window's cylinder must be taken within that period; in March 2025 the first cylinder had a 31 March cut-off. We found no rule that carries it forward.")), (("पैसा न आए तो क्या करें?", "What if the refund does not come?"), ("आधार-बैंक लिंक, खाते का चालू होना और e-KYC जाँचें; शिकायत गैस एजेंसी या ज़िला आपूर्ति कार्यालय में करें।", "Check Aadhaar-bank linking, that the account is active and e-KYC; complain to the gas agency or the district supply office.")), (("क्या 2026-27 में योजना चल रही है?", "Is the scheme running in 2026-27?"), ("हाँ। राज्य के 2026-27 बजट भाषण (फ़रवरी 2026) और हंस इंडिया (9 जून 2026) इसे चालू बताते हैं; 2026-27 के चरणों की सटीक तारीख़ें हमें किसी आधिकारिक स्रोत में नहीं मिलीं।", "Yes. The state's 2026-27 budget speech (Feb 2026) and The Hans India (9 Jun 2026) describe it as ongoing; we found the exact 2026-27 window dates in no official source."))],
+ ("स्रोत जाँचे (1 जनवरी 2027): आंध्र प्रदेश बजट भाषण 2026-27 (apfinance.gov.in, अनुच्छेद 58), ThePrint/PTI (14 फ़रवरी 2026), द हंस इंडिया (15 फ़रवरी, 9 जून 2026; 29 अक्तूबर 2024), RTV इंग्लिश (28 मार्च 2025), डेक्कन क्रॉनिकल (10 दिसंबर 2024), न्यूज़ऑनएयर (1 नवंबर 2024)। प्रति सिलेंडर सटीक रिफ़ंड राशि, 2026-27 के चरणों की तारीख़ें और आधिकारिक दीपम पोर्टल हमें पुष्ट नहीं मिले। सिलेंडर चरण की तारीख़ों पर स्रोत अलग-अलग हैं।",
+  "Sources checked (1 Jan 2027): AP Budget Speech 2026-27 (apfinance.gov.in, para 58), ThePrint/PTI (14 Feb 2026), The Hans India (15 Feb and 9 Jun 2026; 29 Oct 2024), RTV English (28 Mar 2025), Deccan Chronicle (10 Dec 2024), News On AIR (1 Nov 2024). The exact per-cylinder refund amount, 2026-27 window dates and an official Deepam portal were not confirmed. Sources differ on the window dates."))
+tags.TAGS["ap-deepam-2-free-gas-cylinders"] = "g w"
+
+
+VERIFIED["ap-deepam-2-free-gas-cylinders"] = _D0101
+
+_y, _e = _ybak, _ebak

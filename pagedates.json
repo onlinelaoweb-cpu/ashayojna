@@ -299,6 +299,11 @@
 "mod": "2026-11-24",
 "pub": "2026-11-24"
 },
+"guides/unauthorised-bank-transaction-zero-liability-rbi-guide": {
+"h": "c945074fe40f",
+"mod": "2027-01-01",
+"pub": "2027-01-01"
+},
 "guides/unclaimed-bank-deposit-udgam-guide": {
 "h": "ed56560b71d4",
 "mod": "2026-12-05",
@@ -330,13 +335,13 @@
 "pub": "2026-12-23"
 },
 "page/category/bima.html": {
-"h": "18287285419d",
-"mod": "2026-12-31",
+"h": "d023cc268901",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/category/ghar.html": {
-"h": "eecba3aa6c1f",
-"mod": "2026-12-31",
+"h": "825fde6fb203",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/category/kisan.html": {
@@ -350,8 +355,8 @@
 "pub": "2026-12-23"
 },
 "page/category/rozgar.html": {
-"h": "dccf0f1c234d",
-"mod": "2026-12-29",
+"h": "f53e85c071d8",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/category/shiksha.html": {
@@ -365,8 +370,8 @@
 "pub": "2026-12-23"
 },
 "page/checklist.html": {
-"h": "ac966c64df9c",
-"mod": "2026-12-31",
+"h": "b43f7405b648",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/contact.html": {
@@ -375,8 +380,8 @@
 "pub": "2026-12-23"
 },
 "page/deadlines.html": {
-"h": "f7aec3accee2",
-"mod": "2026-12-31",
+"h": "d417c4061a51",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/disclaimer.html": {
@@ -400,13 +405,13 @@
 "pub": "2026-12-23"
 },
 "page/en/category/bima.html": {
-"h": "8edfdc88af27",
-"mod": "2026-12-31",
+"h": "609caca0207d",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/category/ghar.html": {
-"h": "70f2f4c31807",
-"mod": "2026-12-31",
+"h": "4202363d7010",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/category/kisan.html": {
@@ -420,8 +425,8 @@
 "pub": "2026-12-23"
 },
 "page/en/category/rozgar.html": {
-"h": "bdba7a5d7862",
-"mod": "2026-12-29",
+"h": "c57830634b01",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/category/shiksha.html": {
@@ -435,8 +440,8 @@
 "pub": "2026-12-23"
 },
 "page/en/checklist.html": {
-"h": "dc11d385f7f6",
-"mod": "2026-12-31",
+"h": "511ab834b4e0",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/contact.html": {
@@ -445,8 +450,8 @@
 "pub": "2026-12-23"
 },
 "page/en/deadlines.html": {
-"h": "6b55b550e7e5",
-"mod": "2026-12-31",
+"h": "17d7c39bcf9d",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/disclaimer.html": {
@@ -455,8 +460,8 @@
 "pub": "2026-12-23"
 },
 "page/en/find.html": {
-"h": "0a1f7c7a582d",
-"mod": "2026-12-31",
+"h": "7faa3cee7978",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/glossary.html": {
@@ -465,8 +470,8 @@
 "pub": "2026-12-23"
 },
 "page/en/guides/index.html": {
-"h": "e8e8c165bf6d",
-"mod": "2026-12-31",
+"h": "2abe3ac8ff32",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/how-we-verify.html": {
@@ -475,13 +480,13 @@
 "pub": "2026-12-23"
 },
 "page/en/index.html": {
-"h": "ef88bfc60e1c",
-"mod": "2026-12-31",
+"h": "486010f3d0a2",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/khabar/index.html": {
-"h": "67948fb5fa13",
-"mod": "2026-12-31",
+"h": "a095a42313f8",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/kist.html": {
@@ -520,8 +525,8 @@
 "pub": "2026-12-23"
 },
 "page/en/portals.html": {
-"h": "356a38fb72e4",
-"mod": "2026-12-28",
+"h": "20ba7af33cd3",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/ppf-calculator.html": {
@@ -545,8 +550,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/ap.html": {
-"h": "862e18cd257b",
-"mod": "2026-12-30",
+"h": "509da905f576",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/state/arunachal.html": {
@@ -560,13 +565,13 @@
 "pub": "2026-12-23"
 },
 "page/en/state/bihar.html": {
-"h": "ec560595f1a9",
-"mod": "2026-12-31",
+"h": "4f2c78e7e3ca",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/state/chhattisgarh.html": {
-"h": "8fbb84602fa0",
-"mod": "2026-12-31",
+"h": "394433453ed8",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/state/delhi.html": {
@@ -575,8 +580,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/goa.html": {
-"h": "01f2602a2af2",
-"mod": "2026-12-27",
+"h": "8512b1fb6426",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/state/gujarat.html": {
@@ -585,8 +590,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/haryana.html": {
-"h": "f61060563a87",
-"mod": "2026-12-27",
+"h": "1e4aa344abf9",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/state/himachal.html": {
@@ -605,8 +610,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/karnataka.html": {
-"h": "f1843129e6c1",
-"mod": "2026-12-27",
+"h": "a90660355fcb",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/state/kerala.html": {
@@ -615,8 +620,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/maharashtra.html": {
-"h": "496eb8d99add",
-"mod": "2026-12-28",
+"h": "59321be7590a",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/state/manipur.html": {
@@ -655,8 +660,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/rajasthan.html": {
-"h": "73850141da8b",
-"mod": "2026-12-27",
+"h": "1a8affc8b44f",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/state/sikkim.html": {
@@ -665,8 +670,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/tamilnadu.html": {
-"h": "591bf3b4887c",
-"mod": "2026-12-29",
+"h": "0c1d35358a03",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/state/telangana.html": {
@@ -705,18 +710,18 @@
 "pub": "2026-12-23"
 },
 "page/en/updates.html": {
-"h": "73432b97f9de",
-"mod": "2026-12-31",
+"h": "42c9c3cb67d1",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/en/weekly.html": {
-"h": "ebe5c36a0ebc",
-"mod": "2026-12-31",
+"h": "ed7e09c48e45",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/find.html": {
-"h": "26130eef3ee5",
-"mod": "2026-12-31",
+"h": "0afc6ece2108",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/glossary.html": {
@@ -725,8 +730,8 @@
 "pub": "2026-12-23"
 },
 "page/guides/index.html": {
-"h": "9fc2a0ad7e7c",
-"mod": "2026-12-31",
+"h": "47d9cf156fed",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/how-we-verify.html": {
@@ -735,13 +740,13 @@
 "pub": "2026-12-23"
 },
 "page/index.html": {
-"h": "8f604f9eba1a",
-"mod": "2026-12-31",
+"h": "7c1c5bde6a44",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/khabar/index.html": {
-"h": "264c8644d4ca",
-"mod": "2026-12-31",
+"h": "1ea471ce09f5",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/kist.html": {
@@ -760,8 +765,8 @@
 "pub": "2026-12-23"
 },
 "page/nsc-calculator.html": {
-"h": "e51f00be3324",
-"mod": "2026-12-23",
+"h": "5d358fff247a",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/pm-surya-ghar-calculator.html": {
@@ -775,18 +780,18 @@
 "pub": "2026-12-23"
 },
 "page/pomis-monthly-income-calculator.html": {
-"h": "474726f843a3",
-"mod": "2026-12-23",
+"h": "18f3ba6c7152",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/portals.html": {
-"h": "156b7a8920ea",
-"mod": "2026-12-28",
+"h": "efaf6c9e9bd6",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/ppf-calculator.html": {
-"h": "82ed9cd3f671",
-"mod": "2026-12-23",
+"h": "92abeb6fcf41",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/privacy-policy.html": {
@@ -795,8 +800,8 @@
 "pub": "2026-12-23"
 },
 "page/scss-interest-calculator.html": {
-"h": "06d45a20b213",
-"mod": "2026-12-23",
+"h": "0c8bfc9dd8a3",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/ssy-calculator.html": {
@@ -805,8 +810,8 @@
 "pub": "2026-12-23"
 },
 "page/state/ap.html": {
-"h": "e67a90eb6f5e",
-"mod": "2026-12-30",
+"h": "11f1bb9cbb6b",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/state/arunachal.html": {
@@ -820,13 +825,13 @@
 "pub": "2026-12-23"
 },
 "page/state/bihar.html": {
-"h": "d648bf22e295",
-"mod": "2026-12-31",
+"h": "1589cfb0de51",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/state/chhattisgarh.html": {
-"h": "065094b0edac",
-"mod": "2026-12-31",
+"h": "6c631f4a3f47",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/state/delhi.html": {
@@ -835,8 +840,8 @@
 "pub": "2026-12-23"
 },
 "page/state/goa.html": {
-"h": "c8c648748d7f",
-"mod": "2026-12-27",
+"h": "a1ce686451d8",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/state/gujarat.html": {
@@ -845,8 +850,8 @@
 "pub": "2026-12-23"
 },
 "page/state/haryana.html": {
-"h": "a660719e90cb",
-"mod": "2026-12-27",
+"h": "b88cc838dcb5",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/state/himachal.html": {
@@ -865,8 +870,8 @@
 "pub": "2026-12-23"
 },
 "page/state/karnataka.html": {
-"h": "878a24972f3e",
-"mod": "2026-12-27",
+"h": "7a8147ff1a3c",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/state/kerala.html": {
@@ -875,8 +880,8 @@
 "pub": "2026-12-23"
 },
 "page/state/maharashtra.html": {
-"h": "53395f2dc23d",
-"mod": "2026-12-28",
+"h": "5550855ee64f",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/state/manipur.html": {
@@ -915,8 +920,8 @@
 "pub": "2026-12-23"
 },
 "page/state/rajasthan.html": {
-"h": "09c67aa34424",
-"mod": "2026-12-27",
+"h": "1d009b801d25",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/state/sikkim.html": {
@@ -925,8 +930,8 @@
 "pub": "2026-12-23"
 },
 "page/state/tamilnadu.html": {
-"h": "ce7776d6205a",
-"mod": "2026-12-29",
+"h": "77b5f38fac16",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/state/telangana.html": {
@@ -965,18 +970,22 @@
 "pub": "2026-12-23"
 },
 "page/updates.html": {
-"h": "c96f7889227d",
-"mod": "2026-12-31",
+"h": "da7cb204a866",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "page/weekly.html": {
-"h": "440da9085f72",
-"mod": "2026-12-31",
+"h": "18b08171fd33",
+"mod": "2027-01-01",
 "pub": "2026-12-23"
 },
 "yojana/ap-annadata-sukhibhava": {
 "mod": "2026-11-15",
 "pub": "2026-11-15"
+},
+"yojana/ap-deepam-2-free-gas-cylinders": {
+"mod": "2027-01-01",
+"pub": "2027-01-01"
 },
 "yojana/ap-ntr-bharosa-pension": {
 "mod": "2026-11-15",

@@ -112,5 +112,4 @@ with sync_playwright() as p:
 sys.path.insert(0, "tools")
 import apply_photos; apply_photos.run()   # real photos (photos/<slug>.jpg) override the scene images
 print("images", n)
-
-
+SCENES.update({'tamil-nadu-pongal-gift-2027-rs-1000-rice-sugar-sugarcane-2-26-crore-ration-cards-30-december-2026': ['🌾','🍚','💰'], 'small-savings-rates-unchanged-jan-march-2027-ppf-7-1-ssy-8-2-scss-8-2-31-december-2026': ['🏦','💰','📅']})

@@ -108,6 +108,7 @@ ELIG = {
     "lakhpati-didi-yojana": {"age": null, "g": "f", "inc": null, "occ": null, "caste": null, "need": []},  # 'Rural woman who is a member of a DAY-NRLM self-help group'.
     "pm-kisan-maandhan-yojana": {"age": [18, 40], "g": null, "inc": null, "occ": ["farmer"], "caste": null, "need": []},  # Small/marginal farmer up to 2 ha, 'age between 18 and 40'.
     "janani-suraksha-yojana": {"age": null, "g": "f", "inc": null, "occ": null, "caste": null, "need": ["pregnant"]},  # Pregnant women; BPL/SC/ST only in HPS states, varies by state.
+    "ap-deepam-2-free-gas-cylinders": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # AP ration-card family with domestic LPG connection; Aadhaar/e-KYC; name rule unconfirmed.
     "goa-dayanand-social-security-scheme": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Several routes; ₹1.5 lakh limit is individual, not family, income.
     "central-stand-up-india": {"age": [18, null], "g": null, "inc": null, "occ": ["business"], "caste": null, "need": []},  # Women (any category) or SC/ST; new enterprise; 'above 18'.
     "central-ignoaps-old-age-pension": {"age": [60, null], "g": null, "inc": null, "occ": null, "caste": null, "need": ["bpl", "senior"]},  # 'Age 60 or above', 'from a BPL family'.

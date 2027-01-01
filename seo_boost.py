@@ -162,7 +162,7 @@ FAQ2 = {
   "hi": [("KVP का लॉक-इन कितना है? क्या 30 महीने से पहले पैसा निकल सकता है?", "डाक विभाग की सूची में KVP की समय से पहले निकासी '2 साल 6 महीने के बाद' लिखी है, यानी 30 महीने का लॉक-इन। उससे पहले निकासी केवल मृत्यु, अदालत के आदेश या पात्र गिरवीदार की ज़ब्ती जैसे मामलों में बताई जाती है; डाकघर से पक्का करें।"),
          ("KVP 7.5% पर कितने महीने में दोगुना होता है?", "अक्टूबर–दिसंबर 2026 तिमाही में KVP पर 7.5% सालाना दर है और रिपोर्टों (वित्त मंत्रालय की अधिसूचना के हवाले से) के अनुसार रकम 115 महीने यानी 9 साल 7 महीने में दोगुनी होती है। दर बदली तो नए प्रमाणपत्रों की अवधि बदल सकती है।")],
   "en": [("What is the KVP lock-in? Can money be withdrawn before 30 months?", "India Post's list gives KVP premature encashment as 'after 2 years 6 months', i.e. a 30-month lock-in. Before that, encashment is reported only on death, a court order or forfeiture by an eligible pledgee; confirm with the post office."),
-         ("In how many months does KVP double at 7.5%?", "KVP carries 7.5% a year for Oct-Dec 2026 and, as per reports citing the Finance Ministry notification, the money doubles in 115 months, i.e. 9 years 7 months. If the rate changes, the period for new certificates can change.")]},
+         ("In how many months does KVP double at 7.5%?", "KVP carries 7.5% a year for Jan-Mar 2027 and, as per reports citing the Finance Ministry notification, the money doubles in 115 months, i.e. 9 years 7 months. If the rate changes, the period for new certificates can change.")]},
 }
 
 for _F in (FAQ1, FAQ2):
@@ -282,3 +282,14 @@ for _sl, _hi, _en in (
 BOOST["kisan-credit-card"] = {
  "hi": [("1 जनवरी 2027 से KCC के नए नियम क्या हैं?", "RBI के निर्देशों और रिपोर्टों के अनुसार 1 जनवरी 2027 या उसके बाद मंज़ूर KCC ऋण में छह साल की संयुक्त सुविधा मिलती है और ₹2 लाख तक के कृषि ऋण में बिना गारंटी/मार्जिन के। पुराने ऋण नवीनीकरण या परिपक्वता तक पुराने नियम पर चलेंगे। ब्याज दर और बैंक-वार फ़ॉर्म हमें पक्के नहीं मिले, इसलिए अपने बैंक से लिखित जानकारी लें। पूरी ख़बर हमारे Taaza Khabar पन्ने पर है।")],
  "en": [("What are the new KCC rules from 1 January 2027?", "As per the RBI directions and reports, KCC loans sanctioned on or after 1 January 2027 get a six-year composite facility, and agricultural loans up to Rs 2 lakh need no collateral or margin. Older loans stay on the old rules until renewal or maturity. We did not find the interest rate or bank-wise forms confirmed, so ask your bank in writing. The full report is in our Taaza Khabar post.")]}
+
+# 1 Jan 2027 (Part E): quarter rate questions; facts from the 31 Dec 2026 reports already on the pages
+def _boost_add(slug, hi, en):
+    b = BOOST.setdefault(slug, {"hi": [], "en": []})
+    b.setdefault("hi", []).append(hi); b.setdefault("en", []).append(en)
+_boost_add("ppf-public-provident-fund",
+ ("जनवरी-मार्च 2027 में PPF की ब्याज दर कितनी है?", "रिपोर्टों (31 दिसंबर 2026) के अनुसार जनवरी से मार्च 2027 की तिमाही में PPF पर 7.1% सालाना ब्याज है, यानी पिछली तिमाही जैसा। वित्त मंत्रालय का मूल ज्ञापन हमने नहीं पढ़ा; अप्रैल 2027 की दर अभी घोषित नहीं है।"),
+ ("What is the PPF interest rate for January-March 2027?", "As per reports of 31 December 2026, PPF earns 7.1% a year in the January-March 2027 quarter, the same as the previous quarter. We have not read the Finance Ministry memorandum itself, and the April 2027 rate is not yet announced."))
+_boost_add("sukanya-samriddhi-yojana",
+ ("जनवरी-मार्च 2027 में सुकन्या समृद्धि पर कितना ब्याज है?", "रिपोर्टों (31 दिसंबर 2026) के अनुसार जनवरी से मार्च 2027 की तिमाही में सुकन्या समृद्धि पर 8.2% सालाना ब्याज है, पिछली तिमाही जैसा। मूल सरकारी ज्ञापन हमने नहीं पढ़ा; दर हर तिमाही तय होती है।"),
+ ("What is the Sukanya Samriddhi interest rate for January-March 2027?", "As per reports of 31 December 2026, Sukanya Samriddhi earns 8.2% a year in the January-March 2027 quarter, the same as the previous quarter. We have not read the original government memorandum; the rate is set every quarter."))
