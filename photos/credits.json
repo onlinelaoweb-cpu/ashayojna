@@ -2011,5 +2011,12 @@
   "name": "Owner-supplied",
   "query": "owner-supplied (Unsplash/Pexels website download, photographer not stated): senior woman reading newspaper",
   "out": "img/guide-"
+ },
+ "tamil-nadu-pongal-gift-2027-rs-1000-rice-sugar-sugarcane-2-26-crore-ration-cards-30-december-2026": {
+  "name": "Jayesh Joshi",
+  "link": "https://unsplash.com/@jayeshjoshi12",
+  "id": "Qk7EsSGTJG8",
+  "query": "indian ration shop",
+  "out": "img/news-"
  }
 }
