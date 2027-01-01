@@ -5,6 +5,8 @@
 
 पूरी जानकारी: https://ashayojana.com/w/pongal27/
 
+(Photo – Unsplash: https://unsplash.com/s/photos/pongal-sugarcane)
+
 और योजनाएँ: https://ashayojana.com/w/
 
 ## WA-2
@@ -12,12 +14,16 @@
 
 पूरी जानकारी: https://ashayojana.com/w/savrates27/
 
+(Photo – Unsplash: https://unsplash.com/s/photos/indian-rupee-coins-savings)
+
 और योजनाएँ: https://ashayojana.com/w/
 
 ## WA-3
 गोवा की दयानंद सामाजिक सुरक्षा योजना में नवंबर 2026 से ₹500 बढ़ोतरी की ख़बर है (बुज़ुर्ग ₹2,500)। मौजूदा लाभार्थियों को आधार और बैंक पासबुक की स्व-प्रमाणित प्रति के साथ नया फ़ॉर्म देना है; नवंबर-दिसंबर की राशि 15 जनवरी 2027 तक आनी बताई गई है।
 
 पूरी जानकारी: https://ashayojana.com/w/goadsss/
+
+(Photo – Unsplash: https://unsplash.com/s/photos/elderly-woman-india)
 
 और योजनाएँ: https://ashayojana.com/w/
 
@@ -28,6 +34,8 @@
 
 पूरी जानकारी: https://ashayojana.com/f/pongal27/
 
+(Photo – Unsplash: https://unsplash.com/s/photos/pongal-sugarcane)
+
 और योजनाएँ: https://ashayojana.com/f/
 
 ## FB-2
@@ -35,12 +43,16 @@
 
 पूरी जानकारी: https://ashayojana.com/f/savrates27/
 
+(Photo – Unsplash: https://unsplash.com/s/photos/indian-rupee-coins-savings)
+
 और योजनाएँ: https://ashayojana.com/f/
 
 ## FB-3
 गोवा की दयानंद सामाजिक सुरक्षा योजना में नवंबर 2026 से ₹500 बढ़ोतरी की ख़बर है (बुज़ुर्ग ₹2,500)। मौजूदा लाभार्थियों को आधार और बैंक पासबुक की स्व-प्रमाणित प्रति के साथ नया फ़ॉर्म देना है; नवंबर-दिसंबर की राशि 15 जनवरी 2027 तक आनी बताई गई है।
 
 पूरी जानकारी: https://ashayojana.com/f/goadsss/
+
+(Photo – Unsplash: https://unsplash.com/s/photos/elderly-woman-india)
 
 और योजनाएँ: https://ashayojana.com/f/
 
