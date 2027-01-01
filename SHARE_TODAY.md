@@ -23,8 +23,6 @@
 
 पूरी जानकारी: https://ashayojana.com/w/goadsss/
 
-(Photo – Unsplash: https://unsplash.com/s/photos/elderly-woman-india)
-
 और योजनाएँ: https://ashayojana.com/w/
 
 # FACEBOOK (Asha Yojana Page) - 1 Jan 2027
@@ -51,8 +49,6 @@
 गोवा की दयानंद सामाजिक सुरक्षा योजना में नवंबर 2026 से ₹500 बढ़ोतरी की ख़बर है (बुज़ुर्ग ₹2,500)। मौजूदा लाभार्थियों को आधार और बैंक पासबुक की स्व-प्रमाणित प्रति के साथ नया फ़ॉर्म देना है; नवंबर-दिसंबर की राशि 15 जनवरी 2027 तक आनी बताई गई है।
 
 पूरी जानकारी: https://ashayojana.com/f/goadsss/
-
-(Photo – Unsplash: https://unsplash.com/s/photos/elderly-woman-india)
 
 और योजनाएँ: https://ashayojana.com/f/
 
