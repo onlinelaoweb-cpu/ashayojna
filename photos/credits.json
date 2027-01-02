@@ -2021,5 +2021,15 @@
   "name": "Owner-supplied",
   "query": "owner-supplied (Unsplash/Pexels website download, photographer not stated): Indian coins and rupee note",
   "out": "img/news-"
+ },
+ "up-cabinet-pension-rs-1500-old-age-destitute-women-disability-from-1-january-2027-31-december-2026": {
+  "name": "Owner-supplied",
+  "query": "owner-supplied (Unsplash/Pexels website download, photographer not stated): elderly man with walking stick",
+  "out": "img/news-"
+ },
+ "telangana-cheyutha-pension-yojana": {
+  "name": "Owner-supplied",
+  "query": "owner-supplied (Unsplash/Pexels website download, photographer not stated): elderly woman in saree",
+  "out": "img/"
  }
 }

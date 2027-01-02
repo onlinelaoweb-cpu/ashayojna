@@ -836,3 +836,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - Part E: FAQs inside refreshed pages. Small savings Jan-Mar already done 1 Jan.
 - Dupcheck 357 items, 0 duplicates, 0 warnings. PROBLEMS 0. Mobile 390px no overflow (UP pension khabar, Cheyutha, dormant-account guide). Short links uppen1500, uphealth5, cheyutha, inop, upschol27.
 - Published main 0745cb0 (hash confirmed). H2 photos: workflow 53236810225 success; NO photo for either khabar (no credits entry), emoji scenes stay. Photo request sent.
+- 2 Jan follow-up: owner sent 9 photos. Used: UP pension khabar (elderly man with stick), Cheyutha page (elderly woman in saree); credit 'Owner-supplied' (Representative image caption). NOT used for UP health-cover khabar: the 4 health-camp photos are from Nepal (Nepali signboard, 'Dropfast Collective' logos), would misrepresent UP. Still needs a photo (hospital/OPD India, no logos).
