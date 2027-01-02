@@ -1077,7 +1077,7 @@ for _ch, (_src, _med) in shortlinks.CHANNELS.items():
         _ms = re.match(r"(en/)?khabar/([^/]+)\.html$", _path or "")
         if _ms and _ms.group(2) in prune.MERGED: _path = (_ms.group(1) or "") + prune.MERGED[_ms.group(2)]  # follow merges
         _page = open(os.path.join(OUT, _path or "index.html"), encoding="utf-8").read()
-        _og = "".join(_re.findall(r'<meta (?:property="og:(?:title|description|image|type|site_name)"|name="twitter:card")[^>]*>', _page))
+        _og = "".join(_re.findall(r'<meta (?:property="og:(?:title|description|image|image:width|image:height|image:type|type|site_name)"|name="twitter:card")[^>]*>', _page))
         _title = _re.search(r"<title>.*?</title>", _page, _re.S).group(0)
         _to = f"{SITE_URL}/{_path}?utm_source={_src}&utm_medium={_med}&utm_campaign=daily"
         _short = f"{SITE_URL}/{_ch}/{_code + '/' if _code else ''}"
