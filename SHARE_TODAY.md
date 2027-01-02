@@ -2,18 +2,15 @@
 
 **WA-1**
 उत्तर प्रदेश कैबिनेट ने 31 दिसंबर को वृद्धावस्था, निराश्रित महिला और दिव्यांग पेंशन ₹1,000 से बढ़ाकर ₹1,500 प्रति माह करने को मंज़ूरी दी, रिपोर्टों के अनुसार 1 जनवरी 2027 से। शासनादेश हमने नहीं पढ़ा; बढ़ी राशि कब आएगी, यह साफ़ नहीं।
-पूरी जानकारी: https://ashayojana.com/w/uppen1500/
-(Photo – Unsplash: https://unsplash.com/s/photos/indian-elderly-woman)
+पूरी जानकारी: https://ashayojana.com/w/uppen2/
 
 **WA-2**
 उत्तर प्रदेश कैबिनेट ने राशन कार्ड वाले बचे 2.04 करोड़ परिवारों को मुख्यमंत्री जन आरोग्य अभियान में जोड़ने को मंज़ूरी दी, रिपोर्टों के अनुसार ₹5 लाख तक मुफ़्त इलाज के साथ। शुरू होने की तारीख़ अभी नहीं आई; किसी को पैसे देकर कार्ड न बनवाएँ।
-पूरी जानकारी: https://ashayojana.com/w/uphealth5/
-(Photo – Unsplash: https://unsplash.com/s/photos/indian-hospital-family)
+पूरी जानकारी: https://ashayojana.com/w/uphealth2/
 
 **WA-3**
 तेलंगाना की चेयुता पेंशन (पहले आसरा) में विधवा, एकल महिला, दिव्यांग, बुनकर और ताड़ी निकालने वालों जैसी श्रेणियाँ आती हैं। रिपोर्टों के अनुसार सामान्य पेंशन ₹2,016 प्रति माह है। नए आवेदन की अगली तारीख़ पक्की नहीं है; अपने पंचायत या वार्ड कार्यालय से पूछें।
-पूरी जानकारी: https://ashayojana.com/w/cheyutha/
-(Photo – Unsplash: https://unsplash.com/s/photos/indian-elderly-pension)
+पूरी जानकारी: https://ashayojana.com/w/cheyutha2//
 
 और योजनाएँ: https://ashayojana.com/w/
 
@@ -21,18 +18,14 @@
 
 **FB-1**
 उत्तर प्रदेश कैबिनेट ने 31 दिसंबर को वृद्धावस्था, निराश्रित महिला और दिव्यांग पेंशन ₹1,000 से बढ़ाकर ₹1,500 प्रति माह करने को मंज़ूरी दी, रिपोर्टों के अनुसार 1 जनवरी 2027 से। शासनादेश हमने नहीं पढ़ा; बढ़ी राशि कब आएगी, यह साफ़ नहीं।
-पूरी जानकारी: https://ashayojana.com/f/uppen1500/
+पूरी जानकारी: https://ashayojana.com/f/uppen2/
 
 **FB-2**
 उत्तर प्रदेश कैबिनेट ने राशन कार्ड वाले बचे 2.04 करोड़ परिवारों को मुख्यमंत्री जन आरोग्य अभियान में जोड़ने को मंज़ूरी दी, रिपोर्टों के अनुसार ₹5 लाख तक मुफ़्त इलाज के साथ। शुरू होने की तारीख़ अभी नहीं आई; किसी को पैसे देकर कार्ड न बनवाएँ।
-पूरी जानकारी: https://ashayojana.com/f/uphealth5/
+पूरी जानकारी: https://ashayojana.com/f/uphealth2/
 
 **FB-3**
 तेलंगाना की चेयुता पेंशन (पहले आसरा) में विधवा, एकल महिला, दिव्यांग, बुनकर और ताड़ी निकालने वालों जैसी श्रेणियाँ आती हैं। रिपोर्टों के अनुसार सामान्य पेंशन ₹2,016 प्रति माह है। नए आवेदन की अगली तारीख़ पक्की नहीं है; अपने पंचायत या वार्ड कार्यालय से पूछें।
-पूरी जानकारी: https://ashayojana.com/f/cheyutha/
+पूरी जानकारी: https://ashayojana.com/f/cheyutha2//
 
 और योजनाएँ: https://ashayojana.com/f/
-
-# Photo list
-- up-cabinet-pension-rs-1500-...-31-december-2026 (UP pension Rs 1,500): keywords indian elderly woman, village, rural india; photos/<slug>.jpg
-- up-free-health-cover-...-cabinet-31-december-2026 (UP free health cover): keywords indian hospital, family, doctor
