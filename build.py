@@ -726,7 +726,7 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
         fit="आप जैसे लोगों के लिए बनी", ry="उम्र", rg="सिर्फ़ महिलाएँ", rm="सिर्फ़ पुरुष", ri="आय सीमा", ro="काम", rc="वर्ग", ok="✓", q="?", lakh="लाख", more="पूरी जानकारी →", cnt="योजनाएँ",
         occn={"farmer":"किसान","student":"छात्र","business":"कारोबार","worker":"मज़दूर/असंगठित","salaried":"नौकरी","unemployed":"बेरोज़गार"},
         catn={"sc":"SC","st":"ST","obc":"OBC","ews":"EWS","minority":"अल्पसंख्यक","general":"सामान्य"},
-        needn={"bpl":"BPL/राशन कार्ड","disability":"दिव्यांग","widow":"विधवा/एकल महिला","girl_child":"बेटी के लिए","girl_young":"छोटी बेटी (10 साल से कम)","pregnant":"गर्भवती/नई माँ","senior":"60+ बुज़ुर्ग"}),
+        needn={"bpl":"BPL/राशन कार्ड","disability":"दिव्यांग","widow":"विधवा/एकल महिला","girl_child":"बेटी के लिए","girl_young":"छोटी बेटी (10 साल से कम)","girl_q":"बेटी (जन्म की कट-ऑफ़ तारीख़ योजना पेज पर)","pregnant":"गर्भवती/नई माँ","senior":"60+ बुज़ुर्ग"}),
       "en": dict(
         h="Which scheme is for me? Eligibility check", lead="Pick a few details about yourself. We match your age, income, work, category and family situation with each scheme's eligibility and show which schemes may suit you, and why.",
         st="Your state", age="Your age (years)", g="You are", gf="Woman", gm="Man", go="Other / transgender", inc="Family yearly income", occ="Your main work", cat="Category",
@@ -742,7 +742,7 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
         fit="Made for people like you", ry="Age", rg="Women only", rm="Men only", ri="Income limit", ro="Work", rc="Category", ok="✓", q="?", lakh="lakh", more="Full details →", cnt="schemes",
         occn={"farmer":"farmer","student":"student","business":"business","worker":"unorganised worker","salaried":"salaried","unemployed":"unemployed"},
         catn={"sc":"SC","st":"ST","obc":"OBC","ews":"EWS","minority":"minority","general":"General"},
-        needn={"bpl":"BPL/ration card","disability":"disability","widow":"widow/single woman","girl_child":"for a daughter","girl_young":"young daughter (under 10)","pregnant":"pregnant/new mother","senior":"60+ senior"})}
+        needn={"bpl":"BPL/ration card","disability":"disability","widow":"widow/single woman","girl_child":"for a daughter","girl_young":"young daughter (under 10)","girl_q":"daughter (birth cut-off date is on the scheme page)","pregnant":"pregnant/new mother","senior":"60+ senior"})}
     L_ = _FL[lang]
     fj = json.dumps([dict(t=view(y0,lang)["name"], s=view(y0,lang)["short"], u=f'yojana/{y0["slug"]}.html', st=y0.get("state") or "",
                           c=sname(y0["state"],lang) if y0.get("state") else t["central"], a=tags.TAGS.get(y0["slug"], "").split(), **_el.ELIG.get(y0["slug"], {}))
@@ -759,7 +759,7 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
       f'<button id="fb" class="btn" type="button">{L_["btn"]}</button></form>'
       f'<p class="note">⚠️ {L_["note"]}</p><div id="fr"></div>'
       '<script>(function(){const F=' + fj + ',L=' + json.dumps({k: L_[k] for k in ("r1","r1n","r2","r2n","r3","none","ry","rg","rm","ri","ro","rc","lakh","more","cnt","fit","occn","catn","needn","agebad")}, ensure_ascii=False) + ';'
-      r'''const B=[[null,null],[0,100000],[100000,250000],[250000,500000],[500000,800000],[800000,1e12]];
+      r'''const B=[[null,null],[0,100000],[100000,250000],[250000,500000],[500000,800000],[800001,1e12]];
 const $=i=>document.getElementById(i);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
 const lk=n=>"₹"+(n>=100000?(Math.round(n/10000)/10)+" "+L.lakh:n.toLocaleString("en-IN"));
 function run(){let st=$("fs").value,ag=$("fa").value===""?null:+$("fa").value,bad=0,g=$("fg").value,ib=B[+$("fi").value],oc=$("fo").value,ca=$("fc").value;
@@ -781,7 +781,7 @@ for(const d of F){if(d.st&&d.st!==st)continue;let fail=false,unk=0,spec=0,im=0;c
    let maybe=d.caste.includes("ews")&&ca==="general";add(ok?true:(ca===""||maybe)?null:false,L.rc+": "+d.caste.map(c=>L.catn[c]||c).join("/"))}
  if(d.alt&&d.alt.length){const rs=d.alt.map(a=>a.g==="f"?(g===""?null:g==="f"?true:g==="o"?null:false):a.g==="m"?(g===""?null:g==="f"?false:true):(ca===""?null:a.caste.includes(ca)?true:(a.caste.includes("minority")&&X.has("minority"))?true:false));
    add(rs.includes(true)?true:rs.includes(null)?null:false,d.alt.map(a=>a.g==="f"?L.rg:a.g==="m"?L.rm:L.rc+": "+a.caste.map(c=>L.catn[c]||c).join("/")).join(" / "))}
- for(const n of (d.need||[])){if(n==="senior"){if(!d.age)add(ag==null?null:ag>=60,L.needn.senior);continue}if(n==="girl_young"){add(X.has("girl_young")?true:X.has("girl_child")?null:false,L.needn[n]);continue}add(n==="girl_child"?(X.has(n)||X.has("girl_young")):X.has(n),L.needn[n]||n)}
+ for(const n of (d.need||[])){if(n==="senior"){if(!d.age)add(ag==null?null:ag>=60,L.needn.senior);continue}if(n==="girl_q"){add(X.has("girl_child")||X.has("girl_young")?null:false,L.needn[n]);continue}if(n==="girl_young"){add(X.has("girl_young")?true:X.has("girl_child")?null:false,L.needn[n]);continue}add(n==="girl_child"?(X.has(n)||X.has("girl_young")):X.has(n),L.needn[n]||n)}
  if(fail)continue;if((d.a||[]).some(a=>SOFT[a]&&SOFT[a]())){spec++;R.unshift("✓ "+L.fit)}
  out[spec===0?(unk||im?1:2):(unk?1:0)].push([spec,d,R])}
 const card=([s,d,R])=>'<a class="card" href="'+d.u+'"><span class="tg">'+esc(d.c)+'</span><h3>'+esc(d.t)+'</h3><p>'+esc(d.s)+'</p>'+(R.length?'<p class="elwhy">'+R.map(esc).join(" · ")+'</p>':'')+'<span class="more">'+L.more+'</span></a>';

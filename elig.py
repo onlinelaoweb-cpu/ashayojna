@@ -6,7 +6,7 @@
 # caste: any of sc, st, obc, ews, minority, general  need: bpl, disability, widow, girl_child, pregnant, senior
 # closed: True = not open to new applicants (hidden from results).
 # tg: True = page says transgender persons are covered (g:"f" rules then show a tick for "other/transgender"). alt: [{"g":"f"},{"caste":[..]}] = either/or conditions.
-# need girl_young = daughter under ~10 (Sukanya, Lek Ladki, Vahali Dikri, JK Ladli Beti); girl_child = any daughter under 18.
+# need girl_q = daughter born on/after a cut-off date (Lek Ladki, Vahali Dikri): any daughter tick gives "?" (age cannot be told). need girl_young = daughter under ~10 (Sukanya, Lek Ladki, Vahali Dikri, JK Ladli Beti); girl_child = any daughter under 18.
 # CONVENTION: inc = the ceiling stated on the page (inclusive); a family whose income bucket starts exactly at that number is shown as "?".
 # DAILY ROUTINE: when you add a scheme, add its line here from the page's verified eligibility (missing slug = treated as open to all).
 null, true, false = None, True, False
@@ -58,7 +58,7 @@ ELIG = {
     "maharashtra-majhi-kanya-bhagyashree-yojana": {"age": null, "g": null, "inc": 750000, "occ": null, "caste": null, "need": ["girl_child"], "closed": true},  # Closed to new applicants (replaced by Lek Ladki); old income limit 7.5 lakh
     "maharashtra-namo-shetkari-mahasanman-nidhi": {"age": null, "g": null, "inc": null, "occ": ["farmer"], "caste": null, "need": []},  # Maharashtra farmers who are PM Kisan beneficiaries
     "maharashtra-mjpjay": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Covers all families since July 2024, any ration card or domicile
-    "gujarat-vahali-dikri-yojana": {"age": null, "g": null, "inc": 200000, "occ": null, "caste": null, "need": ["girl_young"]},  # Girl born on/after 2 Aug 2019; couple income 2 lakh or less
+    "gujarat-vahali-dikri-yojana": {"age": null, "g": null, "inc": 200000, "occ": null, "caste": null, "need": ["girl_q"]},  # Girl born on/after 2 Aug 2019; couple income 2 lakh or less
     "gujarat-ma-yojana-pmjay": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # BPL/SECC or income limit (private sources) or listed workers: several routes
     "gujarat-kunvarbai-nu-mameru-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": ["sc", "obc", "ews"], "need": []},  # Daughter's marriage, SC/SEBC/EWS families; 6 lakh limit only per private sources
     "delhi-laxmi-yojana": {"age": [21, 60], "g": "f", "inc": 250000, "occ": null, "caste": null, "need": []},  # Women aged 21-60, family income up to 2.5 lakh
@@ -169,7 +169,7 @@ ELIG = {
     "punjab-ashirwad-scheme": {"age": null, "g": null, "inc": 32790, "occ": null, "caste": null, "need": ["girl_child"]},  # Daughter 18+ marriage; income ≤₹32,790; SC/BC/EWS/Christian or widow's daughter
     "maharashtra-sanjay-gandhi-niradhar-yojana": {"age": [null, 65], "g": null, "inc": 50000, "occ": null, "caste": null, "need": []},  # Several routes; BPL or ≤₹21,000 (disabled ₹50,000); under 65
     "jharkhand-savitribai-phule-kishori-samriddhi-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["girl_child"]},  # Girls in Classes 8-12 at govt/aided schools
-    "maharashtra-lek-ladki-yojana": {"age": null, "g": null, "inc": 100000, "occ": null, "caste": null, "need": ["girl_young"]},  # Girl born on/after 1 Apr 2023; yellow/orange card; income ≤₹1 lakh
+    "maharashtra-lek-ladki-yojana": {"age": null, "g": null, "inc": 100000, "occ": null, "caste": null, "need": ["girl_q"]},  # Girl born on/after 1 Apr 2023; yellow/orange card; income ≤₹1 lakh
     "rajasthan-lado-protsahan-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["girl_child"]},  # Girl born in govt/JSY institution to Rajasthan resident mother
     "tamilnadu-cm-elderly-health-insurance": {"age": [70, null], "g": null, "inc": null, "occ": null, "caste": null, "need": ["senior"]},  # Aged 70+ on TN family card; no income ceiling
     "up-cm-kamal-yojana": {"age": [18, 60], "g": "f", "inc": null, "occ": null, "caste": null, "need": []},  # UP woman aged 18-60, one per family; taxpayers excluded
