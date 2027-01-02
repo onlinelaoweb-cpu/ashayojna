@@ -5,6 +5,7 @@
 # inc: max yearly family income in rupees  occ: any of farmer, student, business, worker, salaried, unemployed
 # caste: any of sc, st, obc, ews, minority, general  need: bpl, disability, widow, girl_child, pregnant, senior
 # closed: True = not open to new applicants (hidden from results).
+# agq: [lo, hi] = ages shown as "?" instead of hidden (unclear edge, e.g. PMMVY 18y7m).
 # tg: True = page says transgender persons are covered (g:"f" rules then show a tick for "other/transgender"). alt: [{"g":"f"},{"caste":[..]}] = either/or conditions.
 # need girl_q = daughter born on/after a cut-off date (Lek Ladki, Vahali Dikri): any daughter tick gives "?" (age cannot be told). need girl_young = daughter under ~10 (Sukanya, Lek Ladki, Vahali Dikri, JK Ladli Beti); girl_child = any daughter under 18.
 # CONVENTION: inc = the ceiling stated on the page (inclusive); a family whose income bucket starts exactly at that number is shown as "?".
@@ -27,7 +28,7 @@ ELIG = {
     "pm-vishwakarma-yojana": {"age": [18, null], "g": null, "inc": null, "occ": ["business", "worker"], "caste": null, "need": []},  # Aged 18+, self-employed in one of 18 traditional trades, unorganised sector.
     "pm-svanidhi-yojana": {"age": [18, null], "g": null, "inc": null, "occ": ["business", "worker"], "caste": null, "need": []},  # Aged 18+ urban street vendors with vending certificate/ID.
     "pm-fasal-bima-yojana": {"age": null, "g": null, "inc": null, "occ": ["farmer"], "caste": null, "need": []},  # Farmers growing notified crops, owners and tenants/sharecroppers.
-    "pm-matru-vandana-yojana": {"age": [19, 54], "g": "f", "inc": null, "occ": null, "caste": null, "need": ["pregnant"]},  # Pregnant/breastfeeding woman, 18y7m to under 55; one of many categories (no single income cap).
+    "pm-matru-vandana-yojana": {"age": [19, 54], "agq": [18, 18], "g": "f", "inc": null, "occ": null, "caste": null, "need": ["pregnant"]},  # Pregnant/breastfeeding woman, 18y7m to under 55; one of many categories (no single income cap).
     "e-shram-card": {"age": [16, null], "g": null, "inc": null, "occ": ["worker"], "caste": null, "need": []},  # Unorganised worker aged 16+, not taxpayer, not EPFO/ESIC member.
     "pm-garib-kalyan-anna-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["bpl"]},  # Only PHH and AAY ration card holders under NFSA.
     "up-kanya-sumangala-yojana": {"age": null, "g": null, "inc": 300000, "occ": null, "caste": null, "need": ["girl_child"]},  # UP daughters, family income below 3 lakh; max 2 children per family.

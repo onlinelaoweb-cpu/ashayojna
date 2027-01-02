@@ -771,7 +771,7 @@ for(const d of F){if(d.st&&d.st!==st)continue;let fail=false,unk=0,spec=0,im=0;c
  const add=(ok,txt,w)=>{if(ok===false)fail=true;else if(ok===null)unk++;else if(w===0)im=1;else spec++;R.push((ok===null?"? ":"✓ ")+txt)};
  if(d.age&&(d.age[0]!=null||d.age[1]!=null)){const txt=L.ry+" "+(d.age[0]??"")+(d.age[1]!=null?"–"+d.age[1]:"+");
    const viaKid=d.occ&&d.occ.includes("student")&&viaKid0;
-   if(!viaKid)add(ag==null?null:!((d.age[0]!=null&&ag<d.age[0])||(d.age[1]!=null&&ag>d.age[1])),txt)}
+   if(!viaKid)add(ag==null||(d.agq&&ag>=d.agq[0]&&ag<=d.agq[1])?null:!((d.age[0]!=null&&ag<d.age[0])||(d.age[1]!=null&&ag>d.age[1])),txt)}
  const vk=d.occ&&d.occ.includes("student")&&viaKid0;
  if(d.g==="f")add(vk||g===""?null:g==="f"?true:g==="o"?(d.tg?true:null):false,L.rg);
  if(d.g==="m")add(vk||g===""?null:g==="f"?false:true,L.rm);
