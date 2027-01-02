@@ -5,13 +5,16 @@
 # inc: max yearly family income in rupees  occ: any of farmer, student, business, worker, salaried, unemployed
 # caste: any of sc, st, obc, ews, minority, general  need: bpl, disability, widow, girl_child, pregnant, senior
 # closed: True = not open to new applicants (hidden from results).
+# tg: True = page says transgender persons are covered (g:"f" rules then show a tick for "other/transgender"). alt: [{"g":"f"},{"caste":[..]}] = either/or conditions.
+# need girl_young = daughter under ~10 (Sukanya, Lek Ladki, Vahali Dikri, JK Ladli Beti); girl_child = any daughter under 18.
+# CONVENTION: inc = the ceiling stated on the page (inclusive); a family whose income bucket starts exactly at that number is shown as "?".
 # DAILY ROUTINE: when you add a scheme, add its line here from the page's verified eligibility (missing slug = treated as open to all).
 null, true, false = None, True, False
 ELIG = {
     "pm-kisan-samman-nidhi": {"age": null, "g": null, "inc": null, "occ": ["farmer"], "caste": null, "need": []},  # Farmer family owning cultivable land in own name; taxpayers excluded.
     "ayushman-bharat-pmjay": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # SECC/state list based, no income ceiling; everyone 70+ eligible. Several routes.
     "pm-ujjwala-yojana": {"age": [18, null], "g": "f", "inc": null, "occ": null, "caste": null, "need": []},  # Woman 18+, poor family; categories vary (SECC, SC/ST, AAY, deprivation declaration).
-    "sukanya-samriddhi-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["girl_child"]},  # Account for a girl below 10, opened by parent/guardian.
+    "sukanya-samriddhi-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["girl_young"]},  # Account for a girl below 10, opened by parent/guardian.
     "pm-surya-ghar-muft-bijli-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Own house with suitable roof and electricity connection; no income limit.
     "pm-mudra-yojana": {"age": [18, null], "g": null, "inc": null, "occ": ["business"], "caste": null, "need": []},  # Non-farm income business; 'generally aged 18 to 65' (hedged upper limit).
     "pm-jan-dhan-yojana": {"age": [10, null], "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Any Indian citizen above 10 years without a basic account.
@@ -24,7 +27,7 @@ ELIG = {
     "pm-vishwakarma-yojana": {"age": [18, null], "g": null, "inc": null, "occ": ["business", "worker"], "caste": null, "need": []},  # Aged 18+, self-employed in one of 18 traditional trades, unorganised sector.
     "pm-svanidhi-yojana": {"age": [18, null], "g": null, "inc": null, "occ": ["business", "worker"], "caste": null, "need": []},  # Aged 18+ urban street vendors with vending certificate/ID.
     "pm-fasal-bima-yojana": {"age": null, "g": null, "inc": null, "occ": ["farmer"], "caste": null, "need": []},  # Farmers growing notified crops, owners and tenants/sharecroppers.
-    "pm-matru-vandana-yojana": {"age": [18, 55], "g": "f", "inc": null, "occ": null, "caste": null, "need": ["pregnant"]},  # Pregnant/breastfeeding woman, 18y7m to under 55; one of many categories (no single income cap).
+    "pm-matru-vandana-yojana": {"age": [19, 54], "g": "f", "inc": null, "occ": null, "caste": null, "need": ["pregnant"]},  # Pregnant/breastfeeding woman, 18y7m to under 55; one of many categories (no single income cap).
     "e-shram-card": {"age": [16, null], "g": null, "inc": null, "occ": ["worker"], "caste": null, "need": []},  # Unorganised worker aged 16+, not taxpayer, not EPFO/ESIC member.
     "pm-garib-kalyan-anna-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["bpl"]},  # Only PHH and AAY ration card holders under NFSA.
     "up-kanya-sumangala-yojana": {"age": null, "g": null, "inc": 300000, "occ": null, "caste": null, "need": ["girl_child"]},  # UP daughters, family income below 3 lakh; max 2 children per family.
@@ -38,7 +41,7 @@ ELIG = {
     "bihar-samajik-suraksha-pension-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Separate routes: elderly 60+, widow, disabled.
     "bihar-125-unit-free-bijli-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # All household electricity consumers of Bihar.
     "bihar-nishchay-swayam-sahayata-bhatta": {"age": [20, 25], "g": null, "inc": null, "occ": ["unemployed"], "caste": null, "need": []},  # Aged 20-25, 12th pass or graduate, not in any job or self-employed.
-    "mp-ladli-behna-yojana": {"age": null, "g": "f", "inc": 250000, "occ": null, "caste": null, "need": []},  # Woman, family income up to 2.5 lakh; age hedged ('generally 23-60'); registrations closed.
+    "mp-ladli-behna-yojana": {"age": null, "g": "f", "inc": 250000, "occ": null, "caste": null, "need": [], "closed": True},  # Woman, family income up to 2.5 lakh; age hedged ('generally 23-60'); registrations closed.
     "mp-ladli-laxmi-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["girl_child"]},  # Girl born on/after 1 Jan 2006; parents not income tax payers; up to two daughters.
     "mp-mukhyamantri-kisan-kalyan-yojana": {"age": null, "g": null, "inc": null, "occ": ["farmer"], "caste": null, "need": []},  # Landholding farmers eligible for PM Kisan.
     "mp-samajik-suraksha-pension-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Separate routes: elderly 60+ destitute, widows 18+, unmarried women 50+, disability 40%+.
@@ -55,7 +58,7 @@ ELIG = {
     "maharashtra-majhi-kanya-bhagyashree-yojana": {"age": null, "g": null, "inc": 750000, "occ": null, "caste": null, "need": ["girl_child"], "closed": true},  # Closed to new applicants (replaced by Lek Ladki); old income limit 7.5 lakh
     "maharashtra-namo-shetkari-mahasanman-nidhi": {"age": null, "g": null, "inc": null, "occ": ["farmer"], "caste": null, "need": []},  # Maharashtra farmers who are PM Kisan beneficiaries
     "maharashtra-mjpjay": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Covers all families since July 2024, any ration card or domicile
-    "gujarat-vahali-dikri-yojana": {"age": null, "g": null, "inc": 200000, "occ": null, "caste": null, "need": ["girl_child"]},  # Girl born on/after 2 Aug 2019; couple income 2 lakh or less
+    "gujarat-vahali-dikri-yojana": {"age": null, "g": null, "inc": 200000, "occ": null, "caste": null, "need": ["girl_young"]},  # Girl born on/after 2 Aug 2019; couple income 2 lakh or less
     "gujarat-ma-yojana-pmjay": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # BPL/SECC or income limit (private sources) or listed workers: several routes
     "gujarat-kunvarbai-nu-mameru-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": ["sc", "obc", "ews"], "need": []},  # Daughter's marriage, SC/SEBC/EWS families; 6 lakh limit only per private sources
     "delhi-laxmi-yojana": {"age": [21, 60], "g": "f", "inc": 250000, "occ": null, "caste": null, "need": []},  # Women aged 21-60, family income up to 2.5 lakh
@@ -101,7 +104,7 @@ ELIG = {
     "uttarakhand-atal-ayushman": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Families in scheme database; 'no income condition on any official page'.
     "uttarakhand-nanda-gaura": {"age": null, "g": null, "inc": 72000, "occ": null, "caste": null, "need": ["girl_child"]},  # Girl beneficiary, max two daughters; income up to ₹72,000 a year.
     "telangana-gruha-jyothi": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["bpl"]},  # 'White ration (Food Security) card' required; domestic connection.
-    "telangana-mahalakshmi-free-bus": {"age": null, "g": "f", "inc": null, "occ": null, "caste": null, "need": []},  # 'Women, girls and transgender persons' of Telangana.
+    "telangana-mahalakshmi-free-bus": {"age": null, "g": "f", "inc": null, "occ": null, "caste": null, "need": [], "tg": True},  # 'Women, girls and transgender persons' of Telangana.
     "telangana-indiramma-indlu": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["bpl"]},  # 'Low-income/economically weaker family', no pucca house; no income figure.
     "kerala-karunya-arogya-suraksha-padhathi": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["bpl"]},  # Families on 'SECC 2011 based list'; ₹3 lakh limit is for KBF, not KASP.
     "assam-nijut-moina-2": {"age": null, "g": "f", "inc": null, "occ": ["student"], "caste": null, "need": []},  # Girl students at govt institutions; 'Income limit (girls): None'.
@@ -111,13 +114,13 @@ ELIG = {
     "ap-deepam-2-free-gas-cylinders": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # AP ration-card family with domestic LPG connection; Aadhaar/e-KYC; name rule unconfirmed.
     "telangana-cheyutha-pension-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Category-based (widow, single woman, disabled, weaver, toddy tapper etc.); income limit and current open categories unconfirmed.
     "goa-dayanand-social-security-scheme": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Several routes; ₹1.5 lakh limit is individual, not family, income.
-    "central-stand-up-india": {"age": [18, null], "g": null, "inc": null, "occ": ["business"], "caste": null, "need": []},  # Women (any category) or SC/ST; new enterprise; 'above 18'.
+    "central-stand-up-india": {"age": [18, null], "g": null, "inc": null, "occ": ["business"], "caste": null, "need": [], "alt": [{"g": "f"}, {"caste": ["sc", "st"]}]},  # Women (any category) or SC/ST; new enterprise; 'above 18'.
     "central-ignoaps-old-age-pension": {"age": [60, null], "g": null, "inc": null, "occ": null, "caste": null, "need": ["bpl", "senior"]},  # 'Age 60 or above', 'from a BPL family'.
     "central-national-family-benefit-scheme": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["bpl"]},  # 'Family should be on the approved BPL list'; main earner died.
     "central-nikshay-poshan-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Every notified TB patient; 'no income or caste condition'.
     "himachal-sukh-shiksha": {"age": null, "g": null, "inc": 100000, "occ": null, "caste": null, "need": []},  # Child of widow/divorced/abandoned woman or disabled parent; income ₹1 lakh.
     "central-nmmss-scholarship": {"age": null, "g": null, "inc": 350000, "occ": ["student"], "caste": null, "need": []},  # Govt-school student; 'parental income not above ₹3,50,000'.
-    "jk-ladli-beti": {"age": null, "g": null, "inc": 75000, "occ": null, "caste": null, "need": ["girl_child"]},  # Girl born on/after 1 Apr 2015; income 'below ₹75,000'.
+    "jk-ladli-beti": {"age": null, "g": null, "inc": 75000, "occ": null, "caste": null, "need": ["girl_young"]},  # Girl born on/after 1 Apr 2015; income 'below ₹75,000'.
     "jk-integrated-social-security-pension": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Several routes (old/widow/divorcee/disabled); rules unclear, so no single need.
     "ap-talliki-vandanam": {"age": null, "g": null, "inc": null, "occ": ["student"], "caste": null, "need": ["bpl"]},  # Child in Class 1-12, 'valid rice card'; income rule not re-confirmed.
     "punjab-mawan-dhiyan-satkar-yojana": {"age": [18, null], "g": "f", "inc": null, "occ": null, "caste": null, "need": []},  # 'A woman resident of Punjab aged 18 or above'.
@@ -143,17 +146,17 @@ ELIG = {
     "post-office-monthly-income-scheme": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Any Indian citizen adult; guardian for minor
     "nsc-national-savings-certificate": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Any adult, joint up to three; guardian for minor
     "kvp-kisan-vikas-patra": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Any adult Indian citizen; no farmer requirement despite name
-    "ap-stree-shakti-free-bus": {"age": null, "g": "f", "inc": null, "occ": null, "caste": null, "need": []},  # Girls, women and transgender persons in AP; men excluded
+    "ap-stree-shakti-free-bus": {"age": null, "g": "f", "inc": null, "occ": null, "caste": null, "need": [], "tg": True},  # Girls, women and transgender persons in AP; men excluded
     "tamilnadu-tamil-pudhalvan": {"age": null, "g": "m", "inc": null, "occ": ["student"], "caste": null, "need": []},  # Male (and transgender) Tamil-medium govt-school students in higher education
     "central-divyangjan-swavalamban-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["disability"]},  # 40%+ disability with UDID; age varies by loan type
     "nagaland-cmlis": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Main earner of household, one per household; no other stated limit
     "sikkim-aama-sashaktikaran-yojana": {"age": null, "g": "f", "inc": null, "occ": null, "caste": null, "need": []},  # Permanent resident mothers; age/ration rules only on private portal
     "central-pmvvy-pradhan-mantri-vaya-vandana-yojana": {"age": [60, null], "g": null, "inc": null, "occ": null, "caste": null, "need": ["senior"], "closed": true},  # Entry age 60+; closed to new buyers since March 2023
-    "manipur-we-women-empowerment-shg-scheme": {"age": [18, null], "g": "f", "inc": 299999, "occ": null, "caste": null, "need": []},  # SHG woman 18+; family income below ₹3 lakh a year
+    "manipur-we-women-empowerment-shg-scheme": {"age": [18, null], "g": "f", "inc": 300000, "occ": null, "caste": null, "need": []},  # SHG woman 18+; family income below ₹3 lakh a year
     "bihar-asha-incentive-hike-payment": {"age": null, "g": "f", "inc": null, "occ": ["worker"], "caste": null, "need": []},  # Only working ASHA/Mamta workers in Bihar
     "central-vb-g-ram-g": {"age": [18, null], "g": null, "inc": null, "occ": ["worker"], "caste": null, "need": []},  # Rural household adults willing to do unskilled manual work; job card
     "goa-cm-scholarship-portal-2026-27": {"age": null, "g": null, "inc": null, "occ": ["student"], "caste": null, "need": []},  # Student scholarships; caste/income rules differ by scheme
-    "kerala-priyadarshini-free-bus": {"age": null, "g": "f", "inc": null, "occ": null, "caste": null, "need": []},  # Women of all ages and transgender persons; men pay fare
+    "kerala-priyadarshini-free-bus": {"age": null, "g": "f", "inc": null, "occ": null, "caste": null, "need": [], "tg": True},  # Women of all ages and transgender persons; men pay fare
     "maharashtra-mahila-shetkari-praman-patra": {"age": [18, null], "g": "f", "inc": null, "occ": ["farmer"], "caste": null, "need": []},  # Woman 18+ doing farming or allied work; no land needed
     "himachal-sukh-aashray-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": []},  # Orphans/semi-orphans up to 27, plus reported women/elderly routes; unclear
     "goa-laadli-laxmi-scheme": {"age": null, "g": "f", "inc": null, "occ": null, "caste": null, "need": []},  # Goa women (married 18-45) or orphan girls; income only private site
@@ -166,7 +169,7 @@ ELIG = {
     "punjab-ashirwad-scheme": {"age": null, "g": null, "inc": 32790, "occ": null, "caste": null, "need": ["girl_child"]},  # Daughter 18+ marriage; income ≤₹32,790; SC/BC/EWS/Christian or widow's daughter
     "maharashtra-sanjay-gandhi-niradhar-yojana": {"age": [null, 65], "g": null, "inc": 50000, "occ": null, "caste": null, "need": []},  # Several routes; BPL or ≤₹21,000 (disabled ₹50,000); under 65
     "jharkhand-savitribai-phule-kishori-samriddhi-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["girl_child"]},  # Girls in Classes 8-12 at govt/aided schools
-    "maharashtra-lek-ladki-yojana": {"age": null, "g": null, "inc": 100000, "occ": null, "caste": null, "need": ["girl_child"]},  # Girl born on/after 1 Apr 2023; yellow/orange card; income ≤₹1 lakh
+    "maharashtra-lek-ladki-yojana": {"age": null, "g": null, "inc": 100000, "occ": null, "caste": null, "need": ["girl_young"]},  # Girl born on/after 1 Apr 2023; yellow/orange card; income ≤₹1 lakh
     "rajasthan-lado-protsahan-yojana": {"age": null, "g": null, "inc": null, "occ": null, "caste": null, "need": ["girl_child"]},  # Girl born in govt/JSY institution to Rajasthan resident mother
     "tamilnadu-cm-elderly-health-insurance": {"age": [70, null], "g": null, "inc": null, "occ": null, "caste": null, "need": ["senior"]},  # Aged 70+ on TN family card; no income ceiling
     "up-cm-kamal-yojana": {"age": [18, 60], "g": "f", "inc": null, "occ": null, "caste": null, "need": []},  # UP woman aged 18-60, one per family; taxpayers excluded

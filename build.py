@@ -717,30 +717,32 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
         incs=["पता नहीं / नहीं बताना","₹1 लाख तक","₹1 से 2.5 लाख","₹2.5 से 5 लाख","₹5 से 8 लाख","₹8 लाख से ज़्यादा"],
         occs=[("","पता नहीं / कुछ और"),("farmer","किसान / खेती"),("student","छात्र / छात्रा"),("business","अपना कारोबार / स्वरोज़गार / कारोबार शुरू करना है"),("worker","मज़दूर / असंगठित क्षेत्र / रेहड़ी"),("salaried","नौकरी (वेतन)"),("unemployed","बेरोज़गार युवा"),("home","गृहिणी / घर का काम")],
         cats=[("","नहीं बताना"),("general","सामान्य"),("obc","OBC"),("sc","SC"),("st","ST")],
-        x="इनमें से जो लागू हो, टिक करें", xs=[("bpl","BPL / गरीबी रेखा या अंत्योदय राशन कार्ड"),("disability","दिव्यांग (परिवार में या खुद)"),("widow","विधवा / एकल / बेसहारा महिला"),("girl_child","घर में बेटी (18 साल से कम)"),("pregnant","गर्भवती / नई माँ"),("studentk","परिवार में स्कूल-कॉलेज का छात्र"),("minority","अल्पसंख्यक समुदाय")],
+        x="इनमें से जो लागू हो, टिक करें", xs=[("bpl","BPL / गरीबी रेखा या अंत्योदय राशन कार्ड"),("disability","दिव्यांग (परिवार में या खुद)"),("widow","विधवा / एकल / बेसहारा महिला"),("girl_child","घर में बेटी (18 साल से कम)"),("girl_young","घर में छोटी बेटी (10 साल से कम)"),("pregnant","गर्भवती / नई माँ"),("studentk","परिवार में स्कूल-कॉलेज का छात्र"),("minority","अल्पसंख्यक समुदाय")],
         btn="योजनाएँ दिखाएँ", r1="आपके लिए सबसे मेल खाती योजनाएँ", r1n="इनकी जो शर्तें हमें पता हैं, वो आपकी भरी जानकारी से मेल खाती हैं।",
-        r2="शायद आपके काम की – एक-दो बात जाँच लें", r2n="इनकी कोई शर्त आपने नहीं भरी या हमें साफ़ नहीं मिली (? वाली)। योजना पेज पर पढ़ लें।",
+        r2="शायद आपके काम की – एक-दो बात जाँच लें", r2n="इनकी कोई शर्त आपने नहीं भरी या हमें साफ़ नहीं मिली (? वाली), या अभी सिर्फ़ आय-सीमा मेल खाई है। योजना पेज पर बाकी शर्तें पढ़ लें।",
         r3="सबके लिए खुली या ज़्यादातर लोगों पर लागू योजनाएँ", none="कोई योजना पूरी तरह मेल नहीं खाई। उम्र या आय की जगह 'पता नहीं' चुनकर फिर देखें।",
+        agebad="उम्र 0 से 110 के बीच भरें। गलत उम्र को हमने खाली माना है।",
         note="यह सिर्फ़ एक अनुमान है, पात्रता की पक्की गारंटी नहीं। नियम हर योजना के पेज से लिए गए हैं; आवेदन से पहले आधिकारिक पोर्टल पर पुष्टि करें। आपकी भरी जानकारी कहीं भेजी या सहेजी नहीं जाती, सब आपके फ़ोन में ही जाँचा जाता है।",
         fit="आप जैसे लोगों के लिए बनी", ry="उम्र", rg="सिर्फ़ महिलाएँ", rm="सिर्फ़ पुरुष", ri="आय सीमा", ro="काम", rc="वर्ग", ok="✓", q="?", lakh="लाख", more="पूरी जानकारी →", cnt="योजनाएँ",
         occn={"farmer":"किसान","student":"छात्र","business":"कारोबार","worker":"मज़दूर/असंगठित","salaried":"नौकरी","unemployed":"बेरोज़गार"},
         catn={"sc":"SC","st":"ST","obc":"OBC","ews":"EWS","minority":"अल्पसंख्यक","general":"सामान्य"},
-        needn={"bpl":"BPL/राशन कार्ड","disability":"दिव्यांग","widow":"विधवा/एकल महिला","girl_child":"बेटी के लिए","pregnant":"गर्भवती/नई माँ","senior":"60+ बुज़ुर्ग"}),
+        needn={"bpl":"BPL/राशन कार्ड","disability":"दिव्यांग","widow":"विधवा/एकल महिला","girl_child":"बेटी के लिए","girl_young":"छोटी बेटी (10 साल से कम)","pregnant":"गर्भवती/नई माँ","senior":"60+ बुज़ुर्ग"}),
       "en": dict(
         h="Which scheme is for me? Eligibility check", lead="Pick a few details about yourself. We match your age, income, work, category and family situation with each scheme's eligibility and show which schemes may suit you, and why.",
         st="Your state", age="Your age (years)", g="You are", gf="Woman", gm="Man", go="Other / transgender", inc="Family yearly income", occ="Your main work", cat="Category",
         incs=["Don't know / skip","Up to ₹1 lakh","₹1 to 2.5 lakh","₹2.5 to 5 lakh","₹5 to 8 lakh","Above ₹8 lakh"],
         occs=[("","Don't know / other"),("farmer","Farmer / farming"),("student","Student"),("business","Own business / self-employed / want to start one"),("worker","Labourer / unorganised / street vendor"),("salaried","Salaried job"),("unemployed","Unemployed youth"),("home","Homemaker")],
         cats=[("","Prefer not to say"),("general","General"),("obc","OBC"),("sc","SC"),("st","ST")],
-        x="Tick whatever applies", xs=[("bpl","BPL / poverty-line or Antyodaya ration card"),("disability","Disability (self or family)"),("widow","Widow / single / destitute woman"),("girl_child","Daughter under 18 at home"),("pregnant","Pregnant / new mother"),("studentk","School or college student in the family"),("minority","Minority community")],
+        x="Tick whatever applies", xs=[("bpl","BPL / poverty-line or Antyodaya ration card"),("disability","Disability (self or family)"),("widow","Widow / single / destitute woman"),("girl_child","Daughter under 18 at home"),("girl_young","Young daughter under 10 at home"),("pregnant","Pregnant / new mother"),("studentk","School or college student in the family"),("minority","Minority community")],
         btn="Show schemes", r1="Best matches for you", r1n="Every condition we know for these matches what you filled in.",
-        r2="May suit you: check one or two points", r2n="One of their conditions was left blank by you or is unclear to us (marked ?). Read the scheme page.",
+        r2="May suit you: check one or two points", r2n="One of their conditions was left blank by you or is unclear to us (marked ?), or only the income limit matched so far. Read the rest of the conditions on the scheme page.",
         r3="Open to all or to most people", none="No scheme matched fully. Try 'Don't know' for age or income and look again.",
+        agebad="Enter an age between 0 and 110. We treated the age you typed as blank.",
         note="This is only an estimate, not a guarantee of eligibility. Rules come from each scheme page; confirm on the official portal before applying. What you fill in is not sent or saved anywhere; it is checked on your phone only.",
         fit="Made for people like you", ry="Age", rg="Women only", rm="Men only", ri="Income limit", ro="Work", rc="Category", ok="✓", q="?", lakh="lakh", more="Full details →", cnt="schemes",
         occn={"farmer":"farmer","student":"student","business":"business","worker":"unorganised worker","salaried":"salaried","unemployed":"unemployed"},
         catn={"sc":"SC","st":"ST","obc":"OBC","ews":"EWS","minority":"minority","general":"General"},
-        needn={"bpl":"BPL/ration card","disability":"disability","widow":"widow/single woman","girl_child":"for a daughter","pregnant":"pregnant/new mother","senior":"60+ senior"})}
+        needn={"bpl":"BPL/ration card","disability":"disability","widow":"widow/single woman","girl_child":"for a daughter","girl_young":"young daughter (under 10)","pregnant":"pregnant/new mother","senior":"60+ senior"})}
     L_ = _FL[lang]
     fj = json.dumps([dict(t=view(y0,lang)["name"], s=view(y0,lang)["short"], u=f'yojana/{y0["slug"]}.html', st=y0.get("state") or "",
                           c=sname(y0["state"],lang) if y0.get("state") else t["central"], a=tags.TAGS.get(y0["slug"], "").split(), **_el.ELIG.get(y0["slug"], {}))
@@ -756,31 +758,36 @@ r.innerHTML=m.length?m.map(d=>'<a class="card" href="'+d.u+'"><h3>'+d.t+'</h3><p
       f'<p><b>{L_["x"]}</b></p><div class="auds">' + "".join(f'<label class="aud"><input type="checkbox" value="{k}"> {e(v)}</label>' for k, v in L_["xs"]) + '</div>'
       f'<button id="fb" class="btn" type="button">{L_["btn"]}</button></form>'
       f'<p class="note">⚠️ {L_["note"]}</p><div id="fr"></div>'
-      '<script>(function(){const F=' + fj + ',L=' + json.dumps({k: L_[k] for k in ("r1","r1n","r2","r2n","r3","none","ry","rg","rm","ri","ro","rc","lakh","more","cnt","fit","occn","catn","needn")}, ensure_ascii=False) + ';'
+      '<script>(function(){const F=' + fj + ',L=' + json.dumps({k: L_[k] for k in ("r1","r1n","r2","r2n","r3","none","ry","rg","rm","ri","ro","rc","lakh","more","cnt","fit","occn","catn","needn","agebad")}, ensure_ascii=False) + ';'
       r'''const B=[[null,null],[0,100000],[100000,250000],[250000,500000],[500000,800000],[800000,1e12]];
 const $=i=>document.getElementById(i);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
 const lk=n=>"₹"+(n>=100000?(Math.round(n/10000)/10)+" "+L.lakh:n.toLocaleString("en-IN"));
-function run(){const st=$("fs").value,ag=$("fa").value===""?null:+$("fa").value,g=$("fg").value,ib=B[+$("fi").value],oc=$("fo").value,ca=$("fc").value;
+function run(){let st=$("fs").value,ag=$("fa").value===""?null:+$("fa").value,bad=0,g=$("fg").value,ib=B[+$("fi").value],oc=$("fo").value,ca=$("fc").value;
+if(ag!=null&&(isNaN(ag)||ag<0||ag>110)){ag=null;bad=1}
 const X=new Set([...document.querySelectorAll(".elf .aud input:checked")].map(x=>x.value));
-const out=[[],[],[]];
-const SOFT={w:()=>g==="f",d:()=>X.has("girl_child"),f:()=>oc==="farmer",e:()=>ag!=null&&ag>=60,s:()=>oc==="student"||X.has("studentk"),b:()=>oc==="business"||oc==="unemployed",g:()=>X.has("bpl"),wid:()=>X.has("widow"),dis:()=>X.has("disability")};
+const out=[[],[],[]];const viaKid0=oc!=="student"&&X.has("studentk");
+const SOFT={w:()=>g==="f",d:()=>X.has("girl_child")||X.has("girl_young"),f:()=>oc==="farmer",e:()=>ag!=null&&ag>=60,s:()=>oc==="student"||X.has("studentk"),b:()=>oc==="business"||oc==="unemployed",g:()=>X.has("bpl"),wid:()=>X.has("widow"),dis:()=>X.has("disability")};
 for(const d of F){if(d.st&&d.st!==st)continue;let fail=false,unk=0,spec=0,im=0;const R=[];
  const add=(ok,txt,w)=>{if(ok===false)fail=true;else if(ok===null)unk++;else if(w===0)im=1;else spec++;R.push((ok===null?"? ":"✓ ")+txt)};
  if(d.age&&(d.age[0]!=null||d.age[1]!=null)){const txt=L.ry+" "+(d.age[0]??"")+(d.age[1]!=null?"–"+d.age[1]:"+");
-   const viaKid=d.occ&&d.occ.includes("student")&&oc!=="student"&&X.has("studentk");
+   const viaKid=d.occ&&d.occ.includes("student")&&viaKid0;
    if(!viaKid)add(ag==null?null:!((d.age[0]!=null&&ag<d.age[0])||(d.age[1]!=null&&ag>d.age[1])),txt)}
- if(d.g==="f")add(g===""?null:g==="f"?true:g==="o"?null:false,L.rg);
- if(d.g==="m")add(g===""?null:g==="f"?false:true,L.rm);
- if(d.inc){add(ib[0]==null?null:ib[0]>=d.inc?false:ib[1]<=d.inc?true:null,L.ri+" "+lk(d.inc),0)}
+ const vk=d.occ&&d.occ.includes("student")&&viaKid0;
+ if(d.g==="f")add(vk||g===""?null:g==="f"?true:g==="o"?(d.tg?true:null):false,L.rg);
+ if(d.g==="m")add(vk||g===""?null:g==="f"?false:true,L.rm);
+ if(d.inc){add(ib[0]==null?null:ib[0]>d.inc?false:ib[0]===d.inc?null:ib[1]<=d.inc?true:null,L.ri+" "+lk(d.inc),0)}
  if(d.occ&&d.occ.length){let ok=d.occ.includes(oc)||(d.occ.includes("student")&&X.has("studentk"));add(ok?true:(oc===""?null:false),L.ro+": "+d.occ.map(o=>L.occn[o]||o).join("/"))}
  if(d.caste&&d.caste.length){let ok=d.caste.includes(ca)||(d.caste.includes("minority")&&X.has("minority"));
    let maybe=d.caste.includes("ews")&&ca==="general";add(ok?true:(ca===""||maybe)?null:false,L.rc+": "+d.caste.map(c=>L.catn[c]||c).join("/"))}
- for(const n of (d.need||[])){if(n==="senior"){if(!d.age)add(ag==null?null:ag>=60,L.needn.senior);continue}add(X.has(n),L.needn[n]||n)}
+ if(d.alt&&d.alt.length){const rs=d.alt.map(a=>a.g==="f"?(g===""?null:g==="f"?true:g==="o"?null:false):a.g==="m"?(g===""?null:g==="f"?false:true):(ca===""?null:a.caste.includes(ca)?true:(a.caste.includes("minority")&&X.has("minority"))?true:false));
+   add(rs.includes(true)?true:rs.includes(null)?null:false,d.alt.map(a=>a.g==="f"?L.rg:a.g==="m"?L.rm:L.rc+": "+a.caste.map(c=>L.catn[c]||c).join("/")).join(" / "))}
+ for(const n of (d.need||[])){if(n==="senior"){if(!d.age)add(ag==null?null:ag>=60,L.needn.senior);continue}if(n==="girl_young"){add(X.has("girl_young")?true:X.has("girl_child")?null:false,L.needn[n]);continue}add(n==="girl_child"?(X.has(n)||X.has("girl_young")):X.has(n),L.needn[n]||n)}
  if(fail)continue;if((d.a||[]).some(a=>SOFT[a]&&SOFT[a]())){spec++;R.unshift("✓ "+L.fit)}
  out[spec===0?(unk||im?1:2):(unk?1:0)].push([spec,d,R])}
 const card=([s,d,R])=>'<a class="card" href="'+d.u+'"><span class="tg">'+esc(d.c)+'</span><h3>'+esc(d.t)+'</h3><p>'+esc(d.s)+'</p>'+(R.length?'<p class="elwhy">'+R.map(esc).join(" · ")+'</p>':'')+'<span class="more">'+L.more+'</span></a>';
 const sec=(arr,h,n,open)=>{arr.sort((a,b)=>(b[1].st?1:0)-(a[1].st?1:0)||b[0]-a[0]);return arr.length?(open?'<h2>'+h+' ('+arr.length+')</h2>'+(n?'<p>'+n+'</p>':'')+'<div class="grid">'+arr.map(card).join("")+'</div>':'<details class="elmore"><summary>'+h+' ('+arr.length+')</summary><div class="grid">'+arr.map(card).join("")+'</div></details>'):""};
 let h=sec(out[0],L.r1,L.r1n,1)+sec(out[1],L.r2,L.r2n,1)+sec(out[2],L.r3,"",0);
+if(bad)h='<p class="note">⚠️ '+L.agebad+'</p>'+h;
 if(!out[0].length&&!out[1].length)h='<p class="note">'+L.none+'</p>'+h;
 $("fr").innerHTML=h;$("fr").scrollIntoView({behavior:"smooth",block:"start"})}
 $("fb").addEventListener("click",run)})();</script>''')
