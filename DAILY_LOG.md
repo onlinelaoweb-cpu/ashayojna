@@ -835,3 +835,4 @@ Already on site, skip: Punjab Mawan Dhiyan, WB Annapurna Bhandar, WB Ayushman, N
 - GUIDE (cluster 2 money): inoperative-dormant-bank-account-reactivate-rbi-rules-guide (RBI circulars 1 Jan 2024 + 2 Dec 2024, SBI, IPPB pages via fetch summaries). Could not verify: final form of May 2025 RBI KYC draft, exact KYC document list, co-op/SFB applicability.
 - Part E: FAQs inside refreshed pages. Small savings Jan-Mar already done 1 Jan.
 - Dupcheck 357 items, 0 duplicates, 0 warnings. PROBLEMS 0. Mobile 390px no overflow (UP pension khabar, Cheyutha, dormant-account guide). Short links uppen1500, uphealth5, cheyutha, inop, upschol27.
+- Published main 0745cb0 (hash confirmed). H2 photos: workflow 53236810225 success; NO photo for either khabar (no credits entry), emoji scenes stay. Photo request sent.
