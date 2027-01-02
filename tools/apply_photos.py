@@ -3,6 +3,7 @@
 import os, json
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 CROPS = {
+ "up-free-health-cover-ration-card-families-mukhyamantri-jan-arogya-abhiyan-2-04-crore-families-cabinet-31-december-2026": (0, .05, 1.0),
  "up-cabinet-pension-rs-1500-old-age-destitute-women-disability-from-1-january-2027-31-december-2026": (0, .25, 1.0),
  "telangana-cheyutha-pension-yojana": (0, .10, 1.0),
  "tamil-nadu-pongal-gift-2027-rs-1000-rice-sugar-sugarcane-2-26-crore-ration-cards-30-december-2026": (0, .27, 1.0),

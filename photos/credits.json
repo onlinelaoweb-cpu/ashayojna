@@ -2031,5 +2031,10 @@
   "name": "Owner-supplied",
   "query": "owner-supplied (Unsplash/Pexels website download, photographer not stated): elderly woman in saree",
   "out": "img/"
+ },
+ "up-free-health-cover-ration-card-families-mukhyamantri-jan-arogya-abhiyan-2-04-crore-families-cabinet-31-december-2026": {
+  "name": "Owner-supplied",
+  "query": "owner-supplied (Unsplash/Pexels website download, photographer not stated): elderly patient with mask at hospital",
+  "out": "img/news-"
  }
 }
