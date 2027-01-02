@@ -149,6 +149,11 @@
 "mod": "2026-12-09",
 "pub": "2026-11-19"
 },
+"guides/inoperative-dormant-bank-account-reactivate-rbi-rules-guide": {
+"h": "ab57395276cb",
+"mod": "2027-01-02",
+"pub": "2027-01-02"
+},
 "guides/instant-e-pan-aadhaar-guide": {
 "h": "4b8864033f7b",
 "mod": "2026-11-30",
@@ -335,8 +340,8 @@
 "pub": "2026-12-23"
 },
 "page/category/bima.html": {
-"h": "d023cc268901",
-"mod": "2027-01-01",
+"h": "b4677e91f5cb",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/category/ghar.html": {
@@ -350,8 +355,8 @@
 "pub": "2026-12-23"
 },
 "page/category/mahila.html": {
-"h": "4cbcf3b97425",
-"mod": "2026-12-31",
+"h": "13ce6b71a587",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/category/rozgar.html": {
@@ -360,8 +365,8 @@
 "pub": "2026-12-23"
 },
 "page/category/shiksha.html": {
-"h": "80e7d518be2e",
-"mod": "2026-12-23",
+"h": "d993beeda597",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/category/swasthya.html": {
@@ -370,8 +375,8 @@
 "pub": "2026-12-23"
 },
 "page/checklist.html": {
-"h": "b43f7405b648",
-"mod": "2027-01-01",
+"h": "137caa994104",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/contact.html": {
@@ -380,8 +385,8 @@
 "pub": "2026-12-23"
 },
 "page/deadlines.html": {
-"h": "d417c4061a51",
-"mod": "2027-01-01",
+"h": "61df140f6c18",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/disclaimer.html": {
@@ -405,8 +410,8 @@
 "pub": "2026-12-23"
 },
 "page/en/category/bima.html": {
-"h": "609caca0207d",
-"mod": "2027-01-01",
+"h": "ea4faca72ef3",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/category/ghar.html": {
@@ -420,8 +425,8 @@
 "pub": "2026-12-23"
 },
 "page/en/category/mahila.html": {
-"h": "1a43649591d1",
-"mod": "2026-12-31",
+"h": "0a1abd03b2c6",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/category/rozgar.html": {
@@ -430,8 +435,8 @@
 "pub": "2026-12-23"
 },
 "page/en/category/shiksha.html": {
-"h": "1c2e3c7fb8cc",
-"mod": "2026-12-23",
+"h": "da1be8308795",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/category/swasthya.html": {
@@ -440,8 +445,8 @@
 "pub": "2026-12-23"
 },
 "page/en/checklist.html": {
-"h": "511ab834b4e0",
-"mod": "2027-01-01",
+"h": "aef2f967a217",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/contact.html": {
@@ -450,8 +455,8 @@
 "pub": "2026-12-23"
 },
 "page/en/deadlines.html": {
-"h": "17d7c39bcf9d",
-"mod": "2027-01-01",
+"h": "e03a0287aa5f",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/disclaimer.html": {
@@ -460,8 +465,8 @@
 "pub": "2026-12-23"
 },
 "page/en/find.html": {
-"h": "7faa3cee7978",
-"mod": "2027-01-01",
+"h": "164f6bd034d0",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/glossary.html": {
@@ -470,8 +475,8 @@
 "pub": "2026-12-23"
 },
 "page/en/guides/index.html": {
-"h": "2abe3ac8ff32",
-"mod": "2027-01-01",
+"h": "d875ebfc521a",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/how-we-verify.html": {
@@ -480,13 +485,13 @@
 "pub": "2026-12-23"
 },
 "page/en/index.html": {
-"h": "486010f3d0a2",
-"mod": "2027-01-01",
+"h": "45c1b385b293",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/khabar/index.html": {
-"h": "a095a42313f8",
-"mod": "2027-01-01",
+"h": "fd1afedda9e2",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/kist.html": {
@@ -525,8 +530,8 @@
 "pub": "2026-12-23"
 },
 "page/en/portals.html": {
-"h": "20ba7af33cd3",
-"mod": "2027-01-01",
+"h": "f52b3dec2b51",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/ppf-calculator.html": {
@@ -650,8 +655,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/odisha.html": {
-"h": "b08a8c665d5e",
-"mod": "2026-12-29",
+"h": "a2d0327dfddf",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/state/punjab.html": {
@@ -675,8 +680,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/telangana.html": {
-"h": "1f57baa17a10",
-"mod": "2026-12-27",
+"h": "34d979b90724",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/state/tripura.html": {
@@ -685,8 +690,8 @@
 "pub": "2026-12-23"
 },
 "page/en/state/up.html": {
-"h": "c83c1d906779",
-"mod": "2026-12-31",
+"h": "6d5cc30fc6ee",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/state/uttarakhand.html": {
@@ -710,18 +715,18 @@
 "pub": "2026-12-23"
 },
 "page/en/updates.html": {
-"h": "42c9c3cb67d1",
-"mod": "2027-01-01",
+"h": "4b4afbea5120",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/en/weekly.html": {
-"h": "ed7e09c48e45",
-"mod": "2027-01-01",
+"h": "291d56a0dd07",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/find.html": {
-"h": "0afc6ece2108",
-"mod": "2027-01-01",
+"h": "58b15d1fa103",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/glossary.html": {
@@ -730,8 +735,8 @@
 "pub": "2026-12-23"
 },
 "page/guides/index.html": {
-"h": "47d9cf156fed",
-"mod": "2027-01-01",
+"h": "f23fad1e1490",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/how-we-verify.html": {
@@ -740,13 +745,13 @@
 "pub": "2026-12-23"
 },
 "page/index.html": {
-"h": "7c1c5bde6a44",
-"mod": "2027-01-01",
+"h": "8a83057e9e35",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/khabar/index.html": {
-"h": "1ea471ce09f5",
-"mod": "2027-01-01",
+"h": "c872b25dc03c",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/kist.html": {
@@ -785,8 +790,8 @@
 "pub": "2026-12-23"
 },
 "page/portals.html": {
-"h": "efaf6c9e9bd6",
-"mod": "2027-01-01",
+"h": "29d85c6402bd",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/ppf-calculator.html": {
@@ -910,8 +915,8 @@
 "pub": "2026-12-23"
 },
 "page/state/odisha.html": {
-"h": "73fe26d2e156",
-"mod": "2026-12-29",
+"h": "5c19f14c1da0",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/state/punjab.html": {
@@ -935,8 +940,8 @@
 "pub": "2026-12-23"
 },
 "page/state/telangana.html": {
-"h": "4536c121d0ce",
-"mod": "2026-12-27",
+"h": "1e7dcff61030",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/state/tripura.html": {
@@ -945,8 +950,8 @@
 "pub": "2026-12-23"
 },
 "page/state/up.html": {
-"h": "4c85fdf9a861",
-"mod": "2026-12-31",
+"h": "79e927f85f2d",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/state/uttarakhand.html": {
@@ -970,13 +975,13 @@
 "pub": "2026-12-23"
 },
 "page/updates.html": {
-"h": "da7cb204a866",
-"mod": "2027-01-01",
+"h": "9295fc23ee1f",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "page/weekly.html": {
-"h": "18b08171fd33",
-"mod": "2027-01-01",
+"h": "602fb2d845ab",
+"mod": "2027-01-02",
 "pub": "2026-12-23"
 },
 "yojana/ap-annadata-sukhibhava": {
@@ -1594,6 +1599,10 @@
 "yojana/telangana-aarogyasri": {
 "mod": "2026-11-15",
 "pub": "2026-11-15"
+},
+"yojana/telangana-cheyutha-pension-yojana": {
+"mod": "2027-01-02",
+"pub": "2027-01-02"
 },
 "yojana/telangana-gruha-jyothi": {
 "mod": "2026-11-16",

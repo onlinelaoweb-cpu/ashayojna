@@ -28,7 +28,9 @@ SEO_TITLES = {
  "central-national-family-benefit-scheme": {"hi": "राष्ट्रीय परिवार लाभ योजना (NFBS) ₹20,000 – पात्रता व आवेदन", "en": "National Family Benefit Scheme (NFBS) ₹20,000: Eligibility & Apply"},
  "ayushman-vay-vandana-yojana": {"hi": "आयुष्मान वय वंदना कार्ड (70+): पात्रता, लाभ व आवेदन", "en": "Ayushman Vay Vandana Card (70+): Eligibility, Benefits & Apply"},
  "central-nikshay-poshan-yojana": {"hi": "नि-क्षय पोषण योजना ₹1,000 महीना – पात्रता व आवेदन", "en": "Ni-kshay Poshan Yojana ₹1,000 a Month: Eligibility & Apply"},
- "karnataka-yuva-nidhi": {"hi": "कर्नाटक युवा निधि: स्नातक ₹3,000, डिप्लोमा ₹1,500 महीना – आवेदन", "en": "Karnataka Yuva Nidhi: ₹3,000 Graduate, ₹1,500 Diploma a Month – Apply"},
+ "karnataka-yuva-nidhi": {"hi": "कर्नाटक युवा निधि: बंद हुई? कब मिलेगा, ₹3,000 राशि व कैसे क्लेम करें", "en": "Karnataka Yuva Nidhi: Stopped? When Paid, ₹3,000 Amount & How to Claim"},
+ "odisha-subhadra": {"hi": "सुभद्रा योजना ओडिशा: किस्त की स्थिति, आवेदन व पात्रता", "en": "Subhadra Yojana Odisha: Instalment Status, How to Apply & Eligibility"},
+ "up-scholarship": {"hi": "यूपी छात्रवृत्ति 2026-27: स्टेटस चेक, आख़िरी तारीख़, पात्रता", "en": "UP Scholarship 2026-27: Status Check, Last Date & Eligibility"},
  "pm-matru-vandana-yojana": {"hi": "मातृ वंदना योजना (PMMVY): ₹5,000 दो किस्तों में – पात्रता व आवेदन", "en": "PM Matru Vandana Yojana (PMMVY): ₹5,000 in 2 Instalments – Apply"},
  "up-samuhik-vivah-yojana": {"hi": "यूपी सामूहिक विवाह योजना: ₹1 लाख, दुल्हन को ₹64,000 – आवेदन", "en": "UP Samuhik Vivah Yojana: ₹1 Lakh, ₹64,000 to Bride – Apply"},
 }

@@ -37,6 +37,7 @@ SCENES = {"aadhaar-email-update-free-till-31-december-2026-aadhaar-app-rs-75-aft
           "karnataka-drought-relief-rs-5000-farmers":["🌾","☀️","💰"],"mp-ladli-behna-42nd-instalment-13-november-2026":["👩","💰","🏦"]}
 SCENES.update({'andhra-pradesh-pmply-rs-20000-one-time-aid-breadwinner-death-bpl-families-apply-rdo-26-december-2026': ['🛡️', '👨\u200d👩\u200d👧', '💰'], 'kvs-admission-2027-28-class-1-balvatika-online-registration-4-23-january-2027': ['🏫', '🎒', '📝']})
 SCENES.update({'used-vehicle-dealer-sale-rules-form-29c-10-day-take-back-from-1-january-2027': ['🚗','🔑','📄']})
+SCENES.update({'up-cabinet-pension-rs-1500-old-age-destitute-women-disability-from-1-january-2027-31-december-2026': ['👵', '💰', '🏦'], 'up-free-health-cover-ration-card-families-mukhyamantri-jan-arogya-abhiyan-2-04-crore-families-cabinet-31-december-2026': ['🏥', '🪪', '👨\u200d👩\u200d👧']})
 def scene(em, cat, site, date):
     c1, c2 = SCENE_BG[cat]
     a, b2, c = (em + ["📄","📄"])[:3]
