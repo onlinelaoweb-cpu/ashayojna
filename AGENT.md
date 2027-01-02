@@ -364,3 +364,6 @@ After `build.py` + `check.py` and BEFORE publishing run `python3 tools/dupcheck.
 
 ## Share posts: Unsplash link when no photo (owner 2026-01-01)
 - In SHARE_TODAY.md and the final report, every share post (WhatsApp and Facebook) whose page has no photos/<slug>.jpg gets an extra line right after its 'पूरी जानकारी' link: `(Photo – Unsplash: https://unsplash.com/s/photos/<2-3-keywords-hyphenated>)`. The line is outside the post text (owner pastes only the post). The owner downloads the photo by hand and sends it. No link needed for posts whose page already has a photo.
+
+## Eligibility checker test suite (2 Jan 2027)
+- Duet keeps a private test suite for find.html (repo asha-yojana-elig-tests, 1,574 tests, verified on source b0a9996f / main c7406bc). Whenever elig.py or the checker JS in build.py changes, give the commit hash (source and main) in the final report so Duet can re-run it. Rule fields added so far: closed, tg, alt, agq, need girl_young / girl_q; see the comments at the top of elig.py.
